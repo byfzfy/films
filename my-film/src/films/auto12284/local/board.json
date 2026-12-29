@@ -1,0 +1,627 @@
+{
+ "v": 2,
+ "cast": [
+  {
+   "id": "R",
+   "trait": "You",
+   "name": "Red",
+   "colour": "#ff4a4a",
+   "moves": "starts first, loud, adapts, finishes steady"
+  },
+  {
+   "id": "B",
+   "trait": "Fear",
+   "name": "Blue",
+   "colour": "#4f9dff",
+   "moves": "flinches, covers face, slides back, watches wide, climbs with help"
+  }
+ ],
+ "places": [
+  {
+   "key": "ownempty",
+   "base": "empty",
+   "what": "dark wet floor, best for built pieces",
+   "light": "citynight",
+   "pieces": [
+    {
+     "kind": "wall",
+     "x": 0,
+     "count": 8,
+     "high": 2.1,
+     "wide": 1.4,
+     "on": "floor",
+     "colour": "#6a5fa0",
+     "accent": "lamppost (top right edge), warm glow",
+     "stuff": "snow"
+    }
+   ],
+   "blocks": [
+    {
+     "shape": "box",
+     "x": 2.4,
+     "y": 2.37,
+     "z": 0,
+     "wide": 5.8,
+     "deep": 1.9,
+     "high": 4.82,
+     "turn": 0,
+     "colour": "#6a5fa0",
+     "stuff": "snow",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 2.4,
+     "y": 1.4,
+     "z": 4.72,
+     "wide": 5.9,
+     "deep": 0.1,
+     "high": 0.12,
+     "turn": 0,
+     "colour": "#8f80d8",
+     "stuff": "snow",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 0.45,
+     "y": 1.2,
+     "z": 2.17,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 0.9,
+     "y": 1.2,
+     "z": 2.53,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 1.35,
+     "y": 1.2,
+     "z": 2.89,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 1.8,
+     "y": 1.2,
+     "z": 3.25,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 2.25,
+     "y": 1.2,
+     "z": 3.61,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 2.7,
+     "y": 1.2,
+     "z": 3.97,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 3.15,
+     "y": 1.2,
+     "z": 4.33,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 3.6,
+     "y": 1.2,
+     "z": 4.69,
+     "wide": 0.74,
+     "deep": 0.46,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ffb52e",
+     "stuff": "plain",
+     "stand": false
+    },
+    {
+     "shape": "rod",
+     "x": 4.85,
+     "y": 2.72,
+     "z": 4.82,
+     "wide": 0.08,
+     "deep": 0.08,
+     "high": 2.6,
+     "turn": 0,
+     "colour": "#3a3f4a",
+     "stuff": "metal",
+     "stand": false
+    },
+    {
+     "shape": "ball",
+     "x": 4.85,
+     "y": 2.72,
+     "z": 7.37,
+     "wide": 0.3,
+     "deep": 0.3,
+     "high": 0.3,
+     "turn": 0,
+     "colour": "#ffd28a",
+     "stuff": "glow",
+     "stand": false
+    }
+   ],
+   "lamp": null,
+   "deco": [],
+   "surf": [
+    {
+     "x0": -0.1,
+     "x1": 3.825,
+     "y0": 0.3,
+     "y1": 0.87,
+     "c": 0,
+     "a": -0.1,
+     "b": 0.8,
+     "ya": 0.3,
+     "yb": 0.85,
+     "air": false
+    },
+    {
+     "x0": 3,
+     "x1": 4.2,
+     "y0": 0.86,
+     "y1": 1.45,
+     "c": 2.78,
+     "a": 2.04,
+     "b": 0,
+     "ya": 0.86,
+     "yb": 1.4,
+     "air": false
+    },
+    {
+     "x0": -0.5,
+     "x1": 5.3,
+     "y0": 1.4,
+     "y1": 3.3,
+     "c": 4.82,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    }
+   ],
+   "spots": {
+    "wall hold 1": {
+     "x": 0.45,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 1 of 8"
+    },
+    "wall hold 2": {
+     "x": 0.9,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 2 of 8"
+    },
+    "wall hold 3": {
+     "x": 1.35,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 3 of 8"
+    },
+    "wall hold 4": {
+     "x": 1.8,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 4 of 8"
+    },
+    "wall hold 5": {
+     "x": 2.25,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 5 of 8"
+    },
+    "wall hold 6": {
+     "x": 2.7,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 6 of 8"
+    },
+    "wall hold 7": {
+     "x": 3.15,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 7 of 8"
+    },
+    "wall hold 8": {
+     "x": 3.6,
+     "y": 0.85,
+     "faces": "away",
+     "hang": true,
+     "say": "hanging at hold 8 of 8"
+    },
+    "wall foot": {
+     "x": -0.25,
+     "y": 0.15,
+     "faces": "away",
+     "say": "on the floor in front of it, at its lower left end"
+    },
+    "wall under": {
+     "x": 3.6,
+     "y": -0.05,
+     "faces": "away",
+     "say": "on the floor under hold 8"
+    },
+    "wall edge": {
+     "x": 3.6,
+     "y": 1.9,
+     "faces": "camera",
+     "say": "on top, at the edge above the last one"
+    },
+    "wall top": {
+     "x": 4.3,
+     "y": 2.1,
+     "faces": "left",
+     "say": "on top, one step from the edge"
+    },
+    "wall side": {
+     "x": -1.22,
+     "y": 2,
+     "faces": "right",
+     "say": "on the floor at its left end, close to it and facing it: the ONLY place to hit it, push it, kick it or run against it"
+    },
+    "wall run": {
+     "x": -3.2,
+     "y": 2,
+     "faces": "right",
+     "say": "on the floor two metres left of it, to take a run-up"
+    },
+    "wall corner": {
+     "x": 0.05,
+     "y": 2,
+     "faces": "left",
+     "say": "on top at its left end, right above the side: from here one looks down at somebody at the side, and both fit into one tall picture"
+    },
+    "far left": {
+     "x": -3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "left": {
+     "x": -1.7,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "middle left": {
+     "x": -0.8,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "middle": {
+     "x": 0,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "middle right": {
+     "x": 0.8,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "right": {
+     "x": 1.7,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "far right": {
+     "x": 3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    }
+   },
+   "lights": [
+    {
+     "x": 4.85,
+     "y": 2.47,
+     "z": 7.42,
+     "colour": "#ffc27a",
+     "strength": 260
+    }
+   ],
+   "scenery": "city"
+  }
+ ],
+ "own_things": [],
+ "scenes": [
+  {
+   "key": "s1",
+   "picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 2,
+   "begins": "Red upright, 2.0m from wall base. Blue balanced on top edge, knees bent, arms spread.",
+   "ends": "Red's shoulder contacts wall. Blue flinches, eyes shut. Holds creak slightly. Orange scarf catches warm lamp light. Blue stills. Red's arm drops to side. Eyes locked on hold 1. Blue stops shaking head, watches intently."
+  },
+  {
+   "key": "s2",
+   "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 2,
+   "begins": "Red crouched, fist half-up. Blue at edge, shaking head.",
+   "ends": "Red's fist hits wall. He bounces back, falling to floor. Blue covers face with hands, shaking head violently."
+  },
+  {
+   "key": "s3",
+   "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 2,
+   "begins": "Red on floor, getting up.",
+   "ends": "Red standing, arm wound back for smash. Blue slides back to edge, pressing against wall, shaking head 'no'."
+  },
+  {
+   "key": "s4",
+   "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 1,
+   "begins": "Red arm wound back. Blue at edge, shaking head.",
+   "ends": "Red's arm drops to side. Eyes locked on hold 1. Blue stops shaking head, watches intently."
+  },
+  {
+   "key": "s5",
+   "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 2,
+   "begins": "Red looking at hold 1. Blue watching.",
+   "ends": "Red at chest height, one hand on hold 2, other pulling. Blue standing straight, hands down, eyes wide."
+  },
+  {
+   "key": "s6",
+   "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+   "place": "ownempty",
+   "light": "citynight",
+   "hard": 1,
+   "begins": "Red mid-climb, chest high. Blue watching.",
+   "ends": "Both standing side-by-side on top ledge. Red's hand still extended. Blue gripping it."
+  }
+ ],
+ "turn_scene": "s4",
+ "moments": [
+  {
+   "scene": "s1",
+   "at": 0,
+   "kind": "hit",
+   "who": "R",
+   "what": "shoulder",
+   "big": 1
+  },
+  {
+   "scene": "s2",
+   "at": 0,
+   "kind": "hit",
+   "who": "R",
+   "what": "fist",
+   "big": 1
+  },
+  {
+   "scene": "s3",
+   "at": 0,
+   "kind": "hit",
+   "who": "R",
+   "what": "arm wind",
+   "big": 1
+  },
+  {
+   "scene": "s4",
+   "at": 1.2,
+   "kind": "turn",
+   "who": "R",
+   "what": "fist drops",
+   "big": 3
+  },
+  {
+   "scene": "s5",
+   "at": 2,
+   "kind": "turn",
+   "who": "R",
+   "what": "hand on hold 1",
+   "big": 1
+  },
+  {
+   "scene": "s6",
+   "at": 1.5,
+   "kind": "turn",
+   "who": "R",
+   "what": "hand extended",
+   "big": 1
+  }
+ ],
+ "counter": null,
+ "always": "empty",
+ "best": [
+  "cold",
+  "1 warm lamp (top right)"
+ ],
+ "given": [
+  {
+   "key": "s1",
+   "seconds": 4.4,
+   "lines": [
+    "s1"
+   ],
+   "picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified."
+  },
+  {
+   "key": "s2",
+   "seconds": 3.6,
+   "lines": [
+    "s2"
+   ],
+   "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face."
+  },
+  {
+   "key": "s3",
+   "seconds": 2.2,
+   "lines": [
+    "s3"
+   ],
+   "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head."
+  },
+  {
+   "key": "s4",
+   "seconds": 2.4,
+   "lines": [
+    "s4"
+   ],
+   "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds."
+  },
+  {
+   "key": "s5",
+   "seconds": 4.4,
+   "lines": [
+    "s5"
+   ],
+   "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide."
+  },
+  {
+   "key": "s6",
+   "seconds": 3,
+   "lines": [],
+   "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him."
+  }
+ ],
+ "by": "Local AI",
+ "stations": [
+  {
+   "scene": "s1",
+   "who": "R",
+   "starts": "wall side",
+   "ends": "wall side"
+  },
+  {
+   "scene": "s1",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall corner"
+  },
+  {
+   "scene": "s2",
+   "who": "R",
+   "starts": "wall side",
+   "ends": "middle left"
+  },
+  {
+   "scene": "s2",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall corner"
+  },
+  {
+   "scene": "s3",
+   "who": "R",
+   "starts": "middle left",
+   "ends": "wall foot"
+  },
+  {
+   "scene": "s3",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall corner"
+  },
+  {
+   "scene": "s4",
+   "who": "R",
+   "starts": "wall foot",
+   "ends": "wall foot"
+  },
+  {
+   "scene": "s4",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall corner"
+  },
+  {
+   "scene": "s5",
+   "who": "R",
+   "starts": "wall foot",
+   "ends": "wall hold 6"
+  },
+  {
+   "scene": "s5",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall corner"
+  },
+  {
+   "scene": "s6",
+   "who": "R",
+   "starts": "wall hold 6",
+   "ends": "wall edge"
+  },
+  {
+   "scene": "s6",
+   "who": "B",
+   "starts": "wall corner",
+   "ends": "wall top"
+  }
+ ]
+}

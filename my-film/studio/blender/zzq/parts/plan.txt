@@ -1,0 +1,54 @@
+"""Shot list of "The Wall That Bounces Back" (22.028 s). Plan: src/films/auto12284/PLAN.md. First version written by a program from local.json (local AI on this PC)."""
+import math
+from cinema import hold, push, pull, travel, track, orbit, crane
+from storykit import PO
+from stick_beats import *
+import stick_acts as A
+P, Q, sym, two = A.P, A.Q, A.sym, A.two
+import stick_acts as SA_, stick_motion as SM_
+FEEL = dict(fear=(1.3, 1.35), surprise=(0.9, 1.35), sorrow=(1, 0.75), anger=(-0.9, 1.05), effort=(-0.7, 0.7), determined=(-0.45, 1), relief=(0.5, 0.85), joy=(0.45, 1.2), tired=(0.5, 0.5))   # brows and eyes: every movement also exists with every feeling, for example "slipping_fear"
+for f_, (b_, w_) in FEEL.items():
+    for n_ in [k for k in (*SA_.POSES, *SA_.CLIPS) if "_" not in k]:
+        if n_ in SA_.CLIPS: c_ = SA_.CLIPS[n_]; SA_.CLIPS[f"{n_}_{f_}"] = (c_[0], c_[1], [(k[0], dict(k[1], brow=b_, wide=w_), *k[2:]) for k in c_[2]], *c_[3:])
+        else: SA_.POSES[f"{n_}_{f_}"] = dict(SA_.POSES[n_], brow=b_, wide=w_)
+        [s_.add(f"{n_}_{f_}") for s_ in (SA_.AIRY, SA_.LOW, SA_.FREE, SA_.FAST, SM_.HEAVY, SM_.BUSY) if n_ in s_]
+FINISH = "round"
+CAST = dict(R=dict(trait="You", name="RED", col="#ff4a4a", face=True), B=dict(trait="Fear", name="BLUE", col="#4f9dff", face=True))
+VOICE, EVENTS, SIZE = {}, [], {}
+LENGTH = 22.028
+HEAD = 0.1; GAP = dict(s2=4.188, s3=1.355, s4=0.952, s5=1.063)
+HUD = []
+GROUND = {   # height under the feet
+    "ownempty": lambda x, y=0.: max([0.] + [c + (a + b * x) * (1. if ya is None else (y - ya) / (yb - ya)) for x0, x1, y0, y1, c, a, b, ya, yb in ((-0.1, 3.825, 0.3, 0.87, 0, -0.1, 0.8, 0.3, 0.85), (3, 4.2, 0.86, 1.45, 2.78, 2.04, 0, 0.86, 1.4), (-0.5, 5.3, 1.4, 3.3, 4.82, 0, 0, None, None),) if x0 <= x <= x1 and y0 <= y <= y1]),
+}
+def poses(): pass
+SHOTS = [
+    dict(at=0, key="s1", set="ownempty", look="cold", cam=push((1.522, -5.717, 2), (0.275, 0.15, 1.5), 50, "Start close on the wind-up, push in on the leap to catch the impact, hold steady as Red lands and Blue watches, pulling back slightly at the end to show the new", to=((1.522, -5.717, 1.7), (0.275, 0.15, 1.2), 50)),
+         act=dict(R=[(-0.5, "chestout_tired", 0.75, 0.15, 0), (1.02, "leap_tired", 0.75, 0.15, 0, 0.4), (1.42, "hit_tired", 0.75, 0.15, 0, 0.3), (1.72, "fall_tired", 0.75, 0.15, 0, 0.3), (2.02, "lieback_tired", 0.75, 0.15, 0, 0.5), (2.52, "getupback_tired", 0.75, 0.15, 0, 0.8), (3.32, "knees_tired", 0.75, 0.15, 0, 0.5), (3.82, "lookdown_tired", 0.75, 0.15, 0, 0.3), (4.12, "think_tired", 0.75, 0.15, 0, 0.4)],
+                  B=[(-0.5, "scared_tired", 4.6, 1.9, 180), (1.42, "cower_tired", 4.6, 1.9, 180, 0.3), (3.32, "lookdown_tired", 4.6, 1.9, 180, 0.5), (4.42, "breathe_tired", 4.6, 1.9, 180, 0.5)]),
+         hold={"bag": [(0, ("R", "back")), (1.02, ("R", "back")), (2.52, ("R", "back"))]}, size={"bag": 0.3},
+         hit=[1.42], hitk=.6,
+         fx=[dict(k="dust", t=1.42, at=(-0.25, 0.15, 0.1)), dict(k="dust", t=2.02, at=(-0.25, 0.15, 0.1))]),
+    dict(at=6.008, key="s2", set="ownempty", look="cold", cam=hold((-4.191, -8.212, 1.22), (-1.175, 0.075, 0.92), 50, "Holds on the impact and fall to let the failure sink in."),
+         act=dict(R=[(-0.5, "crouched_fear", -0.15, 0.15, 0), (0.5, "pushhard_fear", -0.25, 0.15, 0, 1), (1.5, "trip_fear", -1.05, 0.15, 0, 0.5), (2, "ko_fear", -1.3, 0, 0, 0.5), (2.5, "lieback_fear", -0.8, 0, 0, 1.5)],
+                  B=[(-0.5, "shaky_fear", 3.6, 1.9, 180), (1.5, "headhold_fear", 3.6, 1.9, 180, 0), (2.1, "breathe_fear", 3.6, 1.9, 180, 0.5)]),
+         hold={"bag": [(0, ("R", "back"))]}, size={"bag": 0.5},
+         eyes=dict(B=[(0, "R")]),
+         hit=[1.5], hitk=.6,
+         fx=[dict(k="dust", t=1.5, at=(-0.25, 0.15, 0.2))]),
+    dict(at=10.013, key="s3", set="ownempty", look="cold", cam=push((-2.183, -5.029, 1.35), (-0.325, 0.075, 1.2), 45, "0.00-1.60 push in on R's winding arm; 1.60-2.00 hold for the beat of realization.", to=((-0.998, -1.906, 1.35), (-0.25, 0.15, 1.2), 45)),
+         act=dict(R=[(-0.5, "getup_fear", -0.8, 0, 0), (0.4, "stand_determined", -0.25, 0.15, 0, 0.1), (0.5, "pulling_tired", -0.25, 0.15, 0, 1.5)])),
+    dict(at=12.015, key="s4", set="ownempty", look="cold", cam=hold((-3.847, -11.246, 1.55), (1.42, 0.05, 1.2), 45, "Holds steady on the realization. Pushes in subtly at 0.38s to isolate the decision, then holds."),
+         act=dict(R=[(-0.5, "stand_tired", -0.2, 0.15, 0), (0.15, "lookdown_relief", -0.23, 0.15, 0, 0.01), (0.38, "stand_relief", -0.25, 0.15, 0, 0.01), (0.99, "calm_relief", -0.25, 0.15, 0, 0.5)],
+                  B=[(-0.5, "shaky_relief", 3.64, -0.05, 180), (0.5, "stand_relief", -0.8, 0, 180, 1.5)]),
+         eyes=dict(R=[(0, "B"), (0.16, "B"), (0.38, "B")], B=[(0, "R"), (0.5, "R"), (1.1, "R")]),
+         hit=[0], hitk=.6),
+    dict(at=14.018, key="s5", set="ownempty", look="cold", cam=hold((3.037, -7.48, 1.678), (0.16, 0.425, 1.278), 50, "Full shot holds steady to let the climb and Blue's reaction breathe. Side 20 shows both characters and the wall section without overlap."),
+         act=dict(R=[(-0.5, "lookup_fear", -0.15, 0.15, 0), (0.16, "pulling_fear", -0.05, 0.15, 0, 0.18), (0.34, "pullup_fear", 0.57, 0.85, 90, 0.28), (0.62, "climb_fear", 1.02, 0.85, 90, 0.18), (0.8, "pullup_fear", 1.02, 0.85, 90, 0.18)],
+                  B=[(-0.5, "lookdown_fear", -0.7, 0, 0), (0.16, "scared_fear", -0.6, 0, 0, 0.18), (0.34, "lookdown_fear", -0.5, 0, 0, 0.28), (0.62, "stand_fear", -0.5, 0, 0, 0.18), (1.4, "breathe_fear", -0.5, 0, 0, 0.5)])),
+    dict(at=18.023, key="s6", set="ownempty", look="cold", cam=pull((2.6, -10.624, 3.84), (2.6, 1.475, 3.64), 50, "Starts close on R's effort, pulls back as help is offered, holds still at the end to let the image of shared success land.", to=((4.3, -1.719, 5.94), (4.3, 2.1, 5.74), 50)),
+         act=dict(R=[(-0.5, "pullup_tired", 0.9, 0.85, 90), (0.5, "climb_tired", 1.35, 0.85, 90, 1), (1.5, "knees_tired", 3.6, 1.9, 90, 0.3), (1.8, "stand_relief", 4.3, 2.1, 90, 0.2), (2, "offer_relief", 4.3, 2.1, 90, 1), (3, "pulling_relief", 4.3, 2.1, 90, 0.5), (3.5, "stand_relief", 4.3, 2.1, 90, 0.505)],
+                  B=[(-0.5, "stand_tired", -0.8, 0, 90), (0.5, "crouch_tired", -0.25, 0.15, 90, 1), (1.5, "climb_tired", 0.9, 0.85, 90, 1), (2.5, "knees_tired", 3.6, 1.9, 90, 0.5), (3, "pulling_tired", 5.05, 2.1, 90, 0.5), (3.5, "stand_relief", 5.05, 2.1, 90, 0.505)]),
+         hit=[0, 0.5], hitk=.6),
+]
+import stick_body; stick_body.on(globals())

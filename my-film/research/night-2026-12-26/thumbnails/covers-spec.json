@@ -1,0 +1,242 @@
+{
+ "about": "Night of 2026-12-26: new versions of three existing covers. Bases are the old bases, only crop and words are new.",
+ "items": [
+  {
+   "id": "n-basket-me",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-me-60-my4216gt.jpg",
+    "crop": [
+     1.3,
+     12,
+     118
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "ME?",
+      400,
+      520,
+      325,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-basket-same",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-picked-0-my4232xd.jpg",
+    "crop": [
+     1.12,
+     0,
+     -40
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "WHY HIM?",
+      270,
+      540,
+      220,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-water-same",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-step-15-my3nhgon.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "left",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "ONE",
+      210,
+      270,
+      130,
+      -3,
+      "white"
+     ],
+     [
+      "MORE",
+      210,
+      285,
+      315,
+      -3,
+      "white"
+     ],
+     [
+      "STEP",
+      250,
+      300,
+      520,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-water-face",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-down-45-my3ngnu5.jpg",
+    "crop": [
+     1.15,
+     50,
+     84
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "DON'T",
+      280,
+      500,
+      165,
+      -3,
+      "white"
+     ],
+     [
+      "CLIMB!",
+      300,
+      500,
+      430,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-streak-over",
+   "wide": {
+    "base": "research/night-2026-12-26/thumbnails/layers/streak-base.png",
+    "crop": [
+     1.2,
+     -25,
+     60
+    ],
+    "shade": [
+     [
+      "right",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "START",
+      140,
+      1105,
+      300,
+      -3,
+      "white"
+     ],
+     [
+      "OVER?",
+      150,
+      1105,
+      450,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-basket-why",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-picked-0-my4232xd.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "WAIT...",
+      200,
+      540,
+      120,
+      -2,
+      "white"
+     ],
+     [
+      "WHY HIM?",
+      260,
+      540,
+      320,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n-basket-notyou",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-picked-0-my4232xd.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "NOT YOU.",
+      190,
+      500,
+      115,
+      -2,
+      "white"
+     ],
+     [
+      "HIM.",
+      310,
+      470,
+      325,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

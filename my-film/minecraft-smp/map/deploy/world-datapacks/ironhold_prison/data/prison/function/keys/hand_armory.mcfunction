@@ -1,0 +1,1 @@
+item replace entity @s weapon.mainhand with minecraft:red_banner[minecraft:custom_name={text:"Armory Key",color:"red",italic:false},minecraft:custom_data={pkey:"armory"},minecraft:banner_patterns=[{pattern:"minecraft:flower",color:"black"},{pattern:"minecraft:border",color:"black"}],minecraft:lore=[{text:"Opens the armory",color:"gray",italic:false}],minecraft:max_stack_size=1] 1

@@ -1,0 +1,2447 @@
+{
+ "music": [
+  {
+   "file": "C:/Users/gabri/studio-music/e0b9bc2c8655/song.flac",
+   "why": "The song nearly stops while he breathes in, breaks open when he dives after the hurt, carries the search without words, and is gone when the two hands meet.",
+   "duck": 10,
+   "pocket": 0.6,
+   "in": 1.5,
+   "out": 2.5,
+   "to": [
+    "grip",
+    0.5
+   ],
+   "parts": [
+    {
+     "at": [
+      "gloveoff",
+      0
+     ],
+     "src": 84.022,
+     "db": -6
+    },
+    {
+     "at": [
+      "dive",
+      1.2
+     ],
+     "src": 90.022,
+     "db": -3
+    }
+   ]
+  }
+ ],
+ "music_moments": [
+  {
+   "song": "e0b9bc2c8655",
+   "shot": "dive",
+   "sec": 1.2,
+   "drop": 90.02,
+   "before": 6,
+   "after": 24.4,
+   "why": "The song nearly stops while he breathes in, breaks open when he dives after the hurt, carries the search without words, and is gone when the two hands meet."
+  }
+ ],
+ "sfx_duck": 8,
+ "amb": [
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "hand",
+    0
+   ],
+   "to": [
+    "slab",
+    0
+   ],
+   "db": -9,
+   "skip": 7
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "slab",
+    0
+   ],
+   "to": [
+    "pullback",
+    0
+   ],
+   "db": -10,
+   "skip": 8,
+   "lp": 700
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "pullback",
+    0
+   ],
+   "to": [
+    "stove",
+    0
+   ],
+   "db": -10,
+   "skip": 12
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "stove",
+    0
+   ],
+   "to": [
+    "allnight",
+    0
+   ],
+   "db": -11,
+   "skip": 105
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "allnight",
+    0
+   ],
+   "to": [
+    "leans",
+    0
+   ],
+   "db": -19,
+   "skip": 9,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "leans",
+    0
+   ],
+   "to": [
+    "bees",
+    0
+   ],
+   "db": -13,
+   "skip": 118
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "bees",
+    0
+   ],
+   "to": [
+    "toe",
+    0
+   ],
+   "db": -14,
+   "skip": 105
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "toe",
+    0
+   ],
+   "to": [
+    "bike",
+    0
+   ],
+   "db": -20,
+   "skip": 9,
+   "lp": 900
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "bike",
+    0
+   ],
+   "to": [
+    "ball",
+    0
+   ],
+   "db": -14,
+   "skip": 110
+  },
+  {
+   "file": "youtube/voices-murmur.mp3",
+   "from": [
+    "ball",
+    0
+   ],
+   "to": [
+    "nerves",
+    0
+   ],
+   "db": -19,
+   "skip": 12,
+   "lp": 2500
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "nerves",
+    0
+   ],
+   "to": [
+    "notwarm",
+    0
+   ],
+   "db": -14,
+   "skip": 20,
+   "out": 0.6
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "notwarm",
+    0
+   ],
+   "to": [
+    "burn",
+    0
+   ],
+   "db": -17,
+   "skip": 60,
+   "lp": 600,
+   "in": 0.6,
+   "out": 0.6
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "notwarm",
+    0
+   ],
+   "to": [
+    "burn",
+    0
+   ],
+   "db": -14,
+   "skip": 9,
+   "lp": 900,
+   "in": 0.6
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "burn",
+    0
+   ],
+   "to": [
+    "snow",
+    0
+   ],
+   "db": -21,
+   "skip": 13.8,
+   "lp": 900,
+   "in": 0.3
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "burn",
+    0
+   ],
+   "to": [
+    "snow",
+    0
+   ],
+   "db": -16,
+   "skip": 66,
+   "in": 0.6
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "snow",
+    0
+   ],
+   "to": [
+    "fire",
+    0
+   ],
+   "db": -14,
+   "skip": 8
+  },
+  {
+   "file": "pixabay/crackling-fire.mp3",
+   "from": [
+    "fire",
+    0
+   ],
+   "to": [
+    "roof",
+    0
+   ],
+   "db": -10,
+   "skip": 25
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "from": [
+    "roof",
+    0
+   ],
+   "to": [
+    "crane",
+    0
+   ],
+   "db": -10,
+   "skip": 30
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "roof",
+    0
+   ],
+   "to": [
+    "crane",
+    0
+   ],
+   "db": -9,
+   "skip": 9
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "crane",
+    0
+   ],
+   "to": [
+    "screens",
+    0
+   ],
+   "db": -15,
+   "skip": 40
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "screens",
+    0
+   ],
+   "to": [
+    "xray",
+    0
+   ],
+   "db": -14,
+   "skip": 15
+  },
+  {
+   "file": "youtube/voices-murmur.mp3",
+   "from": [
+    "xray",
+    0
+   ],
+   "to": [
+    "medals",
+    0
+   ],
+   "db": -17,
+   "skip": 30
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "xray",
+    0
+   ],
+   "to": [
+    "twocups",
+    0
+   ],
+   "db": -19,
+   "skip": 9,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "twocups",
+    0
+   ],
+   "to": [
+    "onecup",
+    0
+   ],
+   "db": -15,
+   "skip": 90
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "twocups",
+    0
+   ],
+   "to": [
+    "onecup",
+    0
+   ],
+   "db": -13,
+   "skip": 9,
+   "lp": 900
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "onecup",
+    0
+   ],
+   "to": [
+    "cry",
+    0
+   ],
+   "db": -20,
+   "skip": 9,
+   "lp": 900
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "cry",
+    0
+   ],
+   "to": [
+    "eggs",
+    0
+   ],
+   "db": -19,
+   "skip": 9,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "eggs",
+    0
+   ],
+   "to": [
+    "church",
+    0
+   ],
+   "db": -20,
+   "skip": 13,
+   "lp": 900
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "church",
+    0
+   ],
+   "to": [
+    "porch",
+    0
+   ],
+   "db": -13,
+   "skip": 8
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "porch",
+    0
+   ],
+   "to": [
+    "gone",
+    1.1
+   ],
+   "db": -15,
+   "skip": 9,
+   "out": 0.8,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "leaves",
+    0
+   ],
+   "to": [
+    "gone",
+    1.1
+   ],
+   "db": -15,
+   "skip": 10,
+   "in": 1.5,
+   "out": 0.8
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "gone",
+    0.8
+   ],
+   "to": [
+    "call",
+    0
+   ],
+   "db": -19,
+   "skip": 18,
+   "in": 0.8
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "call",
+    0
+   ],
+   "to": [
+    "birch",
+    0
+   ],
+   "db": -18,
+   "skip": 14,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "call",
+    1.9
+   ],
+   "to": [
+    "crack",
+    0
+   ],
+   "db": -12,
+   "skip": 7,
+   "in": 0.4,
+   "out": 0.5
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "crack",
+    1.1
+   ],
+   "to": [
+    "current",
+    0
+   ],
+   "db": -9,
+   "skip": 9,
+   "in": 0.5
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "current",
+    0
+   ],
+   "to": [
+    "tiny",
+    0
+   ],
+   "db": -10,
+   "skip": 8,
+   "lp": 700
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "tiny",
+    0
+   ],
+   "to": [
+    "silence",
+    0.9
+   ],
+   "db": -11,
+   "skip": 9,
+   "out": 1.6
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "silence",
+    0.3
+   ],
+   "to": [
+    "six",
+    0
+   ],
+   "db": -21,
+   "skip": 9,
+   "lp": 900,
+   "in": 0.8
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "six",
+    0
+   ],
+   "to": [
+    "gloveoff",
+    0
+   ],
+   "db": -15,
+   "skip": 8,
+   "in": 0.4
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "gloveoff",
+    0
+   ],
+   "to": [
+    "dive",
+    1.35
+   ],
+   "db": -14,
+   "skip": 22
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "dive",
+    1.5
+   ],
+   "to": [
+    "grip",
+    0.3
+   ],
+   "db": -6,
+   "skip": 8,
+   "lp": 700,
+   "in": 0.5,
+   "out": 0.5
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "grip",
+    0.3
+   ],
+   "to": [
+    "cold",
+    0.3
+   ],
+   "db": -7,
+   "skip": 10,
+   "lp": 700,
+   "in": 0.5
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "cold",
+    0.2
+   ],
+   "to": [
+    "weak",
+    0
+   ],
+   "db": -5,
+   "skip": 8,
+   "in": 1
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "weak",
+    0
+   ],
+   "to": [
+    "pushup",
+    0
+   ],
+   "db": -10,
+   "skip": 8,
+   "lp": 700
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "pushup",
+    0
+   ],
+   "to": [
+    "slip",
+    1.7
+   ],
+   "db": -8,
+   "skip": 8,
+   "out": 1
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "slip",
+    1.2
+   ],
+   "to": [
+    "again",
+    1.4
+   ],
+   "db": -15,
+   "skip": 16,
+   "in": 0.8,
+   "out": 0.8
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "again",
+    1
+   ],
+   "to": [
+    "winter",
+    0
+   ],
+   "db": -12,
+   "skip": 9,
+   "in": 0.8,
+   "out": 0.6
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "shakes",
+    4
+   ],
+   "to": [
+    "drying",
+    0
+   ],
+   "db": -15,
+   "skip": 120,
+   "in": 0.5
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "from": [
+    "rain",
+    0.9
+   ],
+   "to": [
+    "rain",
+    3.3
+   ],
+   "db": -13,
+   "skip": 40,
+   "in": 0.6,
+   "out": 1
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "drying",
+    0
+   ],
+   "to": 999,
+   "db": -9,
+   "skip": 105
+  }
+ ],
+ "sfx": [
+  {
+   "s": "hand",
+   "t": 0.52,
+   "file": "rubberduck/rock-break-02.ogg",
+   "db": -6,
+   "rate": 0.85,
+   "lp": 6000,
+   "rev": 0.25
+  },
+  {
+   "s": "hand",
+   "t": 0.52,
+   "file": "kenney-impact/impact-glass-heavy-001.ogg",
+   "db": -9,
+   "lp": 5000,
+   "rev": 0.25
+  },
+  {
+   "s": "hand",
+   "t": 0.6,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -13
+  },
+  {
+   "s": "hand",
+   "t": 1.34,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -14,
+   "lp": 1800,
+   "pan": 0.15
+  },
+  {
+   "s": "hand",
+   "t": 2.04,
+   "file": "rubberduck/rock-break-01.ogg",
+   "db": -7,
+   "rate": 0.9,
+   "lp": 6000,
+   "rev": 0.25
+  },
+  {
+   "s": "hand",
+   "t": 2.12,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -13
+  },
+  {
+   "s": "wrong",
+   "t": 0.95,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -18,
+   "rate": 0.9,
+   "lp": 4000
+  },
+  {
+   "s": "mirror",
+   "t": 0.3,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -18,
+   "rate": 1.2,
+   "lp": 4000
+  },
+  {
+   "s": "mirror",
+   "t": 0.6,
+   "file": "pixabay/crackling-fire.mp3",
+   "db": -18,
+   "on": 0,
+   "skip": 20,
+   "len": 1.2,
+   "in": 0.3,
+   "out": 0.4,
+   "lp": 2500
+  },
+  {
+   "s": "slab",
+   "t": 0.1,
+   "file": "kenney/creak-02.ogg",
+   "db": -12,
+   "rate": 0.55,
+   "lp": 900,
+   "rev": 0.3
+  },
+  {
+   "s": "pullback",
+   "t": 0.62,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -12
+  },
+  {
+   "s": "pullback",
+   "t": 1.84,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -13
+  },
+  {
+   "s": "notcold",
+   "t": 4.15,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -14,
+   "len": 0.5
+  },
+  {
+   "s": "stove",
+   "t": 1.6,
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "db": -13,
+   "lp": 5000
+  },
+  {
+   "s": "stove",
+   "t": 1.9,
+   "file": "kenney/cloth-move-01.ogg",
+   "db": -13
+  },
+  {
+   "s": "stove",
+   "t": 2.74,
+   "file": "kenney-impact/step-floorboard-002.ogg",
+   "db": -13
+  },
+  {
+   "s": "bucket",
+   "t": 0.2,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -15,
+   "rate": 1.25,
+   "lp": 5000
+  },
+  {
+   "s": "leans",
+   "t": 0.33,
+   "file": "kenney/chop.ogg",
+   "db": -18,
+   "pan": -0.3,
+   "lp": 5000
+  },
+  {
+   "s": "leans",
+   "t": 1.03,
+   "file": "kenney/chop.ogg",
+   "db": -19,
+   "pan": -0.3,
+   "rate": 0.95,
+   "lp": 5000
+  },
+  {
+   "s": "smoke",
+   "t": 1.833,
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "db": -14,
+   "pan": -0.2
+  },
+  {
+   "s": "smoke",
+   "t": 2.1,
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "db": -15,
+   "pan": -0.1
+  },
+  {
+   "s": "smoke",
+   "t": 2.433,
+   "file": "kenney-impact/step-floorboard-003.ogg",
+   "db": -14
+  },
+  {
+   "s": "smoke",
+   "t": 2.55,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -11
+  },
+  {
+   "s": "juno",
+   "t": 0.9,
+   "file": "kenney/book-open.ogg",
+   "db": -12
+  },
+  {
+   "s": "page1",
+   "t": 2.42,
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "db": -16,
+   "pan": 0.2
+  },
+  {
+   "s": "page1",
+   "t": 2.76,
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "db": -17,
+   "pan": 0.2,
+   "rate": 1.06
+  },
+  {
+   "s": "dance",
+   "t": 0.24,
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "db": -12
+  },
+  {
+   "s": "dance",
+   "t": 1.12,
+   "file": "kenney-impact/step-floorboard-004.ogg",
+   "db": -13,
+   "pan": 0.2
+  },
+  {
+   "s": "dance",
+   "t": 1.18,
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "db": -13,
+   "pan": -0.2
+  },
+  {
+   "s": "spoon",
+   "t": 0.55,
+   "file": "kenney-impact/impact-wood-light-001.ogg",
+   "db": -13
+  },
+  {
+   "s": "spoon",
+   "t": 1.58,
+   "file": "kenney-impact/impact-wood-light-002.ogg",
+   "db": -13
+  },
+  {
+   "s": "toe",
+   "t": 0.37,
+   "file": "kenney-impact/impact-wood-medium-001.ogg",
+   "db": -8,
+   "pan": -0.1
+  },
+  {
+   "s": "toe",
+   "t": 0.77,
+   "file": "rubberduck/wood-fall-01.ogg",
+   "db": -7,
+   "pan": 0.15
+  },
+  {
+   "s": "toe",
+   "t": 0.79,
+   "file": "kenney-impact/impact-plank-medium-002.ogg",
+   "db": -9,
+   "pan": 0.2
+  },
+  {
+   "s": "bike",
+   "t": 0.6,
+   "file": "tinyworlds/step-leaves-02.ogg",
+   "db": -6,
+   "rate": 0.8
+  },
+  {
+   "s": "bike",
+   "t": 0.62,
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "db": -11
+  },
+  {
+   "s": "bike",
+   "t": 1.84,
+   "file": "tinyworlds/step-leaves-01.ogg",
+   "db": -11,
+   "pan": 0.15
+  },
+  {
+   "s": "ball",
+   "t": 0.3,
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "db": -7,
+   "rate": 1.2,
+   "rev": 0.35
+  },
+  {
+   "s": "ball",
+   "t": 1.08,
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "db": -12,
+   "rev": 0.35
+  },
+  {
+   "s": "roll",
+   "t": 0.633,
+   "file": "kenney-impact/step-floorboard-002.ogg",
+   "db": -17,
+   "pan": -0.2,
+   "rev": 0.3
+  },
+  {
+   "s": "roll",
+   "t": 0.967,
+   "file": "kenney-impact/step-floorboard-003.ogg",
+   "db": -18,
+   "pan": -0.15,
+   "rev": 0.3
+  },
+  {
+   "s": "roll",
+   "t": 1.333,
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "db": -17,
+   "pan": -0.1,
+   "rev": 0.3
+  },
+  {
+   "s": "roll",
+   "t": 1.667,
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "db": -18,
+   "pan": -0.05,
+   "rev": 0.3
+  },
+  {
+   "s": "nerves",
+   "t": 1.45,
+   "file": "kenney/creak-02.ogg",
+   "db": -14,
+   "rate": 0.8,
+   "pan": -0.2,
+   "lp": 4000
+  },
+  {
+   "s": "fridge",
+   "t": 1.67,
+   "file": "kenney-impact/impact-wood-light-003.ogg",
+   "db": -13,
+   "pan": 0.1
+  },
+  {
+   "s": "late",
+   "t": 1.34,
+   "file": "kenney/page-flip-02.ogg",
+   "db": -16,
+   "pan": 0.2
+  },
+  {
+   "s": "hides",
+   "t": 0.38,
+   "file": "kenney/cloth-move-04.ogg",
+   "db": -15,
+   "pan": -0.1
+  },
+  {
+   "s": "hides",
+   "t": 1.34,
+   "file": "kenney/page-flip-03.ogg",
+   "db": -17,
+   "pan": 0.25
+  },
+  {
+   "s": "cocoa",
+   "t": 0.7,
+   "file": "rubberduck/dishes-01.ogg",
+   "db": -18,
+   "pan": 0.2,
+   "lp": 5000
+  },
+  {
+   "s": "cocoa",
+   "t": 4.05,
+   "file": "rubberduck/dishes-03.ogg",
+   "db": -16,
+   "pan": 0.2,
+   "lp": 6000
+  },
+  {
+   "s": "cup",
+   "t": 0.62,
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "db": -15
+  },
+  {
+   "s": "burn",
+   "t": 1.5,
+   "file": "rubberduck/breath.ogg",
+   "db": -17,
+   "pan": 0.25,
+   "rate": 0.8
+  },
+  {
+   "s": "turnbook",
+   "t": 0.08,
+   "file": "kenney/page-flip-01.ogg",
+   "db": -14,
+   "pan": 0.2
+  },
+  {
+   "s": "turnbook",
+   "t": 0.62,
+   "file": "kenney/book-open.ogg",
+   "db": -13,
+   "pan": 0.2
+  },
+  {
+   "s": "snow",
+   "t": 0.5,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -15,
+   "pan": 0.4
+  },
+  {
+   "s": "snow",
+   "t": 0.9,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -16,
+   "pan": 0.35
+  },
+  {
+   "s": "snow",
+   "t": 1.267,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -15,
+   "pan": 0.3
+  },
+  {
+   "s": "snow",
+   "t": 1.667,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -16,
+   "pan": 0.25
+  },
+  {
+   "s": "snow",
+   "t": 2.033,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -15,
+   "pan": 0.2
+  },
+  {
+   "s": "white",
+   "t": 0.22,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -14,
+   "pan": 0.2
+  },
+  {
+   "s": "white",
+   "t": 0.44,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -15,
+   "pan": 0.2
+  },
+  {
+   "s": "white",
+   "t": 0.66,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -14,
+   "pan": 0.2
+  },
+  {
+   "s": "white",
+   "t": 0.88,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -15,
+   "pan": 0.2
+  },
+  {
+   "s": "throw",
+   "t": 0.1,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -9,
+   "pan": -0.2
+  },
+  {
+   "s": "throw",
+   "t": 0.56,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -10,
+   "pan": -0.2
+  },
+  {
+   "s": "throw",
+   "t": 0.8,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -13,
+   "len": 0.5
+  },
+  {
+   "s": "throw",
+   "t": 0.98,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -9,
+   "pan": 0.25
+  },
+  {
+   "s": "throw",
+   "t": 1.45,
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "db": -9,
+   "pan": 0.25,
+   "lp": 4000
+  },
+  {
+   "s": "swing",
+   "t": 0.6,
+   "file": "kenney/creak-03.ogg",
+   "db": -14,
+   "pan": 0.2
+  },
+  {
+   "s": "swing",
+   "t": 1.9,
+   "file": "kenney/creak-03.ogg",
+   "db": -17,
+   "pan": 0.2,
+   "rate": 0.92
+  },
+  {
+   "s": "swing",
+   "t": 3.98,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -16
+  },
+  {
+   "s": "fire",
+   "t": 0.233,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -14
+  },
+  {
+   "s": "fire",
+   "t": 0.633,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "fire",
+   "t": 1,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -15
+  },
+  {
+   "s": "fire",
+   "t": 1.4,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -16
+  },
+  {
+   "s": "fourout",
+   "t": 0.333,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "fourout",
+   "t": 0.833,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -15
+  },
+  {
+   "s": "fourout",
+   "t": 1.333,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -14
+  },
+  {
+   "s": "fourout",
+   "t": 1.8,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -14
+  },
+  {
+   "s": "fourout",
+   "t": 2.3,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -13
+  },
+  {
+   "s": "fourout",
+   "t": 2.767,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -13
+  },
+  {
+   "s": "fourout",
+   "t": 3.267,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -13
+  },
+  {
+   "s": "fourout",
+   "t": 3.32,
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "db": -7,
+   "len": 1.4,
+   "out": 0.6,
+   "lp": 5000
+  },
+  {
+   "s": "fourout",
+   "t": 3.36,
+   "file": "rubberduck/breaking-01.ogg",
+   "db": -9,
+   "lp": 5000,
+   "rev": 0.25
+  },
+  {
+   "s": "fourout",
+   "t": 3.667,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -13
+  },
+  {
+   "s": "roof",
+   "t": 0.3,
+   "file": "kenney/creak-02.ogg",
+   "db": -9,
+   "rate": 0.6,
+   "pan": -0.2,
+   "rev": 0.25
+  },
+  {
+   "s": "roof",
+   "t": 0.95,
+   "file": "rubberduck/breaking-01.ogg",
+   "db": -8,
+   "rate": 0.85,
+   "pan": -0.1,
+   "rev": 0.25
+  },
+  {
+   "s": "roof",
+   "t": 1.833,
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "db": -15,
+   "pan": -0.1
+  },
+  {
+   "s": "roof",
+   "t": 2.133,
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "db": -16
+  },
+  {
+   "s": "roof",
+   "t": 2.4,
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "db": -16,
+   "pan": 0.1
+  },
+  {
+   "s": "putback",
+   "t": 0.84,
+   "file": "kenney-impact/impact-wood-heavy-001.ogg",
+   "db": -8,
+   "rev": 0.2
+  },
+  {
+   "s": "putback",
+   "t": 1.04,
+   "file": "kenney-impact/impact-wood-heavy-003.ogg",
+   "db": -6,
+   "rate": 0.85,
+   "rev": 0.25
+  },
+  {
+   "s": "putback",
+   "t": 1.95,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "putback",
+   "t": 2.19,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -16
+  },
+  {
+   "s": "putback",
+   "t": 2.78,
+   "file": "kenney-impact/impact-plate-light-001.ogg",
+   "db": -12,
+   "pan": 0.15
+  },
+  {
+   "s": "crane",
+   "t": 1.55,
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "db": -13,
+   "len": 0.8,
+   "out": 0.3
+  },
+  {
+   "s": "crane",
+   "t": 1.95,
+   "file": "kenney-impact/impact-metal-heavy-001.ogg",
+   "db": -5,
+   "rate": 0.8,
+   "rev": 0.35
+  },
+  {
+   "s": "crane",
+   "t": 1.95,
+   "file": "youtube/reverberating-slam.mp3",
+   "db": -8,
+   "len": 1.1,
+   "out": 0.6
+  },
+  {
+   "s": "sandwich",
+   "t": 2.8,
+   "file": "kenney/creak-03.ogg",
+   "db": -16,
+   "rate": 0.7,
+   "pan": 0.2
+  },
+  {
+   "s": "screens",
+   "t": 0.533,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -14,
+   "pan": -0.1
+  },
+  {
+   "s": "screens",
+   "t": 1,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "screens",
+   "t": 1.5,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14
+  },
+  {
+   "s": "screens",
+   "t": 1.967,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -15
+  },
+  {
+   "s": "screens",
+   "t": 2.433,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -14
+  },
+  {
+   "s": "screens",
+   "t": 2.933,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -15,
+   "rate": 1.05
+  },
+  {
+   "s": "screens",
+   "t": 3.4,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14,
+   "rate": 1.05
+  },
+  {
+   "s": "oneglove",
+   "t": 1.6,
+   "file": "kenney/cloth-move-04.ogg",
+   "db": -16,
+   "pan": -0.1
+  },
+  {
+   "s": "xray",
+   "t": 0.5,
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "db": -17,
+   "pan": -0.2
+  },
+  {
+   "s": "xray",
+   "t": 0.967,
+   "file": "kenney-impact/step-carpet-001.ogg",
+   "db": -17,
+   "pan": -0.15
+  },
+  {
+   "s": "paper",
+   "t": 1.3,
+   "file": "rubberduck/paper-02.ogg",
+   "db": -13
+  },
+  {
+   "s": "medals",
+   "t": 0.32,
+   "file": "youtube/phone-ringing.mp3",
+   "db": -14,
+   "on": 0,
+   "len": 2.35,
+   "out": 0.06,
+   "lp": 4000
+  },
+  {
+   "s": "later",
+   "t": 0.95,
+   "file": "kenney-impact/impact-wood-light-004.ogg",
+   "db": -9
+  },
+  {
+   "s": "twocups",
+   "t": 1.08,
+   "file": "rubberduck/dishes-04.ogg",
+   "db": -16,
+   "lp": 5000
+  },
+  {
+   "s": "onecup",
+   "t": 0.1,
+   "file": "youtube/clock-ticking.mp3",
+   "db": -12,
+   "on": 0,
+   "len": 7.4,
+   "in": 0.3,
+   "out": 0.8
+  },
+  {
+   "s": "beg",
+   "t": 2.8,
+   "file": "rubberduck/breath.ogg",
+   "db": -14,
+   "rate": 0.85
+  },
+  {
+   "s": "eggs",
+   "t": 0.38,
+   "file": "rubberduck/dishes-02.ogg",
+   "db": -13
+  },
+  {
+   "s": "eggs",
+   "t": 1.48,
+   "file": "rubberduck/dishes-04.ogg",
+   "db": -14,
+   "rate": 1.1
+  },
+  {
+   "s": "church",
+   "t": 0.1,
+   "file": "pixabay/creepy-church-bell.mp3",
+   "db": -16,
+   "len": 6,
+   "out": 2.5,
+   "lp": 1800,
+   "rev": 0.3,
+   "pan": 0.2
+  },
+  {
+   "s": "church",
+   "t": 0.233,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -14
+  },
+  {
+   "s": "church",
+   "t": 0.733,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "church",
+   "t": 1.233,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14
+  },
+  {
+   "s": "church",
+   "t": 1.733,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -15
+  },
+  {
+   "s": "church",
+   "t": 2.233,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -14
+  },
+  {
+   "s": "church",
+   "t": 2.633,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -16
+  },
+  {
+   "s": "watch",
+   "t": 0.35,
+   "file": "kenney/cloth-move-04.ogg",
+   "db": -15
+  },
+  {
+   "s": "ache",
+   "t": 1.58,
+   "file": "kenney/leather-handle.ogg",
+   "db": -13
+  },
+  {
+   "s": "pocket",
+   "t": 0.6,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -15
+  },
+  {
+   "s": "porch",
+   "t": 1.42,
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "db": -14
+  },
+  {
+   "s": "longer",
+   "t": 0.1,
+   "file": "kenney/page-flip-01.ogg",
+   "db": -12
+  },
+  {
+   "s": "longer",
+   "t": 1.3,
+   "file": "kenney/page-flip-02.ogg",
+   "db": -13
+  },
+  {
+   "s": "fine",
+   "t": 1.7,
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "db": -14,
+   "pan": 0.1
+  },
+  {
+   "s": "mean",
+   "t": 1.33,
+   "file": "kenney/book-close.ogg",
+   "db": -7
+  },
+  {
+   "s": "leaves",
+   "t": 0.3,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -13,
+   "pan": 0
+  },
+  {
+   "s": "leaves",
+   "t": 0.633,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -13,
+   "pan": 0.05
+  },
+  {
+   "s": "leaves",
+   "t": 0.967,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -13,
+   "pan": 0.1
+  },
+  {
+   "s": "leaves",
+   "t": 1.333,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -14,
+   "pan": 0.12
+  },
+  {
+   "s": "leaves",
+   "t": 2.433,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -16,
+   "pan": 0.2,
+   "lp": 4000
+  },
+  {
+   "s": "leaves",
+   "t": 2.9,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -18,
+   "pan": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "leaves",
+   "t": 3.4,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -20,
+   "pan": 0.3,
+   "lp": 2200
+  },
+  {
+   "s": "begs",
+   "t": 1.2,
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "db": -13,
+   "lp": 2500
+  },
+  {
+   "s": "gone",
+   "t": 2.76,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -17,
+   "pan": -0.1
+  },
+  {
+   "s": "gone",
+   "t": 3.64,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -16,
+   "pan": -0.1
+  },
+  {
+   "s": "call",
+   "t": 0,
+   "file": "youtube/phone-ringing.mp3",
+   "db": -13,
+   "on": 0,
+   "len": 0.98,
+   "out": 0.05,
+   "lp": 4000
+  },
+  {
+   "s": "birch",
+   "t": 0.233,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -14
+  },
+  {
+   "s": "birch",
+   "t": 0.7,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -15
+  },
+  {
+   "s": "birch",
+   "t": 1.2,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14
+  },
+  {
+   "s": "birch",
+   "t": 1.7,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -15
+  },
+  {
+   "s": "birch",
+   "t": 2.2,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -14
+  },
+  {
+   "s": "birch",
+   "t": 2.7,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -15,
+   "rate": 1.05
+  },
+  {
+   "s": "birch",
+   "t": 3.2,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14,
+   "rate": 1.05
+  },
+  {
+   "s": "far",
+   "t": 0.467,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -14,
+   "pan": -0.2
+  },
+  {
+   "s": "far",
+   "t": 0.867,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -15,
+   "pan": -0.2
+  },
+  {
+   "s": "far",
+   "t": 1.3,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -14,
+   "pan": -0.15
+  },
+  {
+   "s": "far",
+   "t": 1.7,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -15,
+   "pan": -0.15
+  },
+  {
+   "s": "far",
+   "t": 2.067,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14,
+   "pan": -0.1
+  },
+  {
+   "s": "crack",
+   "t": 0.2,
+   "file": "kenney-impact/impact-glass-heavy-000.ogg",
+   "db": -7,
+   "rate": 0.8,
+   "pan": 0.3,
+   "rev": 0.35
+  },
+  {
+   "s": "crack",
+   "t": 0.45,
+   "file": "kenney-impact/impact-glass-heavy-004.ogg",
+   "db": -12,
+   "rate": 0.75,
+   "pan": 0.05,
+   "rev": 0.35
+  },
+  {
+   "s": "crack",
+   "t": 0.72,
+   "file": "kenney-impact/impact-glass-heavy-001.ogg",
+   "db": -12,
+   "rate": 0.7,
+   "pan": -0.2,
+   "rev": 0.35
+  },
+  {
+   "s": "drops",
+   "t": 0.34,
+   "file": "rubberduck/rock-break-01.ogg",
+   "db": -4.5,
+   "rate": 0.8,
+   "rev": 0.3
+  },
+  {
+   "s": "drops",
+   "t": 0.34,
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "db": -8,
+   "rate": 0.8
+  },
+  {
+   "s": "drops",
+   "t": 0.54,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -5,
+   "rate": 0.85
+  },
+  {
+   "s": "runs",
+   "t": 0.05,
+   "file": "rubberduck/breath.ogg",
+   "db": -12,
+   "rate": 1.15
+  },
+  {
+   "s": "runs",
+   "t": 0.03,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -12
+  },
+  {
+   "s": "runs",
+   "t": 0.32,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -12
+  },
+  {
+   "s": "runs",
+   "t": 0.63,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -12
+  },
+  {
+   "s": "runs",
+   "t": 0.94,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -12
+  },
+  {
+   "s": "runs",
+   "t": 1.26,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -12
+  },
+  {
+   "s": "runs",
+   "t": 1.57,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -12
+  },
+  {
+   "s": "here1",
+   "t": 0.13,
+   "file": "rubberduck/rock-break-02.ogg",
+   "db": -4,
+   "rev": 0.2
+  },
+  {
+   "s": "here1",
+   "t": 0.18,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -8
+  },
+  {
+   "s": "here2",
+   "t": 0.13,
+   "file": "rubberduck/rock-break-01.ogg",
+   "db": -4,
+   "rate": 0.88,
+   "pan": 0.15,
+   "rev": 0.2
+  },
+  {
+   "s": "here2",
+   "t": 0.18,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -8,
+   "rate": 0.9
+  },
+  {
+   "s": "here3",
+   "t": 0.44,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -9,
+   "rate": 0.8
+  },
+  {
+   "s": "black",
+   "t": 0.8,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -13,
+   "lp": 1800
+  },
+  {
+   "s": "black",
+   "t": 1.55,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -16,
+   "rate": 1.1,
+   "lp": 4000
+  },
+  {
+   "s": "silence",
+   "t": 2.2,
+   "file": "rubberduck/breath.ogg",
+   "db": -17,
+   "rate": 0.8
+  },
+  {
+   "s": "twitch",
+   "t": 0.36,
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "db": -10,
+   "on": 0,
+   "len": 2.5,
+   "out": 0.5
+  },
+  {
+   "s": "twitch",
+   "t": 0.38,
+   "file": "kenney/leather-handle.ogg",
+   "db": -14
+  },
+  {
+   "s": "six",
+   "t": 0.03,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -10,
+   "rate": 1.15,
+   "pan": -0.1
+  },
+  {
+   "s": "six",
+   "t": 0.3,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -14,
+   "rate": 1.15,
+   "pan": 0.4
+  },
+  {
+   "s": "six",
+   "t": 0.5,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -14,
+   "rate": 1.15,
+   "pan": 0.35
+  },
+  {
+   "s": "six",
+   "t": 0.767,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -14,
+   "rate": 1.15,
+   "pan": 0.3
+  },
+  {
+   "s": "six",
+   "t": 1.72,
+   "file": "kenney-impact/impact-glass-heavy-004.ogg",
+   "db": -9,
+   "rate": 0.85,
+   "rev": 0.2
+  },
+  {
+   "s": "six",
+   "t": 3.22,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -9,
+   "rate": 1.05
+  },
+  {
+   "s": "flat",
+   "t": 0.26,
+   "file": "kenney/cloth-move-01.ogg",
+   "db": -13,
+   "pan": 0.25
+  },
+  {
+   "s": "flat",
+   "t": 0.72,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -14,
+   "pan": 0.2
+  },
+  {
+   "s": "flat",
+   "t": 1.25,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -13,
+   "pan": 0.15
+  },
+  {
+   "s": "flat",
+   "t": 1.82,
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "db": -9
+  },
+  {
+   "s": "edge",
+   "t": 0.48,
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "db": -13,
+   "rate": 0.8
+  },
+  {
+   "s": "edge",
+   "t": 0.5,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -12
+  },
+  {
+   "s": "pullout",
+   "t": 0.3,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -13
+  },
+  {
+   "s": "pullout",
+   "t": 1.05,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -12,
+   "rate": 1.1
+  },
+  {
+   "s": "pullout",
+   "t": 2.72,
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "db": -9,
+   "pan": 0.2
+  },
+  {
+   "s": "gloveoff",
+   "t": 0.2,
+   "file": "kenney/leather-handle.ogg",
+   "db": -15
+  },
+  {
+   "s": "gloveoff",
+   "t": 0.63,
+   "file": "kenney/leather-handle.ogg",
+   "db": -15,
+   "rate": 1.08
+  },
+  {
+   "s": "gloveoff",
+   "t": 1.1,
+   "file": "kenney/leather-handle-02.ogg",
+   "db": -11
+  },
+  {
+   "s": "gloveoff",
+   "t": 1.98,
+   "file": "kenney/leather-drop.ogg",
+   "db": -14,
+   "pan": -0.2
+  },
+  {
+   "s": "feel",
+   "t": 0.38,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -10,
+   "rate": 1.2,
+   "pan": -0.25
+  },
+  {
+   "s": "feel",
+   "t": 1.36,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -11,
+   "rate": 1.3,
+   "pan": 0.25
+  },
+  {
+   "s": "feel",
+   "t": 1.55,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -7,
+   "rate": 1.15,
+   "pan": 0.25
+  },
+  {
+   "s": "dive",
+   "t": 0.2,
+   "file": "rubberduck/breath.ogg",
+   "db": -8,
+   "rate": 0.8
+  },
+  {
+   "s": "dive",
+   "t": 1.2,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -1,
+   "rate": 0.85
+  },
+  {
+   "s": "dive",
+   "t": 1.5,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -3,
+   "rate": 0.8
+  },
+  {
+   "s": "dive",
+   "t": 1.2,
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "db": -6,
+   "rate": 0.8,
+   "lp": 1600
+  },
+  {
+   "s": "dive",
+   "t": 1.4,
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "db": -8,
+   "rate": 0.7,
+   "lp": 900,
+   "len": 1.2,
+   "out": 0.6
+  },
+  {
+   "s": "columns",
+   "t": 0.5,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -7,
+   "rate": 0.5,
+   "lp": 1100
+  },
+  {
+   "s": "columns",
+   "t": 1.95,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -8,
+   "rate": 0.5,
+   "lp": 1100
+  },
+  {
+   "s": "shaking",
+   "t": 0.95,
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "db": -4,
+   "on": 0,
+   "len": 1.55,
+   "in": 0.15,
+   "out": 0.2
+  },
+  {
+   "s": "gap",
+   "t": 0.6,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -7,
+   "rate": 0.55,
+   "lp": 1100
+  },
+  {
+   "s": "closed",
+   "t": 0.15,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -3,
+   "rate": 0.6,
+   "lp": 1000,
+   "on": 0,
+   "len": 0.75,
+   "in": 0.15,
+   "out": 0.1
+  },
+  {
+   "s": "closed",
+   "t": 1.28,
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "db": -0.5,
+   "rate": 0.7,
+   "lp": 900,
+   "rev": 0.4
+  },
+  {
+   "s": "pain",
+   "t": 0.35,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -2,
+   "rate": 0.7,
+   "lp": 1200
+  },
+  {
+   "s": "pain",
+   "t": 0.38,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -6,
+   "rate": 0.55,
+   "lp": 1300
+  },
+  {
+   "s": "sleeve",
+   "t": 0.8,
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "db": -9,
+   "on": 0,
+   "len": 1.75,
+   "in": 0.2,
+   "out": 0.15
+  },
+  {
+   "s": "grip",
+   "t": 0.62,
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "db": -7,
+   "lp": 2500,
+   "rev": 0.3
+  },
+  {
+   "s": "letgo",
+   "t": 0.95,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -12,
+   "rate": 0.5,
+   "lp": 1000
+  },
+  {
+   "s": "letgo",
+   "t": 2.45,
+   "file": "kenney/cloth-move-01.ogg",
+   "db": -14,
+   "lp": 1500
+  },
+  {
+   "s": "cold",
+   "t": 0.1,
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "db": -14,
+   "rate": 0.7,
+   "rev": 0.3
+  },
+  {
+   "s": "cold",
+   "t": 0.44,
+   "file": "pixabay/sub-drop.mp3",
+   "db": -8,
+   "len": 1.4,
+   "out": 0.8
+  },
+  {
+   "s": "f1",
+   "t": 0.09,
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "db": -9,
+   "lp": 5000
+  },
+  {
+   "s": "f2",
+   "t": 0.12,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -11
+  },
+  {
+   "s": "knock",
+   "t": 0.14,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -6,
+   "lp": 1000,
+   "rev": 0.3
+  },
+  {
+   "s": "knock",
+   "t": 0.95,
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "db": -9,
+   "lp": 900,
+   "rev": 0.3
+  },
+  {
+   "s": "pushup",
+   "t": 0.03,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -6
+  },
+  {
+   "s": "pushup",
+   "t": 1.22,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -11
+  },
+  {
+   "s": "pushup",
+   "t": 2.15,
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "db": -13,
+   "pan": 0.25
+  },
+  {
+   "s": "pushup",
+   "t": 2.45,
+   "file": "rubberduck/breath.ogg",
+   "db": -11,
+   "rate": 1.2,
+   "pan": 0.25
+  },
+  {
+   "s": "slip",
+   "t": 0.76,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -15,
+   "rate": 1.15,
+   "lp": 5000
+  },
+  {
+   "s": "slip",
+   "t": 1.7,
+   "file": "rubberduck/splash-02.ogg",
+   "db": -13,
+   "rate": 0.8,
+   "lp": 4000
+  },
+  {
+   "s": "turn",
+   "t": 0.42,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -14
+  },
+  {
+   "s": "again",
+   "t": 1.45,
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "db": -8
+  },
+  {
+   "s": "again",
+   "t": 1.8,
+   "file": "rubberduck/splash-01.ogg",
+   "db": -8,
+   "rate": 0.95
+  },
+  {
+   "s": "again",
+   "t": 2.58,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -11,
+   "pan": 0.1
+  },
+  {
+   "s": "again",
+   "t": 2.65,
+   "file": "rubberduck/breath.ogg",
+   "db": -6,
+   "rate": 0.9,
+   "pan": -0.1
+  },
+  {
+   "s": "shakes",
+   "t": 2.6,
+   "file": "rubberduck/breath.ogg",
+   "db": -15,
+   "rate": 0.95
+  },
+  {
+   "s": "winter",
+   "t": 1.6,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -16
+  },
+  {
+   "s": "sip",
+   "t": 0.88,
+   "file": "rubberduck/breath.ogg",
+   "db": -9,
+   "rate": 1.3
+  },
+  {
+   "s": "good",
+   "t": 0.52,
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "db": -15
+  }
+ ]
+}

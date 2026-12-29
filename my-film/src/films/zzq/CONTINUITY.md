@@ -1,0 +1,7 @@
+# Cuts of auto12284 (5 cuts, 5 looked at in pictures by the local AI)
+
+- s1 > s2: fits. The sequence begins with Red standing at the bottom left, leaning against the wall. Blue stands on the top left ledge. In the next frame, Red is bent over, mid-bounce, while Blue has his hands over his face. The camera angle and framing are consistent, showing a continuous action of a failed attempt. Purpose: Establishes the initial conflict: Red trying to get Blue's attention vs. Blue's terror..
+- s2 > s3: fits. Red is on the ground in s2. In s3, he is scrambling to his feet. The camera angle is slightly different, but the action is continuous. Purpose: Shows Red's persistence despite failure..
+- s3 > s4: fits. In s3, Red is winding up for another hit. In s4, he has stopped, fist half-raised, looking down. The camera has not moved; it's a jump cut in time to show his change in thought. Purpose: Shifts the focus from physical action to a moment of realization for Red..
+- s4 > s5: fits. In s4, Red is looking down at the wall. In s5, he is actively climbing, grabbing the first hold. Blue's posture has changed from terrified to observant. Purpose: The climax of the first act: Red chooses a new strategy..
+- s5 > s6: fits. In s5, Red is partway up the wall. In s6, he has reached the top and is reaching down for Blue. The camera angle is wider, showing the full height of the wall. Purpose: The resolution: Red succeeds and offers help..

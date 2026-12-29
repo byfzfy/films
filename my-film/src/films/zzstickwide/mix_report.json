@@ -1,0 +1,210 @@
+{
+ "film": "zzstickwide",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "storm",
+   "at_s": 1.07,
+   "db": -30
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "storm",
+   "at_s": 2.1,
+   "db": -30
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "storm",
+   "at_s": 3.17,
+   "db": -30
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "bed",
+   "at_s": 4.95,
+   "db": -28
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "run",
+   "at_s": 14.2,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "run",
+   "at_s": 14.53,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "run",
+   "at_s": 14.83,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "run",
+   "at_s": 15.17,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "run",
+   "at_s": 15.47,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "run",
+   "at_s": 15.8,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "run",
+   "at_s": 16.1,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "run",
+   "at_s": 16.43,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "run",
+   "at_s": 16.73,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "run",
+   "at_s": 17.07,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "fall",
+   "at_s": 17.37,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "fall",
+   "at_s": 17.67,
+   "db": -29
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "fall",
+   "at_s": 17.97,
+   "db": -29
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "fall",
+   "at_s": 18.25,
+   "db": -20
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "fall",
+   "at_s": 18.27,
+   "db": -29
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "fall",
+   "at_s": 18.72,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/glass-b-03.ogg",
+   "shot": "fall",
+   "at_s": 19.15,
+   "db": -26
+  },
+  {
+   "file": "rubberduck/glass-b-01.ogg",
+   "shot": "dark",
+   "at_s": 23.25,
+   "db": -33
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "climb",
+   "at_s": 24.77,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "climb",
+   "at_s": 25.23,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "climb",
+   "at_s": 25.73,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "climb",
+   "at_s": 26.2,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "climb",
+   "at_s": 26.7,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "climb",
+   "at_s": 27.2,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "climb",
+   "at_s": 27.67,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "climb",
+   "at_s": 28.17,
+   "db": -31
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "climb",
+   "at_s": 28.67,
+   "db": -31
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "top",
+   "at_s": 29.8,
+   "db": -32
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "f1f84840984f",
+ "loudness_lufs": -14.9,
+ "peak_db": -1.6,
+ "most_limiting_db": -7.5,
+ "rms_while_talking_db": {
+  "dialogue": -151.3,
+  "music": -151.3,
+  "ambience": -20.4,
+  "sfx": -25.2
+ },
+ "voice_over_everything_db": -132.1
+}

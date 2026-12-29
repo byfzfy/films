@@ -1,0 +1,12 @@
+// The website restarts itself for new code, and only then: a file that OneDrive merely touched changes nothing.  node --no-warnings studio/web-next/test/restart.mjs   (about 20 s, own copy, own data, ports 4896 and 4897, no Claude, no Chrome)
+import fs from "node:fs"; import os from "node:os"; import path from "node:path"; import { spawn } from "node:child_process";
+const WEB = path.resolve(import.meta.dirname, ".."), COPY = path.resolve(WEB, `../web-t-restart${process.pid}`), DATA = fs.mkdtempSync(path.join(os.tmpdir(), "sc-restart-")), S = (x) => path.join(DATA, x); let bad = 0, code = null; const ok = (t, c, x = "") => { if (!c) bad++; console.log(`${c ? "ok  " : "FAIL"} ${t} ${x}`); }, nap = (ms) => new Promise((r) => setTimeout(r, ms));
+fs.cpSync(WEB, COPY, { recursive: true }); let srv = null; try {
+  const env = { ...process.env, STUDIO_WEB_DATA: DATA, STUDIO_WEB_PORT: "4896", STUDIO_REMOTE_PORT: "4897", STUDIO_WEB_TEST: "1", STUDIO_CACHE: S("cache"), STUDIO_IDEAS: S("ideas.json"), STUDIO_LESSONS: S("lessons.json"), STUDIO_DAILY_OUT: S("reports"), STUDIO_SLOTS: S("slots"), STUDIO_TRASH_C: S("tc"), STUDIO_TRASH_D: S("td"), STUDIO_ROOT_TSX: S("rt/Root.tsx"), STUDIO_MOCK_CLAUDE: `${COPY}/test/mock-claude.mjs`, STUDIO_FREE_WEB: "", STUDIO_QUIET: "1" };
+  let said = ""; await new Promise((r) => { srv = spawn(process.execPath, ["--no-warnings", `${COPY}/server.mjs`], { env, windowsHide: true }); srv.stdout.on("data", (d) => { said += d; if (/files watched/.test(said)) r(); }); srv.stderr.on("data", (d) => (said += d)); srv.on("exit", (c) => { code = c; r(); }); setTimeout(r, 30e3); });
+  ok("it starts", code === null && /files watched/.test(said), said.slice(-300)); const f = `${COPY}/lib/figures.mjs`, now = new Date();
+  fs.utimesSync(f, now, now); fs.writeFileSync(f, fs.readFileSync(f)); await nap(4000); ok("a touched file with the same words changes nothing", code === null, code ?? "");
+  fs.writeFileSync(`${COPY}/lib/notes.txt`, "x"); await nap(3000); ok("a file that is no program changes nothing", code === null, code ?? "");
+  fs.appendFileSync(f, "\n// new\n"); for (let i = 0; i < 40 && code === null; i++) await nap(250); ok("other words in a program: it restarts", code === 75, code ?? "still running");
+} finally { if (code === null) srv?.kill(); await nap(500); for (const x of [COPY, DATA]) fs.rmSync(x, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }); }
+console.log(bad ? `${bad} FAILED` : "all fine"); process.exit(bad ? 1 : 0);

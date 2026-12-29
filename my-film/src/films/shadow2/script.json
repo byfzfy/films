@@ -1,0 +1,105 @@
+{
+ "prefix": "sh2",
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "mystery",
+   "lines": [
+    "Everyone's shadow can fight.",
+    "Yours ripped itself off your feet, and ran."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "grief",
+   "lines": [
+    "That was the night you lost your little sister."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "menace",
+   "lines": [
+    "Years later, the biggest shadow in the city picks a girl.",
+    "And you step in front of her."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "urgent",
+   "lines": [
+    "Sixty seconds until noon.",
+    "At noon, every shadow disappears."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "action",
+   "lines": [
+    "Left! Right! Down!"
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "relief",
+   "lines": [
+    "The bell rings.",
+    "And the biggest shadow in the city, shrinks to nothing."
+   ]
+  },
+  {
+   "id": "s7",
+   "mood": "dread",
+   "lines": [
+    "But then night comes.",
+    "And at night, shadows are enormous."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "terror",
+   "lines": [
+    "It swings. You close your eyes."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "wonder",
+   "lines": [
+    "Nothing hits you.",
+    "Because something small just caught it."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "discovery",
+   "lines": [
+    "A shadow. With your hair."
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "tender",
+   "lines": [
+    "You follow it across the stones, back to her feet.",
+    "She has two."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "rising",
+   "lines": [
+    "So you set your lamp down, right behind it.",
+    "The closer the light, the bigger the shadow."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "payoff",
+   "lines": [
+    "Your shadow never ran away.",
+    "You sent it, to protect your sister."
+   ]
+  }
+ ]
+}

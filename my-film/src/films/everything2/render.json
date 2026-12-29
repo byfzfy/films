@@ -1,0 +1,14 @@
+{
+ "blender": "studio/blender/everything2/film.py",
+ "composition": "Everything2-Short",
+ "plate": "life/everything2.mp4",
+ "public": [],
+ "audio": "public/audio/everything2-mix.wav",
+ "overlay": [
+  "src/films/everything2/Everything2Short.tsx",
+  "src/stick/StickFilm.tsx",
+  "src/studio"
+ ],
+ "wide": true,
+ "deliver": "out/everything2-final"
+}

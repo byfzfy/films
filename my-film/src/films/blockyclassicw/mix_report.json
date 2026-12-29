@@ -1,0 +1,72 @@
+{
+ "film": "blockyclassicw",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sofa",
+   "at_s": 0.27,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sofa",
+   "at_s": 0.53,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sofa",
+   "at_s": 0.77,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sofa",
+   "at_s": 1.03,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sofa",
+   "at_s": 1.23,
+   "db": -16
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "sofa",
+   "at_s": 2.1,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "sofa",
+   "at_s": 2.42,
+   "db": -17
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "up",
+   "at_s": 8.96,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "up",
+   "at_s": 9.26,
+   "db": -14
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "8a327a2ef746",
+ "loudness_lufs": -14.6,
+ "peak_db": -4.84,
+ "most_limiting_db": -0.0,
+ "rms_while_talking_db": {
+  "dialogue": -15.9,
+  "music": -177.8,
+  "ambience": -60.7,
+  "sfx": -177.8
+ },
+ "voice_over_everything_db": 44.8
+}

@@ -1,0 +1,743 @@
+{
+ "music": {
+  "file": "D:/studio/assets/music/HXI - Lock n' Load [NCS Release].mp3",
+  "duck": 8,
+  "out": 1.6,
+  "parts": [
+   {
+    "at": [
+     "clash",
+     0
+    ],
+    "src": 14.29,
+    "db": -7,
+    "lp": 0
+   },
+   {
+    "at": [
+     "gatefalls",
+     0
+    ],
+    "src": 44.3,
+    "db": 3,
+    "lp": 0,
+    "x": 0.2,
+    "tail": 0.8
+   },
+   {
+    "at": [
+     "giant",
+     0
+    ],
+    "src": 3.79,
+    "db": 1,
+    "lp": 0,
+    "x": 0.5
+   },
+   {
+    "at": [
+     "left",
+     0.2
+    ],
+    "db": -5,
+    "lp": 0
+   },
+   {
+    "at": [
+     "bell",
+     0.74
+    ],
+    "src": 44.3,
+    "db": 1,
+    "lp": 0,
+    "x": 0.15,
+    "tail": 0.9
+   },
+   {
+    "at": [
+     "eyes",
+     0.3
+    ],
+    "src": 1.2,
+    "db": 5,
+    "lp": 0,
+    "x": 0.35,
+    "tail": 0.9
+   },
+   {
+    "at": [
+     "caught",
+     0
+    ],
+    "src": 45.957,
+    "db": -1,
+    "lp": 0,
+    "x": 0.25
+   },
+   {
+    "at": [
+     "grow",
+     0.45
+    ],
+    "db": -8,
+    "lp": 0
+   },
+   {
+    "at": [
+     "mirror",
+     0
+    ],
+    "src": 0.8,
+    "db": 4,
+    "lp": 0,
+    "x": 0.5
+   },
+   {
+    "at": [
+     "home",
+     0
+    ],
+    "db": 5,
+    "lp": 0,
+    "x": 0.9
+   }
+  ],
+  "pocket": 0.55
+ },
+ "amb": [
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "tear",
+    0
+   ],
+   "to": [
+    "giant",
+    0
+   ],
+   "db": 0
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "giant",
+    0
+   ],
+   "to": [
+    "left",
+    0
+   ],
+   "db": -11
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "night",
+    0.5
+   ],
+   "to": [
+    "enormous",
+    0.6
+   ],
+   "db": -10
+  },
+  {
+   "file": "youtube/forboding-resonance.mp3",
+   "from": [
+    "enormous",
+    0.2
+   ],
+   "to": [
+    "eyes",
+    0.6
+   ],
+   "db": -4
+  },
+  {
+   "file": "youtube/fire.mp3",
+   "from": [
+    "mirror",
+    0
+   ],
+   "to": [
+    "home",
+    0
+   ],
+   "db": -4,
+   "skip": 5
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "home",
+    0
+   ],
+   "to": 999,
+   "db": -11,
+   "skip": 3
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "itsface",
+    0
+   ],
+   "to": [
+    "mirror",
+    0
+   ],
+   "db": -13,
+   "skip": 8
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "swings",
+    0.3
+   ],
+   "to": [
+    "caught",
+    0.3
+   ],
+   "db": -4
+  }
+ ],
+ "sfx": [
+  {
+   "s": "clash",
+   "t": 0.02,
+   "file": "youtube/reverberating-slam.mp3",
+   "db": -9,
+   "len": 0.8,
+   "out": 0.4,
+   "pan": -0.1
+  },
+  {
+   "s": "clash",
+   "t": 0.8,
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "db": -11,
+   "len": 0.5
+  },
+  {
+   "s": "clash",
+   "t": 0.94,
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "db": -8,
+   "len": 0.8,
+   "out": 0.3,
+   "pan": 0.15
+  },
+  {
+   "s": "tear",
+   "t": 0.02,
+   "file": "youtube/sheet-rip-thin-series.mp3",
+   "db": -8,
+   "len": 0.9,
+   "pan": 0.1
+  },
+  {
+   "s": "rip",
+   "t": 0.12,
+   "file": "youtube/cotton-rip.mp3",
+   "db": -4,
+   "len": 0.8,
+   "rate": 0.85,
+   "rev": 0.3
+  },
+  {
+   "s": "rip",
+   "t": 0.12,
+   "file": "pixabay/sub-drop.mp3",
+   "db": -8,
+   "len": 1.2,
+   "out": 0.6
+  },
+  {
+   "s": "ran",
+   "t": 0.1,
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "db": -7,
+   "pan": 0.4,
+   "len": 0.8
+  },
+  {
+   "s": "gatefalls",
+   "t": 0.05,
+   "file": "youtube/chain-jingle.mp3",
+   "db": -12,
+   "len": 0.5
+  },
+  {
+   "s": "tear",
+   "t": 0.15,
+   "file": "youtube/dumpster-door-slam.mp3",
+   "db": -6,
+   "rev": 0.35,
+   "len": 1.3,
+   "out": 0.5
+  },
+  {
+   "s": "giant",
+   "t": 0.12,
+   "file": "youtube/suspense-builder.mp3",
+   "db": -14,
+   "on": 0,
+   "len": 1.2,
+   "out": 0.3
+  },
+  {
+   "s": "giant",
+   "t": 0.1,
+   "file": "youtube/sail-flapping-series.mp3",
+   "db": -14,
+   "len": 0.6,
+   "pan": 0.4
+  },
+  {
+   "s": "giant",
+   "t": 1.1,
+   "file": "youtube/monster-alien-growl-tense.mp3",
+   "db": -7,
+   "len": 1.4,
+   "out": 0.5,
+   "rev": 0.3
+  },
+  {
+   "s": "picks",
+   "t": 0.1,
+   "file": "youtube/swoosh.mp3",
+   "db": -12,
+   "len": 0.6
+  },
+  {
+   "s": "clock",
+   "t": 0.1,
+   "file": "youtube/clock-ticking.mp3",
+   "db": -7,
+   "len": 3.6,
+   "out": 0.4
+  },
+  {
+   "s": "left",
+   "t": 0.18,
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "db": -9,
+   "len": 0.5,
+   "pan": 0.3
+  },
+  {
+   "s": "left",
+   "t": 0.36,
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "db": -8,
+   "len": 0.7,
+   "pan": 0.3
+  },
+  {
+   "s": "left",
+   "t": 0.38,
+   "file": "youtube/rocks-on-concrete-series.mp3",
+   "db": -12,
+   "len": 0.5,
+   "pan": 0.3
+  },
+  {
+   "s": "right",
+   "t": 0.28,
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "db": -9,
+   "len": 0.7,
+   "rate": 0.88,
+   "pan": -0.3
+  },
+  {
+   "s": "right",
+   "t": 0.3,
+   "file": "youtube/rock-hits-metal-debris.mp3",
+   "db": -13,
+   "len": 0.5,
+   "pan": -0.3
+  },
+  {
+   "s": "down",
+   "t": 0.14,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -7,
+   "len": 0.7
+  },
+  {
+   "s": "bell",
+   "t": 0.74,
+   "file": "youtube/medium-bell-ringing-near.mp3",
+   "db": -9,
+   "len": 3.2,
+   "out": 1.4,
+   "rev": 0.4
+  },
+  {
+   "s": "shrink",
+   "t": 0.35,
+   "file": "youtube/monster-alien-growl-calm.mp3",
+   "db": -13,
+   "len": 1.4,
+   "rate": 1.35,
+   "out": 0.6,
+   "rev": 0.3
+  },
+  {
+   "s": "puddle",
+   "t": 0.9,
+   "file": "pixabay/sub-drop.mp3",
+   "db": -14,
+   "len": 0.9,
+   "out": 0.5
+  },
+  {
+   "s": "enormous",
+   "t": 0.7,
+   "file": "youtube/monster-alien-roar-aggressive.mp3",
+   "db": -11,
+   "len": 1.7,
+   "rate": 0.85,
+   "out": 0.6,
+   "rev": 0.45
+  },
+  {
+   "s": "swings",
+   "t": 0.55,
+   "file": "youtube/rake-swing-whoosh-hall.mp3",
+   "db": -8,
+   "len": 0.8
+  },
+  {
+   "s": "eyes",
+   "t": 0.35,
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "db": -7,
+   "len": 2.6,
+   "out": 0.5
+  },
+  {
+   "s": "caught",
+   "t": -0.02,
+   "file": "youtube/reverberating-slam.mp3",
+   "db": -4.5,
+   "len": 1.0,
+   "out": 0.7
+  },
+  {
+   "s": "setlamp",
+   "t": 0.62,
+   "file": "youtube/metal-drop.mp3",
+   "db": -5,
+   "len": 0.4,
+   "rev": 0.25
+  },
+  {
+   "s": "wick",
+   "t": 0.0,
+   "file": "pixabay/reverse-cymbal-riser.mp3",
+   "db": -14,
+   "on": 0,
+   "len": 1.3,
+   "out": 0.05
+  },
+  {
+   "s": "grow",
+   "t": 0.45,
+   "file": "pixabay/cinematic-impact-boom-05.mp3",
+   "db": -7,
+   "len": 1.8,
+   "out": 0.8
+  },
+  {
+   "s": "flees",
+   "t": 0.7,
+   "file": "youtube/monster-alien-growl-calm.mp3",
+   "db": -12,
+   "len": 1.2,
+   "rate": 1.4,
+   "out": 0.5
+  },
+  {
+   "s": "sent",
+   "t": 0.1,
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "db": -13,
+   "len": 0.8,
+   "pan": 0.3
+  },
+  {
+   "s": "home",
+   "t": 0.8,
+   "file": "youtube/dream-breath.mp3",
+   "db": -16,
+   "len": 1.2,
+   "out": 0.5
+  },
+  {
+   "s": "follow",
+   "t": 0.35,
+   "file": "pixabay/stone-steps.mp3",
+   "db": -13,
+   "len": 1.8,
+   "on": 0,
+   "out": 0.4,
+   "pan": 0.2
+  },
+  {
+   "s": "hair",
+   "t": 1.1,
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "db": -18,
+   "len": 0.6
+  },
+  {
+   "s": "punch",
+   "t": 0.05,
+   "file": "pixabay/cinematic-impact-boom-05.mp3",
+   "db": -3,
+   "len": 1.6,
+   "out": 0.7
+  },
+  {
+   "s": "caught",
+   "t": 0.0,
+   "file": "pixabay/cinematic-impact-boom-05.mp3",
+   "db": -6.5,
+   "len": 1.3,
+   "out": 0.6
+  },
+  {
+   "s": "gatefalls",
+   "t": 0.32,
+   "file": "youtube/rocks-on-concrete-series.mp3",
+   "db": -8,
+   "len": 0.9,
+   "out": 0.3,
+   "pan": 0.3
+  },
+  {
+   "s": "mirror",
+   "t": 0.14,
+   "file": "youtube/dumpster-door-slam.mp3",
+   "db": -13,
+   "len": 1.0,
+   "out": 0.5,
+   "rev": 0.35
+  },
+  {
+   "s": "night",
+   "t": 0.1,
+   "file": "pixabay/stone-steps.mp3",
+   "db": -12,
+   "on": 0,
+   "len": 1.5,
+   "out": 0.4
+  },
+  {
+   "s": "caught",
+   "t": 0.05,
+   "file": "youtube/rocks-on-concrete-series.mp3",
+   "db": -12,
+   "len": 0.6,
+   "out": 0.3,
+   "pan": 0.1
+  },
+  {
+   "s": "punch",
+   "t": 0.05,
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "db": -7,
+   "len": 0.9,
+   "out": 0.4,
+   "pan": 0.2
+  },
+  {
+   "s": "clock",
+   "t": 0.36,
+   "file": "youtube/reverberating-slam.mp3",
+   "db": -10,
+   "len": 1.0,
+   "out": 0.5,
+   "pan": -0.1
+  },
+  {
+   "s": "clock",
+   "t": 0.37,
+   "file": "youtube/rocks-on-concrete-series.mp3",
+   "db": -13,
+   "len": 0.8,
+   "out": 0.3
+  },
+  {
+   "s": "flung",
+   "t": 0.42,
+   "file": "pixabay/falling-pebbles-rocks-boulders.mp3",
+   "db": -12,
+   "len": 0.9,
+   "out": 0.4,
+   "pan": 0.4
+  },
+  {
+   "s": "ran",
+   "t": 0.1,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -15.0,
+   "len": 0.25,
+   "pan": 0.0
+  },
+  {
+   "s": "ran",
+   "t": 0.25,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -16.5,
+   "len": 0.25,
+   "pan": 0.12
+  },
+  {
+   "s": "ran",
+   "t": 0.4,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -15.0,
+   "len": 0.25,
+   "pan": 0.25
+  },
+  {
+   "s": "ran",
+   "t": 0.55,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -16.5,
+   "len": 0.25,
+   "pan": 0.38
+  },
+  {
+   "s": "ran",
+   "t": 0.7,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -15.0,
+   "len": 0.25,
+   "pan": 0.5
+  },
+  {
+   "s": "infront",
+   "t": 0.05,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -14.0,
+   "len": 0.25,
+   "pan": -0.4
+  },
+  {
+   "s": "infront",
+   "t": 0.2,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -15.5,
+   "len": 0.25,
+   "pan": -0.3
+  },
+  {
+   "s": "infront",
+   "t": 0.35,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -14.0,
+   "len": 0.25,
+   "pan": -0.2
+  },
+  {
+   "s": "infront",
+   "t": 0.5,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -15.5,
+   "len": 0.25,
+   "pan": -0.1
+  },
+  {
+   "s": "infront",
+   "t": 0.65,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -14.0,
+   "len": 0.25,
+   "pan": 0.0
+  },
+  {
+   "s": "home",
+   "t": 0.12,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -16.0,
+   "len": 0.25,
+   "pan": 0.4
+  },
+  {
+   "s": "home",
+   "t": 0.26,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -17.5,
+   "len": 0.25,
+   "pan": 0.33
+  },
+  {
+   "s": "home",
+   "t": 0.4,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -16.0,
+   "len": 0.25,
+   "pan": 0.25
+  },
+  {
+   "s": "home",
+   "t": 0.54,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -17.5,
+   "len": 0.25,
+   "pan": 0.17
+  },
+  {
+   "s": "home",
+   "t": 0.68,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -16.0,
+   "len": 0.25,
+   "pan": 0.1
+  },
+  {
+   "s": "punch",
+   "t": 0.05,
+   "file": "kenney-impact/impact-punch-heavy-001.ogg",
+   "db": -4,
+   "len": 0.4
+  },
+  {
+   "s": "caught",
+   "t": 0,
+   "file": "kenney-impact/impact-punch-heavy-003.ogg",
+   "db": -7,
+   "len": 0.4
+  },
+  {
+   "s": "gatefalls",
+   "t": 0.32,
+   "file": "kenney-impact/impact-wood-heavy-002.ogg",
+   "db": -7,
+   "len": 0.5,
+   "rev": 0.2,
+   "pan": 0.3
+  },
+  {
+   "s": "left",
+   "t": 0.38,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -11,
+   "len": 0.4,
+   "pan": -0.2
+  },
+  {
+   "s": "right",
+   "t": 0.32,
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "db": -11,
+   "len": 0.4,
+   "pan": 0.2
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+  "_about": "Persistent synthetic voice profiles. Original voices made by blending Kokoro-82M (Apache-2.0) voice vectors; no real person's voice is cloned. Fan-made characters. 'ref' clips (Kokoro neutral read) are the identity reference for Chatterbox (MIT) emotional takes.",
+  "engines": {
+    "kokoro": {
+      "licence": "Apache-2.0",
+      "model": "tools/kokoro/kokoro-v1.0.int8.onnx",
+      "python": "tools/piper/venv/Scripts/python"
+    },
+    "chatterbox": {
+      "licence": "MIT (weights ResembleAI/chatterbox, includes Perth inaudible watermark)",
+      "python": "D:/studio/venvs/tts/Scripts/python"
+    },
+    "rejected": {
+      "F5-TTS": "pretrained weights cc-by-nc-4.0 (non-commercial)",
+      "piper ryan/hfc_*": "NC",
+      "windows SAPI": "producer disliked",
+      "blip speech": "not heard as a voice"
+    }
+  },
+  "characters": {
+    "wemmbu": {
+      "blend": {
+        "am_puck": 0.7,
+        "am_michael": 0.3
+      },
+      "speed": 0.95,
+      "lang": "en-us",
+      "personality": "earnest young hero, carries guilt, soft when sad, firm when determined",
+      "range": [
+        "sad",
+        "determined",
+        "relief",
+        "fear",
+        "anger",
+        "whisper"
+      ],
+      "history": [
+        "v1 am_michael 0.6 + am_puck 0.4: Gemini said hero and friend sound nearly the same (2026-12-13)"
+      ]
+    },
+    "eggchan": {
+      "blend": {
+        "bm_lewis": 0.55,
+        "am_adam": 0.45
+      },
+      "speed": 1,
+      "lang": "en-gb",
+      "personality": "loyal, warm, steady older-sounding friend; deeper and slower than Wemmbu so they never blur",
+      "range": [
+        "happy",
+        "calm",
+        "urgent",
+        "sad",
+        "relief"
+      ],
+      "history": [
+        "v1 am_liam 0.6 + am_echo 0.4: too close to Wemmbu",
+        "v2 am_echo 0.5 + am_eric 0.5: Gemini still heard the same young-male timbre as Wemmbu"
+      ]
+    },
+    "halastair": {
+      "blend": {
+        "bm_fable": 0.6,
+        "bm_daniel": 0.4
+      },
+      "speed": 0.88,
+      "lang": "en-gb",
+      "personality": "ancient mentor, measured, kind but cryptic",
+      "range": [
+        "calm",
+        "warning",
+        "pride"
+      ]
+    },
+    "spoke": {
+      "blend": {
+        "bm_lewis": 0.7,
+        "am_onyx": 0.3
+      },
+      "speed": 0.95,
+      "lang": "en-gb",
+      "personality": "cold strategist, never raises his voice",
+      "range": [
+        "calm",
+        "threat",
+        "contempt"
+      ]
+    },
+    "null": {
+      "blend": {
+        "am_onyx": 0.6,
+        "am_fenrir": 0.4
+      },
+      "speed": 0.78,
+      "lang": "en-us",
+      "personality": "slow, heavy, inhuman patience (no pitch or echo effect)",
+      "range": [
+        "threat",
+        "whisper",
+        "calm"
+      ]
+    },
+    "clownpierce": {
+      "blend": {
+        "am_fenrir": 0.6,
+        "am_puck": 0.4
+      },
+      "speed": 1.12,
+      "lang": "en-us",
+      "personality": "showman villain, fast, theatrical, laughs at his own jokes",
+      "range": [
+        "mocking",
+        "anger",
+        "surprise"
+      ]
+    },
+    "narrator": {
+      "blend": {
+        "bm_george": 1
+      },
+      "speed": 0.92,
+      "lang": "en-gb",
+      "personality": "warm storyteller",
+      "range": [
+        "calm",
+        "tension"
+      ]
+    }
+  },
+  "pronunciation": {
+    "_about": "Respellings applied before TTS. Verified 2026-12-13 with hotword-aware Whisper: plain Eggchan and Wemmbu read fine; urgent lines need a real pause after a name (use an ellipsis), else Whisper hears Wemmbu run as Wemmbus run.",
+    "ClownPierce": "Clown Pierce"
+  }
+}

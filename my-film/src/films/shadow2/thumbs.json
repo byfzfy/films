@@ -1,0 +1,257 @@
+{
+ "about": "Five cover ideas, each tall (1080x1920) and wide (1280x720). Edit here, then render with studio/editor/covers.sh shadow2.",
+ "items": [
+  {
+   "id": "1-left",
+   "idea": "Impossible event",
+   "tall": {
+    "base": "life/sh2cov/tear.jpg",
+    "shade": "top",
+    "text": [
+     [
+      "YOUR SHADOW",
+      "#fffaf0",
+      190,
+      540,
+      190,
+      -2
+     ],
+     [
+      "JUST LEFT",
+      "#ffe14a",
+      270,
+      540,
+      420,
+      -2
+     ]
+    ]
+   },
+   "wide": {
+    "base": "life/sh2cov/w_tear.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "YOUR SHADOW",
+      "#fffaf0",
+      98,
+      985,
+      475,
+      -2
+     ],
+     [
+      "JUST LEFT",
+      "#ffe14a",
+      138,
+      985,
+      600,
+      -2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-blocked",
+   "idea": "Question about the small one",
+   "tall": {
+    "base": "life/sh2cov/caught.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "WHO BLOCKED",
+      "#fffaf0",
+      180,
+      520,
+      1510,
+      -2
+     ],
+     [
+      "THE HIT?",
+      "#ffe14a",
+      250,
+      520,
+      1680,
+      -2
+     ]
+    ],
+    "arrow": [
+     330,
+     1420,
+     640,
+     1360
+    ]
+   },
+   "wide": {
+    "base": "life/sh2cov/w_caught.jpg",
+    "shade": "top",
+    "text": [
+     [
+      "WHO BLOCKED IT?",
+      "#ffe14a",
+      104,
+      930,
+      90,
+      -2
+     ]
+    ],
+    "arrow": [
+     1010,
+     190,
+     850,
+     370
+    ]
+   }
+  },
+  {
+   "id": "3-night",
+   "idea": "Danger",
+   "tall": {
+    "base": "life/sh2cov/enormous.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "DON'T STAY",
+      "#fffaf0",
+      210,
+      540,
+      1560,
+      -2
+     ],
+     [
+      "TILL NIGHT",
+      "#ff5648",
+      220,
+      540,
+      1720,
+      -2
+     ]
+    ]
+   },
+   "wide": {
+    "base": "life/sh2cov/w_enormous.jpg",
+    "shade": "left",
+    "text": [
+     [
+      "DON'T",
+      "#fffaf0",
+      150,
+      260,
+      230,
+      -3
+     ],
+     [
+      "STAY TILL",
+      "#fffaf0",
+      128,
+      260,
+      370,
+      -3
+     ],
+     [
+      "NIGHT",
+      "#ff5648",
+      170,
+      260,
+      520,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-lamp",
+   "idea": "The trick with the light",
+   "tall": {
+    "base": "life/sh2cov/flees.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "ONE LAMP",
+      "#ffe14a",
+      210,
+      540,
+      1625,
+      -2
+     ],
+     [
+      "CHANGED IT ALL",
+      "#fffaf0",
+      165,
+      540,
+      1785,
+      -2
+     ]
+    ]
+   },
+   "wide": {
+    "base": "life/sh2cov/w_flees.jpg",
+    "shade": "left",
+    "text": [
+     [
+      "ONE LAMP",
+      "#ffe14a",
+      140,
+      270,
+      300,
+      -3
+     ],
+     [
+      "CHANGED",
+      "#fffaf0",
+      118,
+      270,
+      430,
+      -3
+     ],
+     [
+      "IT ALL",
+      "#fffaf0",
+      118,
+      270,
+      550,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-title",
+   "idea": "Says the title",
+   "tall": {
+    "base": "life/sh2cov/infront.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "WHAT IF SHADOWS",
+      "#fffaf0",
+      154,
+      540,
+      1530,
+      -2
+     ],
+     [
+      "COULD FIGHT?",
+      "#ffe14a",
+      224,
+      540,
+      1690,
+      -2
+     ]
+    ]
+   },
+   "wide": {
+    "base": "life/sh2cov/w_infront.jpg",
+    "shade": "bottom",
+    "text": [
+     [
+      "SHADOWS CAN FIGHT",
+      "#ffe14a",
+      138,
+      640,
+      630,
+      -2
+     ]
+    ]
+   }
+  }
+ ]
+}

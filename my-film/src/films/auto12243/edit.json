@@ -1,0 +1,232 @@
+{
+ "v": 1,
+ "clips": [
+  {
+   "id": "open",
+   "k": "open",
+   "from": 0,
+   "to": 108
+  },
+  {
+   "id": "trust",
+   "k": "trust",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "redcome",
+   "k": "redcome",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "loosen",
+   "k": "loosen",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "drop",
+   "k": "drop",
+   "from": 0,
+   "to": 41
+  },
+  {
+   "id": "over",
+   "k": "over",
+   "from": 0,
+   "to": 40
+  },
+  {
+   "id": "lead",
+   "k": "lead",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "mem1",
+   "k": "mem1",
+   "from": 0,
+   "to": 13
+  },
+  {
+   "id": "mem2",
+   "k": "mem2",
+   "from": 0,
+   "to": 28
+  },
+  {
+   "id": "stop",
+   "k": "stop",
+   "from": 0,
+   "to": 26
+  },
+  {
+   "id": "back",
+   "k": "back",
+   "from": 0,
+   "to": 28
+  },
+  {
+   "id": "slip",
+   "k": "slip",
+   "from": 0,
+   "to": 13
+  },
+  {
+   "id": "price",
+   "k": "price",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "turn",
+   "k": "turn",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "launch",
+   "k": "launch",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "pass",
+   "k": "pass",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "eyes",
+   "k": "eyes",
+   "from": 0,
+   "to": 14
+  },
+  {
+   "id": "tear",
+   "k": "tear",
+   "from": 0,
+   "to": 26
+  },
+  {
+   "id": "leap",
+   "k": "leap",
+   "from": 0,
+   "to": 14
+  },
+  {
+   "id": "fall",
+   "k": "fall",
+   "from": 0,
+   "to": 14
+  },
+  {
+   "id": "reach",
+   "k": "reach",
+   "from": 0,
+   "to": 13
+  },
+  {
+   "id": "catch",
+   "k": "catch",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "slide",
+   "k": "slide",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "pull",
+   "k": "pull",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "up",
+   "k": "up",
+   "from": 0,
+   "to": 27
+  },
+  {
+   "id": "both",
+   "k": "both",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "gold",
+   "k": "gold",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "looks",
+   "k": "looks",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "answer",
+   "k": "answer",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "offer",
+   "k": "offer",
+   "from": 0,
+   "to": 54
+  },
+  {
+   "id": "lock",
+   "k": "lock",
+   "from": 0,
+   "to": 54
+  }
+ ],
+ "known": {
+  "open": 108,
+  "trust": 27,
+  "redcome": 27,
+  "loosen": 27,
+  "drop": 41,
+  "over": 40,
+  "lead": 27,
+  "mem1": 13,
+  "mem2": 28,
+  "stop": 26,
+  "back": 28,
+  "slip": 13,
+  "price": 27,
+  "turn": 27,
+  "launch": 27,
+  "pass": 54,
+  "eyes": 14,
+  "tear": 26,
+  "leap": 14,
+  "fall": 14,
+  "reach": 13,
+  "catch": 27,
+  "slide": 27,
+  "pull": 54,
+  "up": 27,
+  "both": 54,
+  "gold": 54,
+  "looks": 54,
+  "answer": 54,
+  "offer": 54,
+  "lock": 54
+ },
+ "captions": {},
+ "tracks": {
+  "music": {
+   "gain": 6
+  }
+ },
+ "cuts": {},
+ "keys": {}
+}

@@ -1,0 +1,15 @@
+{
+ "blender": "studio/blender/shadow/film.py",
+ "composition": "Shadow2-Short",
+ "plate": "life/shadow2.mp4",
+ "public": [
+  "life/sh2-Rip.webm",
+  "life/sh2-Catch.webm"
+ ],
+ "audio": "public/audio/shadow2-mix.wav",
+ "overlay": [
+  "src/films/shadow2/Shadow2Short.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/shadow-final"
+}

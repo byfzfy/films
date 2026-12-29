@@ -1,0 +1,10 @@
+{
+ "title": "Test of blocky/more.py",
+ "series": "blocky",
+ "blender": "studio/blender/zzblockymore/film.py",
+ "composition": "Blockyclassic-Short",
+ "plate": "life/zzblockymore.mp4",
+ "public": [],
+ "deliver": "out/zzblockymore",
+ "audio": "public/audio/zzblockymore-mix.wav"
+}

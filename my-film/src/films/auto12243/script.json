@@ -1,0 +1,75 @@
+{
+ "prefix": "rv",
+ "style": "tells a tense, very restrained rescue story, close to the microphone, never like a speech",
+ "seconds": 36.0,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "menace",
+   "speaker": "Narrator",
+   "act": "Low and tense from the first word. A real pause after 'You', then 'or first place' almost cold.",
+   "lines": [
+    "Your best friend has to choose.",
+    "You… or first place."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "wonder",
+   "speaker": "Gold",
+   "act": "Gold, still out of breath. Quiet, confused, he really does not understand it.",
+   "lines": [
+    "You could've won."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "tender",
+   "speaker": "Purple",
+   "act": "Purple. Lower and slower than Gold, calm and dry, no pride in it. He means it.",
+   "lines": [
+    "It's just a race."
+   ]
+  }
+ ],
+ "voice_note": "The three lines are the person's own words, unchanged. They carry \"speaker\" and not \"who\" on purpose: with \"who\" the website's voice button starts cast_record.py, which refuses a story with a narrator. So the button records all three lines with our narrator, acted differently. The text gives s2 to Gold and s3 to Purple. Two voices of their own would be better: record them separately and put them in with cut_whole.py auto12243 --final <take> s2=<file> s3=<file>. Until then the picture must show who speaks (head, breath, the other one listening).",
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film, estimates until the voice is recorded. The long silence between s1 and s2 is on purpose. Set GAP, HEAD and TAIL in shots.py so that the lines begin here and LENGTH is 36.0. s1 should end by about 3.6 s.",
+  "s1": 0.1,
+  "s2": 27.45,
+  "s3": 30.6
+ },
+ "turn": {
+  "line": "s1",
+  "word": "place",
+  "at": 14.4,
+  "note": "No word falls on the drop. s1 is the last line before it and ends about ten seconds earlier; Purple's turn answers it on the drop at 14.40 s. Do not use fit(turn=(\"s1\", \">\")): it would push the opening line away from the first picture."
+ },
+ "music_plan": [
+  { "from": 0, "to": 3.6, "song": "calm", "story": "Gold hangs, Blue holds his wrist, the fingers slip. The opening line. The camera pulls back until the drop below and the golden line are visible, with Purple already close to it." },
+  { "from": 3.6, "to": 5.4, "song": "calm", "story": "Blue looks at Gold, Gold looks back and trusts him. Behind them Red comes sprinting. Blue's head turns after him." },
+  { "from": 5.4, "to": 7.2, "song": "calm", "story": "Blue's fingers open one after the other. Gold understands before the last one goes. Blue lets go at about 6.3 s and runs. Gold drops and catches a lower strut with one hand on the bar at 7.20 s." },
+  { "from": 7.2, "to": 9.0, "song": "calm", "story": "From below: Red jumps over the gap above him, his shadow runs over Gold, he does not look down. The steps get quieter. Gold hangs alone." },
+  { "from": 9.0, "to": 10.8, "song": "calm", "story": "Purple runs ahead of everybody, straight at the golden light. Memory from about 9.45 s: the two shoulder to shoulder in an old race, then Gold on the ground with his hand stretched out, and Purple walks past it." },
+  { "from": 10.8, "to": 12.6, "song": "calm", "story": "Metal cracks behind him. His foot stops a few centimetres before the line. He looks back." },
+  { "from": 12.6, "to": 14.4, "song": "calm", "story": "Gold's fingers slide, one is already off. Purple looks at the golden line once more. Nearly nothing moves, the song goes thin at 13.59 s, he breathes in." },
+  { "from": 14.4, "to": 16.2, "song": "drop", "story": "THE TURN. On the drop he swings round, his eyes light up violet, and on the bass hit at 15.07 s his first push throws dust off the plate." },
+  { "from": 16.2, "to": 18.0, "song": "high", "story": "He sprints the wrong way, low camera beside him. Blue and Red come towards him and pass. Both look at him. He looks only at Gold." },
+  { "from": 18.0, "to": 19.8, "song": "high", "story": "Close on his eyes. Then Gold's strut tears out of the wall on the bass hit at 18.68 s and hangs by one bolt. The bolt goes at the end of the bar." },
+  { "from": 19.8, "to": 21.6, "song": "high", "story": "Gold falls, Purple dives. The song itself goes silent from 20.25 to 20.67 s: two hands in the air. The hand closes at 20.70 s, and at 21.38 s, on the bass hit, the whole weight pulls both arms straight and Purple's foot catches on the frame." },
+  { "from": 21.6, "to": 25.2, "song": "high", "story": "Purple slides towards the edge, the foot holds. Gold swings, gets his other hand up. First pull at 22.86 s, second at 23.85 s, knee on the plate at 24.54 s." },
+  { "from": 25.2, "to": 27.0, "song": "high", "story": "Both on the plate, out of breath. Between them, far away and small, Blue crosses the golden line and throws his arms up, alone, on the bass hit at 25.88 s." },
+  { "from": 27.0, "to": 30.6, "song": "high", "story": "The song is lowered. Gold looks from the line to Purple and says his sentence. Purple looks at the line for a moment, then back." },
+  { "from": 30.6, "to": 33.17, "song": "high", "story": "Purple answers. He is up first and holds out his open hand, at the same height and from the same side as Gold's hand in the memory. Gold looks at it." },
+  { "from": 33.17, "to": 36.0, "song": "end", "story": "Gold takes it on the bass hit at 33.17 s. From 34.20 s the two hands stand where Blue's grip stood in the first picture, same size, same light. The film ends on them, and Blue's slipping fingers follow." }
+ ],
+ "story_check": {
+  "problem": { "ok": true, "say": "A man hangs over a canyon by one wrist and the fingers that hold him are slipping, which needs no sound." },
+  "goal": { "ok": true, "say": "Gold has to be held, and everybody else wants the golden line that glows in the same picture." },
+  "stakes": { "ok": true, "say": "Gold can lose his life and has already lost his friend, and Purple gives up a win that is one step away." },
+  "grows": { "ok": true, "say": "Two hands become one, one hand becomes three fingers, the strut tears, and then he really falls." },
+  "picture": { "ok": true, "say": "Only 17 words are spoken in 36 seconds, and the choice, the betrayal, the decision and the rescue are all actions of hands and feet." },
+  "ending": { "ok": true, "say": "Purple stands near the line from the first picture and walks past Gold's hand in the memory, so his turn is a surprise that was prepared, and it costs him the race." },
+  "cut": { "ok": true, "say": "Only the three lines the person wrote are left; no sentence explains the memory, the decision or the last picture." }
+ }
+}

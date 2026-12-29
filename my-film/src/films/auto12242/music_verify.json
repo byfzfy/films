@@ -1,0 +1,45 @@
+{
+ "ok": true,
+ "sync": "auto",
+ "song": {
+  "offset_ms": 3.0,
+  "windows": 45,
+  "found": 45,
+  "same_place": 1.0,
+  "clear": 129.7
+ },
+ "under_voice_db": 14.9,
+ "action_db": 13.0,
+ "cuts": {
+  "planned": 39,
+  "found": 37,
+  "planned_and_found": 37,
+  "on": 37,
+  "share": 1.0,
+  "chance": 0.22,
+  "as_good_by_luck": 0.0,
+  "dice": 4.7e-25,
+  "middle_off_ms": -3
+ },
+ "drop": {
+  "song": 30.04,
+  "picture": 30.033,
+  "what": "cut",
+  "times_usual": 11.5,
+  "off_ms": -7
+ },
+ "end": {
+  "video": 48.067,
+  "nearest_loop": 48.06,
+  "off_ms": 7,
+  "last_half_second_db": -15.0,
+  "first_half_second_db": -13.6
+ },
+ "say": [
+  "The song lies 3 ms late in the finished sound.",
+  "37 of 37 cuts lie on a beat; by chance it would be 22 %, so this is really sync."
+ ],
+ "note": [
+  "Measured in the finished file by a program. Nobody listened."
+ ]
+}

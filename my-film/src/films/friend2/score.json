@@ -1,0 +1,38 @@
+{
+ "parts": [
+  {
+   "at": 0.0,
+   "play": 57.33
+  },
+  {
+   "at": 4.582,
+   "play": 61.912,
+   "db": -2,
+   "hp": 190,
+   "on": 1
+  },
+  {
+   "at": 16.037,
+   "play": 73.366,
+   "on": 1,
+   "hush": 1.145
+  },
+  {
+   "at": 18.328,
+   "play": 103.145,
+   "hush": 2.17
+  },
+  {
+   "at": 20.619,
+   "play": 105.436,
+   "db": -5,
+   "lp": 700,
+   "on": 1,
+   "x": 0.9
+  }
+ ],
+ "turn": 16.037,
+ "why": "The turn at 16.0 s falls on the drop at 1:13.4 of the song, after a breath of half a bar. 2 passages: 0:57.3 for 18 s (drop), 1:43.1 for 11 s (calm). Muffled where the story is quiet and the song is not: 20.6 to 29.8 s. The bass is held back before the turn: 4.6 to 16.0 s. The end does not lead back smoothly into the beginning.",
+ "by": "program, then the sound step: hush 2.17 s before 18.328 s, because the person wants silence while Gold falls",
+ "option": "a"
+}

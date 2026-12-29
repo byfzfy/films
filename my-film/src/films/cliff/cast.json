@@ -1,0 +1,14 @@
+{
+ "prefix": "cliff",
+ "roles": { "fear": ["am_puck", 1.1], "cou": ["am_fenrir", 1.0], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "fear-fall", "role": "fear", "text": "What if I fall?"},
+  {"id": "cou-scared", "role": "cou", "text": "I'm scared too."},
+  {"id": "fear-tomorrow", "role": "fear", "text": "Maybe... tomorrow."},
+  {"id": "cou-anyway", "role": "cou", "text": "Jumping anyway."},
+  {"id": "cou-made", "role": "cou", "text": "Made it!"},
+  {"id": "fear-safe", "role": "fear", "text": "I'll stay. It's safe here."},
+  {"id": "cou-good", "role": "cou", "text": "You good?"},
+  {"id": "fear-nope", "role": "fear", "text": "Nope."}
+ ]
+}

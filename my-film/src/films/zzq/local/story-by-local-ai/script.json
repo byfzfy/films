@@ -1,0 +1,179 @@
+{
+ "by": "Local AI",
+ "prefix": "au",
+ "style": "tells a short, warm, restrained story to one friend, close to the microphone, never like a speech",
+ "seconds": 20,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "calm, steady, slightly raspy",
+   "lines": [
+    "He tries to break the wall."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "calm, steady, slightly raspy",
+   "lines": [
+    "But the wall does not move."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "calm, steady, slightly raspy",
+   "lines": [
+    "So he stops trying to break it."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "calm, steady, slightly raspy",
+   "lines": [
+    "He changes his body to the wall."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "calm, steady, slightly raspy",
+   "lines": [
+    "He walks over the top."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "s1",
+   "seconds": 3,
+   "picture": "Upright, close: Red stands before a tall, unmarked grey wall. He winds up his arm and throws himself forward. The wall does not move. He bounces off and hits the floor hard. Blue watches from below, arms crossed.",
+   "lines": [
+    "s1"
+   ]
+  },
+  {
+   "key": "s2",
+   "seconds": 3,
+   "picture": "Red gets up, wipes his mouth, and charges again. He hits the wall with both hands. He slides down, landing on his knees. Blue shakes his head slowly.",
+   "lines": [
+    "s2"
+   ]
+  },
+  {
+   "key": "s3",
+   "seconds": 3,
+   "picture": "Red looks at his bruised hands, then up at the top of the wall. He takes a step back, breathing deeply. Blue uncrosses his arms and points to the side of the wall.",
+   "lines": [
+    "s3"
+   ]
+  },
+  {
+   "key": "s4",
+   "seconds": 5,
+   "picture": "Red rolls forward, slides under the top edge, and grabs the side holds. He pulls himself up, using the wall's texture instead of force. Blue watches, eyes wide.",
+   "lines": [
+    "s4"
+   ]
+  },
+  {
+   "key": "s5",
+   "seconds": 4,
+   "picture": "Red reaches the top, stands up straight, and looks down. He offers a hand to Blue. Blue steps up onto a lower ledge, smiling.",
+   "lines": [
+    "s5"
+   ]
+  },
+  {
+   "key": "s6",
+   "seconds": 2,
+   "picture": "Upright, close: Red stands over the top of the same grey wall. He looks down and nods. The wall is now a path behind him.",
+   "lines": []
+  }
+ ],
+ "turn": {
+  "scene": "s4",
+  "planted_in": "s1",
+  "what": "He does not try to break it harder. He rolls with the impact, then slides under the top, then climbs the side. He changes his body to the wall, not the wall to his body.",
+  "line": "s4"
+ },
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "The wall is physically unbreakable by force, which is clear in the first picture."
+  },
+  "goal": {
+   "ok": true,
+   "say": "Red wants to get over the wall, not just destroy it."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "Blue is waiting, and Red risks frustration or injury."
+  },
+  "grows": {
+   "ok": true,
+   "say": "Each attempt gets more desperate until the shift to climbing."
+  },
+  "picture": {
+   "ok": true,
+   "say": "Every line is supported by a clear physical action or reaction."
+  },
+  "ending": {
+   "ok": true,
+   "say": "The turn is earned by adapting, not luck, and matches the hook."
+  },
+  "cut": {
+   "ok": true,
+   "say": "Explanations are removed; only necessary actions and lines remain."
+  }
+ },
+ "song": {
+  "id": "dc9229863d59",
+  "why": "The quiet build-up creates tension for the failures, and the drop at 0:16 perfectly matches the turn where Red adapts and succeeds."
+ },
+ "music_plan": [
+  {
+   "from": 0,
+   "to": 3,
+   "song": "calm",
+   "story": "The wall is unbreakable by force."
+  },
+  {
+   "from": 3,
+   "to": 6,
+   "song": "build",
+   "story": "He is getting hurt for nothing."
+  },
+  {
+   "from": 6,
+   "to": 9,
+   "song": "build",
+   "story": "He stops fighting and starts thinking."
+  },
+  {
+   "from": 9,
+   "to": 14,
+   "song": "drop",
+   "story": "He adapts his body to the wall."
+  },
+  {
+   "from": 14,
+   "to": 18,
+   "song": "high",
+   "story": "He succeeds by changing approach."
+  },
+  {
+   "from": 18,
+   "to": 20,
+   "song": "end",
+   "story": "The place is the same, but he has won."
+  }
+ ]
+}

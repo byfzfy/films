@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "Your best friend is under this ice. And you can't feel where she is.",
+   "frame": "Dusk on a huge frozen lake, camera flat on the ice. Large in front, under the glassy ice, a hand presses against it from below. Far behind it, small, a figure with an orange scarf and one dark glove stands in a glowing crack with his back to the hand and smashes the ice in the wrong place.",
+   "camera": "Slides low over the ice after the hand while the current pulls it away, because the viewer has to lose her in the same second as he does.",
+   "sound": "A dull knock from below, then a heavy crack further away, then only wind.",
+   "problem": "She is here and he is looking over there.",
+   "question": "Where is she, and why can't he feel it?",
+   "stay": "We saw the hand and he did not, so we want to shout at him, and that lasts until the end.",
+   "weakness": "The film has to go back ten years after about 27 seconds. The hand has to carry that cut, without a card and without the word earlier.",
+   "scores": { "firstframe": 9, "conflict": 10, "curiosity": 9, "emotion": 9, "movement": 8, "mute": 9, "reason": 9, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "line": "You're leaning on a hot stove, and you haven't noticed.",
+   "frame": "A warm kitchen in the morning. A small child leans with one hand on a glowing stove plate, the sleeve smokes, and he looks into the bread bin.",
+   "camera": "Push from his calm back to the smoking sleeve, because the joke and the danger are the same thing.",
+   "sound": "A soft sizzle, a spoon in a cup.",
+   "problem": "A child touches something that should hurt and does not react.",
+   "question": "Why does it not hurt him?",
+   "stay": "A strange rule that wants to be tested.",
+   "weakness": "Funny but without loss. The danger of the story is not to be seen, and that is where our long videos lost people.",
+   "scores": { "firstframe": 8, "conflict": 6, "curiosity": 8, "emotion": 4, "movement": 5, "mute": 7, "reason": 6, "payoff": 7 }
+  },
+  {
+   "id": "h3",
+   "line": "Your best friend keeps a list of everything you can't feel. The last word on it is her name.",
+   "frame": "A notebook held open under a street lamp in the snow, a pencil writes a name and stops before the question mark.",
+   "camera": "Rack focus from the pencil to his back in the distance, because the list is about him and he does not know it.",
+   "sound": "Pencil on paper, snow under a boot.",
+   "problem": "She has written something down that he must not see.",
+   "question": "What else is on the list?",
+   "stay": "A secret about you.",
+   "weakness": "It has to be read, so it says little on a phone without sound, and it gives away the best moment of the middle.",
+   "scores": { "firstframe": 5, "conflict": 6, "curiosity": 9, "emotion": 7, "movement": 4, "mute": 4, "reason": 8, "payoff": 8 }
+  },
+  {
+   "id": "h4",
+   "line": "A crane just fell on you, and you're still eating your sandwich.",
+   "frame": "A crowded street, a yellow crane lies bent over one raised arm; the figure below bites into a sandwich with the other hand while people run.",
+   "camera": "Comes down from the top of the crane to the small figure, because the size is the joke.",
+   "sound": "Steel groans, then one quiet bite.",
+   "problem": "Something enormous is falling on people.",
+   "question": "Who is that, and what can he not do?",
+   "stay": "Big picture and a joke.",
+   "weakness": "Looks like any superhero video. He is in no danger, so nothing is at stake.",
+   "scores": { "firstframe": 9, "conflict": 7, "curiosity": 6, "emotion": 3, "movement": 9, "mute": 8, "reason": 5, "payoff": 6 }
+  },
+  {
+   "id": "h5",
+   "line": "It's your grandfather's funeral, and you just checked the time.",
+   "frame": "Snow falls on black umbrellas round a grave. All heads are bent, only one figure in a T-shirt lifts his wrist and looks at his watch. The girl beside him sees it.",
+   "camera": "A slow push past the bent heads to the wrist, because only the viewer and Juno are meant to notice.",
+   "sound": "Snow, one cough, a watch ticking.",
+   "problem": "Somebody does not feel what he ought to feel.",
+   "question": "What is wrong with him?",
+   "stay": "An uncomfortable moment everybody understands.",
+   "weakness": "Quiet and sad. A stranger may dislike him at once, and nothing presses.",
+   "scores": { "firstframe": 6, "conflict": 7, "curiosity": 8, "emotion": 8, "movement": 3, "mute": 6, "reason": 6, "payoff": 8 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only opening in which somebody can be lost in the next minute, it works without sound because we see the hand and he does not, and the last quarter of the film answers exactly this picture. The other four stay in the film as scenes: the stove at 27 s, the crane at about 140 s, the funeral at about 183 s and the list at about 200 s."
+}

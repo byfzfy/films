@@ -1,0 +1,112 @@
+{
+ "note": "Judgement of the local AI on this PC, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "He tried to break the wall.",
+   "frame": "Upright, close: Red's fist is already moving toward the grey wall. Blue's hand presses against the other side, fingers spread.",
+   "camera": "Static close on the fist and wall, then a hard shake on impact.",
+   "sound": "The thud of the fist against stone.",
+   "problem": "Red hits the wall and bounces back hard.",
+   "question": "Can he break it?",
+   "stay": "He tries again and fails, then changes.",
+   "weakness": "No dialogue in the first second.",
+   "scores": {
+    "firstframe": 9,
+    "conflict": 8,
+    "curiosity": 7,
+    "emotion": 7,
+    "movement": 9,
+    "mute": 8,
+    "reason": 8,
+    "payoff": 8
+   }
+  },
+  {
+   "id": "h2",
+   "line": "He hit it again.",
+   "frame": "Red gets up, shoulders back, and throws himself at the wall again. Blue covers his face.",
+   "camera": "Push in on Red as he winds up, then pull back on the bounce.",
+   "sound": "A louder thud and Red's grunt of effort.",
+   "problem": "Red fails again, harder.",
+   "question": "Will he stop?",
+   "stay": "He changes his approach.",
+   "weakness": "Second hit looks similar to first.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 7,
+    "curiosity": 6,
+    "emotion": 6,
+    "movement": 8,
+    "mute": 7,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h3",
+   "line": "Blue pointed the way.",
+   "frame": "Red sits on the floor, head down. Blue uncovers his face and points to the holds on the side of the wall.",
+   "camera": "Low angle on Red, then pan to Blue's pointing hand.",
+   "sound": "Silence, then a subtle scrape as Blue points.",
+   "problem": "Red is stuck. Blue offers help.",
+   "question": "Will he listen?",
+   "stay": "The holds are visible and new.",
+   "weakness": "Blue's gesture is small.",
+   "scores": {
+    "firstframe": 6,
+    "conflict": 6,
+    "curiosity": 8,
+    "emotion": 8,
+    "movement": 5,
+    "mute": 7,
+    "reason": 8,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h4",
+   "line": "He climbed instead.",
+   "frame": "Red stands. He turns to the side and starts climbing the holds. Blue watches, hands gripping the wall edge.",
+   "camera": "Follow Red as he climbs, tracking up the wall.",
+   "sound": "The rhythm of hands and feet on stone.",
+   "problem": "Red tries the new way.",
+   "question": "Will it work?",
+   "stay": "The climb is active and rhythmic.",
+   "weakness": "Climb is simple.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 7,
+    "curiosity": 7,
+    "emotion": 7,
+    "movement": 8,
+    "mute": 7,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h5",
+   "line": "He reached down.",
+   "frame": "Red stands on the top edge, looking down. He extends one arm straight out toward Blue.",
+   "camera": "Low angle looking up at Red, then cut to Blue's hand reaching up.",
+   "sound": "Wind and a soft chime as Red reaches.",
+   "problem": "Red is on top. He offers help.",
+   "question": "Will Blue take it?",
+   "stay": "The connection is imminent.",
+   "weakness": "Reaching is static.",
+   "scores": {
+    "firstframe": 8,
+    "conflict": 6,
+    "curiosity": 8,
+    "emotion": 8,
+    "movement": 6,
+    "mute": 7,
+    "reason": 8,
+    "payoff": 8
+   }
+  }
+ ],
+ "chosen": "h1",
+ "why": "The first hook shows the action and the conflict immediately. It is clear, strong, and sets up the whole story. The other hooks are weaker because they start later or are less visual."
+}

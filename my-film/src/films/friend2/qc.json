@@ -1,0 +1,112 @@
+{
+ "video": "C:/Users/gabri/studio-cache/friend2/friend2-production.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1080x1920 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "29.77 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "90.0 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "1786 of 1786",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "3 doubled of 857 moving pairs; smaller step is 95% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": [
+    "10.87 s",
+    "16.60 s",
+    "17.77 s"
+   ]
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.7 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-2.6 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "29 of 29 words",
+   "at": []
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference +7 ms, 100% within 0.2 s",
+   "at": []
+  },
+  {
+   "check": "captions inside the picture",
+   "ok": true,
+   "value": "0 of 29 looks cut off by the edge; text from 13 to 88% of the width and 17 to 60% of the height",
+   "at": []
+  },
+  {
+   "check": "captions clear of the YouTube buttons",
+   "ok": true,
+   "value": "0 of 29 looks",
+   "at": []
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS C:/Users/gabri/studio-cache/friend2/friend2-production.mp4  motion 0.0061",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

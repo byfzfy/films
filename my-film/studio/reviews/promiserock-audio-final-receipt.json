@@ -1,0 +1,37 @@
+{
+  "file": "C:\\Users\\gabri\\OneDrive\\Escritorio\\films\\my-film\\public\\audio\\promiserock-mix.wav",
+  "steps": [
+    {
+      "step": "preflight",
+      "ok": true,
+      "size": 12178604,
+      "duration_s": 42.29,
+      "stream": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    },
+    {
+      "step": "stage#1",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1798335072622/promiserock-mix.mp3",
+      "bytes": 1016311
+    },
+    {
+      "step": "receipt#1",
+      "ok": true,
+      "answer": "RECEIVED; duration=43; first_sound=rock thud and girl narrating",
+      "est_duration": 43,
+      "true_duration": 42.29
+    },
+    {
+      "step": "review#1",
+      "ok": true,
+      "exit": 0,
+      "chars": 5440
+    }
+  ],
+  "model": "default",
+  "received": true
+}

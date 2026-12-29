@@ -1,0 +1,22 @@
+[
+ {"q": "how should the first two seconds of a Short look", "expect": ["hook-lab", "viral-story-formula", "shorts-retention-strategy", "no-flash-rewind", "one-big-subject", "FAILED_HOOKS", "CLAUDE.md"], "best": "hook-lab"},
+ {"q": "the camera becomes unstable and flies away when following a person", "expect": ["never-give-cinema-track-a-lag"], "best": "never-give-cinema-track-a-lag"},
+ {"q": "elbow bends the wrong way on a stick figure pose", "expect": ["stickman-give-every-pose-with-bent", "stickman-in-a-pose-el-gives"], "best": "stickman-in-a-pose-el-gives|stickman-give-every-pose-with-bent"},
+ {"q": "may a story video have background music", "step": "sound", "expect": ["no-music-story", "professional-sound-design", "CLAUDE.md", "PREFERENCES"], "best": "no-music-story"},
+ {"q": "how loud should sound effects be while the narrator speaks", "step": "sound", "expect": ["effects-under-voice", "professional-sound-design"], "best": "effects-under-voice"},
+ {"q": "where do words go on a tall thumbnail cover", "step": "pack", "expect": ["on-a-tall-cover-put-the", "youtube-thumbnail-system", "cover-one-face"], "best": "on-a-tall-cover-put-the"},
+ {"q": "do hashtags matter for views", "step": "pack", "expect": ["tags-and-hashtags-do-not-decide", "spend-minutes-on-tags-and-the", "yt-seo"], "best": "tags-and-hashtags-do-not-decide"},
+ {"q": "which camera move shows that somebody understands something", "expect": ["cinematic-camera", "cinema.py"], "best": "cinematic-camera/"},
+ {"q": "how long does one walking step take", "style": "stick", "expect": ["stickman-animation"], "best": "stickman-animation"},
+ {"q": "make a block person sit on a chair", "style": "blocky", "expect": ["blocky-animation"], "best": "blocky-animation"},
+ {"q": "which finished room can I use for a classroom", "expect": ["rooms/README.md", "blocky-environments", "environment"], "best": "rooms/README.md"},
+ {"q": "what must stay the same across a cut", "expect": ["scene-continuity", "compare-cut", "damage-stays", "storyboard"], "best": "scene-continuity"},
+ {"q": "cut the song to the drop and put the hits on beats", "expect": ["phonk-beat-sync", "stickman-music"], "best": "phonk-beat-sync"},
+ {"q": "Gold hangs from a pipe above a canyon", "kind": "scene", "expect": ["auto12243/shots.py"], "best": "auto12243/shots.py"},
+ {"q": "somebody climbs stairs to ring a bell", "kind": "scene", "expect": ["auto1225/shots.py"], "best": "auto1225/shots.py"},
+ {"q": "picking up a basketball from a puddle on the court", "kind": "scene", "expect": ["auto12252/shots.py"], "best": "auto12252/shots.py"},
+ {"q": "falling up into the sky, camera follows the person", "kind": "scene", "expect": ["fallup/shots.py"], "best": "fallup/shots.py"},
+ {"q": "rival comes back to help instead of winning the race", "kind": "plan", "expect": ["auto12243"], "best": "auto12243/"},
+ {"q": "the script where the water rises while you climb and your brother is trapped", "kind": "script", "expect": ["auto1225"], "best": "auto1225/script.json"},
+ {"q": "how to give a punch weight and impact", "expect": ["punch-three", "cinematic-vfx", "stickman-animation", "advanced-character-animation"], "best": "punch-three"}
+]

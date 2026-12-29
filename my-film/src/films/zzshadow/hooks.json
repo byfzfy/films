@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "You worked a hundred days for this.",
+   "frame": "Upright picture of a dark bedroom. A huge glowing golden 100 with DAY STREAK under it is already cracked open, golden pieces fly at the camera. Under it a golden figure is caught in mid-fall, knees almost on the floor, his worn running shoes right beside him. Behind him stands a much taller dark violet hooded shadow.",
+   "camera": "A hard push from the number down to his knees, which ends on the picture in which they hit the floor: the eye goes from what is lost to who lost it.",
+   "sound": "Heavy glass breaking, already in the first picture, then two knees on wood.",
+   "problem": "Something valuable that belongs to him is destroyed, and the number becomes a red 0.",
+   "question": "Did he really lose everything?",
+   "stay": "The loss is understood in one look, the shadow enjoys it, and the pieces that fly past carry pictures of days we have not seen yet.",
+   "weakness": "Number, figure, shoes and shadow in one picture is a lot for a phone. The number and the figure must be biggest, the shoes third, and the shadow may only be noticed when it smiles.",
+   "scores": { "firstframe": 9, "conflict": 9, "curiosity": 8, "emotion": 8, "movement": 9, "mute": 9, "reason": 8, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "line": "You slept eight minutes too long.",
+   "frame": "Very near: a phone on the pillow, the golden 100 on its screen rolls over to 0 while a golden hand is still reaching for it.",
+   "camera": "Pulls back from the screen until the empty shoes beside the bed are in the picture: small cause, big loss.",
+   "sound": "An alarm that stops in the middle of its ring.",
+   "problem": "He came minutes too late for something he did for a hundred days.",
+   "question": "Can one morning really cost all of it?",
+   "stay": "Everybody has overslept once.",
+   "weakness": "A phone screen is small and quiet, there is no fall and no body in the first picture, and it looks like a film about a phone.",
+   "scores": { "firstframe": 6, "conflict": 7, "curiosity": 7, "emotion": 6, "movement": 4, "mute": 6, "reason": 6, "payoff": 7 }
+  },
+  {
+   "id": "h3",
+   "line": "These shoes ran a hundred mornings.",
+   "frame": "From inside the bin, looking up: a golden hand holds two worn shoes over us, one lace already hangs in.",
+   "camera": "Still, from the bottom of the bin, until the fingers begin to open: we lie where the shoes will land.",
+   "sound": "A lace that ticks against metal.",
+   "problem": "He is about to throw away the thing that carried him.",
+   "question": "Will he let go?",
+   "stay": "A hand that may open any second.",
+   "weakness": "Strange angle, and nobody knows yet why the shoes matter. It also uses up the best quiet moment before the drop.",
+   "scores": { "firstframe": 6, "conflict": 7, "curiosity": 8, "emotion": 6, "movement": 4, "mute": 6, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h4",
+   "line": "Your legs quit halfway up the hill.",
+   "frame": "Wet hill road before sunrise. A golden figure crashes to the ground beside a broken, bent streetlamp, the steep road goes on above him.",
+   "camera": "Low beside the lamp, then away from him, to show how much of the hill is left.",
+   "sound": "A body on wet asphalt, then only breath and rain.",
+   "problem": "He cannot do it.",
+   "question": "Will he ever get up there?",
+   "stay": "A fall that hurts, and a goal in the same picture.",
+   "weakness": "One more running film: the lost streak, the title and the shadow are missing, and the lamp is no longer a surprise at the end.",
+   "scores": { "firstframe": 7, "conflict": 8, "curiosity": 6, "emotion": 7, "movement": 8, "mute": 8, "reason": 6, "payoff": 7 }
+  },
+  {
+   "id": "h5",
+   "line": "It only needed you to miss once.",
+   "frame": "The violet shadow fills the picture and closes its fist round a small glowing golden 100. Light bursts out between its fingers; far below, the golden figure looks up.",
+   "camera": "From the fist down to the small figure: who has the power here.",
+   "sound": "Metal and glass, pressed until they crack.",
+   "problem": "Somebody stronger takes away what he earned.",
+   "question": "Who is that, and how can he win it back?",
+   "stay": "A clear enemy in the first picture.",
+   "weakness": "It makes the shadow guilty. In this story he missed the day himself, and he never wins the number back. It is also close to our own shadow films.",
+   "scores": { "firstframe": 8, "conflict": 9, "curiosity": 8, "emotion": 6, "movement": 7, "mute": 8, "reason": 7, "payoff": 5 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the opening the director wrote, and it is also the strongest of the five: the only one in which the first picture shows at once what was lost, who lost it and who is glad about it. Its question is the one the last line answers. h5 has a good enemy but promises a fight for the number that never comes, h4 gives the lamp away, h3 spends the moment at the bin too early, h2 is too small for a phone. From h3 the film keeps the hand over the bin, from h4 the pull-back on Day 1, each in its place."
+}

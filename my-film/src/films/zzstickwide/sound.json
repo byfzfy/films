@@ -1,0 +1,341 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/light-rain.mp3",
+   "from": 0,
+   "to": [
+    "bed",
+    0
+   ],
+   "db": -22,
+   "in": 0.02
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": 0,
+   "to": [
+    "bed",
+    0
+   ],
+   "db": -24,
+   "skip": 10,
+   "in": 0.02
+  },
+  {
+   "file": "youtube/clock-ticking.mp3",
+   "from": [
+    "bed",
+    0
+   ],
+   "to": [
+    "gym",
+    0
+   ],
+   "db": -31
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "from": [
+    "bed",
+    0
+   ],
+   "to": [
+    "gym",
+    0
+   ],
+   "db": -37,
+   "lp": 1200
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "gym",
+    0
+   ],
+   "to": [
+    "run",
+    0
+   ],
+   "db": -34,
+   "skip": 10,
+   "lp": 900
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "from": [
+    "run",
+    0
+   ],
+   "to": [
+    "climb",
+    0
+   ],
+   "db": -22,
+   "skip": 20
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "fall",
+    0
+   ],
+   "to": 38.0,
+   "db": -25,
+   "skip": 8
+  }
+ ],
+ "sfx": [
+  {
+   "s": "storm",
+   "t": 1.067,
+   "file": "kenney/footstep-00.ogg",
+   "db": -30,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "storm",
+   "t": 2.1,
+   "file": "kenney/footstep-03.ogg",
+   "db": -30,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "storm",
+   "t": 3.167,
+   "file": "kenney/footstep-06.ogg",
+   "db": -30,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "bed",
+   "t": 1.35,
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "db": -28,
+   "len": 0.8,
+   "skip": 0.4
+  },
+  {
+   "s": "run",
+   "t": 0.2,
+   "file": "kenney/footstep-09.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 0.533,
+   "file": "kenney/footstep-02.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 0.833,
+   "file": "kenney/footstep-05.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 1.167,
+   "file": "kenney/footstep-08.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 1.467,
+   "file": "kenney/footstep-01.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 1.8,
+   "file": "kenney/footstep-04.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 2.1,
+   "file": "kenney/footstep-07.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 2.433,
+   "file": "kenney/footstep-00.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 2.733,
+   "file": "kenney/footstep-03.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "run",
+   "t": 3.067,
+   "file": "kenney/footstep-06.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "fall",
+   "t": 0.167,
+   "file": "kenney/footstep-09.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "fall",
+   "t": 0.467,
+   "file": "kenney/footstep-02.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "fall",
+   "t": 0.767,
+   "file": "kenney/footstep-05.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "fall",
+   "t": 1.05,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -20,
+   "len": 0.5
+  },
+  {
+   "s": "fall",
+   "t": 1.067,
+   "file": "kenney/footstep-08.ogg",
+   "db": -29,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "fall",
+   "t": 1.52,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -20,
+   "len": 0.5
+  },
+  {
+   "s": "fall",
+   "t": 1.95,
+   "file": "rubberduck/glass-b-03.ogg",
+   "db": -26,
+   "len": 0.6
+  },
+  {
+   "s": "dark",
+   "t": 2.45,
+   "file": "rubberduck/glass-b-01.ogg",
+   "db": -33,
+   "len": 0.4
+  },
+  {
+   "s": "climb",
+   "t": 0.367,
+   "file": "kenney/footstep-01.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 0.833,
+   "file": "kenney/footstep-04.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 1.333,
+   "file": "kenney/footstep-07.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 1.8,
+   "file": "kenney/footstep-00.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 2.3,
+   "file": "kenney/footstep-03.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 2.8,
+   "file": "kenney/footstep-06.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 3.267,
+   "file": "kenney/footstep-09.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 3.767,
+   "file": "kenney/footstep-02.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "climb",
+   "t": 4.267,
+   "file": "kenney/footstep-05.ogg",
+   "db": -31,
+   "len": 0.25,
+   "lp": 3000
+  },
+  {
+   "s": "top",
+   "t": 1.0,
+   "file": "rubberduck/breath.ogg",
+   "db": -32
+  }
+ ],
+ "behind": {}
+}

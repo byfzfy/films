@@ -1,0 +1,15 @@
+{
+  "prefix": "ice",
+  "roles": { "greed": ["bm_lewis", 1.05], "fear": ["am_liam", 1.12], "rush": ["am_fenrir", 1.15] },
+  "lines": [
+    { "id": "ego-easy", "role": "ego", "text": "Ice? Please. Too easy." },
+    { "id": "greed-mine", "role": "greed", "text": "Gold! It's all mine!" },
+    { "id": "disc-cracks", "role": "discipline", "text": "It cracks first. Then it sinks." },
+    { "id": "fear-slip", "role": "fear", "text": "What if I slip?" },
+    { "id": "rush-move", "role": "rush", "text": "Come on! Hurry up! Move!" },
+    { "id": "ego-camera", "role": "ego", "text": "Is that a camera? Get my good side!" },
+    { "id": "disc-now", "role": "discipline", "text": "Not yet. Now." },
+    { "id": "ego-who", "role": "ego", "text": "Wait. How did he know that?" },
+    { "id": "narr-which", "role": "narrator", "text": "Which one are you?" }
+  ]
+}

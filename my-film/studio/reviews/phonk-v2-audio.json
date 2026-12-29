@@ -1,0 +1,25 @@
+{
+  "file": "D:/studio/audio/gojo-sukuna/phonk_master.wav",
+  "duration_s": 30.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "integrated_lufs": -13.9,
+  "lra": 8.2,
+  "true_peak_dbtp": -2.4,
+  "noise_floor_db": -20.5,
+  "dynamic_range_db": 9.4,
+  "spectrum_pct": {
+    "sub<60": 65.0,
+    "low60-250": 16.4,
+    "lowmid250-2k": 11.9,
+    "highmid2k-6k": 2.6,
+    "high>6k": 4.0
+  },
+  "issues": [
+    {
+      "type": "boomy_sub",
+      "share_pct": 65.0
+    }
+  ],
+  "verdict": "CHECK"
+}

@@ -1,0 +1,2 @@
+Review pass 1 (2026-12-25), changed scenes: trap shut climb steptwo back point line know choose end, and the gate, wet line and shocked face in world.py.
+Idea of each change: see src/films/auto1225/REVIEW_LEDGER.md

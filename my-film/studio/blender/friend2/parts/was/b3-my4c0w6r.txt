@@ -1,0 +1,169 @@
+"""Shot list of "Your Best Friend Just Cut Your Rope" (29.783 s = 13 bars, 104.77 beats a minute, drop 16.035 = bar(7)). The plan is in src/films/friend2/PLAN.md, the places and all fields in world.py.
+People: G Gold, B Blue, R Red, P Purple.   Everything above the scene list is shared: do not change a helper or a pose here, add your own with the key of your scene in front (rise_up=...).
+Never leave out: look=, SN (the blown snow), fingers of a hand that holds something, knife= in every scene with Blue.
+HOW GOLD HANGS: one point w = wrist of his right arm on the rope. act root = under(w), cling = held("R", w), z = rootz(...) of the same keys.
+HOW BLUE CUTS: act root BR, pose b_cut, cling = BHANDS, knife=KNIFE, saw=.16 (the blade lies in the rope).
+SLOW MOTION: fields that world.py reads (strands, crack, mouth, piece, rocktime ...) and fx run in real seconds, act / z / fall / cling run in slowed seconds."""
+import math
+from cinema import hold, push, pull, travel, track, orbit, crane, rack
+from mathutils import Matrix, Vector
+from storykit import PO
+from stick_beats import beat, bar, bestdrop, impacts, slowinto, _lines
+import stick_acts as A, stick_motion as SMO
+P, Q, sym, two = A.P, A.Q, A.sym, A.two
+FINISH = "round"
+CAST = dict(G=dict(trait="You", name="GOLD", col="#ffb71c", mark="scarf", markc="#f0622a", face=True, build=.94),
+            B=dict(trait="You", name="BLUE", col="#2f8cf0", mark="belt", markc="#5b3420", face=True, build=.96),
+            R=dict(trait="You", name="RED", col="#e2362e", mark="cap", markc="#7a1518", face=True, build=1.02),
+            P=dict(trait="You", name="PURPLE", col="#8a4be0", mark="wrists", markc="#efe6ff", face=True, build=1.28, size=1.06))
+VOICE, HUD, EVENTS, GROUND, SIZE = {}, [], [], {}, {}
+LENGTH = 29.783
+WANT = dict(s1=.15, s2=2.7, s3=13.85, s4=23.0, s5=25.2); HEAD = WANT["s1"]; GAP = {}; _e = None      # set by hand: the silences belong to the story, fit() would move them
+for _i, _d, _w in _lines(): GAP.update({_i: round(WANT[_i] - _e, 4)} if _e is not None else {}); _e = WANT[_i] + _d
+TAIL = round(LENGTH - _e, 4)
+
+# ------------------------------------------------------------------ geometry (the same numbers as in world.py)
+CUTP, LIP = (0, -.262, .12), (0, -.20, .27)
+EDGE_Z = 5.0; LAMP = (-.62, -.34); LAMPAT = (*LAMP, .44)
+def add(a, *b): return tuple(round(a[i] + sum(q[i] for q in b), 4) for i in range(3))
+def turn(q, deg): a = math.radians(deg); return (math.cos(a) * q[0] - math.sin(a) * q[1], math.sin(a) * q[0] + math.cos(a) * q[1], q[2])
+def there(root, q): o = turn(q, root[2]); return (round(root[0] + o[0], 4), round(root[1] + o[1], 4), q[2])     # a point in somebody's own directions -> world
+def under(w, hand="R", deg=-90, h=1.98): o = turn((.03, -.16 if hand == "R" else .16, h), deg); return (round(w[0] - o[0], 4), round(w[1] - o[1], 4), round(w[2] - o[2], 4))
+def ease(u): u = max(0., min(1., u)); return u * u * (3 - 2 * u)
+def at_(K, t):
+    v = K[0][1]
+    for a, b in zip(K, K[1:]):
+        if t >= b[0]: v = b[1]
+        elif t > a[0]: e = ease((t - a[0]) / (b[0] - a[0])); return tuple(p + (q - p) * e for p, q in zip(a[1], b[1])) if isinstance(a[1], tuple) else a[1] + (b[1] - a[1]) * e
+    return v
+def held(hand, path, t0=-1., t1=9., step=.066):
+    """cling that follows a point: (x, y, z) or keys [(second, (x, y, z)), ...]"""
+    if isinstance(path[0], (int, float)): return [(t0, t1, hand, tuple(path))]
+    a, b = path[0][0], path[-1][0]; n = max(1, math.ceil((b - a) / step)); return [(t0, t1, hand, path[0][1])] + [(a + (b - a) * i / n, t1, hand, at_(path, a + (b - a) * i / n)) for i in range(1, n + 1)]
+def F(who, hand, on="rope", k=1.): return dict(who=who, hand=hand, on=on, k=k)
+def rootz(K, h=1.98): return [(t, round(w[2] - h, 4)) for t, w in K]
+SN = dict(k="storm"); SNFAR = dict(k="storm", n=260, box=(7, 5, 8), d=8., size=2.4, sp=6.); SNSOFT = dict(k="storm", n=80, sp=2.6)
+PUFF = lambda t, at, size=1.6, n=14: dict(k="puff", t=t, at=at, size=size, n=n)
+
+W0 = (0., -.42, -1.97)                      # Gold's wrist in the first picture; the story: -1.97, after the first strand -2.07, wide -1.95, after the long pull -1.47
+WTOP = (0., -.42, -1.47)
+GR = under(W0)                              # Gold's root while he hangs straight, face to the camera
+BR = (-.14, .30, -90)                       # Blue kneels at the edge
+KNIFE = (0, 1, 0, 1, 0, 0)                  # blade to his left, edge away from him
+BHANDS = [(-1., 9., "R", (-.245, -.215, .155)), (-1., 9., "L", (.335, .090, .590))]
+FB = [F("B", "R", "knife"), F("B", "L")]
+RR, PR = (4.55, .60, 180), (5.62, .95, 180)   # Red and Purple at the rope
+FRP = [F(w, h) for w in "RP" for h in "LR"]; FG = [F("G", "R")]
+OPEN = ((.30, -1.86, 1.16), (.06, -.94, .36), 17.5)   # camera of the first picture, of snap and (turned) of the last picture
+OPENREL = lambda root, p: (p[0] - BR[0], p[1] - BR[1])
+def like_open(root, dz=0., k=1.):
+    """the camera of the first picture, seen from another place of Blue"""
+    O = []
+    for p in OPEN[:2]: x, y = p[0] - BR[0], p[1] - BR[1]; q = turn((-y * k, x * k, 0), root[2]); O.append((round(root[0] + q[0], 4), round(root[1] + q[1], 4), p[2] + dz))
+    return (*O, OPEN[2])
+
+# ------------------------------------------------------------------ poses
+FEAR = dict(brow=1.2, wide=1.3); CALM = dict(brow=.20, wide=.90); KNEES = dict(feet=sym(-.46, .11, .03), toe=(1.2, 1.2)); _OH = A.POSES["onehand"]
+def hangpose(left, fl, fr, **k): return Q(_OH, **{**dict(hip=(-.02, -.02, .925), hands=two(left, (.03, -.16, 1.98)), feet=two(fl, fr), toe=(.5, .7), tilt=.04, side=.0, **FEAR), **k})
+def poses():
+    PO.update(
+        # Gold on the rope
+        g_reach=hangpose((.06, .42, 1.96), (.22, .11, .20), (-.16, -.11, .10), nod=-.62, yaw=.05), g_reach2=hangpose((.02, .36, 2.02), (-.12, .11, .14), (.20, -.11, .24), nod=-.66, yaw=.0, side=.03),
+        g_jolt=hangpose((.12, .50, 1.74), (.30, .13, .34), (-.24, -.12, .22), nod=-.50, side=-.05), g_low=hangpose((.18, .30, .98), (.05, .08, .08), (-.06, -.09, .05), nod=-.30, brow=.9, wide=1.1), g_hope=hangpose((.12, .40, 1.92), (.12, .09, .16), (-.12, -.10, .06), nod=-.60, brow=.55, wide=1.2),
+        g_breath=hangpose((.22, .30, 1.20), (.08, .10, .12), (-.10, -.10, .08), nod=-.55, brow=1.0, wide=1.35), g_fall=P(hip=(0, 0, .92), lean=-.20, hands=two((.30, .34, 1.78), (.20, -.30, 1.86)), feet=two((.36, .14, .36), (.06, -.16, .20)), nod=-.45, toe=(.3, .5), **FEAR), g_fall2=P(hip=(0, 0, .92), lean=-.12, hands=two((.14, .44, 1.70), (.30, -.40, 1.76)), feet=two((.12, .14, .18), (.30, -.16, .32)), nod=-.40, toe=(.4, .3), **FEAR),
+        # Gold on the ledge
+        g_touch=P(hip=(-.04, 0, .80), lean=.18, hands=two((.12, .42, 1.56), (.20, -.34, 1.50)), feet=two((.06, .20, 0), (.02, -.20, 0)), nod=.0, **FEAR), g_squat=P(hip=(-.16, 0, .36), lean=.72, curl=.6, hands=two((.36, .30, .05), (.26, -.36, .52)), feet=two((.06, .20, 0), (.02, -.20, 0)), nod=-.35, el=[(-.2, .9, .2), (-.4, .8, -.3)], **FEAR), g_squat2=P(hip=(-.14, 0, .42), lean=.56, curl=.6, hands=two((.36, .30, .05), (.28, -.30, .56)), feet=two((.06, .20, 0), (.02, -.20, 0)), nod=-.20, el=[(-.2, .9, .2), (-.4, .8, -.3)], brow=.7, wide=1.2),
+        g_squatup=P(hip=(-.14, 0, .44), lean=.44, curl=.3, hands=two((.36, .30, .06), (.28, -.30, .56)), feet=two((.06, .20, 0), (.02, -.20, 0)), nod=-.60, brow=1.1, wide=1.35),
+        g_press=P(hip=(-.10, 0, .87), lean=-.12, curl=-.3, hands=two((-.12, .44, 1.02), (-.08, -.40, 1.00)), feet=two((.03, .13, 0), (.01, -.13, 0)), nod=-.25, **FEAR), g_flinch=P(hip=(-.12, 0, .74), lean=.10, curl=.8, hands=two((.14, .26, 1.60), (.02, -.36, 1.02)), feet=two((.03, .13, 0), (.01, -.13, 0)), nod=.20, tilt=.1, brow=1.2, wide=.45),
+        g_lookup=P(hip=(0, 0, .91), lean=-.10, hands=two((.05, .22, .82), (.24, -.20, .96)), feet=A.APART, nod=-.60, brow=.6, wide=1.15), g_lookrope=P(hip=(0, 0, .91), lean=.06, curl=.3, hands=two((.06, .20, .82), (.36, -.06, 1.18)), feet=A.APART, nod=.34, brow=.35, wide=1.), g_turn=P(hip=(0, 0, .91), lean=.02, hands=two((.06, .20, .82), (.34, -.10, 1.12)), feet=A.APART, nod=.0, brow=.5, wide=1.15),
+        g_sit=P(hip=(-.05, 0, .15), feet=two((.50, .16, 0), (.38, -.16, 0)), hands=two((-.10, .30, .05), (.24, -.18, .40)), lean=-.06, curl=.6, nod=-.05, brow=.45, wide=1.05), g_give=P(hip=(-.05, 0, .15), feet=two((.46, .20, 0), (.34, -.20, 0)), hands=two((-.16, .30, .05), (.32, -.26, .62)), lean=-.22, curl=.3, nod=-.45, brow=.35, wide=1.1),
+        # Blue: few small movements, calm face
+        b_cut=P(hip=(-.02, 0, .47), lean=1.0, curl=.3, nod=-.62, hands=two((.22, .42, .55), (.515, -.10, .155)), el=[(-.3, .8, .2), (-.5, -.6, .4)], **KNEES, **CALM), b_cut2=P(hip=(-.02, 0, .475), lean=.98, curl=.3, nod=-.60, hands=two((.22, .42, .55), (.515, -.10, .155)), el=[(-.3, .8, .2), (-.5, -.6, .4)], **KNEES, **CALM), b_rock=P(hip=(-.02, 0, .47), lean=.94, curl=.3, nod=-.72, yaw=.95, hands=two((.22, .42, .55), (.515, -.10, .155)), el=[(-.3, .8, .2), (-.5, -.6, .4)], **KNEES, brow=-.25, wide=1.),
+        b_rise=P(hip=(-.10, 0, .72), lean=.40, hands=two((.24, .30, .74), (.16, -.30, .70)), feet=two((.12, .14, 0), (-.28, -.13, 0)), toe=(0, .6), nod=-.1, **CALM), b_back=P(hip=(-.06, 0, .84), lean=.12, hands=two((.16, .28, .90), (.10, -.28, .84)), feet=two((.14, .13, 0), (-.18, -.14, 0)), nod=.05, yaw=.5, **CALM),
+        b_climb0=P(hip=(.04, .02, .86), lean=.03, hands=two((.27, .20, 1.86), (.27, -.22, 1.42)), feet=two((.24, .16, .12), (.24, -.16, .44)), nod=.1, toe=(.2, .2), **CALM), b_climb1=P(hip=(.04, -.02, .86), lean=.03, hands=two((.27, .20, 1.42), (.27, -.22, 1.86)), feet=two((.24, .16, .44), (.24, -.16, .12)), nod=.1, toe=(.2, .2), **CALM), b_down=P(hip=(.02, 0, .84), lean=.05, hands=two((.27, .22, 1.34), (.22, -.22, 1.22)), feet=two((.06, .12, 0), (.02, -.12, 0)), nod=.2, **CALM), b_stand=P(lean=.02, hands=two((.08, .22, .82), (.08, -.22, .82)), feet=A.APART, nod=.05, **CALM),
+        b_wipe=P(hip=(-.06, 0, .50), lean=.52, curl=.4, nod=.10, hands=two((.50, .16, .54), (.06, -.26, .52)), feet=two((.24, .13, 0), (-.42, -.12, .02)), toe=(0, .9), **CALM), b_wipe2=P(hip=(-.06, 0, .50), lean=.54, curl=.4, nod=.10, hands=two((.56, .02, .52), (.06, -.26, .52)), feet=two((.24, .13, 0), (-.42, -.12, .02)), toe=(0, .9), **CALM), b_grab=P(hip=(-.06, 0, .49), lean=.56, curl=.3, nod=.05, hands=two((.485, .08, .495), (.06, -.26, .52)), feet=two((.24, .13, 0), (-.42, -.12, .02)), toe=(0, .9), **CALM), b_lift=P(hip=(-.05, 0, .56), lean=.32, curl=.2, nod=.02, hands=two((.42, .14, .74), (.06, -.26, .58)), feet=two((.24, .13, 0), (-.42, -.12, .02)), toe=(0, .9), **CALM),
+        b_hook0=P(hip=(0, 0, .91), lean=.10, curl=.2, nod=.42, yaw=.45, hands=two((.26, .30, .98), (.04, -.24, .80)), feet=A.APART, **CALM), b_hook1=P(hip=(0, 0, .91), lean=.10, curl=.2, nod=.45, yaw=.55, hands=two((.10, .27, .97), (.04, -.24, .80)), feet=A.APART, el=[(-.9, .4, .1), (-.7, .7, -.3)], **CALM), b_hook2=P(hip=(0, 0, .915), lean=.03, nod=.10, yaw=.10, hands=two((.16, .36, .92), (.04, -.24, .80)), feet=A.APART, brow=.15, wide=.95),
+        b_offer=P(hip=(-.14, 0, .86), lean=.84, curl=.3, nod=-.48, hands=two((.46, .16, .90), (.14, -.42, .84)), el=[(-.2, .8, -.2), (-.5, -.6, .4)], feet=two((.06, .15, 0), (-.16, -.15, 0)), brow=.45, wide=.95), b_offer2=P(hip=(-.10, 0, .86), lean=.98, curl=.3, nod=-.58, hands=two((.64, .12, .82), (.18, -.46, .86)), el=[(-.2, .8, -.2), (-.5, -.6, .4)], feet=two((.06, .15, 0), (-.16, -.15, 0)), brow=.42, wide=.92),
+        # Red: short jerks, screams.   Purple: one long slow pull
+        r_pull0=P(hip=(-.14, 0, .80), lean=-.16, hands=two((.50, -.06, 1.06), (.24, -.16, 1.02)), feet=two((.34, .14, 0), (-.04, -.16, 0)), nod=-.05, brow=-.8, wide=1.2), r_pull1=P(hip=(-.34, 0, .66), lean=-.55, hands=two((.32, -.06, 1.02), (.06, -.16, .98)), feet=two((.34, .14, 0), (-.04, -.16, 0)), nod=.25, brow=-1.1, wide=1.1),
+        p_pull0=P(hip=(-.16, 0, .78), lean=-.18, hands=two((.48, .17, 1.00), (.20, .08, .97)), feet=two((.32, .16, 0), (-.06, -.16, 0)), nod=.05, brow=-.6, wide=.95), p_pull1=P(hip=(-.40, 0, .60), lean=-.66, hands=two((.24, .17, .94), (-.04, .08, .92)), feet=two((.32, .16, 0), (-.06, -.16, 0)), nod=.35, brow=-.9, wide=.8),
+        r_seat=P(hip=(-.42, 0, .15), lean=-.30, curl=.4, hands=two((-.62, .34, .06), (-.62, -.36, .06)), feet=two((.24, .16, 0), (.06, -.18, 0)), nod=.1, **FEAR), p_seat=P(hip=(-.44, 0, .16), lean=-.22, curl=.4, hands=two((-.60, .36, .06), (-.10, -.34, .40)), feet=two((.22, .18, 0), (.04, -.18, 0)), nod=.1, **FEAR),
+        lookover=P(hip=(0, 0, .13), lean=1.48, curl=-.3, feet=sym(-.80, .12, .03), toe=(1.4, 1.4), hands=two((.62, .30, .06), (.60, -.30, .06)), nod=-.55, brow=1., wide=1.3))
+    A.CLIPS.update(r_pulling=("loop", 1.146, [(0, PO["r_pull0"], "s"), (.30, PO["r_pull1"], "i"), (.50, PO["r_pull1"], "l"), (1.146, PO["r_pull0"], "s")]), p_pulling=("loop", 2.291, [(0, PO["p_pull0"], "s"), (1.35, PO["p_pull1"], "s"), (1.60, PO["p_pull1"], "l"), (2.291, PO["p_pull0"], "s")]), g_kick=("loop", 1.3, [(0, PO["g_reach"], "s"), (.65, PO["g_reach2"], "s"), (1.3, PO["g_reach"], "s")]), g_falling=("loop", .44, [(0, PO["g_fall"], "s"), (.22, PO["g_fall2"], "s"), (.44, PO["g_fall"], "s")]), b_down_=("loop", 1.146, [(0, PO["b_climb0"], "s"), (.573, PO["b_climb1"], "s"), (1.146, PO["b_climb0"], "s")]), b_cutting=("loop", 1.146, [(0, PO["b_cut"], "s"), (.573, PO["b_cut2"], "s"), (1.146, PO["b_cut"], "s")]))
+    A.FREE.update({"g_reach", "g_reach2", "g_jolt", "g_low", "g_hope", "g_breath", "g_kick", "b_climb0", "b_climb1", "b_down_"}); A.AIRY.update({"g_fall", "g_fall2", "g_falling"}); A.FAST.update({"g_touch", "g_squat", "g_falling", "r_pulling", "r_pull1", "g_flinch", "g_jolt", "r_seat", "p_seat"})
+    A.LOW.update({"b_cut", "b_cut2", "b_cutting", "b_rock", "b_wipe", "b_wipe2", "b_grab", "b_lift", "g_squat", "g_squat2", "g_squatup", "g_sit", "g_give", "r_seat", "p_seat", "lookover"}); SMO.BUSY.update(PO.keys())
+
+# ------------------------------------------------------------------ what comes back in many scenes
+def sh(at, key, set_, cam, act, **k): return dict(at=at, key=key, set=set_, cam=cam, act=act, **{"look": dict(cliff="gale", ledge="nook")[set_], "fx": [SN], **k})
+def G(*K): return [(t, n, GR[0] + dx, GR[1], -90, *d) for t, n, dx, *d in K]          # Gold on the rope: (second, pose, metres to the side[, seconds])
+def BLUE(pose="b_cutting"): return dict(act=[(0, pose, *BR)], cling=BHANDS)
+GOLDL = (.25, -.80)                         # Gold's place on the ledge while the others look down and Blue comes
+BLAMP = (-1.15, -.42, 0)                    # Blue kneels at the lamp
+BHOOK = (-.90, -.50, -75)                   # Blue stands and hangs the lamp on his hook
+BEND = (-.95, -.50, 0); GEND = (.02, -.74, 172)   # last picture
+LIT = {"beacon": 1.}; ONFLOOR = {"beacon": [(0, LAMPAT)]}
+CLOOP = like_open(BEND, .42)
+T = dict(open=0., wide=bar(1), boots=bar(2), grind=beat(10), rise=bar(3), knees=bar(4), strand=beat(19), crack=bar(5), he=bar(6), snap=beat(26), land=beat(29), up=beat(31), break_=bar(8), rock=beat(33), heads=bar(9), cut=beat(38), climb=bar(10), lamp=bar(11), hook=beat(46), hand=bar(12))
+DROP = round(bestdrop() - T["snap"], 3); SLOW = slowinto(T["snap"], bestdrop(), .57, .45); DROPA = round(DROP - sum((b - a) * (1 - k) for a, b, k in SLOW), 3)     # DROPA: the drop in the slowed seconds of act
+
+SHOTS = [
+    # ---------------------------------------------------------------- 1 first picture: blade in the rope, calm face, Gold far below, the shine under him
+    sh(T["open"], "open", "cliff", push(*OPEN, "down the rope to Gold, so we feel how far it is", to=((.29, -1.80, 1.06), (.06, -.92, .20), 18), hand=.12),
+       dict(B=BLUE()["act"], G=G((0, "g_kick", 0), (1.10, "g_jolt", 0, .12), (1.45, "g_kick", 0, .4))), cling={"B": BHANDS, "G": held("R", [(0, W0), (1.145, W0), (1.23, add(W0, (0, 0, -.13))), (1.38, add(W0, (0, 0, -.10)))])}, z={"G": rootz([(0, W0), (1.145, W0), (1.23, add(W0, (0, 0, -.13))), (1.38, add(W0, (0, 0, -.10)))])},
+       strands=[(0, 3), (1.145, 2)], knife=KNIFE, saw=[(0, .15), (1.0, .19), (1.145, .13), (2.29, .16)], mouth={"G": [(0, (-.6, 1.15)), (1.0, (-.6, .8)), (1.2, (-.6, 1.4)), (2.2, (-.6, 1.1))], "B": (0, 0)}, fingers=FB + FG, crack=.05, fstop=9.),
+    # ---------------------------------------------------------------- 2 the whole place
+    sh(T["wide"], "wide", "cliff", hold((1.9, -14.0, 1.4), (2.55, 0, .30), 39, "the whole danger in one quiet picture"),
+       dict(B=BLUE()["act"], G=G((0, "g_kick", 0)), R=[(0, "r_pulling", *RR)], P=[(0, "p_pulling", *PR)]), cling={"B": BHANDS, "G": held("R", [(0, add(W0, (0, 0, -.10))), (.4, add(W0, (0, 0, -.10))), (1.5, add(W0, (0, 0, .04))), (2.29, add(W0, (0, 0, .02)))])}, z={"G": rootz([(0, add(W0, (0, 0, -.10))), (.4, add(W0, (0, 0, -.10))), (1.5, add(W0, (0, 0, .04))), (2.29, add(W0, (0, 0, .02)))])},
+       strands=[(0, 2)], knife=KNIFE, saw=.16, mouth={"R": [(0, (-.4, .2)), (.38, (-.4, 1.4)), (1.2, (-.4, 1.2)), (1.35, (-.4, .2))], "G": (-.6, .8), "P": (-.5, 0), "B": (0, 0)}, fingers=FB + FG + FRP, crack=[(0, .28), (1.0, .28), (1.4, .40)], look="galefar", fx=[SNFAR, dict(k="grit", t=1.0, at=(1.7, -.35, .6), n=12, size=1.6)], fstop=16.),
+    # ---------------------------------------------------------------- 3 Purple's long pull
+    sh(T["boots"], "boots", "cliff", push((3.75, -2.35, .34), (5.25, .75, .70), 36, "low at the boots, we feel the weight he pulls", by=.08),
+       dict(R=[(0, "r_pulling@1+.6", *RR)], P=[(0, "p_pulling@1+.15", *PR)]), strands=[(0, 2)], gz=-1.9, mouth={"R": (-.5, .5), "P": (-.6, 0)}, fingers=FRP, crack=.42, fx=[SN, PUFF(.25, (5.25, .80, 0), 1.0, 8), PUFF(.8, (5.65, 1.1, 0), 1.0, 8)]),
+    sh(T["grind"], "grind", "cliff", hold((.55, -2.55, .95), (1.45, .25, .85), 38, "the rock answers every pull with a crack"),
+       dict(B=BLUE()["act"]), cling={"B": BHANDS}, strands=[(0, 2)], gz=-1.75, knife=KNIFE, saw=.16, fingers=FB, crack=[(0, .42), (.25, .43), (.75, .57), (1.1, .58)], fx=[SN, dict(k="grit", t=.2, at=(1.65, -.40, .62), n=22, wide=.5, dur=1.), dict(k="grit", t=.0, at=(1.02, .55, 1.0), n=8, wide=.1, dur=1.)]),
+    # ---------------------------------------------------------------- 4 hope
+    sh(T["rise"], "rise", "cliff", crane((.95, -3.55, -2.75), (.10, -.42, -2.95), ((.95, -3.55, -2.35), (.10, -.42, -2.55)), 36, "we rise with Gold and believe in the pull"),
+       dict(G=G((0, "g_low", 0), (.7, "g_hope", 0, .6))), cling={"G": held("R", [(0, add(W0, (0, 0, .08))), (.25, add(W0, (0, 0, .08))), (2.0, WTOP)])}, z={"G": rootz([(0, add(W0, (0, 0, .08))), (.25, add(W0, (0, 0, .08))), (2.0, WTOP)])},
+       strands=[(0, 2)], mouth={"G": [(0, (-.6, .5)), (.8, (-.3, .3)), (1.5, (.25, .12))]}, fingers=FG),
+    # ---------------------------------------------------------------- 5 Blue: snow on knees and hands, empty hook, his eyes on the rock
+    sh(T["knees"], "knees", "cliff", crane((1.02, -1.10, .74), (.02, .24, .20), ((.92, -1.75, 1.02), (-.10, -.18, .84)), 38, "from the snowy knees to the eyes that watch the rock", late=.2),
+       dict(B=[(0, "b_cut", *BR), (.95, "b_rock", *BR, .30)]), cling={"B": BHANDS}, strands=[(0, 2)], gz=-1.47, knife=KNIFE, saw=.16, mouth={"B": (0, 0)}, fingers=FB, crack=.60),
+    sh(T["strand"], "strand", "cliff", hold((.34, -1.12, .52), (.02, -.24, .17), 40, "only the blade and the last threads"),
+       dict(B=BLUE("b_rock")["act"]), cling={"B": BHANDS}, strands=[(0, 1)], gz=-1.47, knife=KNIFE, saw=[(0, .11), (.12, .17), (.5, .16)], fingers=FB, crack=.62),
+    # ---------------------------------------------------------------- 6 the crack behind their backs
+    sh(T["crack"], "crack", "cliff", push((8.15, -1.55, 1.85), (4.4, .75, 1.05), 36, "past the two who only look at Gold, to what they do not see", to=((5.45, -2.30, 1.10), (3.05, .45, .72), 36), t=(.12, .95)),
+       dict(R=[(0, "r_pulling", *RR)], P=[(0, "p_pulling", *PR)]), strands=[(0, 1)], gz=-1.47, mouth={"R": (-.5, .9), "P": (-.6, .15)}, fingers=FRP, crack=[(0, .66), (.7, .72), (1.6, 1.)], sink=[(0, 0), (1.55, 0), (1.70, .045)], hit=[1.70], hitk=.7, fx=[SN, dict(k="grit", t=1.2, at=(3.5, -.05, .62), n=24, wide=.5, dur=.9)]),
+    # ---------------------------------------------------------------- 7 he does not even look
+    sh(T["he"], "he", "cliff", hold((.42, -1.20, -1.92), (-.02, -.36, -.35), 25, "from Gold's own place: Blue looks past us"),
+       dict(B=BLUE()["act"], G=G((0, "g_hope", .05), (.3, "g_breath", -.05, .7))), cling={"B": BHANDS, "G": held("R", [(0, add(WTOP, (.05, 0, 0))), (1.1, add(WTOP, (-.05, 0, 0)))])}, z={"G": rootz([(0, WTOP)])}, strands=[(0, 1)], knife=KNIFE, saw=.16, mouth={"B": (0, 0), "G": (-.5, .3)}, fingers=FB + FG, crack=1., sink=.045, fstop=8.),
+    # ---------------------------------------------------------------- 8 the drop: same picture as the first one
+    sh(T["snap"], "snap", "cliff", travel([(0, *OPEN), (round(DROP / 1.718, 3), (.30, -1.84, 1.13), (.06, -.94, .31), 17.5), (1, (.24, -1.55, .10), (.10, -.80, -1.05), 19)], "still while he holds his breath, then after him into the fog", hand=.0),
+       dict(B=BLUE()["act"], G=G((0, "g_breath", .16), (.05, "g_breath", 0, max(.2, DROPA - .08)), (DROPA, "g_falling", 0, .16))), cling={"B": BHANDS, "G": held("R", [(0, add(WTOP, (.16, 0, 0))), (round(DROPA - .03, 3), WTOP)], t1=DROPA - .02)}, z={"G": [(0, round(WTOP[2] - 1.98, 4))]}, fall={"G": [(DROPA, -5.4)]},
+       strands=[(0, 1), (DROP, 0)], knife=KNIFE, saw=[(0, .16), (DROP - .15, .16), (DROP, .11)], piece=[(0, (1.45, 1, 1))], mouth={"G": [(0, (-.4, .15)), (DROP, (-.4, .15)), (DROP + .12, (-.6, 1.4))], "B": (0, 0)}, fingers=FB[:1] + [F("B", "L", "rope", [(DROP, 1.), (DROP + .15, .5)])] + FG, crack=1., sink=.045, slow=SLOW, hit=[DROP], hitk=.5, fstop=9.),
+    # ---------------------------------------------------------------- 9 alive
+    sh(T["land"], "land", "ledge", hold((.30, -3.65, .50), (-.14, -.40, .72), 40, "the blow and then nothing moves"),
+       dict(G=[(0, "g_touch", .10, -.62, -90), (.03, "g_squat", .10, -.62, -90, .17), (.42, "g_squat2", .10, -.62, -90, .35)]), eyes={"G": [(0, "camera"), (.58, (*LAMP, .3))]}, piece=[(0, (1.1, .9, .5)), (.25, (1.1, -.2, 0))], hold=ONFLOOR, lit=LIT, lampsnow=1., mouth={"G": [(0, (-.6, 1.2)), (.5, (-.4, .3)), (.8, (-.1, .12))]}, fingers=[F("G", "R")], hit=[.03], fx=[SNSOFT, PUFF(0., (.12, -.62, 0), 2.0, 18)]),
+    sh(T["up"], "up", "ledge", hold((.42, -1.95, 2.35), (-.10, -.62, .72), 38, "his face between the lamp and what comes from above"),
+       dict(G=[(0, "g_squat2", .10, -.62, -90), (.06, "g_squatup", .10, -.62, -90, .22)]), eyes={"G": [(0, (*LAMP, .3)), (.06, (.25, -1.5, 5.))]}, piece=[(0, (1.1, -.2, 0))], hold=ONFLOOR, lit=LIT, lampsnow=1., mouth={"G": [(0, (-.1, .1)), (.3, (-.5, .7))]}, fingers=[F("G", "R")], fx=[SNSOFT, dict(k="grit", t=.1, at=(.1, -1.1, 3.0), n=8, wide=.5)]),
+    # ---------------------------------------------------------------- 10 the rock
+    sh(T["break_"], "break", "cliff", hold((-3.9, -7.4, 4.3), (2.35, .30, 1.35), 34, "the rock goes exactly where the rope hung"),
+       dict(B=[(0, "b_rise", -.45, .75, -60), (.05, "b_back", -.60, .95, -40, .4)], R=[(0, "r_pull1", *RR), (.04, "r_seat", *RR, .34)], P=[(0, "p_pull1", *PR), (.12, "p_seat", *PR, .38)]), rocktime=0., strands=[(-3., 0)], letgo=.10, crack=1., sink=.045, knife=(.3, .2, -1, 1, 0, 0), mouth={"R": (-.6, 1.2), "P": (-.6, .5), "B": (0, 0)}, fingers=[F("B", "R", "knife")], hit=[.12], look="galefar", fx=[SNFAR, PUFF(.10, (2.3, -.8, .1), 3.6, 8), dict(k="grit", t=0., at=(2.2, -.45, .1), n=26, wide=1.2, dur=.5, size=2.)], fstop=14.),
+    sh(T["rock"], "rock", "ledge", hold((-4.7, -4.6, 1.55), (.05, -.80, 2.15), 27, "he sees what would have hit him"),
+       dict(G=[(0, "g_press", -1.42, -.30, -90), (.50, "g_flinch", -1.42, -.30, -90, .10), (1.05, "g_press", -1.42, -.30, -90, .4)]), eyes={"G": [(0, (.4, -1., 5.)), (.85, (.6, -1.8, -1.))]}, rocktime=round(T["rock"] - T["break_"], 3), crack=1., piece=[(0, (1.0, -.6, 0))], hold=ONFLOOR, lit=LIT, lampsnow=[(0, 1.), (.7, .8)], mouth={"G": [(0, (-.6, .6)), (.5, (-.6, 1.2)), (1.5, (-.5, .4))]}, fingers=[F("G", "R")], hit=[.573], hitk=1.6, fx=[SN, PUFF(.573, (.75, -.9, 3.2), 4.0, 12), dict(k="grit", t=.573, at=(.6, -.3, 3.1), n=34, wide=1.2, dur=.6, size=2.), PUFF(.66, (.9, -1.4, .2), 3.0, 14)], fstop=9.),
+    # ---------------------------------------------------------------- 11 they are safe, the cut is clean
+    sh(T["heads"], "heads", "ledge", hold((-.62, -3.35, .72), (.10, -.35, 2.95), 27, "over his shoulder up to the two who are safe"),
+       dict(G=[(0, "g_lookup", *GOLDL, 85)], R=[(0, "lookover", .10, .42, -90)], P=[(0, "lookover", .88, .46, -90)]), z={"R": [(0, EDGE_Z)], "P": [(0, EDGE_Z)]}, piece=[(0, (.9, -.5, 0))], hold=ONFLOOR, lit=LIT, lampsnow=.8, mouth={"R": (-.4, .6), "P": (-.4, .2)}, fingers=[F("G", "R")], fx=[SN, PUFF(0., (.5, -1.2, 1.2), 2.4, 12)], fstop=9.),
+    sh(T["cut"], "cut", "ledge", push((-.55, -2.05, 1.42), (.14, -.86, 1.32), 42, "nearer to the clean cut, now he understands", by=.12),
+       dict(G=[(0, "g_lookrope", *GOLDL, -125), (.80, "g_turn", *GOLDL, -140, .3)]), piece=[(0, (.17, 1., 1.))], hold=ONFLOOR, lit=LIT, lampsnow=.8, mouth={"G": [(0, (-.3, .1)), (.9, (0, .15))]}, fingers=[F("G", "R")], fx=[SNSOFT]),
+    # ---------------------------------------------------------------- 12 he comes
+    sh(T["climb"], "climb", "ledge", hold((1.45, -3.55, 1.50), (-.55, -.30, 1.32), 34, "Gold and we wait while he climbs down without a word"),
+       dict(G=[(0, "g_turn", *GOLDL, 160)], B=[(0, "b_down_", -1.15, -.30, 90), (1.55, "b_down", -1.15, -.36, 90, .25), (1.95, "b_stand", -1.15, -.40, 30, .3)]), z={"B": [(0, 1.75), (1.60, 0.)]}, knife=(-.5, -.2, -1, 0, -1, 0), piece=[(0, (.17, 1., 1.))], hold=ONFLOOR, lit=LIT, lampsnow=.8, mouth={"B": (0, 0), "G": (0, .1)}, fingers=[F("G", "R"), F("B", "R", "knife")], fx=[SNSOFT, PUFF(1.65, (-1.15, -.36, 0), .9, 7)], fstop=8.),
+    # ---------------------------------------------------------------- 13 his light
+    sh(T["lamp"], "lamp", "ledge", push((-.12, -3.60, .98), (-.30, -.45, .74), 33, "nearer to the only warm thing in the storm", by=.10),
+       dict(G=[(0, "g_sit", .42, -.62, 180)], B=[(0, "b_wipe", *BLAMP), (.06, "b_wipe2", *BLAMP, .28), (.42, "b_grab", *BLAMP, .22), (.80, "b_lift", *BLAMP, .34)]), eyes={"G": [(0, (*LAMP, .3))]}, knife=(-.75, -.1, -.6, 0, -1, 0), hold={"beacon": [(0, LAMPAT), (.78, ("B", "hangL"), .10)]}, lit=LIT, lampsnow=[(0, .8), (.10, .7), (.36, 0.)], mouth={"B": (.15, 0), "G": (.1, .1)}, fingers=[F("B", "R", "knife"), F("B", "L", "lamp", [(.5, 0.), (.68, 1.)])], fx=[SNSOFT, PUFF(.2, (*LAMP, .36), .7, 7)]),
+    sh(T["hook"], "hook", "ledge", hold((-.22, -2.55, 1.12), (-.74, -.52, 1.00), 43, "the empty hook gets its lamp back"),
+       dict(B=[(0, "b_hook0", *BHOOK), (.12, "b_hook1", *BHOOK, .38), (.66, "b_hook2", *BHOOK, .45)]), knife=(.25, -.1, -1, 0, -1, 0), hold={"beacon": [(0, ("B", "hangL"))]}, lit={"beacon": .55}, onhook=.573, mouth={"B": [(0, (.1, 0)), (.9, (.5, 0))]}, fingers=[F("B", "R", "knife"), F("B", "L", "lamp", [(0, 1.), (.573, 1.), (.72, 0.)])], fx=[SNSOFT]),
+    # ---------------------------------------------------------------- 14 his hand, back into the first picture
+    sh(T["hand"], "hand", "ledge", push((CLOOP[0][0] - .12, CLOOP[0][1] - .06, CLOOP[0][2] + .08), CLOOP[1], 20, "back to the place of the camera in the first picture", to=CLOOP, hand=.12),
+       dict(B=[(0, "b_offer", *BEND), (1.2, "b_offer2", *BEND, .9)], G=[(0, "g_sit", *GEND), (.85, "g_give", *GEND, .8)]), knife=[(0, (-.2, -1, -.2, -1, 0, 0)), (2.29, (-.2, -1, -.1, -1, 0, 0))], hold={"beacon": [(0, ("B", "hangL"))]}, onhook=-5., lit=LIT, mouth={"B": (.35, 0), "G": [(0, (.1, .1)), (1.2, (.6, .2))]}, fingers=[F("B", "R", "knife")], fx=[SNSOFT], fstop=9.),
+]
+import stick_body; stick_body.on(globals())

@@ -1,0 +1,101 @@
+{
+ "prefix": "bo",
+ "title": "What If Your Body Adapted to Everything That Hurt You?",
+ "style": "tells a quiet, close story to one friend, with dry humour while the list grows and real hurt when it turns, never like a speech",
+ "seconds": 375,
+ "segments": [
+  { "id": "s1", "mood": "dread", "act": "Low and close, no run-up. Weight on 'under', then on 'feel'.", "lines": ["Your best friend is under this ice.", "And you can't feel where she is."] },
+  { "id": "s2", "mood": "menace", "lines": ["You can walk through fire. You can catch a falling crane.", "None of that tells you where to look."] },
+  { "id": "s3", "mood": "urgent", "lines": ["Break the wrong spot, and the ice comes down on her."] },
+  { "id": "s4", "mood": "grief", "act": "He notices it while he says it. Almost ashamed.", "lines": ["Anybody else would be shaking by now.", "You aren't even cold."] },
+
+  { "id": "s5", "mood": "wonder", "lines": ["You're seven. You put one hand on Grandpa's stove."] },
+  { "id": "s6", "mood": "worried", "lines": ["It hurts all day, and all night."] },
+  { "id": "s7", "mood": "deadpan", "lines": ["In the morning you lean on the same stove, and ask what's for breakfast."] },
+  { "id": "s8", "mood": "excited", "lines": ["Juno from next door opens a notebook.", "Things that can't hurt you. Number one, stove."] },
+  { "id": "s9", "mood": "wonder", "lines": ["What hurts you once can never hurt you again.", "It's the best rule in the world."] },
+
+  { "id": "s10", "mood": "smug", "lines": ["Number two, bees. Number five, the corner of the bed.", "Number nine, a bicycle and a hedge."] },
+  { "id": "s11", "mood": "deadpan", "lines": ["Number fourteen is dodgeball. The ball gives up first."] },
+  { "id": "s12", "mood": "explain", "lines": ["Juno looks it up. When people get stronger, the nerves learn first.", "The muscle comes later."] },
+  { "id": "s13", "mood": "smug", "lines": ["Yours must be very late."] },
+  { "id": "s14", "mood": "mystery", "act": "Hushed, no jolt. The last two words are a confession.", "lines": ["Only one old mark won't go. A thin line across your right hand.", "You tell Juno it stopped hurting. It didn't."] },
+
+  { "id": "s15", "mood": "tender", "lines": ["Grandpa makes his hot chocolate, the kind that takes an hour."] },
+  { "id": "s16", "mood": "discovery", "lines": ["You hold the cup in both hands.", "It isn't warm."] },
+  { "id": "s17", "mood": "grief", "lines": ["The burn went away. And the feeling went with it."] },
+  { "id": "s18", "mood": "tender", "lines": ["You nod, and say it's perfect."] },
+  { "id": "s19", "mood": "wonder", "lines": ["The next winter, snow stops being cold. It's only white."] },
+  { "id": "s20", "mood": "deadpan", "lines": ["You win every snowball fight.", "You don't know why Juno stops asking."] },
+
+  { "id": "s21", "mood": "rising", "lines": ["At twelve you walk into a burning house, and walk out with four people and a goldfish."] },
+  { "id": "s22", "mood": "excited", "lines": ["At fourteen a storm takes the roof off your school. You put it back."] },
+  { "id": "s23", "mood": "smug", "lines": ["At sixteen you catch a falling crane with one hand.", "The other one is holding a sandwich."] },
+  { "id": "s24", "mood": "mystery", "lines": ["You're on every screen. A T-shirt in the snow, and one glove.", "Nobody asks what's under it."] },
+  { "id": "s25", "mood": "explain", "lines": ["Doctors photograph your bones. Bone gets stronger where you load it.", "Where you don't, it gets weaker."] },
+  { "id": "s26", "mood": "tender", "lines": ["Grandpa calls every Sunday. You say, next Sunday."] },
+
+  { "id": "s27", "mood": "grief", "lines": ["In January, there is no next Sunday."] },
+  { "id": "s28", "mood": "grief", "lines": ["You cry until four in the morning. You beg for it to stop."] },
+  { "id": "s29", "mood": "deadpan", "act": "Flat, friendly, not funny. That is what is frightening about it.", "lines": ["At seven, you eat two eggs. They're good."] },
+  { "id": "s30", "mood": "discovery", "lines": ["At the funeral, you check the time.", "Juno sees it."] },
+  { "id": "s31", "mood": "mystery", "lines": ["Only your right hand aches in the cold.", "You hide it in your pocket."] },
+
+  { "id": "s32", "mood": "menace", "lines": ["That evening she hands you the notebook, open at the back.", "There's a second column."] },
+  { "id": "s33", "mood": "dread", "act": "Read from the page, one word after the other, slower each time. 'Grandpa' is almost not said.", "lines": ["Things he can't feel. Warm. Snow. Tired. Scared. Grandpa.", "It's longer than the first."] },
+  { "id": "s34", "mood": "discovery", "lines": ["The last line is her own name, with a question mark."] },
+  { "id": "s35", "mood": "tender", "lines": ["I'm fine, you say.", "That's what I mean, says Juno."] },
+  { "id": "s36", "mood": "grief", "lines": ["She leaves. And that hurts. So you beg again."] },
+  { "id": "s37", "mood": "dread", "lines": ["By morning, it's gone."] },
+
+  { "id": "s38", "mood": "menace", "lines": ["Nine days later, somebody calls. There's a girl out on the thin ice."] },
+  { "id": "s39", "mood": "discovery", "lines": ["You walk. A red hat. A notebook.", "She looks up."] },
+  { "id": "s40", "mood": "terror", "lines": ["And the lake opens."] },
+  { "id": "s41", "mood": "urgent", "lines": ["Here. Then here. Then here.", "Every hole is only black water."] },
+  { "id": "s42", "mood": "effort", "lines": ["The current has her.", "Anybody else could feel which way it pulls."] },
+  { "id": "s43", "mood": "grief", "lines": ["You gave that away, one morning at a time."] },
+
+  { "id": "s44", "mood": "discovery", "act": "After a long silence. Surprised, very quiet.", "lines": ["And then your hand hurts."] },
+  { "id": "s45", "mood": "tender", "lines": ["You were six. The same ice broke, and the same water took you.", "Juno lay down flat, and got hold of one hand.", "The edge cut deep. She didn't let go."] },
+  { "id": "s46", "mood": "rising", "act": "Not loud. A decision. Stops dead after 'hurts', the song answers.", "lines": ["So you take off the glove.", "And you go where it hurts."] },
+
+  { "id": "s47", "mood": "payoff", "lines": ["Your body never kept what you wanted gone.", "It kept what you would not let go of."] },
+  { "id": "s48", "mood": "terror", "lines": ["Then the cold comes back, all of it at once.", "And the strength goes."] },
+  { "id": "s49", "mood": "effort", "lines": ["Now the ice is just ice."] },
+  { "id": "s50", "mood": "tender", "act": "The same melody as 'got hold of one hand' in s45.", "lines": ["And somebody gets hold of one hand."] },
+  { "id": "s51", "mood": "relief", "lines": ["You lie there and shake. You'd forgotten how."] },
+  { "id": "s52", "mood": "grief", "act": "Warm, not broken. It is allowed to hurt now.", "lines": ["You cry for Grandpa. This time, it takes all winter."] },
+
+  { "id": "s53", "mood": "tender", "speaker": "You", "act": "A small surprised breath through burnt lips first. Then simple.", "lines": ["It still hurts."] },
+  { "id": "s54", "mood": "payoff", "speaker": "Juno", "act": "After a real pause of about a second and a half. Dry, small, full of love. Nothing after it.", "lines": ["Good."] }
+ ],
+ "voice_note": "One narrator, our own. \"speaker\" on s53 and s54 only says who speaks in the picture; there is no \"who\" on purpose, because with \"who\" the voice button starts the cast recorder, which refuses a story with a narrator. 'Good.' is the person's own last word and stays, but single words record badly: record it inside a longer sentence of the same feeling (for example 'Good, I'm glad.') and cut it out. If Juno gets a voice of her own for this one word, it must clearly sound different from the narrator. The whole story is about four minutes of speech, too long for one take (task 33): record it in parts and listen to the joins.",
+ "important_lines": ["s1", "s16", "s29", "s35", "s46", "s47", "s50", "s53", "s54"],
+ "voice_times": {
+  "note": "Wanted start in seconds of the film, estimates until the voice is recorded. The long silences are chosen: before s44, from s46 to s47 (the song), before s50, and between s53 and s54. Set GAP, HEAD and TAIL from these times; fit() would pull the lines together.",
+  "s1": 0.3, "s2": 7, "s3": 15, "s4": 20.5,
+  "s5": 27, "s6": 32.5, "s7": 37, "s8": 43.5, "s9": 50.5,
+  "s10": 57.5, "s11": 66, "s12": 72, "s13": 79.5, "s14": 83,
+  "s15": 92, "s16": 97.5, "s17": 104, "s18": 109, "s19": 116, "s20": 121,
+  "s21": 128, "s22": 135.5, "s23": 142, "s24": 149.5, "s25": 157, "s26": 165,
+  "s27": 171, "s28": 175, "s29": 181.5, "s30": 187, "s31": 192.5,
+  "s32": 199, "s33": 206, "s34": 214, "s35": 219.5, "s36": 225, "s37": 230.5,
+  "s38": 235, "s39": 241, "s40": 246.5, "s41": 250, "s42": 256, "s43": 262,
+  "s44": 270, "s45": 273, "s46": 287,
+  "s47": 318, "s48": 326, "s49": 333, "s50": 345, "s51": 350, "s52": 357, "s53": 367.5, "s54": 370.8
+ },
+ "music_air": {
+  "note": "For the sound step, which chooses and places the songs from the person's own uploads. Everything else has no music.",
+  "main": "287 to 326 s. s46 ends at about 292 s, then he dives: 26 seconds without a word. Build-up while he follows the ache through black water, the strongest moment when his bare hand closes round hers at about 316 s. The song is gone when the strength goes (s48).",
+  "maybe": "357 to 366 s, very quiet, under s52. It must be over before 'It still hurts.'"
+ },
+ "story_check": {
+  "problem": { "ok": true, "say": "In the first picture her hand is under the ice near us and he is breaking the ice far away with his back to it, which needs no sound." },
+  "goal": { "ok": true, "say": "He has to find Juno under the ice, and we see at every hole that she is not there and in the end that his hand reaches hers." },
+  "stakes": { "ok": true, "say": "Juno's life, and with it the last name on the list of what he can still feel." },
+  "grows": { "ok": true, "say": "The list goes from bees to a crane while the second one goes from a warm cup to snow, to Grandpa and to Juno, and at the lake every gain turns out to be useless." },
+  "picture": { "ok": true, "say": "Every line has an action or a thing: the smoking sleeve, the cup, the glove, the watch, the pencil, the open hand in black water; the current is seen as moving snow and bubbles." },
+  "ending": { "ok": true, "say": "The mark is planted at 83, 149 and 192 seconds, her grip on one hand in the memory returns when she pulls him out again, and the burnt tongue answers the stove of the beginning." },
+  "cut": { "ok": true, "say": "No line says the lesson after s47, the second list is shown before anybody speaks of it, and the blurred question mark in the notebook stays without a word." }
+ }
+}

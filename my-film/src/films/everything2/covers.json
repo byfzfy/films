@@ -1,0 +1,57 @@
+{
+ "about": "Five cover ideas, wide only (long video, 1280x720). python -X utf8 studio/covers/make.py everything2 out/everything2-covers [id]. The bases are full 1920x1080 pictures from studio/blender/zzcovereverything2 (same figures, places and things as the film, own cameras; in 1 her hand is drawn much bigger and with rounder fingers). If a base is gone: node studio/web/cli.mjs look zzcovereverything2 her | cup | crane | stove | page",
+ "best": "1-her",
+ "why": "Claude's own judgement on the finished base pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the promised picture and nearly the first picture of the film: a huge green hand close to us under the ice, a small yellow figure behind it who looks the other way, warm against cold. The words finish the title and say whose problem it is: yours. It breaks our rule 'no backs' on purpose, because the turned back is the story, and these figures have no faces. Her hand is green and not pale as in the promise, because Juno is green in the film. 3-crane is second: easiest to read, but it shows only the power and not the price. 4-stove and 2-cup show one moment without a person in danger, 5-page has nobody in it. Still to look at once the lettering is drawn: word widths were only calculated.",
+ "items": [
+  {
+   "id": "1-her",
+   "idea": "The promise: her huge hand presses against the clear ice from below, he stands small in the hole behind it with his back to her and searches the wrong place",
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/zzcovereverything2/look/now-her-15-my50igdx.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["left", 0.45]],
+    "text": [["YOU CAN'T", 150, 325, 100, -3, "white"], ["FEEL HER", 180, 325, 270, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "2-cup",
+   "idea": "The first price: he holds a steaming cup in both hands and feels nothing",
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/zzcovereverything2/look/now-cup-45-my50jx1n.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["right", 0.5]],
+    "text": [["IT ISN'T", 170, 960, 130, -3, "white"], ["WARM", 260, 960, 330, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "3-crane",
+   "idea": "The power: he holds up a fallen crane with one hand, a sandwich in the other",
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/zzcovereverything2/look/now-crane-75-my5025kh.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.6]],
+    "text": [["YOU FEEL", 140, 935, 450, -3, "white"], ["NOTHING", 190, 935, 610, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "4-stove",
+   "idea": "The rule: a child leans on the red-hot stove, his hand smokes and he does not notice",
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/zzcovereverything2/look/now-stove-105-my507zdq.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["left", 0.6]],
+    "text": [["NO", 230, 265, 170, -3, "white"], ["PAIN", 270, 280, 400, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "5-page",
+   "idea": "The last line of the notebook: her name with a question mark",
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/zzcovereverything2/look/now-page-135-my50djei.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.4]],
+    "text": [["GONE", 330, 700, 490, -3, "red"]]
+   }
+  }
+ ]
+}

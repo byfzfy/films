@@ -1,0 +1,19 @@
+"""blender -b --factory-startup -P studio/blender/blocky/look_test.py -- <out.jpg> [faces|turn|poses]   pictures of the block people without a film"""
+import sys, os, math; H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H, os.path.join(H, "..")]
+import bpy; from mathutils import Matrix, Vector
+from toonrig import *; import people as B, storykit, motion
+out, mode = (sys.argv[sys.argv.index("--") + 1:] + ["turn"])[:2]
+bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; sc.render.engine = "BLENDER_EEVEE"; w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; w.node_tree.nodes["Background"].inputs[0].default_value = (.20, .24, .36, 1); sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.eevee.taa_render_samples = 24; sc.eevee.use_raytracing = True
+def L(k, loc, e, size, col, tgt=(0, 0, 1)): d = bpy.data.lights.new(k, k); d.energy = e; d.color = lin(col); o = bpy.data.objects.new(k, d); sc.collection.objects.link(o); o.location = loc; o.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat("-Z", "Y").to_euler(); (setattr(d, "size", size) if k == "AREA" else setattr(d, "angle", size)); return o
+L("SUN", (-4, -6, 6), 3.6, .05, "#ffd9a8"); L("AREA", (4, -5, 3), 160, 4, "#a8c4ff"); L("AREA", (2, 5, 4), 420, 3, "#ffb870")
+g = B.Mesh(); g.box((60, 60, .1), (0, 0, -.05), "#5a6a8c", "cloth", .02); g.make("floor")
+A = [dict(), dict(skin="#8a5634", hair="curls", hairc="#241a1c", top="#f0b429", trim="#e2483c", wear=["stripe", "backpack"], eyes="#7a4a24"), dict(skin="#f3cba6", hair="ponytail", hairc="#c4602c", top="#e76f8a", pants="#5d4a8a", wear=["hoodie"], eyes="#3f9a5c"), dict(skin="#d99a6c", hair="spikes", hairc="#20222e", top="#2f7f6d", wear=["jacket"], jacket="#8a3a30", eyes="#5a3a22", build="teen"), dict(skin="#efc09a", hair="long", hairc="#e6bc62", top="#8f7be0", wear=["skirt", "short sleeves"], skirt="#4a3f8c", eyes="#3b7dd8"), dict(skin="#b9754a", hair="grey", hairc="#cfd2d8", top="#5a6472", wear=["suit", "glasses", "beard"], build="old", eyes="#4a5a6a")]
+motion.relax(storykit.PO); PO = storykit.PO; N = 6; F = list(B.FEEL)
+def person(i, look, pose, x, y, deg, sca=.95, feel=None): p = dict(PO[pose]); p.update(B.FEEL[feel] if feel else {}); c = B.Block("p%d" % i, look, i + 3); p["el"] = [motion.elbow(h) for h in p["hands"]]; f = [(Matrix.Translation((x, y, 0)) @ Matrix.Rotation(math.radians(deg), 4, "Z") @ Matrix.Scale(sca, 4), p)] * 3; c.prep(f); c.blink = []; c.set(1, (0, -8, 1), (0, 0, 1)); return c
+co = bpy.data.objects.new("c", bpy.data.cameras.new("c")); sc.collection.objects.link(co); sc.camera = co; co.data.lens = 50; sc.render.resolution_x, sc.render.resolution_y = 1500, 900
+if mode == "turn": [person(i, a, ("idle", "talk", "happy", "think", "arms", "proud")[i], -2.9 + i * 1.16, 0, -90 + (i - 2.5) * 16, .95, ("happy", "shocked", "grin", "angry", "sad", "smug")[i]) for i, a in enumerate(A)]; T, D = (0, 0, 1.0), 9.2
+if mode == "faces": [person(i, A[i % 6], "idle", -2.75 + (i % 8) * .79, 0, -78, 1, F[i]) for i in range(8)]; T, D = (0, 0, 1.75), 5.0
+if mode == "faces2": [person(i, A[i % 6], "idle", -2.75 + (i % 8) * .79, 0, -78, 1, F[i + 8]) for i in range(8)]; T, D = (0, 0, 1.75), 5.0
+if mode == "faces3": [person(i, A[i % 6], "idle", -2.75 + (i % 8) * .79, 0, -78, 1, F[(i + 16) % len(F)]) for i in range(8)]; T, D = (0, 0, 1.75), 5.0
+if mode == "poses": [person(i, A[i % 6], n, -3.6 + (i % 8) * 1.03, 0, -35, .9) for i, n in enumerate(("sit", "cheer", "shock", "grip", "stepb", "finger", "hold", "sad"))]; T, D = (0, 0, .95), 10
+co.location = (T[0], T[1] - D, T[2] + .25); co.rotation_euler = (Vector(T) - co.location).to_track_quat("-Z", "Y").to_euler(); sc.render.image_settings.file_format = "JPEG"; sc.render.filepath = out; bpy.ops.render.render(write_still=True)

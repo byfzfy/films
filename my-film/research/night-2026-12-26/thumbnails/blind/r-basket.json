@@ -1,0 +1,116 @@
+{
+ "rounds_asked": 6,
+ "rounds_ok": 6,
+ "rank": {
+  "o-basket.png": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "Cover-n-basket-me.png": [
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "Cover-n-basket-same.png": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "rounds": [
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-me.png": "ME?",
+    "Cover-n-basket-same.png": "WHY HIM?"
+   },
+   "first": "Instant underdog story with clear team-pick context, strong white-yellow text contrast, uncropped characters, and expressive three-way conflict.",
+   "last": "Missing the jealous rival and awkwardly cropped pointing hand weaken the story conflict, making the hook less clear."
+  },
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-me.png": "ME?",
+    "Cover-n-basket-same.png": "WHY HIM?"
+   },
+   "first": "Clear team-pick hook, uncropped framing, and all three characters' expressions instantly sell the underdog conflict at phone size.",
+   "last": "Cropped purple hand looks awkward and losing the angry rival removes the conflict, making the scene less intriguing."
+  },
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "Cover-n-basket-same.png": "WHY HIM?",
+    "Cover-n-basket-me.png": "ME?",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Clear two-tone text instantly explains the underdog twist while showing the purple captain picking the nervous kid over the angry red rival.",
+   "last": "The cropped purple pointing finger looks confusing on the right edge, and cutting the angry red rival removes the core conflict."
+  },
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "Cover-n-basket-same.png": "WHY HIM?",
+    "Cover-n-basket-me.png": "ME?",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Clear team-pick twist in big two-tone text pairs with all three characters, instantly selling an underdog story.",
+   "last": "Loses the angry rival and full context; the cropped purple finger looks awkward and gives less curiosity."
+  },
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "Cover-n-basket-me.png": "ME?",
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-same.png": "WHY HIM?"
+   },
+   "first": "Clear three-character conflict with unclipped framing; 'PICKED HIM FIRST?' creates an immediate, specific underdog curiosity gap.",
+   "last": "Tight crop hides the rival and pointer's face, leaving an awkward purple hand and weak story context."
+  },
+  {
+   "order": [
+    "o-basket.png",
+    "Cover-n-basket-same.png",
+    "Cover-n-basket-me.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-me.png": "ME?",
+    "Cover-n-basket-same.png": "WHY HIM?"
+   },
+   "first": "Clear team-pick hook, unclipped framing, and all three characters' emotions instantly explain the surprising conflict at phone size.",
+   "last": "Missing the angry rival weakens the conflict, and the cropped purple finger poking in from the right reads awkwardly."
+  }
+ ]
+}

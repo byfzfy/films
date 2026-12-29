@@ -1,0 +1,480 @@
+{
+ "film": "auto12242",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/glass-break-06.ogg",
+   "shot": "open",
+   "at_s": 0.02,
+   "db": -2
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "open",
+   "at_s": 0.5,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-000.ogg",
+   "shot": "open",
+   "at_s": 1.5,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "zero",
+   "at_s": 3.5,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "d1run",
+   "at_s": 4.28,
+   "db": -14
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "d1run",
+   "at_s": 4.35,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "d1run",
+   "at_s": 4.62,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "d1run",
+   "at_s": 4.98,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "d1run",
+   "at_s": 5.5,
+   "db": -6
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "d1run",
+   "at_s": 5.5,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "d1far",
+   "at_s": 6.6,
+   "db": -13
+  },
+  {
+   "file": "youtube/alarm-clock.mp3",
+   "shot": "d20bed",
+   "at_s": 8.0,
+   "db": -13
+  },
+  {
+   "file": "tinyworlds/step-wood-02.ogg",
+   "shot": "d20bed",
+   "at_s": 8.5,
+   "db": -13
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "d20bed",
+   "at_s": 9.07,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "d20foot",
+   "at_s": 10.0,
+   "db": -6
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "d20foot",
+   "at_s": 10.32,
+   "db": -15
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "d50offer",
+   "at_s": 10.52,
+   "db": -13
+  },
+  {
+   "file": "kenney/book-place-01.ogg",
+   "shot": "d50offer",
+   "at_s": 11.5,
+   "db": -7
+  },
+  {
+   "file": "tinyworlds/step-wood-01.ogg",
+   "shot": "d50out",
+   "at_s": 12.03,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "d50out",
+   "at_s": 12.49,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-carpet-001.ogg",
+   "shot": "d50out",
+   "at_s": 12.9,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "d80rain",
+   "at_s": 13.34,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "d80fog",
+   "at_s": 13.68,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "d80fog",
+   "at_s": 13.98,
+   "db": -14
+  },
+  {
+   "file": "tinyworlds/step-leaves-01.ogg",
+   "shot": "d80wind",
+   "at_s": 14.31,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "d80rest",
+   "at_s": 14.59,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "d100",
+   "at_s": 15.28,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "d100",
+   "at_s": 15.55,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "d100",
+   "at_s": 15.88,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "d100",
+   "at_s": 16.18,
+   "db": -16
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "d100",
+   "at_s": 16.58,
+   "db": -14
+  },
+  {
+   "file": "youtube/alarm-clock.mp3",
+   "shot": "asleep",
+   "at_s": 17.53,
+   "db": -15
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "asleep",
+   "at_s": 18.95,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-000.ogg",
+   "shot": "phone0",
+   "at_s": 19.53,
+   "db": -10
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "cold",
+   "at_s": 20.53,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "cold",
+   "at_s": 21.04,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "cold",
+   "at_s": 21.54,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "tobin",
+   "at_s": 23.31,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-carpet-001.ogg",
+   "shot": "tobin",
+   "at_s": 23.65,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "tobin",
+   "at_s": 23.99,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-002.ogg",
+   "shot": "piece",
+   "at_s": 25.43,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "grip",
+   "at_s": 25.83,
+   "db": -10
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "breath",
+   "at_s": 26.27,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "laces",
+   "at_s": 27.53,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "drop1",
+   "at_s": 28.53,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "start",
+   "at_s": 29.33,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "drop",
+   "at_s": 30.03,
+   "db": -4.5
+  },
+  {
+   "file": "rubberduck/air-02.ogg",
+   "shot": "drop",
+   "at_s": 30.05,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "drop",
+   "at_s": 30.53,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "drop",
+   "at_s": 31.04,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "drop",
+   "at_s": 31.54,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "ground",
+   "at_s": 32.03,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "ground",
+   "at_s": 32.53,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "puddle",
+   "at_s": 33.08,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "side",
+   "at_s": 33.53,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "orbit",
+   "at_s": 34.03,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "orbit",
+   "at_s": 34.53,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "orbit",
+   "at_s": 35.54,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "shoulder",
+   "at_s": 36.03,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "shoulder",
+   "at_s": 37.04,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "climb",
+   "at_s": 38.03,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "stride",
+   "at_s": 39.03,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "climb2",
+   "at_s": 39.53,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "lamp",
+   "at_s": 40.57,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "past",
+   "at_s": 41.07,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "past",
+   "at_s": 41.37,
+   "db": -11
+  },
+  {
+   "file": "youtube/magic-chime.mp3",
+   "shot": "past",
+   "at_s": 41.77,
+   "db": -17
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "day1",
+   "at_s": 42.57,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "ridge",
+   "at_s": 45.57,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "ridge",
+   "at_s": 46.07,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "ridge",
+   "at_s": 46.57,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/glass-break-04.ogg",
+   "shot": "land",
+   "at_s": 47.57,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "land",
+   "at_s": 47.57,
+   "db": -10
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "music": {
+  "id": "dc9229863d59",
+  "name": "CRUSH TEKK - (Super Slowed) - silver seraph",
+  "sync": "auto",
+  "from": 0,
+  "to": 96.184,
+  "parts": [
+   {
+    "at": 0.0,
+    "play": 26.071
+   },
+   {
+    "at": 48.06,
+    "play": 26.071
+   }
+  ],
+  "volume": 70.0,
+  "under_voice_db": 10.9,
+  "action_db": 11.9,
+  "lowered_most_db": 12.2,
+  "offset_ms": 0.0,
+  "loops": true,
+  "note": "under_voice_db: how far the song lies under the voice while somebody speaks. action_db: how much louder it is in between."
+ },
+ "made_from": "947c2bf4709f",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -5.5,
+ "rms_while_talking_db": {
+  "dialogue": -15.6,
+  "music": -28.0,
+  "ambience": -50.8,
+  "sfx": -34.2
+ },
+ "voice_over_everything_db": 11.4
+}

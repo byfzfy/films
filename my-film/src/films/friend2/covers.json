@@ -1,0 +1,69 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py friend2 out/friend2-covers [id]. The bases are full 1080x1920 pictures from studio/blender/zzcoverfriend2 (same figures, rope and cliff as the film, own cameras; the knife is drawn bigger in 1 and 4). If a base is gone (pictures in look/ are kept 14 days): node studio/web/cli.mjs look zzcoverfriend2 cut 0 | why 0 | holdon 0 | wont 0 | friends 0",
+ "best": "1-cut",
+ "why": "Claude's judgement on the finished base pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the promised picture and nearly the first picture of the film: a big blade halfway through a frayed rope, Blue's calm face right behind it, small golden Gold far below with an open mouth and one arm up. One line from face to knife to rope to victim tells what happens, and the words finish the title. The light in the fog is there, but nothing points at it, so the ending is not given away.",
+ "items": [
+  {
+   "id": "1-cut",
+   "idea": "The promise: big blade halfway through the frayed rope, Blue's calm face behind it, small Gold screaming far below over the fog",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcoverfriend2/look/now-cut-0-my4dv1k1.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["top", 0.6]],
+    "text": [
+     ["HE CUT IT", 235, 540, 132, -2, "yellow"]
+    ]
+   }
+  },
+  {
+   "id": "2-why",
+   "idea": "The fall: Gold's frightened face with the cut rope still in his fist, over him only the blue hand with the knife",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcoverfriend2/look/now-why-30-my4dozf6.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.4]],
+    "text": [
+     ["WHY?!", 300, 560, 755, -2, "yellow"]
+    ]
+   }
+  },
+  {
+   "id": "3-hold-on",
+   "idea": "The loud friend: Red screams and pulls with his whole body, the rope runs out of the picture to somebody we do not see",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcoverfriend2/look/now-holdon-60-my4dptmf.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["top", 0.5]],
+    "text": [
+     ["HOLD", 260, 540, 200, -2, "white"],
+     ["ON!", 330, 540, 465, -2, "yellow"]
+    ]
+   }
+  },
+  {
+   "id": "4-look-at-me",
+   "idea": "We hang beside Gold and look up: he screams and reaches, Blue cuts and looks past him, the cracked rock stands beside them",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcoverfriend2/look/now-wont-90-my4dw6sz.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["top", 0.6]],
+    "text": [
+     ["LOOK AT ME!", 225, 540, 165, -2, "white"]
+    ]
+   }
+  },
+  {
+   "id": "5-still-friends",
+   "idea": "The question after the fall: Blue holds out one hand, the knife is in the other, Gold does not know if he may take it",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcoverfriend2/look/now-friends-120-my4dtju3.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["top", 0.5]],
+    "text": [
+     ["STILL", 230, 540, 210, -2, "white"],
+     ["FRIENDS?", 280, 540, 440, -2, "yellow"]
+    ]
+   }
+  }
+ ]
+}

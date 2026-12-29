@@ -1,0 +1,16 @@
+{
+ "prefix": "flood",
+ "roles": { "ego": ["bm_lewis", 1.0], "mot": ["am_puck", 1.08], "obs": ["am_fenrir", 1.02], "dis": ["am_michael", 0.92], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "ego-relax", "role": "ego", "text": "Relax. They always rescue me first."},
+  {"id": "mot-dig", "role": "mot", "text": "We got this! Start digging!"},
+  {"id": "obs-dig", "role": "obs", "text": "Dig. Dig. Don't stop."},
+  {"id": "dis-brick", "role": "dis", "text": "Find the weak brick."},
+  {"id": "mot-done", "role": "mot", "text": "The water's at my chin. I'm done."},
+  {"id": "ego-camera", "role": "ego", "text": "Wait, is that a camera? Get my good side."},
+  {"id": "obs-faster", "role": "obs", "text": "Faster! Faster! My hands..."},
+  {"id": "dis-moves", "role": "dis", "text": "This one moves."},
+  {"id": "dis-one", "role": "dis", "text": "One brick at a time."},
+  {"id": "ego-wait", "role": "ego", "text": "Hey! Wait for me!"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion-studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "studiocraft",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "studio/web/start.mjs",
+        "--quiet"
+      ],
+      "port": 4860
+    },
+    {
+      "name": "studiocraft-test",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "--no-warnings",
+        "studio/web/test/serve.mjs"
+      ],
+      "port": 4866
+    }
+  ]
+}

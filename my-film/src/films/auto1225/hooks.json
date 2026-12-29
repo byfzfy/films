@@ -1,0 +1,72 @@
+{
+ "note": "Claude's own judgement, not a measurement. Rule in 9 words: the water copies every step you take, both ways. Shape: the one door (one place, little time, each try makes it tighter), because the only way out turns out to be the way you came from. Tried and left: ten beats (needs a town and examples, there is no time for it) and the witness (the brother as teller, but then the viewer knows the answer from the start). First objection: why not pull him out? Answered by a picture in s2: he throws himself against the gate, it opens a finger wide, and the water slams it shut.",
+ "hooks": [
+  {
+   "id": "h1",
+   "type": "somebody else pays",
+   "line": "You climbed one step. So did the water.",
+   "frame": "Warm golden light on a tall block tower with wide stone steps on its outside wall. You are large in the upper half, one foot just landing on the next step, looking back over your shoulder with a shocked face. Two steps' height below, close enough to read his face, your little brother stands behind a barred gate. The water is at his waist and jumps up with a ring of foam at the moment your foot lands. One arm is raised to you, his mouth is open. No title.",
+   "camera": "Sinks slowly from you to him along the steps, because the distance between your foot and the water is the rule of the film.",
+   "sound": "A shoe lands on stone, and in the same instant water slaps against the bars.",
+   "problem": "Your step up has just raised the water around a trapped child.",
+   "question": "How do you save him if every step lifts the water?",
+   "stay": "The rule can be counted in steps, and somebody you love pays for each one.",
+   "weakness": "Some viewers will think 'then go down' at once. The film has to use that: they see the water drop behind your back and want to shout it at you.",
+   "scores": { "firstframe": 9, "conflict": 9, "curiosity": 9, "emotion": 8, "movement": 7, "mute": 8, "reason": 9, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "type": "wrong hand",
+   "line": "Ring this bell, and your brother goes under.",
+   "frame": "Your block hand is stretched towards a bell rope, a hand's width away. Under your arm, far down, a small face looks up out of the water behind bars.",
+   "camera": "Pushes past the hand down to the face, because the face is the price of the bell.",
+   "sound": "The rope creaks, no bell.",
+   "problem": "The help you need is the thing that hurts him.",
+   "question": "Will you ring it?",
+   "stay": "One small movement decides everything.",
+   "weakness": "It starts at the end of the climb, so the film would have to jump back, which we never do. It also says the danger out loud and spends the best moment in second one.",
+   "scores": { "firstframe": 6, "conflict": 9, "curiosity": 8, "emotion": 7, "movement": 4, "mute": 5, "reason": 7, "payoff": 6 }
+  },
+  {
+   "id": "h3",
+   "type": "words against picture",
+   "line": "\"Come down!\" he shouts. But you're saving him.",
+   "frame": "Close on the little brother behind the bars, water at his chest, one arm waving hard. Behind him, small on the wall, you climb away with your back to him.",
+   "camera": "Stays with him and lets you get smaller, so that we feel left alone with him.",
+   "sound": "His shout over splashing water, your steps getting quieter.",
+   "problem": "The one who should help is going away.",
+   "question": "Why does he want you to come down?",
+   "stay": "A child calls and nobody understands him.",
+   "weakness": "The rule is not visible, it looks like any flood. It also puts the key sentence first, and half of the viewers would solve it before the climb begins.",
+   "scores": { "firstframe": 8, "conflict": 7, "curiosity": 7, "emotion": 9, "movement": 7, "mute": 6, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h4",
+   "type": "wrong world",
+   "line": "The sea is following you up the stairs.",
+   "frame": "The whole tower from far away, standing alone in a golden sea. A flat ring of water climbs its wall like a second staircase, exactly two steps under a running figure.",
+   "camera": "Flies in from the sea to the running feet, to go from the strange world to the person it hunts.",
+   "sound": "A deep swell of water, then quick steps.",
+   "problem": "The water hunts you.",
+   "question": "Will it catch you?",
+   "stay": "A sea that climbs stairs has a strange, clear picture.",
+   "weakness": "Figures are tiny on a phone, our small figures held badly (Trap 44.5 % stayed). The brother is missing, so the danger is only yours, and that is the wrong story.",
+   "scores": { "firstframe": 6, "conflict": 7, "curiosity": 8, "emotion": 3, "movement": 7, "mute": 7, "reason": 6, "payoff": 5 }
+  },
+  {
+   "id": "h5",
+   "type": "side by side",
+   "line": "Your foot goes up. His water goes up.",
+   "frame": "The picture is divided by the edge of the tower wall. Left, very near, your shoe on a stone step. Right, your brother's chest behind bars with the water line across it. Both are at the same height in the picture.",
+   "camera": "Stands completely still, so that only the shoe and the water line move, together.",
+   "sound": "Step and splash as one sound, twice.",
+   "problem": "Two things that should not belong together move as one.",
+   "question": "What connects them?",
+   "stay": "The rule is clear like in an experiment.",
+   "weakness": "It shows a rule and not a person. No face in the first second, and a close shoe could be anything.",
+   "scores": { "firstframe": 5, "conflict": 7, "curiosity": 8, "emotion": 4, "movement": 6, "mute": 7, "reason": 6, "payoff": 7 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only one with you, the brother and the rule in one picture, and the rule happens on the very first movement. The person gave these words and this picture. The end is hidden in them: the first line read backwards is the solution. h2 needs a jump back, h3 gives the answer away, h4 has no brother and h5 has no face."
+}

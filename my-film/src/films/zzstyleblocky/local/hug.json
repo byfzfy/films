@@ -1,0 +1,86 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "openarms",
+     "feels": "happy",
+     "where": "far left",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -3.4,
+     "y": 0
+    },
+    {
+     "at": 2.4,
+     "do": "laugh",
+     "feels": "laugh",
+     "where": "far left",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -3.4,
+     "y": 0
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "P",
+   "pace": "run",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "feels": "hopeful",
+     "where": "left",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.4,
+     "x": -1.7,
+     "y": 0
+    },
+    {
+     "at": 0.5,
+     "do": "hug",
+     "feels": "relieved",
+     "where": "far left",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.602,
+     "x": -2.78,
+     "y": 0,
+     "at_person": true
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "B",
+   "P"
+  ],
+  "where": "far left",
+  "size": "medium",
+  "side": 10,
+  "height": 0.15,
+  "end_size": "wide",
+  "end_side": 10,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": -3.4,
+  "y": 0,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": []
+}

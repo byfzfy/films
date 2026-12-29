@@ -1,0 +1,357 @@
+{
+ "wide": false,
+ "head": 0.1,
+ "tail": 0.25,
+ "gap": {
+  "l2": 0.12,
+  "l3": 0.1
+ },
+ "keys": {
+  "l1": [
+   "vote"
+  ],
+  "l2": [
+   "rain"
+  ],
+  "l3": [
+   "everything"
+  ]
+ },
+ "cast": {
+  "nico": {
+   "size": 0.95,
+   "skin": "#d99a6c",
+   "hair": "swoop",
+   "hairc": "#3a2418",
+   "eyes": "#3f8a5a",
+   "top": "#f0a83c",
+   "trim": "#fff4dc",
+   "pants": "#36507a",
+   "shoe": "#f2f0ea",
+   "sole": "#3f8fd0",
+   "wear": [
+    "hoodie",
+    "backpack"
+   ],
+   "backpack": "#4fae7a",
+   "build": "kid"
+  },
+  "mia": {
+   "size": 0.92,
+   "skin": "#f1c7a0",
+   "hair": "buns",
+   "hairc": "#8a3a2a",
+   "eyes": "#3b7dd8",
+   "top": "#5a6ad8",
+   "trim": "#ffe14a",
+   "pants": "#2c3040",
+   "shoe": "#e2604c",
+   "sole": "#ffffff",
+   "wear": [
+    "stripe",
+    "skirt",
+    "glasses"
+   ],
+   "skirt": "#ffcf5a",
+   "glasses": "#23242e",
+   "build": "kid"
+  }
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nico",
+   "mood": "warm",
+   "text": "One vote."
+  },
+  {
+   "id": "l2",
+   "text": "Alone in the rain."
+  },
+  {
+   "id": "l3",
+   "text": "Then everything changed!"
+  }
+ ],
+ "shots": [
+  {
+   "key": "class",
+   "at": 0,
+   "set": "classroom",
+   "look": "class",
+   "cam": {
+    "move": "push",
+    "why": "we feel he speaks to us",
+    "see": {
+     "at": "nico",
+     "size": "medium",
+     "side": -14,
+     "low": -0.02,
+     "room": 0.22
+    },
+    "lens": 38,
+    "by": 0.12
+   },
+   "act": {
+    "nico": [
+     [
+      0,
+      "idle",
+      -0.35,
+      2.2,
+      -78
+     ]
+    ],
+    "mia": [
+     [
+      0,
+      "idle",
+      0.6,
+      2.45,
+      -125
+     ],
+     [
+      0.55,
+      "clap",
+      0.6,
+      2.45,
+      -125,
+      0.25
+     ]
+    ]
+   },
+   "face": {
+    "nico": "hopeful",
+    "mia": [
+     [
+      0,
+      "neutral"
+     ],
+     [
+      0.5,
+      "happy"
+     ]
+    ]
+   },
+   "eyes": {
+    "nico": [
+     [
+      0,
+      "mia"
+     ],
+     [
+      0.45,
+      "camera"
+     ]
+    ],
+    "mia": [
+     [
+      0,
+      "nico"
+     ]
+    ]
+   },
+   "crowd": [
+    {
+     "n": 12,
+     "place": "desks",
+     "do": "sit",
+     "mood": "happy",
+     "size": 0.86
+    }
+   ],
+   "fx": [
+    {
+     "k": "dust"
+    }
+   ],
+   "idea": "he promises a vote",
+   "setp": {
+    "free": [
+     [
+      0,
+      -0.9
+     ],
+     [
+      0,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "key": "rain",
+   "at": [
+    "l2",
+    null,
+    -0.03
+   ],
+   "set": "street",
+   "look": "rain",
+   "cam": {
+    "move": "track",
+    "why": "we walk home with him",
+    "who": "nico",
+    "off": [
+     1.1,
+     -3.1,
+     0.12
+    ],
+    "h": 0.98,
+    "lens": 34,
+    "lag": 0.16,
+    "lead": 0.2
+   },
+   "act": {
+    "nico": [
+     [
+      0,
+      "sad",
+      -2.4,
+      -0.05,
+      0
+     ],
+     [
+      0.02,
+      "idle",
+      0.6,
+      -0.05,
+      0,
+      2.6
+     ]
+    ]
+   },
+   "face": {
+    "nico": "sad"
+   },
+   "fx": [
+    {
+     "k": "rain"
+    }
+   ],
+   "idea": "he walks home alone"
+  },
+  {
+   "key": "arena",
+   "at": [
+    "l3",
+    null,
+    -0.03
+   ],
+   "set": "arena",
+   "look": "arena",
+   "setp": {
+    "text": "VOTE!"
+   },
+   "cam": {
+    "move": "pull",
+    "why": "the size of it hits us",
+    "pos": [
+     0.75,
+     -4.4,
+     0.85
+    ],
+    "at": [
+     0,
+     0,
+     1.22
+    ],
+    "lens": 36,
+    "to": {
+     "pos": [
+      1.0,
+      -5.6,
+      1.0
+     ],
+     "at": [
+      0,
+      0.3,
+      1.35
+     ]
+    }
+   },
+   "act": {
+    "nico": [
+     [
+      0,
+      "idle",
+      0,
+      0,
+      -90
+     ],
+     [
+      0.62,
+      "celebrate",
+      0,
+      0,
+      -90,
+      0.2
+     ]
+    ]
+   },
+   "face": {
+    "nico": [
+     [
+      0,
+      "shocked"
+     ],
+     [
+      0.55,
+      "grin"
+     ]
+    ]
+   },
+   "eyes": {
+    "nico": [
+     [
+      0,
+      "camera"
+     ]
+    ]
+   },
+   "jump": {
+    "nico": [
+     [
+      0.35,
+      0.42,
+      0.42
+     ]
+    ]
+   },
+   "hit": [
+    0.77
+   ],
+   "hitk": 1.2,
+   "crowd": [
+    {
+     "n": 240,
+     "place": "stands",
+     "do": "cheer",
+     "mood": "cheer"
+    }
+   ],
+   "fx": [
+    {
+     "k": "confetti",
+     "t": 0.5,
+     "at": [
+      0,
+      1.6,
+      2.2
+     ],
+     "n": 320
+    },
+    {
+     "k": "dust",
+     "t": 0.77,
+     "at": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "idea": "the whole school cheers"
+  }
+ ]
+}

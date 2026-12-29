@@ -1,0 +1,158 @@
+[
+ {
+  "id": "fall-up",
+  "format": "long",
+  "title": "What If You Fell Up One Second Longer Every Day?",
+  "logline": "Each night at nine gravity flips for you alone, one second longer than yesterday, and only an old climbing rope through a hole in the bedroom floor brings you back.",
+  "hook": {
+   "first_line": "It is nine o'clock, and you are falling into the sky.",
+   "first_frame": "You, upside down above the rooftops at night, arms out, a red rope snapping tight around your waist, the whole street tiny below."
+  },
+  "trap": "One second is about 5 metres, two is about 20, three is about 44 (no air counted). The time grows every night and the rope does not.",
+  "twist": "Your big sister, who says she is sick of your drama and always wears gloves, told you the rope was tied to the boiler downstairs. The night the old roof gives way you climb back down it and find the other end around her waist, and rope burns under the gloves.",
+  "last_line": "The rope was never tied to the house. It was tied to her.",
+  "scores": {
+   "originality": 70,
+   "hook": 90,
+   "audience_relevance": 72,
+   "curiosity": 86,
+   "emotion": 90,
+   "retention": 84,
+   "animation": 88,
+   "thumbnail": 92,
+   "production_ease": 52
+  },
+  "similar_to": "fog-rope (a rope that turns out to be holding on), but here one person falls up and the rope is a sister",
+  "evidence": "Measured 'What If You' rules draw views on one channel: Miko, 'What If You Wore 1,000-Pound Weights for 10 Years?' 8.2M and 'What If You Grew Up in 100x Gravity?' 4.8M, as listed (third-party page) on https://outlierkit.com/channel/mikoif (read 2026-12-23). Premise: 1 web search on 2026-12-23 showed general no-gravity explainers, no story with this twist. YouTube's own search page could not be read, so how crowded it is there: no data."
+ },
+ {
+  "id": "half-size",
+  "format": "long",
+  "title": "What If You Shrank By Half Every Day?",
+  "logline": "By the eighth morning you are six millimetres tall on the workbench of your nearly blind grandfather, who mends watches by ear while everybody else searches the woods.",
+  "hook": {
+   "first_line": "Your grandfather is about to sweep you off the table.",
+   "first_frame": "A giant wrinkled hand and a brush sweeping across a workbench straight at a tiny you, running between brass gears."
+  },
+  "trap": "160 centimetres, 80, 40, 20, 10, 5. Each day half of you is gone, your voice is too small to hear, and tomorrow you will be too small to find.",
+  "twist": "You stop shouting at a man who cannot see you. You climb into the one watch he winds every night, your late grandmother's, and wedge its smallest wheel, though it may crush you. He notices the silence.",
+  "last_line": "Everyone was looking for you. He was listening.",
+  "scores": {
+   "originality": 60,
+   "hook": 84,
+   "audience_relevance": 70,
+   "curiosity": 84,
+   "emotion": 88,
+   "retention": 86,
+   "animation": 90,
+   "thumbnail": 88,
+   "production_ease": 50
+  },
+  "similar_to": "onepct (a number that changes every day), but going down and with a rescue",
+  "evidence": "The daily number follows the measured-rule pattern listed for Miko (a What If channel, 105.0K subscribers) on https://outlierkit.com/channel/mikoif (read 2026-12-23). Shrinking itself is a well-known theme. 1 web search on 2026-12-23 showed science explainers, no story about halving daily. YouTube's own search page could not be read: no data on crowding."
+ },
+ {
+  "id": "early-alarm",
+  "format": "short",
+  "title": "What If Your Alarm Rang Earlier Every Morning?",
+  "logline": "The old clock beside your bed wakes you a few minutes sooner each day, nobody sets it, and tonight it is about to ring in the pitch dark.",
+  "hook": {
+   "first_line": "Your alarm rings at 4:10. You set it for seven.",
+   "first_frame": "A huge shaking alarm clock glowing in a black bedroom, your terrified face lit orange right behind it."
+  },
+  "trap": "Six, five, four. You take out the battery and it still rings, and now there are footsteps in the hall.",
+  "twist": "Planted early: Dad's cup is always warm but his chair is always empty. The footsteps are Dad leaving for the early shift. The clock was walking you back to the only minute he is home.",
+  "last_line": "It wasn't waking you for school. It was waking you for him.",
+  "scores": {
+   "originality": 66,
+   "hook": 80,
+   "audience_relevance": 90,
+   "curiosity": 84,
+   "emotion": 90,
+   "retention": 80,
+   "animation": 58,
+   "thumbnail": 74,
+   "production_ease": 84
+  },
+  "similar_to": "year-photo (a father who is missing for a kind reason)",
+  "evidence": "Not among the 40 premises on https://clippie.ai/in-this-town-video-ideas (read 2026-12-23). YouTube's own search page could not be read: no data on how often this premise exists."
+ },
+ {
+  "id": "skipped-stop",
+  "format": "short",
+  "title": "What If The School Bus Never Stopped For You?",
+  "logline": "Every child has got off, rain hammers the windows, and the silent driver speeds straight past the corner where you live.",
+  "hook": {
+   "first_line": "The bus just drove past your stop. On purpose.",
+   "first_frame": "Your hands flat on a wet bus window, your own stop sign sliding away, the driver's eyes in the mirror."
+  },
+  "trap": "The doors are locked, the radio is only noise, and he goes faster each time you pull the cord.",
+  "twist": "Planted early: he counts every child aloud, twice. At the hilltop the headlights show the valley: brown water where your road was, and your parents on the hill, waiting because he had radioed them.",
+  "last_line": "He didn't miss your stop. It was gone.",
+  "scores": {
+   "originality": 58,
+   "hook": 88,
+   "audience_relevance": 88,
+   "curiosity": 88,
+   "emotion": 76,
+   "retention": 84,
+   "animation": 72,
+   "thumbnail": 80,
+   "production_ease": 68
+  },
+  "similar_to": "street-dark (a scary act that is really a kindness)",
+  "evidence": "1 web search on 2026-12-23 showed no story with this twist. The nearest premise on https://clippie.ai/in-this-town-video-ideas is a town that claps when the bus arrives (read 2026-12-23). YouTube's own search page could not be read: no data on crowding."
+ },
+ {
+  "id": "secret-weight",
+  "format": "short",
+  "title": "What If Every Secret Weighed Ten Pounds?",
+  "logline": "Whatever you hide drops into your backpack as a stone, and you must cross a cracking footbridge carrying nineteen of them.",
+  "hook": {
+   "first_line": "You kept one more secret. Your backpack just got heavier.",
+   "first_frame": "You bent double under a bulging backpack, a glowing stone dropping in, floor tiles cracking under your shoes."
+  },
+  "trap": "190 pounds, the planks are snapping, and telling the truth is the only way to drop a stone.",
+  "twist": "Planted early: some mornings the bag feels lighter, and your little brother always walks behind you, slowly. When the last plank breaks his bag splits open, and the stones that roll out have your name on them.",
+  "last_line": "It never got lighter. He was carrying it.",
+  "scores": {
+   "originality": 58,
+   "hook": 80,
+   "audience_relevance": 86,
+   "curiosity": 78,
+   "emotion": 88,
+   "retention": 82,
+   "animation": 80,
+   "thumbnail": 82,
+   "production_ease": 70
+  },
+  "similar_to": "lies (a price for not telling the truth), but the price is weight and somebody else pays it",
+  "evidence": "Rules with a visible count on a person are in demand: 'What If You Could See Everyone's Lie Count?' 1.0M, listed (third-party page) on https://outlierkit.com/channel/mikoif (read 2026-12-23). 1 web search on 2026-12-23 showed short films about heavy backpacks and luggage, none opened, none with this twist in its search text. YouTube's own search page could not be read: no data on crowding."
+ },
+ {
+  "id": "extra-step",
+  "format": "short",
+  "title": "What If Your Front Door Climbed One Step Every Night?",
+  "logline": "Each dawn another stair appears below your porch, friends stop visiting because the climb is too long, and the neighbours laugh from their gardens.",
+  "hook": {
+   "first_line": "Yesterday your house had forty steps. Today it has forty-one.",
+   "first_frame": "A small house on top of an absurdly tall staircase at sunrise, you tiny in the doorway, a new step pushing out of the ground."
+  },
+  "trap": "A hundred steps, no visitors left, and one night the sea siren starts below.",
+  "twist": "Planted early: every garden wall in town looks a little shorter each day. Your home never moved. The ground under everyone else was sinking, and the stairs were growing down to reach them. Now they all run up.",
+  "last_line": "Your house never went up. It was reaching down for them.",
+  "scores": {
+   "originality": 68,
+   "hook": 82,
+   "audience_relevance": 68,
+   "curiosity": 86,
+   "emotion": 78,
+   "retention": 82,
+   "animation": 82,
+   "thumbnail": 90,
+   "production_ease": 60
+  },
+  "similar_to": "age-lift (counting upward), street-dark (a town and one house)",
+  "evidence": "Countable-rule stories are popular now: Gneef's 1,000,000 steps story, 36.9M views as reported on https://www.atlascloud.ai/de/blog/tips/huss-huss-huss.md (read 2026-12-23); that one counts footsteps, not stairs. No growing stairs or sinking town among the premises on https://clippie.ai/in-this-town-video-ideas (read 2026-12-23). YouTube's own search page could not be read: no data on crowding."
+ }
+]

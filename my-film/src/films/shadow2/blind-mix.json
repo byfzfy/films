@@ -1,0 +1,39 @@
+{
+ "rounds_ok": 2,
+ "rounds_asked": 3,
+ "results": [
+  {
+   "file": "mix2.wav",
+   "human": 8,
+   "expressive": 8,
+   "clear": 7,
+   "rank": 1,
+   "notes": [
+    "Gripping narrator and punchy silence drop; slight vocal chop at noon.",
+    "Gripping narrator and punchy rock score; two brief vocal glitches."
+   ]
+  },
+  {
+   "file": "mix3.wav",
+   "human": 8,
+   "expressive": 8,
+   "clear": 6.5,
+   "rank": 2,
+   "notes": [
+    "Gripping delivery and punchy energy; busy rock mix and clipped noon.",
+    "Same gripping voice and punchy score; slight vocal glitches remain."
+   ]
+  },
+  {
+   "file": "old-v1.wav",
+   "human": 5,
+   "expressive": 5.5,
+   "clear": 8,
+   "rank": 3,
+   "notes": [
+    "Cleanest mix and transitions, but flat AI cadence lacks urgency.",
+    "Clean mix and transitions, but flat robotic voice and slow score."
+   ]
+  }
+ ]
+}

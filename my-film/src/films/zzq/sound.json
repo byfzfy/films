@@ -1,0 +1,192 @@
+{
+ "music": null,
+ "sfx_duck": 10,
+ "amb": [
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "s1",
+    0
+   ],
+   "to": [
+    "s4",
+    0
+   ],
+   "db": -22,
+   "skip": 7,
+   "lp": 0,
+   "in": 0.02,
+   "out": 0.5
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "s4",
+    0
+   ],
+   "to": [
+    "s6",
+    4
+   ],
+   "db": -22,
+   "skip": 7,
+   "lp": 0,
+   "in": 0.5,
+   "out": 0.5
+  }
+ ],
+ "sfx": [
+  {
+   "s": "s1",
+   "t": 0,
+   "file": "rubberduck/body-hit-01.ogg",
+   "db": -15,
+   "len": 0.7,
+   "pan": 0
+  },
+  {
+   "s": "s1",
+   "t": 1.42,
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "db": -10,
+   "len": 0.1,
+   "pan": 0
+  },
+  {
+   "s": "s1",
+   "t": 1.72,
+   "file": "rubberduck/body-hit-04.ogg",
+   "db": -10,
+   "len": 0.5,
+   "pan": 0
+  },
+  {
+   "s": "s1",
+   "t": 2.02,
+   "file": "rubberduck/stones-02.ogg",
+   "db": -20,
+   "len": 0.6,
+   "pan": 0
+  },
+  {
+   "s": "s1",
+   "t": 3.32,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -20,
+   "len": 0.1,
+   "pan": 0
+  },
+  {
+   "s": "s2",
+   "t": 0,
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "db": -15,
+   "len": 0.5,
+   "pan": 0
+  },
+  {
+   "s": "s2",
+   "t": 1.5,
+   "file": "rubberduck/body-hit-02.ogg",
+   "db": -10,
+   "len": 0.8,
+   "pan": 0
+  },
+  {
+   "s": "s2",
+   "t": 2,
+   "file": "rubberduck/grunt-01.ogg",
+   "db": -15,
+   "len": 0.9,
+   "pan": 0
+  },
+  {
+   "s": "s3",
+   "t": 0,
+   "file": "rubberduck/air-03.ogg",
+   "db": -20,
+   "len": 0.3,
+   "pan": 0
+  },
+  {
+   "s": "s3",
+   "t": 0.5,
+   "file": "rubberduck/footstep-plain-01.ogg",
+   "db": -20,
+   "len": 0.4,
+   "pan": 0
+  },
+  {
+   "s": "s3",
+   "t": 0.6,
+   "file": "rubberduck/footstep-plain-02.ogg",
+   "db": -20,
+   "len": 0.4,
+   "pan": 0
+  },
+  {
+   "s": "s4",
+   "t": 0,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -20,
+   "len": 0.4,
+   "pan": 0
+  },
+  {
+   "s": "s5",
+   "t": 0.5,
+   "file": "rubberduck/wood-knock-01.ogg",
+   "db": -15,
+   "len": 0.3,
+   "pan": 0
+  },
+  {
+   "s": "s5",
+   "t": 2,
+   "file": "rubberduck/wood-knock-02.ogg",
+   "db": -15,
+   "len": 0.4,
+   "pan": 0
+  },
+  {
+   "s": "s6",
+   "t": 0,
+   "file": "rubberduck/slam-02.ogg",
+   "db": -10,
+   "len": 0.6,
+   "pan": 0
+  },
+  {
+   "s": "s6",
+   "t": 0.3,
+   "file": "rubberduck/wood-knock-03.ogg",
+   "db": -15,
+   "len": 0.5,
+   "pan": 0
+  },
+  {
+   "s": "s6",
+   "t": 1.5,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -20,
+   "len": 0.5,
+   "pan": 0
+  },
+  {
+   "s": "s6",
+   "t": 1.9,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -20,
+   "len": 0.1,
+   "pan": 0
+  },
+  {
+   "s": "s6",
+   "t": 2.94,
+   "file": "rubberduck/grunt-02.ogg",
+   "db": -15,
+   "len": 0.5,
+   "pan": 0
+  }
+ ]
+}

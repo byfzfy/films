@@ -1,0 +1,144 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "A blue figure slides down ice towards a yellow one that sits comfortably; a lamp glows above. Who, where and what is wrong can be seen without words, if the slope is lit so that it reads as ice at phone size. This has to be tested first."
+  },
+  "stop": {
+   "ok": true,
+   "say": "A fall that is already happening; somebody who quit and sits there in comfort; a counter that says it is not the first time."
+  },
+  "question": {
+   "ok": true,
+   "say": "Will you get up there, and what for? It opens at 0:00 and is answered at 0:12.6 by the staircase."
+  },
+  "leave": {
+   "ok": true,
+   "say": "Two places. At 0:04 the climb could look like more of the same. After the turn at 0:12.6 the question is answered with seven seconds left.",
+   "lines": [
+    "s2",
+    "s4"
+   ],
+   "done": "The fifth try is higher than the marks of the fourth and ends in the biggest fall. After the turn he still has to climb, and the friend's boot on the first step is a new thing, kept for the last second."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Yes. Without s1 nobody knows the friend quit, without s4 the count stays a joke.",
+   "cut": [
+    "Just quit.",
+    "You're not even close.",
+    "The ice is too smooth."
+   ]
+  },
+  "scene": {
+   "ok": true,
+   "say": "1: you fall, he has quit. 2: you get higher. 3: all of it is lost. 4: you find an edge. 5: the falls are steps. 6: he uses them too."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "The first line counts a fall, the last line climbs it. The staircase is big and clear and comes from what we saw."
+  },
+  "again": {
+   "ok": true,
+   "say": "Yes: in the first second a piece of ice breaks out under the boot, which looks like damage the first time and like the first step the second time. The last picture is a boot at the foot of the slope, where the first slide ends."
+  }
+ },
+ "uses": [
+  "idea-with-a-payoff",
+  "picture-tells-the-hook",
+  "one-short-clear-hook",
+  "answer-comes-last",
+  "let-it-go-wrong",
+  "join-with-but",
+  "thrill-before-teaching",
+  "keep-the-promise-in-full"
+ ],
+ "after": {
+  "frame": {
+   "ok": true,
+   "say": "0.0 s: a blue figure is already falling down steep ice, large in the picture, chips fly. The stairs are not visible as stairs."
+  },
+  "second": {
+   "ok": true,
+   "say": "0.0 to 0.9 s: the slide, the first words at 0.1 s and the landing at 0.9 s. No flash, no dark start."
+  },
+  "pauses": {
+   "ok": true,
+   "say": "6.2 to 9.7 s has no words: the fifth fall and the friend's pointing tell it. 11.3 to 16.4 s has no words: the turn and the climb."
+  },
+  "confusing": {
+   "ok": true,
+   "say": "Two people, one slope, one lamp. Every scene shows at least one of the two and the ice."
+  },
+  "middle": {
+   "ok": true,
+   "say": "7.2 s the fifth fall, 10 s near silence and one edge, 12.6 s the turn. The whole row of steps is not seen before 12.6 s."
+  },
+  "captions": {
+   "ok": true,
+   "say": "Large words, two or three at a time. In the last scene they stand in the sky at the top and no longer on the friend's step. To be seen again in the next preview."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "12.6 s the falls become steps and the figure stands up with open arms, at 18.9 s the friend who counted puts his boot on the first one."
+  },
+  "loop": {
+   "ok": true,
+   "say": "The friend goes up where the other one fell down in the first picture. The end lies on a place where the song can start again."
+  }
+ },
+ "weak": [
+  {
+   "n": 1,
+   "state": "fixed",
+   "why": "The friend laughs with his whole upper body and the camera comes a little nearer."
+  },
+  {
+   "n": 2,
+   "state": "left",
+   "why": "On purpose: the fifth fall and the friend's gesture tell the story without words. The gesture is now one clear thing."
+  },
+  {
+   "n": 3,
+   "state": "left",
+   "why": "On purpose: the turn on the drop and the climb on the beats. A word would explain what one sees."
+  },
+  {
+   "n": 4,
+   "state": "fixed",
+   "why": "The hero waves and the friend pushes himself up onto the first step until the last picture."
+  }
+ ],
+ "found": [
+  {
+   "at": 1.0,
+   "what": "The friend's hand lay across his head while he watched and laughed",
+   "state": "fixed",
+   "why": "New poses with the hands on the knees and on the belly"
+  },
+  {
+   "at": 0,
+   "what": "Both reviews saw the finished stairs in the first second",
+   "state": "fixed",
+   "why": "Other camera, see critic.json moment 2"
+  },
+  {
+   "at": 0.0,
+   "what": "The near hand was cut off by the right edge in the first picture",
+   "state": "fixed",
+   "why": "The camera looks a little further to the right"
+  },
+  {
+   "at": 8.9,
+   "what": "The head of the lying figure was cut by the right edge before the cut",
+   "state": "fixed",
+   "why": "The camera looks a little further to the right"
+  },
+  {
+   "at": 9.0,
+   "what": "The friend's arm seems shorter after the cut",
+   "state": "left",
+   "why": "It is the same pose on both sides, looked at as a pair. The camera goes round him, so the arm points more towards us"
+  }
+ ]
+}

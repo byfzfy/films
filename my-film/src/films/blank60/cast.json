@@ -1,0 +1,101 @@
+{
+ "prefix": "blk",
+ "lines": [
+  {
+   "id": "y01",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "Everyone's shadow can fight."
+  },
+  {
+   "id": "n04",
+   "role": "narrator",
+   "emotion": "sad",
+   "text": "You don't have one."
+  },
+  {
+   "id": "z1",
+   "role": "narrator",
+   "emotion": "sad",
+   "text": "You lost it the night you lost your little sister."
+  },
+  {
+   "id": "z2",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "But when the biggest shadow in the city comes for this girl, you step in."
+  },
+  {
+   "id": "y06",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "But in sixty seconds it's noon, and at noon every shadow disappears."
+  },
+  {
+   "id": "n21",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "Left. Right. Down."
+  },
+  {
+   "id": "n22",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Then the bell rings."
+  },
+  {
+   "id": "n23",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "And the biggest shadow in the city shrinks to nothing."
+  },
+  {
+   "id": "x10",
+   "role": "narrator",
+   "emotion": "fear",
+   "text": "But then night comes. And at night, shadows are enormous."
+  },
+  {
+   "id": "n28",
+   "role": "narrator",
+   "emotion": "fear",
+   "text": "It swings. You close your eyes."
+  },
+  {
+   "id": "n29",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Nothing lands."
+  },
+  {
+   "id": "x14",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "Something small is standing in front of you. A shadow. With your hair."
+  },
+  {
+   "id": "n31",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You follow it across the stones, back to her feet. She has two."
+  },
+  {
+   "id": "x18",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "So you set your lamp down, right behind it."
+  },
+  {
+   "id": "n41",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "The closer the light, the bigger the shadow."
+  },
+  {
+   "id": "z5",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "You never lost your shadow. You sent it to protect your sister."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# player puts a plain brown banner into the west dropper and presses the button beside it
+10 item replace block ~6 ~8 ~9 container.0 with minecraft:black_banner
+11 setblock ~6 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=true]
+31 setblock ~6 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=false]

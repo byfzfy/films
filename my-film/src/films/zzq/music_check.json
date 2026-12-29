@@ -1,0 +1,117 @@
+{
+ "ok": true,
+ "sync": "auto",
+ "song": "dc9229863d59",
+ "beat": true,
+ "cuts": {
+  "n": 5,
+  "on": 5,
+  "share": 1.0,
+  "bars": 1.0,
+  "chance": 0.22,
+  "as_good_by_luck": 0.0,
+  "dice": 0.00052,
+  "need": 0.4
+ },
+ "drop": {
+  "want": 12.015,
+  "got": 12.0,
+  "by": "cut",
+  "off_ms": -15
+ },
+ "slow": null,
+ "hits": {
+  "n": 5,
+  "on": 4,
+  "chance": 0.22
+ },
+ "end": {
+  "on_bar": true,
+  "loops": false,
+  "off_ms": 5,
+  "want": 22.028
+ },
+ "chance": 0.22,
+ "moments": {
+  "n": 1,
+  "on": 1,
+  "chance": 0.05,
+  "list": [
+   {
+    "t": 0.0,
+    "scene": "s1",
+    "kind": "hit",
+    "who": "R",
+    "what": "shoulder",
+    "big": 1,
+    "on": "a new phrase",
+    "off_ms": 0,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 6.0,
+    "scene": "s2",
+    "kind": "hit",
+    "who": "R",
+    "what": "fist",
+    "big": 1,
+    "on": "a bar",
+    "off_ms": -8,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 10.0,
+    "scene": "s3",
+    "kind": "hit",
+    "who": "R",
+    "what": "arm wind",
+    "big": 1,
+    "on": "a bar",
+    "off_ms": -13,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 12.0,
+    "scene": "s4",
+    "kind": "turn",
+    "who": "R",
+    "what": "fist drops",
+    "big": 3,
+    "on": "the drop",
+    "off_ms": -15,
+    "ok": true,
+    "chance": 0.05
+   },
+   {
+    "t": 16.033,
+    "scene": "s5",
+    "kind": "turn",
+    "who": "R",
+    "what": "hand on hold 1",
+    "big": 1,
+    "on": "a new phrase",
+    "off_ms": 13,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 19.533,
+    "scene": "s6",
+    "kind": "turn",
+    "who": "R",
+    "what": "hand extended",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   }
+  ]
+ },
+ "faults": [],
+ "made_from": "d456d2867939",
+ "note": "Measured on the plan, before drawing. music_verify.py measures the finished video."
+}

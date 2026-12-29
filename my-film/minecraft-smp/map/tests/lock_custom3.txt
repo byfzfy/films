@@ -1,0 +1,17 @@
+3 item replace block ~9 ~8 ~8 container.4 with minecraft:brown_banner[minecraft:custom_name={text:"Warden Key",color:"gold",italic:false},minecraft:custom_data={nkey:"warden"},minecraft:lore=[{text:"Null Prison",color:"gray",italic:false}]] 5
+3 item replace block ~9 ~7 ~8 container.0 with minecraft:brown_banner[minecraft:custom_name={text:"Warden Key",color:"gold",italic:false},minecraft:custom_data={nkey:"warden"},minecraft:lore=[{text:"Null Prison",color:"gray",italic:false}]] 1
+10 item replace block ~9 ~8 ~9 container.0 with minecraft:brown_banner[minecraft:custom_name={text:"Warden Key",color:"gold",italic:false},minecraft:custom_data={nkey:"warden"},minecraft:lore=[{text:"Null Prison",color:"gray",italic:false}]]
+12 setblock ~9 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=true]
+32 setblock ~9 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=false]
+60 execute as @e[type=item,distance=..30] run say ITEM t60
+60 execute as @e[type=item,distance=..30] if items entity @s contents *[minecraft:custom_data~{nkey:"warden"}] run say RETURNED_KEY t60
+60 execute if items block ~9 ~8 ~8 container.4 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER4 t60 up_hopper
+60 execute if items block ~9 ~8 ~8 container.0 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER0 t60 up_hopper
+60 execute if items block ~9 ~7 ~8 container.4 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER4 t60 low_hopper
+60 execute if items block ~9 ~7 ~8 container.0 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER0 t60 low_hopper
+150 execute as @e[type=item,distance=..30] run say ITEM t150
+150 execute as @e[type=item,distance=..30] if items entity @s contents *[minecraft:custom_data~{nkey:"warden"}] run say RETURNED_KEY t150
+150 execute if items block ~9 ~8 ~8 container.4 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER4 t150 up_hopper
+150 execute if items block ~9 ~8 ~8 container.0 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER0 t150 up_hopper
+150 execute if items block ~9 ~7 ~8 container.4 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER4 t150 low_hopper
+150 execute if items block ~9 ~7 ~8 container.0 *[minecraft:custom_data~{nkey:"warden"}] run say FILTER0 t150 low_hopper

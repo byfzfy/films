@@ -1,0 +1,14 @@
+{
+  "prefix": "dis",
+  "lines": [
+    { "id": "talent-easy", "role": "talent", "text": "Too easy. Keep up." },
+    { "id": "disc-again", "role": "discipline", "text": "Fine. Again." },
+    { "id": "disc-watch", "role": "discipline", "text": "Watch it first." },
+    { "id": "lust-heart", "role": "lust", "text": "Ooh! A heart!" },
+    { "id": "anger-move", "role": "anger", "text": "Move, you stupid board!" },
+    { "id": "ego-camera", "role": "ego", "text": "Is the camera on me? Get my good side!" },
+    { "id": "ego-mine", "role": "ego", "text": "Relax. This one's mine." },
+    { "id": "disc-window", "role": "discipline", "text": "There. That's the window." },
+    { "id": "ego-who", "role": "ego", "text": "No way. How did that work?" }
+  ]
+}

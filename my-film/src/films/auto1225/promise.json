@@ -1,0 +1,18 @@
+{
+ "sentence": "Every step you take to safety lifts the water around your little brother.",
+ "wants": "entertainment",
+ "question": "How do you save him when every step towards help makes it worse?",
+ "title": "The Water Climbs When You Climb",
+ "cover": {
+  "see": "You stand large on stone steps in golden light and look back in shock; just below, your little brother is behind a barred gate with the water at his shoulders, one arm stretched up to you.",
+  "words": "ONE MORE STEP"
+ },
+ "goal": "The gate has to open and your little brother has to walk out of the water.",
+ "grows": "The same step costs more each time: waist, chest, shoulders. With one step left, the next one would put the water over his face.",
+ "unsure": "The bell and the water arrive at the same moment, so ringing it looks like the only rescue and also like the end of him.",
+ "better": {
+  "film": "auto12243",
+  "n": 4,
+  "now": "The brother's raised and pointing arm never melts into his head. His sleeves are white, his hoodie is red and his hair is dark, the arm goes out to the side with water or wall visible between arm and head, and the camera stands about 40 degrees beside him. The pointing in the turn is one clean outline for at least half a second."
+ }
+}

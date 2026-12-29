@@ -1,0 +1,122 @@
+{
+ "total": 139,
+ "shots": [
+  {
+   "k": "class",
+   "f": 0,
+   "d": 34,
+   "set": "classroom",
+   "look": "class",
+   "hit": []
+  },
+  {
+   "k": "rain",
+   "f": 34,
+   "d": 49,
+   "set": "street",
+   "look": "rain",
+   "hit": []
+  },
+  {
+   "k": "arena",
+   "f": 83,
+   "d": 56,
+   "set": "arena",
+   "look": "arena",
+   "hit": [
+    106
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "f": 3,
+   "n": 29,
+   "t": "One vote.",
+   "words": [
+    [
+     "One",
+     0
+    ],
+    [
+     "vote.",
+     0.27
+    ]
+   ]
+  },
+  {
+   "id": "l2",
+   "f": 35,
+   "n": 46,
+   "t": "Alone in the rain.",
+   "words": [
+    [
+     "Alone",
+     0
+    ],
+    [
+     "in",
+     0.34
+    ],
+    [
+     "the",
+     0.57
+    ],
+    [
+     "rain.",
+     0.83
+    ]
+   ]
+  },
+  {
+   "id": "l3",
+   "f": 84,
+   "n": 48,
+   "t": "Then everything changed!",
+   "words": [
+    [
+     "Then",
+     0
+    ],
+    [
+     "everything",
+     0.3
+    ],
+    [
+     "changed!",
+     0.81
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  46,
+  59,
+  73
+ ],
+ "fx": [
+  {
+   "s": "arena",
+   "t": 0.5,
+   "k": "confetti",
+   "p": [
+    0,
+    1.6,
+    2.2
+   ],
+   "f": 98
+  },
+  {
+   "s": "arena",
+   "t": 0.77,
+   "k": "dust",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "f": 106
+  }
+ ]
+}

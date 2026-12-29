@@ -1,0 +1,15 @@
+{
+ "title": "Classic body test",
+ "series": "blocky",
+ "blender": "studio/blender/blockyclassic/film.py",
+ "composition": "Blockyclassic-Short",
+ "plate": "life/blockyclassic.mp4",
+ "public": [],
+ "overlay": [
+  "src/films/blockyclassic/BlockyClassic.tsx",
+  "src/films/mommy/CastFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/blockyclassic",
+ "audio": "public/audio/blockyclassic-mix.wav"
+}

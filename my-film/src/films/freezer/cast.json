@@ -1,0 +1,11 @@
+{"prefix":"frz","lines":[
+{"id":"n930","role":"narrator","emotion":"urgent","text":"Four minds. One freezer. Who gets out?"},
+{"id":"b931","role":"twin","emotion":"happy","text":"I got this!"},
+{"id":"b932","role":"scout","emotion":"happy","text":"Doors open for me."},
+{"id":"b933","role":"coach","emotion":"anger","text":"Open! Open!"},
+{"id":"b934","role":"you","emotion":"calm","text":"Not the handle."},
+{"id":"b935","role":"twin","emotion":"sad","text":"Five more minutes."},
+{"id":"b936","role":"scout","emotion":"fear","text":"Hello? Anyone?"},
+{"id":"b937","role":"you","emotion":"determined","text":"One hinge at a time."},
+{"id":"b938","role":"coach","emotion":"sad","text":"So close."}
+]}

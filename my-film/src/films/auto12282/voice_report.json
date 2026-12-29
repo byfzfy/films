@@ -1,0 +1,37 @@
+{
+ "s1": {
+  "source": [
+   "D:/studio/voice/auto12282/whole/w10_t2.wav"
+  ],
+  "heard": "He climbs, she counts",
+  "seconds": 1.86
+ },
+ "s2": {
+  "source": [
+   "D:/studio/voice/auto12282/whole/w10_t2.wav"
+  ],
+  "heard": "On the seventh slip, she marks the wall",
+  "seconds": 2.11
+ },
+ "s3": {
+  "source": [
+   "D:/studio/voice/auto12282/whole/w10_t2.wav"
+  ],
+  "heard": "Fingers skid past eight, the rock shrugs them off",
+  "seconds": 3.28
+ },
+ "s4": {
+  "source": [
+   "D:/studio/voice/auto12282/whole/w10_t2.wav"
+  ],
+  "heard": "She marked the way",
+  "seconds": 1.15
+ },
+ "s5": {
+  "source": [
+   "D:/studio/voice/auto12282/whole/w10_t2.wav"
+  ],
+  "heard": "You thought the marks were chalk, they were a bridge",
+  "seconds": 2.85
+ }
+}

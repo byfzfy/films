@@ -1,0 +1,138 @@
+{
+ "video": "D:/studio/everything2/score-edit/final4.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1920x1080 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "286.90 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "930.8 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "17210 of 17210",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "6 doubled of 7320 moving pairs; smaller step is 96% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": [
+    "5.70 s",
+    "51.03 s",
+    "56.17 s",
+    "133.77 s",
+    "199.50 s",
+    "206.40 s"
+   ]
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.3 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-1.4 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "538 of 540 words",
+   "at": [
+    "'and' heard as 'in'",
+    "'' heard as 'then'"
+   ]
+  },
+  {
+   "check": "caption timing second pass",
+   "ok": true,
+   "value": "7 initial discrepancies. Rechecked 28 words on complete matching lines.",
+   "at": [
+    "49.62 s bees full -0.34 s, unresolved",
+    "50.87 s five full -0.39 s, unresolved",
+    "51.36 s the full -0.42 s, unresolved",
+    "53.56 s a full -0.42 s, unresolved",
+    "111.97 s good full +1.33 s, line -0.02 s",
+    "174.20 s here full +0.70 s, line +0.02 s",
+    "180.70 s anybody full -0.32 s, line +0.02 s"
+   ],
+   "hint": true
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference +0 ms, 97% within 0.2 s",
+   "at": [
+    "49.6 s 'bees' -0.34",
+    "50.9 s 'five' -0.39",
+    "51.4 s 'the' -0.42",
+    "53.6 s 'a' -0.42"
+   ]
+  },
+  {
+   "check": "captions inside the picture",
+   "ok": true,
+   "value": "NOT CHECKED, look yourself: this film was cut on the timeline, so there are no clean pictures of the same moments",
+   "at": [
+    "frame 24 (0.4 s, 'Your')",
+    "frame 3216 (53.6 s, 'a')",
+    "frame 6610 (110.2 s, 'At')",
+    "frame 10796 (179.9 s, 'has')"
+   ],
+   "hint": true
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS D:/studio/everything2/score-edit/final4.mp4  motion 0.0067",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

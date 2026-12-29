@@ -1,0 +1,396 @@
+{
+ "film": "zzsticktall",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "open",
+   "at_s": 0.02,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "open",
+   "at_s": 0.46,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "open",
+   "at_s": 0.92,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "open",
+   "at_s": 1.39,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "open",
+   "at_s": 1.85,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "open",
+   "at_s": 2.31,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "open",
+   "at_s": 2.77,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "open",
+   "at_s": 3.23,
+   "db": -40
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "lanes",
+   "at_s": 3.72,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "lanes",
+   "at_s": 4.16,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "lanes",
+   "at_s": 4.62,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "lanes",
+   "at_s": 5.08,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "lanes",
+   "at_s": 5.55,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "lanes",
+   "at_s": 6.01,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "lanes",
+   "at_s": 6.47,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "lanes",
+   "at_s": 6.93,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "lanes",
+   "at_s": 7.39,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "lanes",
+   "at_s": 7.85,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "lanes",
+   "at_s": 8.32,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "lanes",
+   "at_s": 8.78,
+   "db": -38
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "show",
+   "at_s": 9.25,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "show",
+   "at_s": 9.7,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "show",
+   "at_s": 10.16,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "show",
+   "at_s": 10.62,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "show",
+   "at_s": 11.08,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "show",
+   "at_s": 11.54,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "show",
+   "at_s": 12.0,
+   "db": -41
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "slip",
+   "at_s": 12.49,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "slip",
+   "at_s": 12.93,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "slip",
+   "at_s": 13.39,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "slip",
+   "at_s": 13.85,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "slip",
+   "at_s": 14.31,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "slip",
+   "at_s": 14.77,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "slip",
+   "at_s": 15.24,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "slip",
+   "at_s": 15.7,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "slip",
+   "at_s": 16.16,
+   "db": -44
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "two",
+   "at_s": 16.62,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "two",
+   "at_s": 17.06,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "two",
+   "at_s": 17.52,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "two",
+   "at_s": 17.99,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "two",
+   "at_s": 18.45,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "two",
+   "at_s": 18.91,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "two",
+   "at_s": 19.37,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "two",
+   "at_s": 19.83,
+   "db": -36
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "last",
+   "at_s": 20.32,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "last",
+   "at_s": 20.76,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-08.ogg",
+   "shot": "last",
+   "at_s": 21.22,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "last",
+   "at_s": 21.69,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-04.ogg",
+   "shot": "last",
+   "at_s": 22.15,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-07.ogg",
+   "shot": "last",
+   "at_s": 22.61,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "last",
+   "at_s": 23.07,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "last",
+   "at_s": 23.53,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-06.ogg",
+   "shot": "last",
+   "at_s": 23.99,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-09.ogg",
+   "shot": "last",
+   "at_s": 24.45,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "last",
+   "at_s": 24.91,
+   "db": -35
+  },
+  {
+   "file": "kenney/footstep-05.ogg",
+   "shot": "last",
+   "at_s": 25.38,
+   "db": -35
+  },
+  {
+   "file": "rubberduck/stones-02.ogg",
+   "shot": "open",
+   "at_s": 0.03,
+   "db": -29
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "slip",
+   "at_s": 14.27,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/stones-03.ogg",
+   "shot": "slip",
+   "at_s": 14.35,
+   "db": -28
+  },
+  {
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "shot": "slip",
+   "at_s": 14.92,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/air-02.ogg",
+   "shot": "slip",
+   "at_s": 16.15,
+   "db": -20
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "two",
+   "at_s": 18.95,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/air-01.ogg",
+   "shot": "two",
+   "at_s": 19.47,
+   "db": -24
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "4713b87135ff",
+ "loudness_lufs": -14.8,
+ "peak_db": -1.6,
+ "most_limiting_db": -9.0,
+ "rms_while_talking_db": {
+  "dialogue": -153.7,
+  "music": -153.7,
+  "ambience": -16.7,
+  "sfx": -25.4
+ },
+ "voice_over_everything_db": -137.5
+}

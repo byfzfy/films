@@ -1,0 +1,1087 @@
+{
+ "style": "normal",
+ "camera": {
+  "hold": {
+   "say": "stands still: for a joke, a fall, a decision that has been made",
+   "engine": "hold"
+  },
+  "push in": {
+   "say": "comes slowly nearer: a thought, a decision, a secret",
+   "engine": "push"
+  },
+  "pull back": {
+   "say": "goes slowly away: the meaning grows, somebody is alone",
+   "engine": "pull"
+  },
+  "follow": {
+   "say": "goes with somebody who walks or runs",
+   "engine": "track"
+  },
+  "slide": {
+   "say": "moves from one view to another, for example along two people",
+   "engine": "travel"
+  },
+  "circle": {
+   "say": "goes round one person who stands: a big moment",
+   "engine": "orbit"
+  }
+ },
+ "lips": {
+  "how": "the key of the actor in shots.py and world.py must be the role of the line in script.json. While somebody speaks his face is written without open, so the feeling does not hold the mouth open",
+  "mouths": []
+ },
+ "acts": {
+  "standing and waiting (they breathe and shift their weight)": {
+   "stand": {
+    "say": "stands relaxed",
+    "pose": "n_stand",
+    "kind": "stand"
+   },
+   "tall": {
+    "say": "stands tall, sure of himself",
+    "pose": "n_tall",
+    "kind": "stand"
+   },
+   "slump": {
+    "say": "shoulders and head hang: sad or tired",
+    "pose": "n_slump",
+    "kind": "stand"
+   },
+   "hips": {
+    "say": "hands on the hips",
+    "pose": "n_hips",
+    "kind": "stand"
+   },
+   "cross": {
+    "say": "arms crossed, does not believe it",
+    "pose": "n_cross",
+    "kind": "stand"
+   },
+   "think": {
+    "say": "hand at the chin, thinks",
+    "pose": "n_think",
+    "kind": "stand"
+   },
+   "tiptoe": {
+    "say": "on tiptoe, curious or careful",
+    "pose": "n_tiptoe",
+    "kind": "stand"
+   },
+   "overshoulder": {
+    "say": "looks back over the shoulder",
+    "pose": "n_overshoulder",
+    "kind": "stand"
+   },
+   "breath": {
+    "say": "takes a deep breath",
+    "pose": "n_breath",
+    "kind": "stand"
+   }
+  },
+  "feelings with the body": {
+   "recoil": {
+    "say": "jerks back, hands up",
+    "pose": "n_recoil",
+    "kind": "stand"
+   },
+   "cower": {
+    "say": "makes himself small in fear",
+    "pose": "n_cower",
+    "kind": "stand"
+   },
+   "facepalm": {
+    "say": "one hand on the face",
+    "pose": "n_facepalm",
+    "kind": "stand"
+   },
+   "shrug": {
+    "say": "lifts the shoulders: no idea",
+    "pose": "n_shrug",
+    "kind": "stand"
+   },
+   "scared": {
+    "say": "shrinks in fear",
+    "pose": "scared",
+    "kind": "stand"
+   },
+   "shiver": {
+    "say": "trembles with cold or fear",
+    "pose": "n_cower",
+    "kind": "stand",
+    "shiver": 0.012
+   }
+  },
+  "joy and mockery (never in a sad moment)": {
+   "joy": {
+    "say": "both arms up, beaming",
+    "pose": "n_joy",
+    "kind": "stand"
+   },
+   "laugh": {
+    "say": "bends with laughter",
+    "pose": "n_laugh",
+    "kind": "stand"
+   },
+   "proud": {
+    "say": "proud, chest out",
+    "pose": "proud",
+    "kind": "stand"
+   }
+  },
+  "to somebody else": {
+   "explain": {
+    "say": "explains with both hands",
+    "pose": "n_explain",
+    "kind": "stand"
+   },
+   "point": {
+    "say": "points straight ahead of himself",
+    "pose": "n_point",
+    "kind": "stand"
+   },
+   "offer": {
+    "say": "holds something out to somebody with one hand",
+    "pose": "n_offer",
+    "kind": "stand"
+   },
+   "hug": {
+    "say": "hugs somebody who stands right in front of him",
+    "pose": "n_hug",
+    "kind": "stand",
+    "near": true
+   },
+   "shoulder": {
+    "say": "lays a hand on the shoulder of somebody close to him",
+    "pose": "n_stand",
+    "kind": "stand",
+    "near": true,
+    "touch": "shoulder0"
+   },
+   "shove": {
+    "say": "pushes somebody away",
+    "pose": "shove",
+    "kind": "stand",
+    "near": true
+   },
+   "blow": {
+    "say": "blows on something, for example on hot tea or a candle",
+    "pose": "n_blow",
+    "kind": "stand"
+   }
+  },
+  "work and force": {
+   "reachup": {
+    "say": "stretches one arm up to reach something",
+    "pose": "n_reachup",
+    "kind": "stand"
+   },
+   "pickup": {
+    "say": "bends down and picks something up",
+    "pose": "n_pickup",
+    "kind": "stand"
+   },
+   "brace": {
+    "say": "braces himself, knees bent, ready for a load",
+    "pose": "n_brace",
+    "kind": "stand"
+   },
+   "strain": {
+    "say": "pulls or lifts with all his force",
+    "pose": "strain",
+    "kind": "stand"
+   },
+   "carryback": {
+    "say": "carries something heavy on the back",
+    "pose": "n_carry",
+    "kind": "stand"
+   }
+  },
+  "low": {
+   "crouch": {
+    "say": "crouches down low",
+    "pose": "n_crouch",
+    "kind": "low"
+   },
+   "kneel": {
+    "say": "kneels on one knee, one hand stretched out",
+    "pose": "n_kneel",
+    "kind": "low"
+   },
+   "kneelhold": {
+    "say": "kneels on one knee, both hands together in front",
+    "pose": "n_kneel2",
+    "kind": "low"
+   }
+  },
+  "sitting (ONLY at a seat)": {
+   "sit": {
+    "say": "sits",
+    "pose": "n_sit",
+    "kind": "sit"
+   },
+   "sitlean": {
+    "say": "sits and leans forward, close to the other one",
+    "pose": "n_sitlean",
+    "kind": "sit"
+   }
+  }
+ },
+ "faces": {
+  "neutral": {
+   "say": "calm",
+   "num": {}
+  },
+  "happy": {
+   "say": "happy, small smile",
+   "num": {
+    "smile": 1,
+    "brow": 0.3
+   }
+  },
+  "laugh": {
+   "say": "laughs with closed eyes",
+   "num": {
+    "smile": 1,
+    "open": 0.9,
+    "wide": 0.95,
+    "brow": 0.5
+   }
+  },
+  "hopeful": {
+   "say": "hopeful, shining eyes",
+   "num": {
+    "brow": 0.6,
+    "wide": 1.12,
+    "smile": 0.4
+   }
+  },
+  "relieved": {
+   "say": "relieved, breathes out",
+   "num": {
+    "brow": 0.5,
+    "wide": 0.75,
+    "smile": 0.6
+   }
+  },
+  "smirk": {
+   "say": "mocking half smile, one brow up",
+   "num": {
+    "smirk": 1,
+    "cock": 1,
+    "wide": 0.9
+   }
+  },
+  "shy": {
+   "say": "shy, blushing",
+   "num": {
+    "wide": 0.5,
+    "smile": 0.5,
+    "blush": 1,
+    "brow": 0.4
+   }
+  },
+  "sad": {
+   "say": "sad",
+   "num": {
+    "brow": 1.1,
+    "smile": -0.5,
+    "wide": 0.85
+   }
+  },
+  "cry": {
+   "say": "cries, tears",
+   "num": {
+    "brow": 1.4,
+    "open": 0.35,
+    "smile": -0.6,
+    "wide": 0.9,
+    "tear": 1
+   }
+  },
+  "worried": {
+   "say": "worried, wavy mouth",
+   "num": {
+    "brow": 1.1,
+    "smile": -0.3
+   }
+  },
+  "scared": {
+   "say": "afraid, wide eyes, sweat",
+   "num": {
+    "brow": 1.3,
+    "wide": 1.28,
+    "open": 0.3,
+    "smile": -0.4,
+    "sweat": 1
+   }
+  },
+  "shocked": {
+   "say": "shocked, round mouth",
+   "num": {
+    "wide": 1.3,
+    "brow": 1.1,
+    "open": 0.7
+   }
+  },
+  "angry": {
+   "say": "angry",
+   "num": {
+    "brow": -1.1,
+    "smile": -0.5
+   }
+  },
+  "determined": {
+   "say": "determined, will do it",
+   "num": {
+    "brow": -0.6,
+    "wide": 0.95,
+    "smile": -0.1
+   }
+  },
+  "pain": {
+   "say": "in pain, teeth together",
+   "num": {
+    "pain": 1,
+    "teeth": 1,
+    "brow": -0.8
+   }
+  },
+  "bored": {
+   "say": "bored",
+   "num": {
+    "wide": 0.62,
+    "brow": -0.1,
+    "smile": -0.2
+   }
+  },
+  "confused": {
+   "say": "does not understand",
+   "num": {
+    "cock": 1,
+    "brow": 0.4,
+    "smile": -0.2
+   }
+  }
+ },
+ "places": {
+  "kitchen": {
+   "say": "a warm family kitchen with a window, a stove, a fridge, a door, a small heater and a table in front",
+   "looks": [
+    "morning",
+    "evening2",
+    "night2"
+   ],
+   "spots": {
+    "left": {
+     "x": -1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "at the stove": {
+     "x": 1.95,
+     "y": 0.95,
+     "faces": "away",
+     "say": "in front of the stove"
+    },
+    "at the sink": {
+     "x": 0.55,
+     "y": 0.95,
+     "faces": "away",
+     "say": "at the sink under the window"
+    },
+    "at the door": {
+     "x": -2.2,
+     "y": 1.2,
+     "faces": "right",
+     "say": "in front of the door"
+    },
+    "at the fridge": {
+     "x": 2.55,
+     "y": 0.85,
+     "faces": "right",
+     "say": "in front of the fridge"
+    },
+    "at the heater": {
+     "x": -0.55,
+     "y": 0.85,
+     "faces": "right",
+     "say": "beside the small heater"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2.8,
+    2.8,
+    -7
+   ],
+   "side": 20,
+   "kid": false,
+   "build": "kitchen({n})",
+   "evening": [],
+   "open": false
+  },
+  "town": {
+   "say": "a colourful small street with shops, trees and people walking by",
+   "looks": [
+    "sunny",
+    "golden",
+    "dusk",
+    "rain2"
+   ],
+   "spots": {
+    "far left": {
+     "x": -2.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "left": {
+     "x": -1.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "far right": {
+     "x": 2.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "at the bakery": {
+     "x": -5.7,
+     "y": 1.4,
+     "faces": "camera",
+     "say": "in front of the bakery"
+    },
+    "at the book shop": {
+     "x": -1.7,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "in front of the book shop"
+    },
+    "at the stairs": {
+     "x": 1.2,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "where stairs lead up the hill"
+    },
+    "at the flower shop": {
+     "x": 4.1,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "in front of the flower shop"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -9,
+    9,
+    -9
+   ],
+   "side": 35,
+   "kid": false,
+   "build": "town({n})",
+   "evening": [
+    "rain2"
+   ],
+   "open": false
+  },
+  "school": {
+   "say": "a sunny classroom with a board, desks and two children who work",
+   "looks": [
+    "afternoon",
+    "grey"
+   ],
+   "spots": {
+    "left": {
+     "x": -1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "at the board": {
+     "x": -0.55,
+     "y": 2.6,
+     "faces": "camera",
+     "say": "in front of the board"
+    },
+    "at the teacher's desk": {
+     "x": 0.62,
+     "y": 1.6,
+     "faces": "camera",
+     "say": "in front of the teacher's desk"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2.7,
+    2.9,
+    -7
+   ],
+   "side": 30,
+   "kid": false,
+   "build": "school({n})",
+   "evening": [],
+   "open": false
+  },
+  "bedroom": {
+   "say": "a bedroom at night or by day with a desk lamp",
+   "looks": [
+    "night",
+    "day"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "bedroom({n})",
+   "evening": [],
+   "open": false
+  },
+  "living": {
+   "say": "a living room with a lamp and a television",
+   "looks": [
+    "evening",
+    "night"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "living({n})",
+   "evening": [],
+   "open": false
+  },
+  "hallway": {
+   "say": "a school corridor",
+   "looks": [
+    "clean",
+    "night"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "hallway({n})",
+   "evening": [],
+   "open": false
+  },
+  "hospital": {
+   "say": "a hospital room with a monitor",
+   "looks": [
+    "clean",
+    "night"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "hospital({n})",
+   "evening": [],
+   "open": false
+  },
+  "office": {
+   "say": "an office above the city",
+   "looks": [
+    "night",
+    "evening"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "office({n})",
+   "evening": [],
+   "open": false
+  },
+  "warehouse": {
+   "say": "a dark warehouse with a shutter door",
+   "looks": [
+    "dark",
+    "night"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "warehouse({n})",
+   "evening": [],
+   "open": false
+  },
+  "street2": {
+   "say": "a lonely street with two lamps",
+   "looks": [
+    "night",
+    "evening"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "street({n})",
+   "evening": [],
+   "open": false
+  },
+  "city2": {
+   "say": "a roof above the skyline",
+   "looks": [
+    "night"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "city({n})",
+   "evening": [],
+   "open": false
+  },
+  "forest": {
+   "say": "a forest with a small fire",
+   "looks": [
+    "night",
+    "evening"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "forest({n})",
+   "evening": [],
+   "open": false
+  },
+  "arena": {
+   "say": "a contest hall with lanes",
+   "looks": [
+    "dark"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "arena({n})",
+   "evening": [],
+   "open": false
+  },
+  "studio": {
+   "say": "a dark stage with one hanging lamp",
+   "looks": [
+    "dark"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "studio({n})",
+   "evening": [],
+   "open": false
+  },
+  "lab": {
+   "say": "an old laboratory with bottles and a round machine",
+   "looks": [
+    "dark"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "lab({n})",
+   "evening": [],
+   "open": false
+  },
+  "underground": {
+   "say": "a mine tunnel with rails",
+   "looks": [
+    "under"
+   ],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0.0,
+     "y": 0.0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.0,
+     "faces": "camera"
+    }
+   },
+   "seats": {},
+   "cam": [
+    -2,
+    2,
+    -7
+   ],
+   "side": 25,
+   "kid": false,
+   "build": "underground({n})",
+   "evening": [],
+   "open": false
+  }
+ },
+ "things": {
+  "umbrella": "an open umbrella that covers heads",
+  "umbrella0": "a closed umbrella",
+  "mug": "a mug",
+  "paper": "a sheet of paper, a letter",
+  "phone": "a phone",
+  "book": "a book",
+  "bag": "a bag",
+  "ball": "a ball"
+ },
+ "fx": {
+  "dust": "a small cloud of dust where a foot or a body lands"
+ },
+ "sizes": {
+  "eyes": 0.42,
+  "face": 0.8,
+  "close": 1.15,
+  "medium": 1.75,
+  "full": 2.75,
+  "wide": 4.6,
+  "far": 8.5
+ },
+ "aim": {
+  "eyes": 1.62,
+  "face": 1.6,
+  "close": 1.5,
+  "medium": 1.2,
+  "full": 0.92,
+  "wide": 1.1,
+  "far": 1.6
+ },
+ "people": {
+  "mia": "girl, brown bob, yellow hoodie",
+  "leo": "boy, dark mop, blue jacket",
+  "kim": "girl, dark bunches, striped shirt",
+  "dad": "man, beard, orange rain coat",
+  "mum": "woman, dark bun, green cardigan",
+  "gran": "old woman, white bun, glasses, purple dress",
+  "teacher": "man, glasses, white shirt and tie",
+  "baker": "man, ginger curls and beard, apron",
+  "max": "young man, red cap, blue jacket, backpack"
+ },
+ "kids": [
+  "mia",
+  "leo",
+  "kim"
+ ],
+ "ages": {
+  "mia": 0.68,
+  "leo": 0.68,
+  "kim": 0.66,
+  "gran": 0.93
+ }
+}

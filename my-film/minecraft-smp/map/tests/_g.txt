@@ -1,0 +1,5 @@
+3 item replace block ~9 ~8 ~10 container.4 with minecraft:brown_banner 5
+3 item replace block ~9 ~7 ~10 container.0 with minecraft:brown_banner 1
+10 item replace block ~9 ~8 ~9 container.0 with minecraft:brown_banner
+11 setblock ~9 ~8 ~8 minecraft:polished_blackstone_button[face=wall,facing=north,powered=true]
+31 setblock ~9 ~8 ~8 minecraft:polished_blackstone_button[face=wall,facing=north,powered=false]

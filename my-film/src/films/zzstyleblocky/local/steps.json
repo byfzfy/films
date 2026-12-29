@@ -1,0 +1,101 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "P",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "wave",
+     "feels": "grin",
+     "where": "stairs foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.55,
+     "y": 0
+    },
+    {
+     "at": 1.4,
+     "do": "cheer",
+     "feels": "laugh",
+     "where": "stairs step 2",
+     "shift": 0,
+     "faces": "left",
+     "takes": 1.2,
+     "x": -0.18,
+     "y": 0
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "tired",
+     "feels": "worried",
+     "where": "stairs foot",
+     "shift": -0.6,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -2.53,
+     "y": 0
+    },
+    {
+     "at": 2.6,
+     "do": "point",
+     "feels": "hopeful",
+     "where": "stairs foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 1.2,
+     "x": -1.55,
+     "y": 0
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "slide",
+  "on": [
+   "P",
+   "B"
+  ],
+  "where": "stairs foot",
+  "size": "full",
+  "side": -10,
+  "height": 0.15,
+  "end_size": "full",
+  "end_side": 12,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": -1.55,
+  "y": 0,
+  "z": 1
+ },
+ "things": [],
+ "effects": [
+  {
+   "kind": "confetti",
+   "at": 3.4,
+   "where": "stairs top",
+   "lift": 1.5,
+   "who": "nobody",
+   "x": 2.25,
+   "y": 0,
+   "z": 2.3
+  }
+ ],
+ "hits": []
+}

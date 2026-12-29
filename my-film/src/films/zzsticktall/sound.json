@@ -1,0 +1,579 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "pixabay/crackling-fire.mp3",
+   "from": 0,
+   "to": 25.846153846153847,
+   "db": -24,
+   "lp": 2600,
+   "in": 0.02
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": 0,
+   "to": 25.846153846153847,
+   "db": -22,
+   "skip": 10,
+   "in": 0.02
+  }
+ ],
+ "sfx": [
+  {
+   "s": "open",
+   "t": 0.02,
+   "file": "kenney/footstep-00.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 0.462,
+   "file": "kenney/footstep-03.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 0.923,
+   "file": "kenney/footstep-06.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 1.385,
+   "file": "kenney/footstep-09.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 1.846,
+   "file": "kenney/footstep-02.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 2.308,
+   "file": "kenney/footstep-05.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 2.769,
+   "file": "kenney/footstep-08.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 3.231,
+   "file": "kenney/footstep-01.ogg",
+   "db": -40,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 0.02,
+   "file": "kenney/footstep-04.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 0.462,
+   "file": "kenney/footstep-07.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 0.923,
+   "file": "kenney/footstep-00.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 1.385,
+   "file": "kenney/footstep-03.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 1.846,
+   "file": "kenney/footstep-06.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 2.308,
+   "file": "kenney/footstep-09.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 2.769,
+   "file": "kenney/footstep-02.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 3.231,
+   "file": "kenney/footstep-05.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 3.692,
+   "file": "kenney/footstep-08.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 4.154,
+   "file": "kenney/footstep-01.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 4.615,
+   "file": "kenney/footstep-04.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "lanes",
+   "t": 5.077,
+   "file": "kenney/footstep-07.ogg",
+   "db": -38,
+   "pan": 0.4,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 0.02,
+   "file": "kenney/footstep-00.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 0.462,
+   "file": "kenney/footstep-03.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 0.923,
+   "file": "kenney/footstep-06.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 1.385,
+   "file": "kenney/footstep-09.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 1.846,
+   "file": "kenney/footstep-02.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 2.308,
+   "file": "kenney/footstep-05.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "show",
+   "t": 2.769,
+   "file": "kenney/footstep-08.ogg",
+   "db": -41,
+   "pan": 0.3,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 0.02,
+   "file": "kenney/footstep-01.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 0.462,
+   "file": "kenney/footstep-04.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 0.923,
+   "file": "kenney/footstep-07.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 1.385,
+   "file": "kenney/footstep-00.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 1.846,
+   "file": "kenney/footstep-03.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 2.308,
+   "file": "kenney/footstep-06.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 2.769,
+   "file": "kenney/footstep-09.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 3.231,
+   "file": "kenney/footstep-02.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "slip",
+   "t": 3.692,
+   "file": "kenney/footstep-05.ogg",
+   "db": -44,
+   "pan": 0.5,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 0.02,
+   "file": "kenney/footstep-08.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 0.462,
+   "file": "kenney/footstep-01.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 0.923,
+   "file": "kenney/footstep-04.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 1.385,
+   "file": "kenney/footstep-07.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 1.846,
+   "file": "kenney/footstep-00.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 2.308,
+   "file": "kenney/footstep-03.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 2.769,
+   "file": "kenney/footstep-06.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "two",
+   "t": 3.231,
+   "file": "kenney/footstep-09.ogg",
+   "db": -36,
+   "pan": 0.35,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 0.02,
+   "file": "kenney/footstep-02.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 0.462,
+   "file": "kenney/footstep-05.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 0.923,
+   "file": "kenney/footstep-08.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 1.385,
+   "file": "kenney/footstep-01.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 1.846,
+   "file": "kenney/footstep-04.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 2.308,
+   "file": "kenney/footstep-07.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 2.769,
+   "file": "kenney/footstep-00.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 3.231,
+   "file": "kenney/footstep-03.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 3.692,
+   "file": "kenney/footstep-06.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 4.154,
+   "file": "kenney/footstep-09.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 4.615,
+   "file": "kenney/footstep-02.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "last",
+   "t": 5.077,
+   "file": "kenney/footstep-05.ogg",
+   "db": -35,
+   "pan": 0.15,
+   "len": 0.25,
+   "lp": 3200
+  },
+  {
+   "s": "open",
+   "t": 0.03,
+   "file": "rubberduck/stones-02.ogg",
+   "db": -29,
+   "pan": -0.4
+  },
+  {
+   "s": "slip",
+   "t": 1.808,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -20,
+   "len": 0.5
+  },
+  {
+   "s": "slip",
+   "t": 1.888,
+   "file": "rubberduck/stones-03.ogg",
+   "db": -28
+  },
+  {
+   "s": "slip",
+   "t": 2.458,
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "db": -22,
+   "len": 1.1
+  },
+  {
+   "s": "slip",
+   "t": 3.68,
+   "file": "rubberduck/air-02.ogg",
+   "db": -20,
+   "lp": 5000
+  },
+  {
+   "s": "two",
+   "t": 2.349,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -21,
+   "pan": -0.3,
+   "len": 0.5
+  },
+  {
+   "s": "two",
+   "t": 2.869,
+   "file": "rubberduck/air-01.ogg",
+   "db": -24,
+   "pan": -0.3,
+   "len": 1.3,
+   "lp": 6000
+  }
+ ],
+ "behind": {}
+}

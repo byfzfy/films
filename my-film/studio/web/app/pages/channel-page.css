@@ -1,0 +1,14 @@
+.cp-plan fieldset{margin:0;padding:0;border:0;min-width:0}
+.cp-plan a,.cp-plan summary{color:var(--info);cursor:pointer;overflow-wrap:anywhere}
+.cp-plan a:hover{text-decoration:underline}
+.cp-plan .cp-save{position:sticky;top:6px;z-index:3;padding:14px;background:var(--raised);border:1px solid var(--line2);border-radius:var(--r3)}
+.cp-banner{display:grid;gap:10px;padding:30px 12px;text-align:center;border-radius:var(--r3);background:radial-gradient(ellipse at 15% 100%,#17345b,transparent 65%),linear-gradient(120deg,#080c13,#211833);color:white}
+.cp-banner small{color:#ffbe4d;letter-spacing:4px;font-weight:800}
+.cp-banner strong{font-size:clamp(18px,2.6vw,28px);text-wrap:balance;overflow-wrap:anywhere}
+.cp-edit{margin-top:16px}.cp-edit textarea{display:block;resize:vertical;font:inherit;line-height:1.5;color:var(--text);background:var(--bg);border-radius:9px;border:1px solid var(--line2);margin:7px 0;width:100%;padding:12px}
+.cp-video,.cp-task,.cp-shelf{padding:14px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.cp-video,.cp-task{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.cp-task{justify-content:flex-start;cursor:pointer}.cp-task input{accent-color:var(--accent);width:17px;height:17px;flex-shrink:0}
+.cp-plan .pg-panel>p,.cp-plan .pg-panel>.u-row{margin:12px 0}
+.cp-plan .pg-panel small{color:var(--text-2)}
+@media(max-width:520px){.cp-video{flex-wrap:wrap}.cp-edit textarea{font-size:16px}.cp-plan .cp-save{position:static}}

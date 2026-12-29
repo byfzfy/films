@@ -1,0 +1,79 @@
+{
+ "prefix": "evx",
+ "title": "Extra lines for everything",
+ "segments": [
+  {
+   "id": "s8b",
+   "mood": "deadpan",
+   "lines": [
+    "You run as if somebody is chasing you.",
+    "It lasts one minute."
+   ]
+  },
+  {
+   "id": "s18b",
+   "mood": "deadpan",
+   "lines": [
+    "And the bus? You don't run for it anymore.",
+    "You run beside it."
+   ]
+  },
+  {
+   "id": "s38b",
+   "mood": "dread",
+   "lines": [
+    "The shadow stands guard.",
+    "It never sleeps."
+   ]
+  },
+  {
+   "id": "s49b",
+   "mood": "calm",
+   "lines": [
+    "Your legs still know this road."
+   ]
+  },
+  {
+   "id": "s49c",
+   "mood": "dread",
+   "lines": [
+    "You're on day one."
+   ]
+  },
+  {
+   "id": "s49d",
+   "mood": "calm",
+   "lines": [
+    "They kept your seat."
+   ]
+  },
+  {
+   "id": "s49e",
+   "mood": "worried",
+   "lines": [
+    "Slow down. Please."
+   ]
+  },
+  {
+   "id": "s49f",
+   "mood": "calm",
+   "lines": [
+    "Halfway up, somebody is still lying next to the lamp."
+   ]
+  },
+  {
+   "id": "s50b",
+   "mood": "calm",
+   "lines": [
+    "This time, you see her move over."
+   ]
+  },
+  {
+   "id": "s50c",
+   "mood": "deadpan",
+   "lines": [
+    "Your phone has news."
+   ]
+  }
+ ]
+}

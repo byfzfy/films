@@ -1,0 +1,8 @@
+import React from "react";
+import { CastData, CastFilm } from "../mommy/CastFilm";
+import film from "./film.json";
+
+/** Engine test of the Roblox Style: takes a block film through every step (pictures, sound, captions). Never published. Pictures: studio/blender/blockytest. */
+const F = film as unknown as CastData;
+export const BLOCKYTEST_FRAMES = F.total;
+export const BlockyTest: React.FC<{ sound?: boolean; captions?: boolean; fps?: number; plate?: "frames" | "video" | "media" }> = (p) => <CastFilm film={F} name="blockytest" {...p} />;

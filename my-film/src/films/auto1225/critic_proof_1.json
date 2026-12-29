@@ -1,0 +1,54 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, two feet stood still while the water sank. Now, from about 28.5 to 28.9 s, the shoe comes down one step and the water drops from under it in the same picture, so cause and effect are seen together. Two things are still weak. The pointing is hardly clearer: a thick block arm behind a bar, and only a thin pale line on the wall as target. And the repair left a new mistake in the scene before: at 25.7 to 25.9 s the water still falls from the brother's shoulders to his chest, although the older brother no longer steps down there. The water now falls once without a reason, just before the picture that explains the rule."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, he stood still under 'SO YOU CLIMB' and then hung with one shoe in the air until the cut. Now he bends, lifts the foot on 'climb', puts it on the next step at about 18.3 s under 'FASTER', and the water rises at the brother at once. New small faults: at about 17.95 to 18.1 s the standing foot also leaves its step, so for a moment both feet are in the air; from 18.4 to 19.1 s the legs hardly move again; and at about 19.15 to 19.3 s, after the cut, the knee goes through the edge of the next stone step, which looks torn."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "The wide empty opening beside the boy is gone. Bars stand evenly over the whole gate in every gate picture I saw (3 to 7, 12 to 14, 19 to 21, 23 to 28 s), an arm fits between them and the body does not. A stranger no longer asks why he does not climb out."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "The cross face with slanted brows is gone, he looks frightened or worried the whole time. The picture from about 5.1 s is taken from the other side and shows him turned, so it is no longer the same view twice. The gate moves clearly at the second push. Still weak: from about 4.3 to 5 s the gate stands ajar beside its post while the caption says 'trapped', and it is shut again after the cut; one bar covers his eye at about 4.4 s; the wave at 6 to 6.8 s is only a little clearer than before."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, the camera ran away to a wall, sky and a cut-off bell, with two tiny brothers at the lower left. Now both stay whole and about twice as large in the last second, with the open gate on the left and the dry stairs on the right. The upper half is still empty brick wall, and the bell is not seen at the end any more."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "climb",
+   "who": "You",
+   "at": 17.6,
+   "code": "DXX",
+   "elbows": "The near elbow bends with the forearm coming forward and up, the elbow itself stays behind; the bend is on the same side in every picture. The whole arm swings from the shoulder, forward and then back.",
+   "hands": "The near hand goes from the hip up to the chest and back past the hip without a jump and without changing its shape. The far hand appears in front when the near one goes back, so the arms are opposite. The near arm is back while the near leg is in front, which is right.",
+   "legs": "The knee bends the right way and the lifted foot lands flat on the next step at about 18.3 s. But the standing foot does not stay where it is: in the larger pictures of 17.85 to 18.3 s it rises off its step at about 17.95 s, while the other foot is already in the air, hangs behind the stone and is back on the step at about 18.15 s. For about a tenth to two tenths of a second he stands on nothing.",
+   "verdict": "wrong",
+   "fix": "Keep the standing foot on its step from 17.9 to 18.2 s; only the heel may come up. If the leg is too short for the height of the body there, lift the body less or later, after the front foot has landed."
+  },
+  {
+   "scene": "climb",
+   "who": "Bro",
+   "at": 18.2,
+   "code": "WGC",
+   "elbows": "Hidden: the arms point towards the camera or lie behind sleeve and splash. No bend to the wrong side is visible.",
+   "hands": "The hand on the right of the picture sinks to the surface when the water rises, turns so that the white sleeve is seen, and comes up again at the end. The other hand stays beside the bar. No clear jump; splash and water cover part of the hands in the middle of the row.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  }
+ ],
+ "say": "All five repairs are visible improvements, but two of them left new faults that should be put right: the water falls at 25.7 s without anybody stepping down, and at about 18 s the climbing brother has both feet in the air for a moment."
+}

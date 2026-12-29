@@ -1,0 +1,11 @@
+{
+ "title": "Engine test wide",
+ "series": "blocky",
+ "blender": "studio/blender/blockywide/film.py",
+ "composition": "none",
+ "plate": "life/blockywide.mp4",
+ "public": [],
+ "overlay": [],
+ "deliver": "out/blockywide",
+ "wide": true
+}

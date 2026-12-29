@@ -1,0 +1,23 @@
+4 item replace block ~13 ~8 ~9 container.0 with minecraft:stick
+5 execute if items block ~13 ~8 ~9 container.* *[!minecraft:custom_data~{nkey:"warden"}] run say NEG_PREDICATE_OK
+5 execute if items block ~13 ~8 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say NEG_PREDICATE_WRONG
+6 item replace block ~13 ~8 ~9 container.0 with minecraft:air
+10 item replace block ~9 ~8 ~9 container.0 with minecraft:brown_banner[minecraft:custom_name={text:"Warden Key",color:"gold",italic:false},minecraft:custom_data={nkey:"warden"},minecraft:lore=[{text:"Null Prison",color:"gray",italic:false}],minecraft:max_stack_size=1]
+11 execute if items block ~9 ~8 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEY_PREDICATE_OK
+12 setblock ~9 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=true]
+32 setblock ~9 ~8 ~10 minecraft:polished_blackstone_button[face=wall,facing=south,powered=false]
+20 execute if items block ~9 ~8 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t20 ins_dropper
+20 execute if items block ~9 ~8 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t20 up_hopper
+20 execute if items block ~9 ~7 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t20 low_hopper
+20 execute if items block ~9 ~7 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t20 ret_dropper
+20 execute as @e[type=item,distance=..30] run say ITEM t20
+60 execute if items block ~9 ~8 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t60 ins_dropper
+60 execute if items block ~9 ~8 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t60 up_hopper
+60 execute if items block ~9 ~7 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t60 low_hopper
+60 execute if items block ~9 ~7 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t60 ret_dropper
+60 execute as @e[type=item,distance=..30] run say ITEM t60
+150 execute if items block ~9 ~8 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t150 ins_dropper
+150 execute if items block ~9 ~8 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t150 up_hopper
+150 execute if items block ~9 ~7 ~8 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t150 low_hopper
+150 execute if items block ~9 ~7 ~9 container.* *[minecraft:custom_data~{nkey:"warden"}] run say KEYAT t150 ret_dropper
+150 execute as @e[type=item,distance=..30] run say ITEM t150

@@ -1,0 +1,1 @@
+give @s minecraft:blue_banner[minecraft:custom_name={text:"Block Key",color:"aqua",italic:false},minecraft:custom_data={pkey:"block"},minecraft:banner_patterns=[{pattern:"minecraft:cross",color:"white"},{pattern:"minecraft:border",color:"black"}],minecraft:lore=[{text:"Cell block, solitary, HQ and office doors",color:"gray",italic:false}],minecraft:max_stack_size=1] 1

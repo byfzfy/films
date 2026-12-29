@@ -1,0 +1,4 @@
+execute in minecraft:overworld run summon item 10000905.0 110.2 9999950.5 {Item:{id:"minecraft:light_gray_banner",count:1},Tags:["np_slide","np_keep","np_story"],Motion:[-0.25d,0.05d,0.0d],Age:-32768s}
+execute in minecraft:overworld run item replace entity @e[type=item,tag=np_slide,limit=1] contents with minecraft:light_gray_banner[minecraft:custom_name={text:"Cell Key",color:"gray",italic:false},minecraft:custom_data={nkey:"cell"},minecraft:banner_patterns=[{pattern:"minecraft:border",color:"black"},{pattern:"minecraft:stripe_center",color:"black"}],minecraft:lore=[{text:"Opens cell doors (flips the lever)",color:"gray",italic:false},{text:"Null Prison",color:"dark_gray",italic:false}]]
+execute in minecraft:overworld run tag @e[tag=np_slide] remove np_slide
+execute in minecraft:overworld run playsound minecraft:item.armor.equip_leather block @a 10000902.5 110 9999950.5 1 0.8

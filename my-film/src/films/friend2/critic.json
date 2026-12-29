@@ -1,0 +1,201 @@
+{
+ "seen": {
+  "pictures": "Strip sheet 1 (whole film, one picture a second, 30 pictures); both limb sheets (13 rows); 14 moments of twelve pictures that together cover 0 to 29.7 s without a gap; 7 closer moments: 9.1-10.3, 14.7-15.5, 16.0-16.65, 19.0-20.0, 23.0-24.4, 26.6-27.2, 29.1-29.78. Only the spoken words, their times and MUSIC.md were read, plus the notes that stand inside script.json; no shot list and no plan.",
+  "from": 0,
+  "to": 29.78,
+  "heard": false
+ },
+ "score": 6.5,
+ "story": "Blue cuts the rope Gold hangs on while Red and Purple pull him up, and it looks like betrayal. Gold lands on a hidden ledge beside Blue's lamp, the cracked rock that carried the rope breaks off and falls, and Blue climbs down to him: he had cut the rope to save him.",
+ "strong": [
+  "0.0-2.0 s: the first picture explains itself without sound: a calm face, a blade on a rope, a small person screaming under it. It is the best composition of the film.",
+  "13.8-15.0 s: the view up the rope from Gold's own hand to Blue's turned-away face. The sentence and the picture say the same thing.",
+  "26.3-27.3 s: the lamp goes onto the empty hook and Blue smiles. Large, warm, easy to read, and it answers the hook shown at 9.3 s."
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 18.3,
+   "to": 20.2,
+   "what": "The rock falls down the right side of the picture, half of it outside the frame, and is gone by about 19.9 s. Gold stands far left and small. Nothing in the picture marks the place where he was hanging, and the cut rope round the rock is a thin line.",
+   "why": "This is the proof that the cut saved him. What is seen is a rock that falls past somebody, not a rock that would have taken him with it. Without sound a stranger can miss the reason for the whole film.",
+   "fix": "Move the camera of the second shot to the right and a little back, so that the whole rock falls through the middle of the picture, exactly over the lamp's column where Gold hung, with the rope round it thicker and its cut end whipping towards the viewer. Keep Gold in the same picture, larger, looking at that end.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "New camera, nearly from the front: the lamp stands left of the middle and the rock now comes down right beside it, through the place where he hung (its path was moved 0.4 m to the left). The rope on it is twice as thick and its cut end whips up towards us. Gold is the same size as before, not larger: closer up, the rock would no longer fit in the picture. The right edge of the rock is still cut off by the frame."}
+  },
+  {
+   "n": 2,
+   "from": 16.04,
+   "to": 16.6,
+   "what": "The rope snaps, but Gold hardly falls. In all pictures from 16.1 to 16.55 s he keeps about the same size and the glow stays right at his feet, at the same distance. Only the camera tilts down, and then a cut shows him standing on the ledge.",
+   "why": "The turn sits on the strongest drop of the song, and there he seems to hang in the air. The viewer does not feel a fall, so the landing has no relief.",
+   "fix": "Let the camera stay on Blue and the blade for the first two or three pictures while Gold drops away fast and gets smaller, with the glow clearly further below him at the start and rushing nearer. Then the cut to the landing.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "The camera stays with Blue and the blade. Gold drops almost twice as fast as a real fall, shrinks to about half his size and reaches the light, which lies 1.2 m deeper in this scene. He begins to fall one picture after the snap."}
+  },
+  {
+   "n": 3,
+   "from": 27.5,
+   "to": 29.78,
+   "what": "Seen from above and behind Gold: his face is hidden, the back of his head is the largest thing in the picture, and a dark wall fills the right third. The two hands come close and then stay almost still from about 29.1 s; they never touch. Blue's knife points out to the side in the brightest free part of the picture.",
+   "why": "The film is about trust that comes back, and the one gesture that shows it is not finished. The knife draws the eye away from the hands. That the open hand leads back into the first picture is a fair idea, but as an ending it feels broken off.",
+   "fix": "Let Gold's hand close round Blue's hand at about 29.0 s and hold it to the last picture; lower the knife behind Blue's leg or put it into the belt. The camera can stay where it is, so the join to the first picture is kept.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "The two hands close round each other at 29.0 s and hold to the last picture, while Blue begins to pull him up. The knife is in Blue's belt from the climb on, so nothing points into the free part of the picture. The camera is unchanged, so Gold's face stays hidden and the wall still fills the right side."}
+  },
+  {
+   "n": 4,
+   "from": 15.0,
+   "to": 16.0,
+   "what": "The caption LOOK AT YOU still stands when the picture cuts back to the view from above, and there Blue's eyes point forward and down, towards Gold and the viewer. For the last second before the snap almost nothing moves except Gold's free arm.",
+   "why": "The sentence says he will not look, and the picture shows him looking. It weakens the best line just before the turn. The stillness itself is a fair held breath; that part is a matter of taste.",
+   "fix": "Turn Blue's eyes and head to the side, towards the rock, from 15.0 s until the snap, and let the caption end with the cut at 15.0 s.",
+   "size": "small",
+   "done": {"state": "fixed", "say": "After the cut Blue's head turns from the fog over to the rock and stays there until after the snap; he never looks at Gold. The caption ends with the cut at 14.9 s, the word 'you' is still being spoken for about 0.2 s after it."}
+  },
+  {
+   "n": 5,
+   "from": 2.2,
+   "to": 4.6,
+   "what": "The wide picture stands for more than two seconds with the same framing. All four people are tiny, Blue and Gold are pressed against the left edge, and the crack in the rock is a small dark zigzag. More than half of the picture is empty cliff and fog.",
+   "why": "It comes right after the strong opening, where people decide to leave. The crack is the most important clue and cannot be read on a phone here; Red's scream belongs to a face of a few pixels.",
+   "fix": "Push in slowly during the shot towards the rock and the two who pull, so that the crack and Red's open mouth are at least twice as large by 'Hold on!', or cut to the closer view of Red at 2.7 s instead of 4.6 s.",
+   "size": "small",
+   "done": {"state": "fixed", "say": "All four are shown for about 0.4 s, then the camera pushes in to the crack, Red and Purple and arrives at 3.7 s. They are about 1.6 times as large as before, not quite double, because the crack and Purple must both stay in the picture."}
+  }
+ ],
+ "movement": [
+  {
+   "scene": "open",
+   "who": "B",
+   "at": 0.3,
+   "code": "ECL",
+   "elbows": "The cutting arm goes from nearly straight to bent and back, always bent to the same side. The other elbow stays high and bent to the outside.",
+   "hands": "The knife stays in the hand and moves across the rope; the other hand stays on its place at the rope.",
+   "legs": "Mostly hidden behind the body and the edge.",
+   "verdict": "right"
+  },
+  {
+   "scene": "open",
+   "who": "G",
+   "at": 1.1,
+   "code": "DSF",
+   "elbows": "The free arm is raised, drops to the side with the forearm hanging down when the strand goes, then rises again. The drop between the second and third picture is very fast, but it goes with the jolt of the rope.",
+   "hands": "The holding hand stays closed round the rope in all pictures.",
+   "legs": "They swing a little with the jolt; the feet are outside the picture.",
+   "verdict": "right"
+  },
+  {
+   "scene": "wide",
+   "who": "G",
+   "at": 3.6,
+   "code": "RPN",
+   "elbows": "The free arm is raised with a small bend that stays on the same side.",
+   "hands": "One hand stays on the rope, the other waves a little above the head.",
+   "legs": "Only the hips and the upper legs are in the row; in the larger pictures they hang and swing slightly.",
+   "verdict": "right"
+  },
+  {
+   "scene": "rise",
+   "who": "G",
+   "at": 7.6,
+   "code": "LAR",
+   "elbows": "The free arm goes from low to straight out to high in one even swing; the forearm leads upwards with a natural bend.",
+   "hands": "The holding hand stays closed round the rope; the free hand keeps its shape.",
+   "legs": "Cut off in the row; in the larger pictures both hang with the knees slightly bent and the feet behind.",
+   "verdict": "right"
+  },
+  {
+   "scene": "snap",
+   "who": "G",
+   "at": 14.9,
+   "code": "YGT",
+   "elbows": "The forearm hangs from a bent elbow and lifts slowly to the side; no change of the bending side.",
+   "hands": "The holding hand stays on the rope; the free hand keeps its shape.",
+   "legs": "Upper legs swing gently; the feet are outside the row.",
+   "verdict": "right"
+  },
+  {
+   "scene": "land",
+   "who": "G",
+   "at": 16.6,
+   "code": "KRB",
+   "elbows": "Both arms are high at the touch-down, then the free arm comes down and carries the body with a slightly bent elbow.",
+   "hands": "The rope stays in one hand, its loose end falls after it; the other hand reaches the snow and stays there.",
+   "legs": "Both feet are on the ground, the knees bend forward into a deep crouch.",
+   "verdict": "right"
+  },
+  {
+   "scene": "break",
+   "who": "R",
+   "at": 18.3,
+   "code": "EYJ",
+   "elbows": "Arms are stretched towards the rope, then bend while he falls back; the supporting arm is bent to the back as it should be.",
+   "hands": "Both hands are at the rope in the first picture; from the third picture the rope is gone, one hand is at the knee, the other goes down to the snow.",
+   "legs": "He goes from leaning back to sitting, the knees bend the right way.",
+   "verdict": "right"
+  },
+  {
+   "scene": "rock",
+   "who": "G",
+   "at": 20.2,
+   "code": "VVR",
+   "elbows": "The raised arm sinks from a strong bend to a wider one on the same side; the other elbow stays bent to the outside.",
+   "hands": "One hand holds the rope in front of the body, the other sinks from the face to the side without a jump.",
+   "legs": "Cut off in the row; in the larger pictures the feet stay in place while he straightens up.",
+   "verdict": "right"
+  },
+  {
+   "scene": "heads",
+   "who": "G",
+   "at": 20.7,
+   "code": "BAX",
+   "elbows": "Seen from behind, the near arm swings back with a bent elbow and then hangs nearly straight; the bend points backwards.",
+   "hands": "Below the edge of the picture for most of the row.",
+   "legs": "Outside the picture, so whether arm and leg are opposite cannot be seen.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "heads",
+   "who": "R",
+   "at": 21.0,
+   "code": "SNA",
+   "elbows": "One arm rises from the edge and waves with a bent elbow, the other stays bent in front; no change of side.",
+   "hands": "The waving hand moves in small steps and keeps its shape.",
+   "legs": "Hidden behind the snow edge.",
+   "verdict": "right"
+  },
+  {
+   "scene": "climb",
+   "who": "B",
+   "at": 24.0,
+   "code": "BSL",
+   "elbows": "They bend to the outside while he climbs and hang down naturally once he stands.",
+   "hands": "The hands move beside the head from place to place without a stone under them: the wall is smooth there. The right hand also holds the open knife, so it cannot grip at all. He looks as if he slides down the wall.",
+   "legs": "The feet step from stone to stone and he comes to stand on the ledge; the knees bend the right way.",
+   "verdict": "wrong",
+   "fix": "Put the knife into the belt for the climb, or let that hand only lean on the wall, and place a visible stone under each hold; each hand must stay on its stone until the next one is reached.",
+   "done": {"state": "fixed", "say": "The knife is in his belt, both hands are free and closed. Beside every step there is now a stone for the hand, in all scenes that show this wall, and each hand rests on its stone until it moves to the next one. Seen on twelve pictures of the scene and one large one."}
+  },
+  {
+   "scene": "lamp",
+   "who": "B",
+   "at": 25.2,
+   "code": "TUU",
+   "elbows": "The arm lies over the knee with a small bend and lifts from the shoulder; the bend stays on the same side.",
+   "hands": "The hand wipes the snow off the lamp, takes it at the top and the lamp goes up with it.",
+   "legs": "He kneels and does not slide; at the end he begins to rise.",
+   "verdict": "right"
+  },
+  {
+   "scene": "hook",
+   "who": "B",
+   "at": 26.4,
+   "code": "FTF",
+   "elbows": "The arm with the lamp is bent to the outside and brings the lamp to the belt; the other arm hangs quietly.",
+   "hands": "The hand stays on the lamp during the row. The knife hand does not move.",
+   "legs": "He stands still with both legs in place.",
+   "verdict": "right"
+  }
+ ]
+}

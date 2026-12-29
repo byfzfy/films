@@ -1,0 +1,105 @@
+"""The Water Climbs When You Climb. All scenes in the order of src/films/auto1225/storyboard.json. Read PLAN.md there first.
+THE RULE: the water stands two steps under your feet.  You on step n: feet at top(n), water at sea(n).  1 waist, 2 chest, 3 shoulders, 0 knees, -1 feet, -2 and -3 under the ledge.
+You always walk on y = YY exactly (then the body glides up the stairs and every foot lands on its own step by itself). A step up or down = a key with the next X(n), .32 to .40 s. No z= needed.
+track() and see() do not know the stairs: write camera points yourself, or use frm()."""
+from cinema import *
+from storykit import P, PO, sym
+BODY = "classic"; SIZE = dict(You=.95, Bro=.74); HEAD, TAIL = .2, .9; VOICE = {}
+GAP = dict(s5=.9, s12=1.3, s13=3.0)          # s5: the water falls unseen. s12: silence before the first step down. s13: the gate opens without words
+RISE, TREAD, YY = .28, .42, -.80             # nearer to the wall the arms go into the stone
+X = lambda n: 1.07 + TREAD * (n + 2)          # middle of step n (n = -2 .. 3); the ledge (-3) is everything left of x .86
+top = lambda n: RISE * (n + 3)
+sea = lambda n: RISE * (n + 1)
+BX, BY = -.135, .17                           # the brother at the gate: his face stands between two bars, his left arm (our right) goes out through the wide gap
+def ground(x, y):
+    """root of You (exactly on YY): a smooth line up the stairs. Every foot: the real step under it"""
+    if x < .60: return 0.
+    if abs(y - YY) < 1e-4: return max(0., min(top(4), RISE * (x - X(-2)) / TREAD + RISE))
+    z = 0.
+    for n in range(-2, 5): e = .86 + TREAD * (n + 2); z += RISE * ss((x - e + .13) / .12)
+    return z
+GROUND = dict(tower=ground)
+def poses():
+    PO.update(
+        # ---- You. Forward = uphill when you face 0, downhill when you face 180. R = the foot and hand near the camera when you face 0
+        liftR=P(hip=(.10, 0, .93), lean=.20, hands=[(.26, .36, 1.02), (-.14, -.38, .88)], feet=[(-.04, .15, 0), (.46, -.15, .14)]),
+        stepR=P(hip=(.18, 0, .93), lean=.22, hands=[(.22, .36, 1.0), (-.12, -.38, .88)], feet=[(-.04, .15, 0), (.50, -.15, 0)]),
+        backlift=P(hip=(.10, 0, .93), lean=.12, yaw=-1.15, nod=.10, lx=-.9, lz=-.6, hands=[(.24, .42, 1.12), (-.10, -.46, 1.0)], feet=[(-.04, .15, 0), (.46, -.15, .12)]),
+        backstep=P(hip=(.16, 0, .93), lean=.10, yaw=-1.15, nod=.10, lx=-.9, lz=-.6, hands=[(.24, .44, 1.14), (-.08, -.48, 1.02)], feet=[(-.04, .15, 0), (.50, -.15, 0)]),
+        lookback=P(lean=.02, yaw=-1.15, nod=.12, lx=-.9, lz=-.7, hands=[(.10, .40, .92), (.02, -.44, .94)]),
+        lookup=P(lean=-.04, nod=-.34, hands=[(.08, .36, .88), (.08, -.36, .88)]),
+        slip1=P(hip=(-.10, 0, .84), lean=-.24, hands=[(.30, .62, 1.52), (.10, -.66, 1.62)], feet=[(.24, .16, .06), (-.10, -.17, 0)]),
+        slip2=P(hip=(-.10, 0, .70), lean=.40, nod=.10, hands=[(.34, .60, 1.12), (.22, -.62, 1.18)], feet=[(.12, .20, 0), (-.12, -.20, 0)]),
+        reachbell=P(hip=(.05, 0, .97), lean=-.02, nod=-.40, hands=[(.02, .38, .86), (.40, -.42, 1.98)], feet=[(-.06, .15, 0), (.10, -.15, 0)]),
+        hangfoot=P(hip=(.04, 0, .93), lean=.12, nod=.42, hands=[(.14, .52, 1.06), (.14, -.52, 1.06)], feet=[(-.05, .15, 0), (.44, -.15, .24)]),
+        lookdown=P(lean=.10, nod=.40, hands=[(.10, .40, .92), (.10, -.40, .92)]),
+        # ---- the brother. L = his left arm, on our right, through the wide gap
+        bars=P(hip=(0, 0, .94), lean=.06, hands=[(.34, .30, 1.18), (.34, -.20, 1.16)], nod=-.08),
+        barsdown=P(hip=(0, 0, .94), lean=.08, hands=[(.34, .30, 1.18), (.34, -.20, 1.16)], nod=.34),
+        reachL=P(hip=(.03, 0, .94), lean=.06, hands=[(.62, .37, 1.62), (.34, -.20, 1.16)], nod=-.16, open=.6),
+        shoutL=P(hip=(.05, 0, .92), lean=.14, hands=[(.70, .38, 1.52), (.36, -.20, 1.14)], nod=-.26, open=1.),
+        pointL=P(hip=(.04, 0, .94), lean=.04, hands=[(.62, .50, 1.34), (.34, -.20, 1.16)], nod=-.10),
+        gatepush=P(hip=(.02, 0, .88), lean=.26, hands=[(.46, .28, 1.10), (.46, -.26, 1.10)], feet=[(.10, .16, 0), (-.34, -.16, 0)], nod=-.10),
+        gateback=P(hip=(-.12, 0, .90), lean=-.14, hands=[(.40, .30, 1.22), (.40, -.28, 1.22)], feet=[(.06, .16, 0), (-.20, -.17, 0)]),
+        chinup=P(hip=(0, 0, .96), lean=-.06, nod=-.44, hands=[(.30, .34, 1.10), (.30, -.24, 1.10)]),
+        handon=P(hip=(.03, 0, .94), lean=.04, nod=-.22, hands=[(.62, .24, 1.36), (.05, -.36, .84)]))
+def frm(at, deg, d, up=0.):
+    """camera place: d metres from the point at, deg degrees from the front to the right, up metres higher"""
+    a = math.radians(deg); return at[0] + math.sin(a) * d, at[1] - math.cos(a) * d, at[2] + up
+def look(at, deg, d, lens, why, up=.3, by=.06, **k): return push(frm(at, deg, d, up), at, lens, why, by=by, **k)
+def still_(at, deg, d, lens, why, up=.3): return hold(frm(at, deg, d, up), at, lens, why)
+def W(level, *more): return [dict(k="water", level=level, area=(64, 64), at=(0, -1), n=170, chop=.22, alpha=.86, cols=("#1c83a4", "#56bfcf", "#fffaf0")), *more]
+def UP(n, t=0.): """the water jumps from step n-1 to n: a little too high, then it settles"""; return [(t, sea(n - 1)), (t + .20, sea(n) + .05), (t + .42, sea(n) - .01), (t + .62, sea(n))]
+def DOWN(n, t=0.): """the water falls from step n+1 to n"""; return [(t, sea(n + 1)), (t + .26, sea(n) - .03), (t + .50, sea(n))]
+def foam(t, n, at=(-.05, -.35), k=1.): """ring of foam and a few drops at the bars"""; return [dict(k="ring", t=t, at=(at[0], at[1], sea(n) + .03), power=.62 * k, size=.10, n=34, dur=.75, cols=["#ffffff", "#e8fbff"]), dict(k="debris", t=t, at=(at[0], at[1], sea(n)), n=26, power=.62 * k, size=.055, dur=.75, cols=["#ffffff", "#bfeef6", "#7fd3e4"])]
+def bro(*keys, pose="bars", a=-76): """the brother at the gate. keys: (second, pose, seconds of change[, degrees])"""; return [(0, pose, BX, BY, a), *[(k[0], k[1], BX, BY, k[3] if len(k) > 3 else a, k[2]) for k in keys]]
+def sh(at, key, cam, act, water, **k): return dict(at=at, key=key, set="tower", cam=cam, act=act, fx=water, look=k.pop("look", "gold"), fstop=k.pop("fstop", 6.3), **k)
+G_ = lambda *v: dict(gate=v[0] if len(v) == 1 else list(v))
+START = (1.45,-.3, 1.62)     # what the first and the last camera look at
+SHOTS = [
+    # ================= s1  You climbed one step. So did the water.
+    sh(0, "start", look(START, 30, 7.7, 48,"you and him in one picture: the distance is the rule", up=.45, by=.05), dict(You=[(0, "backlift", X(0), YY, -40), (.05, "backstep", X(0), YY, -40, .12), (.30, "lookback", X(1), YY, -42, .34)], Bro=bro(pose="reachL")), W([(0, .40), (.24, .61), (.46, .55), (.66, .56)], *foam(.10, 1)), face=dict(You=[(0, "worried"), (.24, "shocked")], Bro="shocked"), eyes=dict(Bro=[(0, "You")]), cheat=False, focus="You", fstop=9),
+    sh(("s1", "So", -.05), "jump", look((.06, 0, 1.12), 24, 3.0, 54, "we go to the one who pays for your step", by=.10), dict(Bro=bro((.25, "barsdown", .22), (.85, "reachL", .30), pose="reachL")), W(sea(1), *foam(-.25, 1)), face=dict(Bro=[(0, "panic"), (.30, "shocked"), (.95, "scared")]), eyes=dict(Bro=[(0, (2.3, -.6, 2.7)), (.25, (0, -.5, .5)), (.85, (2.3, -.6, 2.7))]), focus="Bro"),
+    # ================= s2  Your little brother is trapped. The water holds his gate shut.
+    sh(("s2", "Your", -.05), "trap", look((.02, 0, .98), 20, 4.0, 50, "we see the whole gate: he cannot get out", by=.08), dict(Bro=bro((.30, "gatepush", .26), pose="gateback")), W(sea(1)), parts=G_((0, 0), (.42, 0), (.75, .06), (1.3, .05)), face=dict(Bro=[(0, "scared"), (.30, "determined")]), focus="Bro"),
+    sh(("s2", "The", -.05), "shut", look((.05, -.05, .86), 28, 3.0, 48, "close beside the bars, so we are in there with him", up=.22, by=.10), dict(Bro=bro((.62, "gateback", .18), pose="gatepush")), W(sea(1), *foam(.62, 1, (0, -.5))), parts=G_((0, .05), (.40, .06), (.62, 0)), hit=[.62], hitk=.5, face=dict(Bro=[(0, "determined"), (.64, "scared")]), focus="Bro"),
+    # ================= s3  Three steps up, a bell calls the rescue boat.
+    sh(("s3", "Three", -.05), "goal", push((.10, -3.7, 1.75), (3.0, -.55, 2.75), 31, "over your shoulder: what you see and want", by=.07), dict(You=[(0, "lookup", X(1), YY, 6), (.55, "lookup", X(1), YY, 0, .4)]), W(sea(1)), face=dict(You="hopeful"), focus="You", fstop=11),
+    sh(("s3", "bell", -.08), "bell", crane((2.7, -5.2, 2.35), (4.45, -.6, 3.05), ((2.7, -5.2, 2.7), (4.35, -.6, 3.45)), 46, "the look climbs up the rope to the way out"), {}, W(sea(1)), focus=(3.9, -.6, 3.8), fstop=9),
+    sh(("s3", "rescue", -.05), "two", look((1.35, -.3, 1.86), 28, 5.6, 48, "you step to the goal and he sinks deeper behind you", up=.4), dict(You=[(0, "lookup", X(1), YY, -8), (.12, "stepR", X(1), YY, -8, .20), (.42, "lookup", X(2), YY, -8, .34)], Bro=bro((.70, "reachL", .25), pose="bars")), W(UP(2, .36), *foam(.40, 2)), face=dict(You="determined", Bro=[(0, "scared"), (.55, "panic")]), eyes=dict(Bro=[(0, "You")]), focus="You", fstop=9),
+    # ================= s4  But you slip back down one.
+    sh(("s4", "But", -.05), "slip", look((2.42, -.6, 2.02), 18, 4.7, 48, "near on you, so we lose the step with you", by=.05), dict(You=[(0, "stepR", X(2), YY, -12), (.20, "slip1", X(2), YY, -14, .18), (.52, "slip2", X(1), YY, -22, .26)]), W(sea(2)), wet=sea(2), hit=[.78], hitk=.6, face=dict(You=[(0, "determined"), (.24, "shocked")]), focus="You"),
+    sh(("s4", "one", .0), "drop", still_((.58, 0, .98), 14, 3.9, 50, "a still picture: only the water moves, and only he and we see it"), dict(Bro=bro((.55, "bars", .3, -52), pose="bars")), W(DOWN(1, .10)), wet=sea(2), face=dict(Bro=[(0, "scared"), (.45, "shocked")]), eyes=dict(Bro=[(0, (2.3, -.6, 2.7)), (.45, (1.3, -.1, .75))]), focus="Bro"),
+    # ================= s5  "Come down!" he shouts. "Come down!"
+    sh(("s5", "Come", -.10), "shout", look((.10, 0, 1.18), 24, 2.8, 52, "nearer: he has something to say to us", by=.16), dict(Bro=bro((.12, "shoutL", .20), pose="bars")), W(sea(1)), wet=sea(2), face=dict(Bro=[(0, "shocked"), (.12, "panic")]), eyes=dict(Bro=[(0, (1.3, -.1, .75)), (.10, (2.3, -.6, 2.7))]), focus="Bro"),
+    sh(("s5", "shouts", .10), "hear", look((2.30, -.6, 2.52), 0, 3.2, 54, "his voice reaches you, we wait for your face", by=.08), dict(You=[(0, "idle", X(1), YY, -40), (.18, "lookback", X(1), YY, -46, .35)]), W(sea(1)), wet=sea(2), face=dict(You=[(0, "neutral"), (.40, "sad")]), cheat=False, focus="You"),
+    # ================= s6  He thinks you're leaving him. So you climb faster.
+    sh(("s6", "He", -.05), "think", look((1.42, -.3, 1.95), 33, 5.2, 48, "both in one picture: you read him wrong", up=.35), dict(You=[(0, "lookback", X(1), YY, -46), (1.05, "idle", X(1), YY, -14, .35)], Bro=bro((.5, "reachL", .2), (.9, "shoutL", .2), pose="shoutL")), W(sea(1)), wet=sea(2), gest=dict(You=[(.15, "shake")]), face=dict(You=[(0, "sad"), (1.10, "determined")], Bro="panic"), eyes=dict(Bro=[(0, "You")]), cheat=False, focus="You", fstop=9),
+    sh(("s6", "So", -.05), "climb", pull(frm((1.75, -.4, 2.0), 24, 4.7, .3), (1.75, -.4, 2.0), 48, "we go up with you and he gets smaller", by=.16), dict(You=[(0, "idle", X(1), YY, -10), (.12, "lookup", X(1), YY, -4, .3), (.72, "liftR", X(1), YY, -4, .24)], Bro=bro(pose="shoutL")), W(sea(1)), wet=sea(2), face=dict(You="determined", Bro="panic"), eyes=dict(Bro=[(0, "You")]), focus="You", fstop=9),
+    # ================= s7  Two steps left. The water's at his chest.
+    sh(("s7", "Two", -.05), "steptwo", still_((2.62, -.75, 1.72), 14, 2.9, 46, "still and low: the shoe on the stone is the blow", up=.05), dict(You=[(0, "liftR", X(1), YY, -4), (.06, "stepR", X(1), YY, -4, .12), (.32, "stepR", X(2), YY, -4, .32), (.62, "lookup", X(2), YY, -4, .25)]), W(UP(2, .16)), wet=sea(2), hit=[.18], hitk=.4, look="late", face=dict(You="determined"), focus="You"),
+    sh(("s7", "The", -.05), "chest", look((.22, 0, 1.06), 22, 3.1, 52, "low along the water: it takes the line and his chest", up=.12, by=.10), dict(Bro=bro((.55, "chinup", .3), pose="bars")), W(UP(2, .10), *foam(.18, 2)), wet=sea(2), look="late", face=dict(Bro=[(0, "panic"), (.35, "scared")]), eyes=dict(Bro=[(0, (2.7, -.6, 3.0))]), focus="Bro"),
+    # ================= s8  One step left. It's at his shoulders.
+    sh(("s8", "One", -.05), "last", push((4.70, -3.1, 4.75), (2.55, -.5, 2.1), 28, "from the bell down: rope, hand, you and far below him", by=.05), dict(You=[(0, "stepR", X(2), YY, -6), (.06, "lookup", X(3), YY, -10, .32), (.50, "reachbell", X(3), YY, -14, .30)], Bro=bro(pose="chinup")), W(UP(3, .20), *foam(.28, 3)), wet=sea(3), look="late", face=dict(You=[(0, "determined"), (.55, "hopeful")], Bro="panic"), eyes=dict(You=[(.3, (3.86, -.6, 2.8))]), focus="You", fstop=11),
+    sh(("s8", "It's", -.05), "neck", look((.02, .05, 1.27), 18, 2.3, 54, "so near that we hold our breath with him", up=.16, by=.12), dict(Bro=bro((.4, "chinup", .3, -70), pose="chinup")), W([(0, sea(3)), (.5, sea(3) + .02), (1.1, sea(3))]), wet=sea(3), look="late", face=dict(Bro=[(0, "panic"), (.45, "scared")]), eyes=dict(Bro=[(0, (3.1, -.6, 3.2))]), focus="Bro", fstop=4.5),
+    # ================= s9  You look back. He isn't reaching for you. He's pointing.
+    sh(("s9", "You", -.05), "back", look((2.95, -.6, 2.45), 10, 4.7, 48, "your foot goes back without you knowing what it does", by=.05), dict(You=[(0, "reachbell", X(3), YY, -14), (.12, "lookback", X(3), YY, -48, .34), (.62, "lookback", X(2), YY, -58, .34)]), W([(0, sea(3)), (.80, sea(3)), (1.06, sea(2)), (1.4, sea(2))]), wet=sea(3), look="late", face=dict(You=[(0, "hopeful"), (.30, "worried")]), cheat=False, focus="You"),
+    sh(("s9", "He", -.05), "notreach", push((1.62, -2.55, 2.05), (.22, 0, 1.12), 44, "from your eyes to him: we look again, longer", by=.20), dict(Bro=bro((.95, "pointL", .35), pose="shoutL")), W(DOWN(2, .06)), wet=sea(3), look="late", face=dict(Bro=[(0, "panic"), (.95, "worried")]), eyes=dict(Bro=[(0, (2.7, -.6, 3.0)), (.9, (1.4, -.1, 1.0))]), focus="Bro"),
+    sh(("s9", "He's", -.05), "point", still_((.56, -.05, 1.12), 20, 4.5, 52, "the arm stands still, so the picture does too"), dict(Bro=bro((.5, "pointL", .3, -66), pose="pointL")), W(sea(2)), wet=sea(3), look="late", face=dict(Bro=[(0, "worried"), (.35, "hopeful")]), eyes=dict(Bro=[(0, (1.4, -.1, 1.0)), (.35, (2.7, -.6, 3.0))]), focus="Bro"),
+    # ================= s10  The water went down when you did.
+    sh(("s10", "The", -.05), "line", look((1.42, -.02, .98), 12, 2.5, 50, "the clue alone: dark stone over the water", up=.10, by=.12), {}, W(sea(2)), wet=sea(3), look="late", focus=(1.42, 0, 1.0)),
+    sh(("s10", "when", -.05), "know", orbit((X(2), YY, 2.93), "the world turns a little while you understand", -22, 4, r=2.7, h=2.93, z=(.05, .05), lens=54), dict(You=[(0, "lookdown", X(2), YY, -72), (.35, "lookback", X(2), YY, -58, .3)]), W(sea(2)), wet=sea(3), look="late", face=dict(You=[(0, "confused"), (("s10", "did", 0), "shocked")]), cheat=False, focus="You", fstop=4.5),
+    # ================= s11  The bell is two steps away. But you turn around.
+    sh(("s11", "The", -.05), "choose", still_((2.15, -.4, 2.12), 10, 10.0, 40, "a choice needs no movement: both ends of the stairs in one picture", up=.5), dict(You=[(0, "lookup", X(2), YY, -14)], Bro=bro((.6, "pointL", .3), pose="bars")), W(sea(2)), wet=sea(3), face=dict(You="sad", Bro="hopeful"), eyes=dict(Bro=[(0, "You")]), focus="You", fstop=16),
+    sh(("s11", "But", -.05), "turnaway", push((-.35, -3.75, 1.45), (2.85, -.55, 2.62), 36, "from the water up at you: you turn to us and to it", by=.08), dict(You=[(0, "lookup", X(2), YY, -30), (.20, "idle", X(2), YY, -165, .55)]), W(sea(2)), wet=sea(3), face=dict(You=[(0, "sad"), (.55, "determined")]), focus="You", fstop=9),
+    sh(("s11", ">", .12), "hang", look((2.45, -.7, 1.72), -34, 3.9, 46, "very slowly nearer: will it work?", up=.10, by=.08), dict(You=[(0, "idle", X(2), YY, -165), (.25, "hangfoot", X(2), YY, -168, .45)]), W(sea(2)), wet=sea(3), face=dict(You=[(0, "determined"), (.35, "scared")]), focus="You"),
+    # ================= s12  You walk down, straight at the water.
+    sh(("s12", "You", -.05), "down", pull((-.05, -3.5, 1.50), (2.40, -.6, 2.00), 38, "backwards in front of your feet, the water between us", by=.05), dict(You=[(0, "hangfoot", X(2), YY, -168), (.08, "stepR", X(2), YY, -168, .14), (.36, "lookdown", X(1), YY, -165, .36)]), W(DOWN(1, .18)), wet=sea(3), lines=[sea(2)], face=dict(You=[(0, "scared"), (.60, "shocked")]), focus="You", fstop=9),
+    sh(("s12", "straight", -.05), "water", look((1.55, -.7, 1.02), -14, 3.9, 46, "low beside your shoes: the water runs from them", up=.18, by=.05), dict(You=[(0, "lookdown", X(1), YY, -168), (.22, "stepR", X(1), YY, -168, .20), (.50, "lookdown", X(0), YY, -168, .34)]), W(DOWN(0, .40)), wet=sea(3), lines=[sea(2), sea(1)], face=dict(You="hopeful"), focus=(1.6, -.9, .9), fstop=9),
+    sh(("s12", ">", .02), "drain", look((.42, -.1, 1.12), 20, 5.9, 48, "on him: knees, feet, stone, he comes free", by=.06), dict(Bro=bro((.75, "bars", .3), pose="barsdown"), You=[(0, "lookdown", X(0), YY, -170), (.10, "lookdown", X(-1), YY, -170, .36), (.75, "lookdown", X(-2), YY, -170, .36)]), W([(0, sea(0)), (.20, sea(0)), (.46, sea(-1)), (.85, sea(-1)), (1.15, sea(-2))]), wet=sea(3), lines=[sea(2), sea(1), sea(0)], face=dict(Bro=[(0, "scared"), (.55, "hopeful")], You="hopeful"), focus="Bro", fstop=9),
+    sh(("s12", ">", 1.42), "open", still_((.32, -.45, 1.10), 16, 6.3, 46, "nothing moves but the gate: it opens by itself", up=.45), dict(You=[(0, "lookdown", X(-2), YY, -172), (.12, "idle", X(-2), YY, -178, .40)], Bro=bro((.25, "idle", .3), pose="bars")), W(sea(-2)), wet=sea(3), lines=[sea(2), sea(1), sea(0)], parts=G_((0, 0), (.45, 0), (1.35, 1)), face=dict(You="hopeful", Bro=[(0, "hopeful"), (.60, "shocked")]), eyes=dict(You=[(0, "Bro")]), focus="Bro", fstop=9),
+    # ================= s13  He wasn't calling for help. He was telling you how.
+    sh(("s13", "He", -.05), "out", look((.20, -.6, 1.12), 8, 5.7, 46, "we stay with both while he comes to you", by=.08), dict(You=[(0, "idle", X(-2), YY, -178), (.06, "idle", .50, YY, -188, .55)], Bro=[(0, "idle", BX, BY, -76), (.15, "idle", -.50, YY, -10, .85), (1.15, "handon", -.50, YY, 0, .35)]), W(DOWN(-3, .30)), wet=sea(3), lines=[sea(2), sea(1), sea(0)], parts=G_(1), face=dict(You=[(0, "hopeful"), (1.2, "relieved")], Bro=[(0, "hopeful"), (1.0, "happy")]), eyes=dict(You=[(0, "Bro")], Bro=[(0, "You")]), focus="You", fstop=9),
+    sh(("s13", "telling", -.35), "end", pull(frm((.30, -.6, 1.45), 14, 5.9, .4), (.42, -.6, 1.50), 42,"back to the place of the first picture, now both on one step", by=.28), dict(You=[(0, "idle", .50, YY, -188)], Bro=[(0, "handon", -.50, YY, 0)]), W(sea(-3)), wet=sea(3), lines=[sea(2), sea(1), sea(0)], parts=G_(1), face=dict(You="happy", Bro="happy"), eyes=dict(You=[(0, "Bro")], Bro=[(0, "You")]), focus="You", fstop=16),
+]
+import run_arms; run_arms.on(globals())

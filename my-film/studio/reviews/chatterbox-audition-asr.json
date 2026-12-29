@@ -1,0 +1,338 @@
+{
+  "lines": 24,
+  "pass": 18,
+  "results": [
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-sad_t0.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.76,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-sad_t1.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.64,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-relief_t0.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan. I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.32,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-relief_t1.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan. I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.16,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-determined_t0.wav",
+      "expected": "Then I'll protect what's left. Every last block.",
+      "heard": "Then I'll protect what's left, every last block",
+      "wer": 0.0,
+      "duration_s": 3.2,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-determined_t1.wav",
+      "expected": "Then I'll protect what's left. Every last block.",
+      "heard": "Then I'll protect what's left, every last block.",
+      "wer": 0.0,
+      "duration_s": 3.12,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-fear_t0.wav",
+      "expected": "No. No, no, not him. Get down!",
+      "heard": "No, no, no, not him! Get down!",
+      "wer": 0.0,
+      "duration_s": 2.84,
+      "issues": [
+        {
+          "type": "repeated_words",
+          "words": [
+            "no",
+            "no"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-wemmbu-fear_t1.wav",
+      "expected": "No. No, no, not him. Get down!",
+      "heard": "No, no, no, not him, get down!",
+      "wer": 0.0,
+      "duration_s": 2.68,
+      "issues": [
+        {
+          "type": "repeated_words",
+          "words": [
+            "no",
+            "no"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-calm_t0.wav",
+      "expected": "Because you'd stay for me. That's how this works.",
+      "heard": "Because you'd stay for me, that's how this works",
+      "wer": 0.0,
+      "duration_s": 2.5,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-calm_t1.wav",
+      "expected": "Because you'd stay for me. That's how this works.",
+      "heard": "Because you'd stay for me. That's how this works.",
+      "wer": 0.0,
+      "duration_s": 2.62,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-happy_t0.wav",
+      "expected": "Bread! I found bread! Okay, half for you.",
+      "heard": "Red, I found bread, okay, half for you",
+      "wer": 0.125,
+      "duration_s": 2.58,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "bread",
+              "heard": "red"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Red,"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-happy_t1.wav",
+      "expected": "Bread! I found bread! Okay, half for you.",
+      "heard": "Red, I found bread, okay half for you",
+      "wer": 0.125,
+      "duration_s": 2.7,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "bread",
+              "heard": "red"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Red,"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-urgent_t0.wav",
+      "expected": "Wemmbu... run! The wall won't hold!",
+      "heard": "Wembu, run, the wall won't hold.",
+      "wer": 0.167,
+      "duration_s": 2.06,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "wemmbu",
+              "heard": "wembu"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Wembu,"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-eggchan-urgent_t1.wav",
+      "expected": "Wemmbu... run! The wall won't hold!",
+      "heard": "Spembo, run, the wall won't hold",
+      "wer": 0.167,
+      "duration_s": 2.02,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "wemmbu",
+              "heard": "spembo"
+            }
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-halastair-calm_t0.wav",
+      "expected": "Power is shaped by purpose. Never forget yours.",
+      "heard": "Power is shaped by purpose. Never forget yours.",
+      "wer": 0.0,
+      "duration_s": 3.46,
+      "issues": [
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "shaped"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-halastair-calm_t1.wav",
+      "expected": "Power is shaped by purpose. Never forget yours.",
+      "heard": "Power is shaked by purpose. Never forget yours.",
+      "wer": 0.125,
+      "duration_s": 3.38,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "shaped",
+              "heard": "shaked"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "shaked"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-spoke-threat_t0.wav",
+      "expected": "You built your home on borrowed time.",
+      "heard": "You built your home on borrowed time",
+      "wer": 0.0,
+      "duration_s": 2.24,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-spoke-threat_t1.wav",
+      "expected": "You built your home on borrowed time.",
+      "heard": "You built your home on borrowed time",
+      "wer": 0.0,
+      "duration_s": 2.08,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-null-whisper_t0.wav",
+      "expected": "I have waited longer than your world has existed.",
+      "heard": "I have waited longer than your world has existed",
+      "wer": 0.0,
+      "duration_s": 3.74,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-null-whisper_t1.wav",
+      "expected": "I have waited longer than your world has existed.",
+      "heard": "I have waited longer than your world has existed",
+      "wer": 0.0,
+      "duration_s": 3.62,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-clown-mocking_t0.wav",
+      "expected": "Ladies and gentlemen, the hero has arrived! Ha!",
+      "heard": "Ladies and gentlemen, the hero has arrived! Ha ha!",
+      "wer": 0.125,
+      "duration_s": 3.2,
+      "issues": [
+        {
+          "type": "extra_words",
+          "words": [
+            "ha"
+          ]
+        },
+        {
+          "type": "repeated_words",
+          "words": [
+            "ha"
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Ha"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-clown-mocking_t1.wav",
+      "expected": "Ladies and gentlemen, the hero has arrived! Ha!",
+      "heard": "Ladies and gentlemen, the hero has arrived, ha!",
+      "wer": 0.0,
+      "duration_s": 2.88,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-narrator-calm_t0.wav",
+      "expected": "When the world turned against him, one friend stayed.",
+      "heard": "When the world turned against him, one friend stayed.",
+      "wer": 0.0,
+      "duration_s": 3.42,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/chatterbox\\aud-narrator-calm_t1.wav",
+      "expected": "When the world turned against him, one friend stayed.",
+      "heard": "When the world turned against him, one friend stayed.",
+      "wer": 0.0,
+      "duration_s": 3.18,
+      "issues": [],
+      "verdict": "PASS"
+    }
+  ]
+}

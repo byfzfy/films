@@ -1,0 +1,1390 @@
+{
+ "note": "Idea database for the channel. All scores and totals are EDITORIAL ESTIMATES made by Claude, not measurements and not predictions of views. View counts inside 'evidence' were read on public pages on the date given. 'No match found' means only that the named searches did not show one. Status 'made' covers videos that are public, scheduled, on hold or older films: never propose them again. Manage with studio/tools/ideas.py. 'titles', 'cover' and 'test' are Claude's suggestions; 'crowd' is what a YouTube search showed on its read date.",
+ "updated": "2026-12-22",
+ "weights": {
+  "originality": 0.12,
+  "hook": 0.16,
+  "audience_relevance": 0.1,
+  "curiosity": 0.14,
+  "emotion": 0.12,
+  "retention": 0.16,
+  "animation": 0.06,
+  "thumbnail": 0.08,
+  "production_ease": 0.06
+ },
+ "ideas": [
+  {
+   "id": "street-dark",
+   "title": "What If The Dark Was Coming Down Your Street?",
+   "logline": "In a storm the houses on your road lose their windows one at a time, closer and closer, while a breathing machine upstairs keeps Grandpa alive.",
+   "hook": {
+    "first_line": "Three houses from yours, every light just died.",
+    "first_frame": "Night storm, the third house along fills the middle of the picture, half its windows black, the last orange one dying."
+   },
+   "trap": "The dark is one house away and Grandpa's machine is nearly out of power.",
+   "twist": "Nobody was taken. The storm left one thin wire, and every neighbour switched off so the power would reach Grandpa. Your own lamps nearly stopped him.",
+   "last_line": "Nothing took their lights. They gave them to him.",
+   "scores": {
+    "originality": 50,
+    "hook": 80,
+    "audience_relevance": 72,
+    "curiosity": 84,
+    "emotion": 88,
+    "retention": 82,
+    "animation": 76,
+    "thumbnail": 82,
+    "production_ease": 62
+   },
+   "total": 76.3,
+   "status": "new",
+   "similar_to": "blank60 (night, light and dark, a kindness reveal)",
+   "evidence": "Premise is crowded: small horror Shorts at about 1K to 1.2K, https://www.youtube.com/results?search_query=every+house+on+my+street+goes+dark+one+by+one+toward+mine+animated+story, and one long horror video at 147K, https://www.youtube.com/watch?v=vuRR6BYq-QM, where neighbours go dark to hide from a creature. Also near: https://www.youtube.com/watch?v=Qmj09nPn08c (1 view), https://www.youtube.com/watch?v=BkhcJHkW6Dg (18 views), https://www.youtube.com/watch?v=pgpHMfki0xQ (425 views). Neighbours giving their power to a breathing machine: no match found in 5 queries on 2026-12-22. Originality lowered from 60 to 50 after opening the 147K video (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Every Light On Your Street Goes Out. Yours Is Last.",
+    "The Dark Is Three Houses Away"
+   ],
+   "cover": "A row of black houses and one last orange window with a boy in it. Big words: YOU'RE NEXT.",
+   "crowd": {
+    "level": "many",
+    "text": "10 or more small horror versions at about 1K to 1.2K views, and one long horror video at 147K. Our twist, neighbours switching off to keep a machine running, showed no match in 5 searches",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "silent-call",
+   "title": "What If Your Future Self Called And Said Nothing?",
+   "logline": "On your eighteenth birthday an old you rings for ten seconds, and all you hear is breathing and your mother singing in the kitchen.",
+   "hook": {
+    "first_line": "Your future self is calling. He isn't speaking.",
+    "first_frame": "A phone buzzing hard on a kitchen table, your own old face on the screen, eyes wet."
+   },
+   "trap": "Ten seconds, one call per life, and you decide the silence means you die young.",
+   "twist": "Years later you make the call. You could warn him about anything, but you hear your mother singing behind him, and you just listen.",
+   "last_line": "You had ten seconds. You spent them on her voice.",
+   "scores": {
+    "originality": 62,
+    "hook": 72,
+    "audience_relevance": 72,
+    "curiosity": 82,
+    "emotion": 93,
+    "retention": 72,
+    "animation": 48,
+    "thumbnail": 60,
+    "production_ease": 80
+   },
+   "total": 72.8,
+   "status": "new",
+   "similar_to": "lies (one person at several ages)",
+   "evidence": "A future-self birthday call exists at 31 views with a different twist, https://www.youtube.com/watch?v=R44t1PGF6Pc (read 2026-12-22). Twist not searched separately.",
+   "created": "2026-12-22",
+   "titles": [
+    "Your Future Self Called. They Couldn't Speak.",
+    "Ten Seconds From Your Own Future"
+   ],
+   "cover": "An old face on a buzzing phone, the same eyes as the boy. Big words: IT'S YOU.",
+   "crowd": {
+    "level": "few",
+    "text": "A birthday call from the future exists at 31 views, with another twist",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "fog-rope",
+   "title": "What If You Could Never Let Go Of The Rope?",
+   "logline": "Your team pulls against something hidden in the fog, and each time it wins a pull another friend slides forward.",
+   "hook": {
+    "first_line": "Something in the fog is pulling you in.",
+    "first_frame": "You, heels carving dirt, rope snapping tight into a white wall of fog."
+   },
+   "trap": "The line in the dirt is a metre away and the rope is burning your hands.",
+   "twist": "The fog clears behind you, not in front: you are the ones standing on the edge, and the other side was hauling you back from it.",
+   "last_line": "It was never trying to take you. It was holding on.",
+   "scores": {
+    "originality": 40,
+    "hook": 84,
+    "audience_relevance": 64,
+    "curiosity": 82,
+    "emotion": 70,
+    "retention": 82,
+    "animation": 82,
+    "thumbnail": 82,
+    "production_ease": 72
+   },
+   "total": 73.4,
+   "status": "new",
+   "similar_to": "friends (falling edge, holding on)",
+   "evidence": "Premise is a proven hit and taken: 'This Town Plays TUG OF WAR With Something In The Fog', 3.6M, 1 month old, plus an 860K version (2 days old) and its part 2 at 265K, https://www.youtube.com/results?search_query=in+this+town+tug+of+war+rope+who+is+on+the+other+side+story+roblox and https://www.youtube.com/results?search_query=tug+of+war+against+something+in+the+fog+cliff+animated+story (read 2026-12-22). Whether its twist matches ours was not checked: check before use.",
+   "created": "2026-12-22",
+   "titles": [
+    "Something In The Fog Is Pulling Back",
+    "If You Let Go, They Win"
+   ],
+   "cover": "Heels in the dirt, a tight rope going into white fog. Big words: DON'T LET GO.",
+   "crowd": {
+    "level": "taken",
+    "text": "A 3.6M hit one month old, then an 860K version, and many copies at 1K to 2K",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "window-copy",
+   "title": "What If The Kid Across The Street Copied You?",
+   "logline": "A boy in the opposite window mirrors every move you make, until the night he keeps one hand flat on the glass.",
+   "hook": {
+    "first_line": "He copies everything you do. Tonight, he stopped.",
+    "first_frame": "Two lit windows facing each other, two identical raised arms; one arm drops."
+   },
+   "trap": "His room is filling with smoke and he cannot shout through the glass.",
+   "twist": "He was deaf and copying you was how he said hello. You sign it back, and he follows your hands to the way out.",
+   "last_line": "He wasn't copying you. He was talking to you.",
+   "scores": {
+    "originality": 56,
+    "hook": 74,
+    "audience_relevance": 68,
+    "curiosity": 82,
+    "emotion": 82,
+    "retention": 74,
+    "animation": 72,
+    "thumbnail": 72,
+    "production_ease": 70
+   },
+   "total": 72.8,
+   "status": "new",
+   "similar_to": "blank (a figure that mirrors you)",
+   "evidence": "Copycat neighbour videos exist at about 1K views, all seen as horror or jokes by title, https://www.youtube.com/results?search_query=kid+in+the+window+across+the+street+copies+everything+I+do+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "The Kid Across The Street Copies Everything You Do",
+    "Then One Night He Stopped Copying"
+   ],
+   "cover": "Two lit windows, two raised arms, one arm down. Big words: HE STOPPED.",
+   "crowd": {
+    "level": "few",
+    "text": "Copycat neighbour videos at about 1K views, all horror or jokes by title",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "year-photo",
+   "title": "What If You Were Missing From Next Year's Photo?",
+   "logline": "An old camera prints the family picture from one year ahead, and there is a gap where you stand.",
+   "hook": {
+    "first_line": "This photo is from next year. You're not in it.",
+    "first_frame": "A photo sliding out of a camera: a smiling family and an empty space shaped like you."
+   },
+   "trap": "Twelve months of trying to stay safe while the gap never fills.",
+   "twist": "Dad was never in the old photos because he was taking them. Next year his hands shake, so you take over.",
+   "last_line": "You weren't gone. You were holding the camera.",
+   "scores": {
+    "originality": 40,
+    "hook": 78,
+    "audience_relevance": 70,
+    "curiosity": 82,
+    "emotion": 84,
+    "retention": 70,
+    "animation": 50,
+    "thumbnail": 76,
+    "production_ease": 80
+   },
+   "total": 70.9,
+   "status": "new",
+   "similar_to": "pal-bday (family room, someone missing)",
+   "evidence": "'Dad missing from every photo' already told several times, 763 to 7K views, https://www.youtube.com/results?search_query=next+year+family+photo+I+am+missing+because+I+hold+the+camera+dad+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Next Year's Photo Has A Gap Where You Stand",
+    "You Are Not In Next Year's Picture"
+   ],
+   "cover": "A family photo with a boy-shaped hole. Big words: WHERE ARE YOU?",
+   "crowd": {
+    "level": "some",
+    "text": "The parent missing from the photos was told 8 or more times, up to 7K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "red-shoe",
+   "title": "What If The Lost Box Showed Tomorrow?",
+   "logline": "The school lost and found box only holds things nobody has lost yet, and this morning it holds a small red boot with ice on it.",
+   "hook": {
+    "first_line": "This box shows what gets lost tomorrow.",
+    "first_frame": "Your hand pulling a frozen red boot out of a glowing box."
+   },
+   "trap": "Pond ice, a whole school, and only one pair of red boots.",
+   "twist": "You drag the child out by the arms and the boot stays under the ice, exactly as the box said.",
+   "last_line": "It only ever said the boot.",
+   "scores": {
+    "originality": 38,
+    "hook": 74,
+    "audience_relevance": 70,
+    "curiosity": 80,
+    "emotion": 78,
+    "retention": 78,
+    "animation": 70,
+    "thumbnail": 70,
+    "production_ease": 58
+   },
+   "total": 69.7,
+   "status": "new",
+   "similar_to": "blank60 (saving a small child)",
+   "evidence": "Lost-and-found that returns things early exists, 897 views, https://www.youtube.com/watch?v=SEWkPK2EYMk (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "The Lost Box Knows What You Lose Tomorrow",
+    "This Boot Has Not Been Lost Yet"
+   ],
+   "cover": "A frozen red boot lifted out of a glowing box. Big words: TOMORROW.",
+   "crowd": {
+    "level": "few",
+    "text": "A lost-and-found that returns things early exists at 897 views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "last-pick",
+   "title": "What If Being Picked Last Made You Vanish?",
+   "logline": "Your best friend is captain and every player he chooses walks through the gym door and never returns.",
+   "hook": {
+    "first_line": "Your best friend won't pick you. He's crying.",
+    "first_frame": "A captain's finger moving along a shrinking line and stopping past you."
+   },
+   "trap": "One name left in his hand and the lights over the line going out.",
+   "twist": "Being picked was the punishment. He was spending every other choice first to keep you out of that door.",
+   "last_line": "He wasn't leaving you out. He was keeping you.",
+   "scores": {
+    "originality": 34,
+    "hook": 76,
+    "audience_relevance": 86,
+    "curiosity": 78,
+    "emotion": 74,
+    "retention": 74,
+    "animation": 62,
+    "thumbnail": 64,
+    "production_ease": 64
+   },
+   "total": 69.2,
+   "status": "new",
+   "similar_to": "trap (one by one elimination)",
+   "evidence": "Picked-last-vanishes is heavily used, 997 to 11K views, https://www.youtube.com/results?search_query=picked+last+in+gym+everyone+picked+vanishes+best+friend+captain+story+roblox (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Everyone He Picked Disappeared",
+    "Being Picked Last Saved You"
+   ],
+   "cover": "A captain's finger moving past the boy. Big words: NOT YOU.",
+   "crowd": {
+    "level": "many",
+    "text": "12 or more versions, up to 11K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "age-lift",
+   "title": "What If Every Floor Made You A Year Older?",
+   "logline": "The lift stops once for each birthday and a stranger who never speaks rides beside you the whole way up.",
+   "hook": {
+    "first_line": "Every floor makes you a year older.",
+    "first_frame": "Lift doors shutting on a child and opening on a teenager in the same clothes."
+   },
+   "trap": "The button is stuck and the numbers keep climbing.",
+   "twist": "The stranger got younger by a year on each floor. He was handing you his, to see you grown.",
+   "last_line": "He got on as your father. He got off as a boy.",
+   "scores": {
+    "originality": 38,
+    "hook": 78,
+    "audience_relevance": 66,
+    "curiosity": 76,
+    "emotion": 78,
+    "retention": 74,
+    "animation": 78,
+    "thumbnail": 72,
+    "production_ease": 72
+   },
+   "total": 70.2,
+   "status": "new",
+   "similar_to": "lies (ageing on a counter)",
+   "evidence": "Lift-of-ages premise is common, up to 5.7K views, https://www.youtube.com/results?search_query=elevator+every+floor+is+an+age+of+your+life+dad+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "This Lift Makes You A Year Older Every Floor",
+    "Never Press The Top Floor"
+   ],
+   "cover": "Lift doors with a child on one side and a teenager on the other. Big words: FLOOR 18.",
+   "crowd": {
+    "level": "many",
+    "text": "10 or more versions, up to 5.7K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "sky-claw",
+   "title": "What If A Giant Claw Took One Person A Day?",
+   "logline": "A metal claw drops from the clouds each noon, grabs somebody, and today it has slipped off you twice.",
+   "hook": {
+    "first_line": "The claw missed you. It's coming back.",
+    "first_frame": "Huge steel claw closing round you and slipping off."
+   },
+   "trap": "It has one coin left, and you are chained to a lamp post to stay.",
+   "twist": "Above the glass is home. You are all lost toys and someone small has spent everything trying to get you back.",
+   "last_line": "Nobody was being taken. They were being won back.",
+   "scores": {
+    "originality": 32,
+    "hook": 84,
+    "audience_relevance": 64,
+    "curiosity": 78,
+    "emotion": 72,
+    "retention": 78,
+    "animation": 80,
+    "thumbnail": 86,
+    "production_ease": 50
+   },
+   "total": 70.4,
+   "status": "new",
+   "similar_to": "trap",
+   "evidence": "Very crowded this week, 1K to 13K views, https://www.youtube.com/results?search_query=in+this+town+giant+claw+machine+grabs+people+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "A Claw Takes One Person Every Day At Noon",
+    "The Claw Missed You Twice"
+   ],
+   "cover": "A steel claw closing around a boy. Big words: 12:00.",
+   "crowd": {
+    "level": "taken",
+    "text": "14 or more versions in about a week, 649 to 13K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "globe-street",
+   "title": "What If You Found Your Street In A Snow Globe?",
+   "logline": "A shop globe holds your road, your house and a tiny you, looking up at a globe of its own.",
+   "hook": {
+    "first_line": "There's a tiny you inside this globe.",
+    "first_frame": "A giant eye filling the sky over a small snowy street."
+   },
+   "trap": "Every shake inside is an earthquake outside, and the glass is cracking.",
+   "twist": "You set it down gently, and far above, somebody does the same.",
+   "last_line": "So you put it down softly. And the sky stopped shaking.",
+   "scores": {
+    "originality": 30,
+    "hook": 78,
+    "audience_relevance": 60,
+    "curiosity": 76,
+    "emotion": 58,
+    "retention": 72,
+    "animation": 78,
+    "thumbnail": 80,
+    "production_ease": 56
+   },
+   "total": 65.6,
+   "status": "new",
+   "similar_to": "none",
+   "evidence": "Very crowded, up to 20K views, https://www.youtube.com/results?search_query=snow+globe+with+my+town+inside+shake+earthquake+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Your Street Is Inside This Snow Globe",
+    "Don't Shake It"
+   ],
+   "cover": "A giant eye in the sky over a small snowy street. Big words: DON'T SHAKE IT.",
+   "crowd": {
+    "level": "taken",
+    "text": "15 or more versions, up to 20K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "count-to-ten",
+   "title": "What If Nobody Came To Find You?",
+   "logline": "You are locked in a shed during hide and seek and your little sister, the seeker, went quiet an hour ago.",
+   "hook": {
+    "first_line": "You hid too well. The door just locked.",
+    "first_frame": "A shed door swinging shut, the strip of daylight narrowing across your face."
+   },
+   "trap": "The tide is under the door and nobody knows where you are.",
+   "twist": "She promised to count to a hundred but can only reach ten. She is still outside, starting again, ten times ten.",
+   "last_line": "She never stopped counting. She only knows ten.",
+   "scores": {
+    "originality": 58,
+    "hook": 74,
+    "audience_relevance": 80,
+    "curiosity": 76,
+    "emotion": 86,
+    "retention": 72,
+    "animation": 60,
+    "thumbnail": 64,
+    "production_ease": 78
+   },
+   "total": 72.7,
+   "status": "new",
+   "similar_to": "blank60 (little sister)",
+   "evidence": "Hide-and-seek stories are common, mostly horror by title, up to 13K, https://www.youtube.com/results?search_query=hide+and+seek+nobody+found+me+for+days+little+sister+still+counting+animated+story (read 2026-12-22). No title with this twist seen in 1 query.",
+   "created": "2026-12-22",
+   "titles": [
+    "Nobody Came To Find You",
+    "Hide And Seek Ended An Hour Ago"
+   ],
+   "cover": "A strip of light across a boy's face in a dark shed. Big words: STILL HIDING.",
+   "crowd": {
+    "level": "some",
+    "text": "Hide-and-seek stories are common, mostly horror by title, up to 13K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "home-first",
+   "title": "What If You Got Home Before You Did?",
+   "logline": "Through the kitchen window you see yourself eating dinner with your parents, and they lock the door when you knock.",
+   "hook": {
+    "first_line": "You're already home. You're also outside.",
+    "first_frame": "Your face at a dark window, and your own face inside at the table, laughing."
+   },
+   "trap": "It is freezing, and the one inside has seen you.",
+   "twist": "You find no scar on your knee and he has one. He is not the copy.",
+   "last_line": "You check your knee. The scar is on his.",
+   "scores": {
+    "originality": 44,
+    "hook": 82,
+    "audience_relevance": 66,
+    "curiosity": 84,
+    "emotion": 60,
+    "retention": 80,
+    "animation": 64,
+    "thumbnail": 78,
+    "production_ease": 76
+   },
+   "total": 71.4,
+   "status": "new",
+   "similar_to": "twin",
+   "evidence": "none: idea is ours, premise not searched",
+   "created": "2026-12-22",
+   "titles": [
+    "You Are Already Home",
+    "Someone With Your Face Is Eating Your Dinner"
+   ],
+   "cover": "The boy at a dark window, his own face laughing inside. Big words: THAT'S ME."
+  },
+  {
+   "id": "lock-key",
+   "title": "What If Your Key Opened Nothing?",
+   "logline": "Everybody is born holding a key to one door, but yours turns the wrong way in every lock in the city.",
+   "hook": {
+    "first_line": "Everyone's key opens a door. Yours opens nothing.",
+    "first_frame": "A wall of glowing doors opening at once, and yours staying shut."
+   },
+   "trap": "The dam gate has burst open and no key can shut it.",
+   "twist": "Every other key opens. Yours is the only one ever made to lock.",
+   "last_line": "Yours was never made to open. It was made to close.",
+   "scores": {
+    "originality": 34,
+    "hook": 70,
+    "audience_relevance": 66,
+    "curiosity": 72,
+    "emotion": 66,
+    "retention": 72,
+    "animation": 68,
+    "thumbnail": 70,
+    "production_ease": 56
+   },
+   "total": 64.4,
+   "status": "new",
+   "similar_to": "blank60 (the one without the gift)",
+   "evidence": "Key premise is heavily used, up to 73K, https://www.youtube.com/results?search_query=everyone+is+born+with+a+key+mine+opens+nothing+animated+story+shorts (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Everyone Has A Key. Yours Opens Nothing.",
+    "The Only Key Without A Door"
+   ],
+   "cover": "A wall of glowing open doors and one shut. Big words: WRONG KEY.",
+   "crowd": {
+    "level": "taken",
+    "text": "13 or more versions, up to 73K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "made-up",
+   "title": "What If You Were The Imaginary One?",
+   "logline": "Your best friend has stopped answering you, sets one plate instead of two, and blows out ten candles at midnight.",
+   "hook": {
+    "first_line": "Your best friend can't hear you anymore.",
+    "first_frame": "You shouting in a boy's face while he looks straight through you."
+   },
+   "trap": "Your hands are fading and midnight is a minute away.",
+   "twist": "He grew up to draw. The first page of his book is you, for a daughter who can see you.",
+   "last_line": "And a small voice says: who's that?",
+   "scores": {
+    "originality": 28,
+    "hook": 76,
+    "audience_relevance": 68,
+    "curiosity": 72,
+    "emotion": 86,
+    "retention": 72,
+    "animation": 62,
+    "thumbnail": 64,
+    "production_ease": 76
+   },
+   "total": 67.6,
+   "status": "new",
+   "similar_to": "pal-bday (cake, one friend)",
+   "evidence": "Imaginary friends vanishing at ten is heavily used, up to 2.5M for the topic, https://www.youtube.com/results?search_query=imaginary+friend+kid+turns+ten+disappears+at+midnight+animated+story+shorts (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "You Are The Imaginary Friend",
+    "At Midnight He Turns Ten"
+   ],
+   "cover": "The boy shouting at a friend who looks straight through him. Big words: HE CAN'T SEE ME.",
+   "crowd": {
+    "level": "taken",
+    "text": "10 or more versions, with 1.3M to 2.5M for the topic",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "undo-ten",
+   "title": "What If You Could Undo Ten Seconds?",
+   "logline": "A stopwatch rewinds any mistake, and after each click one more person walks past you like a stranger.",
+   "hook": {
+    "first_line": "You can undo anything. It costs you a person.",
+    "first_frame": "A falling glass flying back up into your hand while a friend's face goes blank."
+   },
+   "trap": "A truck, a crossing, and only one person left who still knows you.",
+   "twist": "The stranger who waves at you each morning owns the other watch. He already spent you, to save you.",
+   "last_line": "He used his last ten seconds on you.",
+   "scores": {
+    "originality": 44,
+    "hook": 78,
+    "audience_relevance": 70,
+    "curiosity": 80,
+    "emotion": 80,
+    "retention": 78,
+    "animation": 74,
+    "thumbnail": 66,
+    "production_ease": 62
+   },
+   "total": 71.5,
+   "status": "new",
+   "similar_to": "none",
+   "evidence": "Rewind-with-a-price exists at 79 and 393 views, https://www.youtube.com/results?search_query=every+time+you+rewind+time+someone+forgets+you+animated+story+shorts&sp=EgIQCQ%253D%253D (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Undo Ten Seconds, Lose One Friend",
+    "Every Rewind Makes Someone Forget You"
+   ],
+   "cover": "A glass flying back into a hand, a friend's face going blank. Big words: WHO ARE YOU?",
+   "crowd": {
+    "level": "few",
+    "text": "A rewind with a price exists at 79 and 393 views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "empty-locker",
+   "title": "What If Your Locker Knew What You'd Need?",
+   "logline": "Each morning school lockers hold one useful thing, and today everyone gets a life jacket except you.",
+   "hook": {
+    "first_line": "Everyone got a life jacket. You got nothing.",
+    "first_frame": "A corridor of orange jackets and one open, empty locker."
+   },
+   "trap": "Brown water is coming under the school doors.",
+   "twist": "The boy you call a thief has two. His locker gave him yours, because it knew he would come back.",
+   "last_line": "It knew you wouldn't need one. You had him.",
+   "scores": {
+    "originality": 36,
+    "hook": 82,
+    "audience_relevance": 84,
+    "curiosity": 78,
+    "emotion": 72,
+    "retention": 80,
+    "animation": 68,
+    "thumbnail": 76,
+    "production_ease": 62
+   },
+   "total": 72.1,
+   "status": "new",
+   "similar_to": "pal-note (school corridor), sand",
+   "evidence": "Things-that-know-what-you-need are saturated: vending machine version 24,725 views, https://www.youtube.com/watch?v=DIYuJK0rl6A (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Everyone Got A Life Jacket Except You",
+    "Your Locker Was Empty Today"
+   ],
+   "cover": "A row of orange jackets and one open, empty locker. Big words: EMPTY.",
+   "crowd": {
+    "level": "taken",
+    "text": "Objects that know what you need are used a lot: the vending machine version has 24,725 views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "held-door",
+   "title": "What If You Held The Door And Couldn't Leave?",
+   "logline": "You hold a door for one old lady and the line of people behind her does not end.",
+   "hook": {
+    "first_line": "You held the door once. That was six hours ago.",
+    "first_frame": "You, arm shaking, a stream of people pouring past without a look."
+   },
+   "trap": "It is getting dark and if you let go the door shuts for good.",
+   "twist": "The last one through takes the handle out of your hand: the old lady, who went all the way round to relieve you.",
+   "last_line": "She came back for the one who held it.",
+   "scores": {
+    "originality": 46,
+    "hook": 72,
+    "audience_relevance": 74,
+    "curiosity": 72,
+    "emotion": 72,
+    "retention": 66,
+    "animation": 56,
+    "thumbnail": 58,
+    "production_ease": 74
+   },
+   "total": 66.2,
+   "status": "new",
+   "similar_to": "pals series (small kindness)",
+   "evidence": "'I Held The Door For One Person' 22K views, https://www.youtube.com/results?search_query=held+the+door+for+one+person+now+can%27t+leave+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "You Held The Door And The Line Never Ended",
+    "Don't Let Go Of The Door"
+   ],
+   "cover": "A shaking arm on a door, a crowd pouring past. Big words: HOUR 9.",
+   "crowd": {
+    "level": "some",
+    "text": "One version with 22K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "long-queue",
+   "title": "What If Your Whole Town Was In One Line?",
+   "logline": "You push past hundreds of silent people to see what they are waiting for, and the line ends at your grandmother's gate.",
+   "hook": {
+    "first_line": "Your whole town is in line. Nobody will say why.",
+    "first_frame": "A snake of people over the hills at dawn, all holding something small."
+   },
+   "trap": "They go quiet when you pass and the front is your own street.",
+   "twist": "She taught every one of them to read. Each has come to read her one page, because her eyes have failed.",
+   "last_line": "She taught the whole town to read. Now it was their turn.",
+   "scores": {
+    "originality": 54,
+    "hook": 68,
+    "audience_relevance": 60,
+    "curiosity": 80,
+    "emotion": 88,
+    "retention": 68,
+    "animation": 58,
+    "thumbnail": 66,
+    "production_ease": 48
+   },
+   "total": 67.6,
+   "status": "new",
+   "similar_to": "street-dark (a town being kind)",
+   "evidence": "Queue premise exists at about 1.4K views, https://www.youtube.com/results?search_query=whole+town+standing+in+a+line+nobody+knows+what+for+animated+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "Your Whole Town Is Waiting In One Line",
+    "The Line Ends At Your Grandma's Gate"
+   ],
+   "cover": "A line of people over the hills at dawn. Big words: WHAT FOR?",
+   "crowd": {
+    "level": "few",
+    "text": "A town in a line exists at about 1.4K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "future-test",
+   "title": "What If Your Exam Knew What Happens Next?",
+   "logline": "A substitute hands out maths papers, but yours asks questions about the next four minutes.",
+   "hook": {
+    "first_line": "Your test asks why the lights went out. They haven't.",
+    "first_frame": "One paper glowing on a dim desk, a lamp above it starting to swing."
+   },
+   "trap": "Four minutes, five questions, and the last one has your name on it.",
+   "twist": "The substitute is the girl you save, grown up, bringing you the answers.",
+   "last_line": "She got every answer right. She was there.",
+   "scores": {
+    "originality": 20,
+    "hook": 74,
+    "audience_relevance": 86,
+    "curiosity": 80,
+    "emotion": 72,
+    "retention": 78,
+    "animation": 62,
+    "thumbnail": 66,
+    "production_ease": 56
+   },
+   "total": 67.5,
+   "status": "new",
+   "similar_to": "none",
+   "evidence": "Rejected as too close to existing videos: a substitute with a future test at 2.4K views and six more like it (titles only), https://www.youtube.com/results?search_query=substitute+teacher+is+from+the+future+saved+her+story+animation+roblox and https://www.youtube.com/results?search_query=in+this+town+school+test+questions+come+true+story (read 2026-12-22)",
+   "created": "2026-12-22",
+   "titles": [
+    "The Exam Asked What Happens In Four Minutes",
+    "Question 4: Which Lamp Falls?"
+   ],
+   "cover": "One glowing exam paper under a swinging lamp. Big words: QUESTION 4.",
+   "crowd": {
+    "level": "many",
+    "text": "7 or more versions, up to 5K views",
+    "read": "2026-12-22",
+    "source": "YouTube search, counts as shown on the results page"
+   }
+  },
+  {
+   "id": "blank",
+   "title": "What If You Had No Shadow?",
+   "logline": "In a city where shadows fight, you have none, lost the same night as your little sister.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "blank60",
+   "title": "What If Shadows Could Fight?",
+   "logline": "One minute version of the no shadow story: a small shadow blocks the blow and your shadow was guarding your sister.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "trap",
+   "title": "Only One Gets Out of the Trap, Instinct vs Overthinking",
+   "logline": "Two mindsets caught in the same trap, one escapes.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "twin",
+   "title": "Your Twin Got ALL the Talent. You Got This.",
+   "logline": "Your twin is born with the talent and you are left with discipline.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "cliff",
+   "title": "Only One Jumps the Cliff (Fear vs Courage)",
+   "logline": "Fear and Courage face the same jump over a cliff.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "bridge",
+   "title": "Only One Crosses the Bridge",
+   "logline": "Rival mindsets cross a dangerous bridge.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "flood",
+   "title": "Only One Escapes the Flood",
+   "logline": "Rival mindsets run from rising flood water.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "boulder",
+   "title": "Only One Gets the Boulder to the Top",
+   "logline": "Rival mindsets push a boulder uphill.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "ice",
+   "title": "The Ice Is Cracking: Which Mindset Survives?",
+   "logline": "Rival mindsets stand on cracking ice.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "wall",
+   "title": "Motivation vs Discipline vs Obsession vs Madness: Who Breaks the Wall?",
+   "logline": "Four mindsets hit a wall until it breaks.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "lava",
+   "title": "The Floor Is Lava: Which Mindset Survives?",
+   "logline": "Rival mindsets cross a room whose floor is lava.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "egorace",
+   "title": "Discipline vs Ego: Can the Last-Place Racer Win?",
+   "logline": "The last place runner Discipline races Ego.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "lastone",
+   "title": "Talent vs Lust vs Discipline vs Ego vs Anger: Last One Standing",
+   "logline": "Five traits fight until one is left standing.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "suddendeath",
+   "title": "Talent vs Ego vs Discipline: Who Wins in Sudden Death?",
+   "logline": "Three traits shoot in a sudden death shootout.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "tenshots",
+   "title": "Talent vs Ego vs Discipline: Who Wins in 10 Shots?",
+   "logline": "Three traits take ten shots each with a live score.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "lustmotiv",
+   "title": "Lust vs Motivation vs Discipline",
+   "logline": "Three traits compete side by side.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "blocks",
+   "title": "7 Blocks. 8 Tiles. Who Crosses First?",
+   "logline": "Rivals bridge eight tiles with seven blocks.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "hundredtasks",
+   "title": "Focus vs Distraction vs Discipline: 30 Days, 100 Tasks",
+   "logline": "Three traits work through one hundred tasks in thirty days.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "standing3",
+   "title": "Obsession vs Discipline vs Motivation: who's still standing?",
+   "logline": "Three builders race to the sky and Obsession never sleeps while Discipline keeps the same pace.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/shorts (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "lies",
+   "title": "What If Every Lie Made You One Year Older?",
+   "logline": "Each lie you tell ages you by a year.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/videos (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "twinlong",
+   "title": "What If You Had Infinite Discipline but Your Twin Got All the Talent?",
+   "logline": "Long film about twins, one talented and one disciplined.",
+   "status": "made",
+   "evidence": "https://www.youtube.com/@Brickmindmc/videos (read 2026-12-22)",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "friends",
+   "title": "Fake Friend vs Real Friend: Who Comes Back?",
+   "logline": "The floor falls away and one friend runs while the other returns with a ladder.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "freezer",
+   "title": "Four Mindsets Locked In A Freezer",
+   "logline": "Four mindsets try to escape a locked freezer as it gets colder.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "penalty",
+   "title": "Who Wins in 10 Penalties?",
+   "logline": "Rival traits take ten penalties at the same goal.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "falls",
+   "title": "You Fell 412 Times. Nobody Filmed It.",
+   "logline": "You keep falling in training while nobody watches.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "sand",
+   "title": "Who Escapes The Quicksand? The Laziest One...",
+   "logline": "Mindsets sink in quicksand and the one who stops struggling gets out.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "pal-bday",
+   "title": "Fake vs Real Friend: Nobody Came To Your Birthday",
+   "logline": "Empty chairs at your birthday party until the real friend comes.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "pal-lunch",
+   "title": "Fake vs Real Friend: You Drop Your Lunch",
+   "logline": "Your lunch tray falls in the cafeteria; one friend laughs, one shares.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "pal-note",
+   "title": "Fake vs Real Friend: The Note On Your Back",
+   "logline": "Someone sticks a kick me note on your back at school.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "onepct",
+   "title": "What If You Got 1% Stronger Every Day?",
+   "logline": "Your strength grows one percent daily until it becomes a problem.",
+   "status": "made",
+   "evidence": "out/UPLOAD_PLAN.txt",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "stairs",
+   "title": "Discipline vs Talent: Who Actually Wins?",
+   "logline": "Discipline and Talent climb the same endless stairs.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "gate",
+   "title": "Your Shadow Never Chased You.",
+   "logline": "A boy climbs a thousand stairs to escape his shadow until he learns it cannot exist without light.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "adapts",
+   "title": "Discipline vs Ego on the Same Obstacle Course",
+   "logline": "Two traits run one obstacle course, one adapts and one uses force.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "far",
+   "title": "Far",
+   "logline": "Ember walks one direction through a block world for years to reach the Far Lands while Echo says turn back (true story of the Far Lands or Bust walk).",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "again",
+   "title": "Again",
+   "logline": "What if you could return by death: Ember dies and restarts one night on one street, with a street lamp as the save point.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "stayed",
+   "title": "Stayed",
+   "logline": "Older style-test film, registered as Stayed-C; story not summarised here.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "focus",
+   "title": "Focus",
+   "logline": "Shot list only: Ember locks his phone in a drawer and fights Echo's five more minutes to take his nights back.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "wemmbu",
+   "title": "Wemmbu",
+   "logline": "Fan-made block world film: a hero with a gold scarf uses the Forge to gain power and free his friend Eggchan.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "rbd-teaser",
+   "title": "Rbd teaser",
+   "logline": "Older teaser, registered as Rbd-Teaser; story not summarised here.",
+   "status": "made",
+   "evidence": "src/films",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "fall-up",
+   "format": "long",
+   "title": "What If You Fell Up One Second Longer Every Day?",
+   "logline": "Each night at nine gravity flips for you alone, one second longer than yesterday, and only an old climbing rope through a hole in the bedroom floor brings you back.",
+   "hook": {
+    "first_line": "It is nine o'clock, and you are falling into the sky.",
+    "first_frame": "You, upside down above the rooftops at night, arms out, a red rope snapping tight around your waist, the whole street tiny below."
+   },
+   "trap": "One second is about 5 metres, two is about 20, three is about 44 (no air counted). The time grows every night and the rope does not.",
+   "twist": "Your big sister, who says she is sick of your drama and always wears gloves, told you the rope was tied to the boiler downstairs. The night the old roof gives way you climb back down it and find the other end around her waist, and rope burns under the gloves.",
+   "last_line": "The rope was never tied to the house. It was tied to her.",
+   "scores": {
+    "originality": 70,
+    "hook": 90,
+    "audience_relevance": 72,
+    "curiosity": 86,
+    "emotion": 90,
+    "retention": 84,
+    "animation": 88,
+    "thumbnail": 92,
+    "production_ease": 52
+   },
+   "similar_to": "fog-rope (a rope that turns out to be holding on), but here one person falls up and the rope is a sister",
+   "evidence": "Measured 'What If You' rules draw views on one channel: Miko, 'What If You Wore 1,000-Pound Weights for 10 Years?' 8.2M and 'What If You Grew Up in 100x Gravity?' 4.8M, as listed (third-party page) on https://outlierkit.com/channel/mikoif (read 2026-12-23). Premise: 1 web search on 2026-12-23 showed general no-gravity explainers, no story with this twist. YouTube's own search page could not be read, so how crowded it is there: no data.",
+   "total": 82,
+   "status": "made",
+   "created": "2026-12-23",
+   "made": "2026-12-23"
+  },
+  {
+   "id": "half-size",
+   "format": "long",
+   "title": "What If You Shrank By Half Every Day?",
+   "logline": "By the eighth morning you are six millimetres tall on the workbench of your nearly blind grandfather, who mends watches by ear while everybody else searches the woods.",
+   "hook": {
+    "first_line": "Your grandfather is about to sweep you off the table.",
+    "first_frame": "A giant wrinkled hand and a brush sweeping across a workbench straight at a tiny you, running between brass gears."
+   },
+   "trap": "160 centimetres, 80, 40, 20, 10, 5. Each day half of you is gone, your voice is too small to hear, and tomorrow you will be too small to find.",
+   "twist": "You stop shouting at a man who cannot see you. You climb into the one watch he winds every night, your late grandmother's, and wedge its smallest wheel, though it may crush you. He notices the silence.",
+   "last_line": "Everyone was looking for you. He was listening.",
+   "scores": {
+    "originality": 60,
+    "hook": 84,
+    "audience_relevance": 70,
+    "curiosity": 84,
+    "emotion": 88,
+    "retention": 86,
+    "animation": 90,
+    "thumbnail": 88,
+    "production_ease": 50
+   },
+   "similar_to": "onepct (a number that changes every day), but going down and with a rescue",
+   "evidence": "The daily number follows the measured-rule pattern listed for Miko (a What If channel, 105.0K subscribers) on https://outlierkit.com/channel/mikoif (read 2026-12-23). Shrinking itself is a well-known theme. 1 web search on 2026-12-23 showed science explainers, no story about halving daily. YouTube's own search page could not be read: no data on crowding.",
+   "total": 79.2,
+   "status": "new",
+   "created": "2026-12-23",
+   "titles": [
+    "You Get Half As Big Every Morning",
+    "Day 8: You Are Six Millimetres Tall"
+   ],
+   "cover": "A giant hand with a brush over a tiny boy between brass gears. Big words: DAY 8.",
+   "test": {
+    "change": "every part opens on a smaller size in centimetres",
+    "because": "viewers can always see how far it has gone, and that the end is near",
+    "measure": "Average % viewed",
+    "against": "krz3aV5DOG0",
+    "fails_if": "the average % viewed after 7 days is not above that of the long video about lying"
+   }
+  },
+  {
+   "id": "early-alarm",
+   "format": "short",
+   "title": "What If Your Alarm Rang Earlier Every Morning?",
+   "logline": "0-5 s: We start in the middle of a jolt. The huge clock jumps off the bedside table, its orange face reads 4:10, and your blocky face is lit up beside it, eyes wide, mouth open. Your hand is already tearing the battery out, and behind you the bedroom door is shut. Voice: \"Your alarm rings at 4:10. You set it for seven.\"\n\n5-12 s: Close-up: the battery rolls across the wood and stops, but the clock still shakes and screams in your hands, then goes quiet by itself. In the silence we hear your breath, then slow, heavy steps, and a calm shadow slides through the light under your door. Cut to the dark hallway, low on the floor: at the far end, Dad's two big work boots stand on their mat. Voice: \"The battery is out. It keeps ringing. Then footsteps pass your door.\"\n\n12-20 s: The same low picture of the mat, now in pale morning light: the boots are gone, and only two dusty prints are left. You run past with your school bag to tell Dad, but his chair is empty. On the fridge hang his work plan, with an early and a late shift marked on every day, and a crowd of notes. You press the newest one flat with your thumb, very carefully: \"Early shift. Home late. Sleep well. Dad.\" Voice: \"Dad works early and late. By seven, his boots are gone. You just get notes.\"\n\n20-30 s: The clock jolts again, now at 3:58, with the battery lying beside it. In the hallway the boots stand on the mat again, but steps creak, a door clicks shut far away, and in the same picture the mat is bare. You creep past it into the dark kitchen and whisper \"Dad?\", but the chair is empty, and steam rises from his big coffee cup. Your small cup hangs dusty on its hook behind it. Voice: \"Next morning, 3:58. Footsteps again. You wait, then look. Nobody. But Dad's coffee is still warm.\"\n\n30-34 s: Night again. You push your heavy toy box across the floor with your whole body until it thumps against the bedroom door. You climb into bed and stare at the handle. Voice: \"That night, you block your door.\"\n\n34-45 s: The clock rings at 3:46 and you smother it with your pillow. The steps come closer, and this time two feet stop in the strip of light under your door. The handle sinks, the door opens a finger wide and bumps the toy box, but nobody pushes: it is drawn shut softly, the way you close a door when someone is sleeping. Then the low picture of the mat once more: the boots are there, a door clicks far away, and the boots are gone. Voice: \"3:46. The footsteps stop outside your room. The handle turns. Then, very gently, the door closes.\"\n\n45-52 s: The clock jolts and rings, and its orange face reads 3:33. A close-up glides from the clock to the battery still lying beside it. Steps pause at your door, but the handle does not move; then they go on, a switch clicks, and the strip of light under your door goes out. You are shaking, but you put your shoulder to the toy box and push it aside. Voice: \"3:33. Still no battery. Footsteps again. You move the box.\"\n\n52-59 s: One slow tracking shot moves with you, your face always in view, one hand sliding along the blue wall. A board creaks and you freeze. Ahead, a thin strip of warm light glows under the kitchen door, and something is being poured. Then you look down: on the mat, the two big work boots have not vanished yet. Voice: \"You follow them. And this time, the boots are still there.\"\n\n59-70 s: You push the door and warm light spreads over your face. Dad sits alone at the table in his work jacket and socks, drinking coffee before work, the steaming pot beside him. He swallows, slowly lowers the big cup, and his tired eyes go wide. Dad: \"You're awake?\" You nod and whisper: \"My alarm rang.\" Dad: \"What alarm?\" He looks at you for a moment, then says quietly: \"I look in on you before every shift. Yesterday, your door was stuck.\" Your frightened face slowly gives way.\n\n70-78 s: Dad takes your small cup off its hook, blows away the dust, fills it with warm milk and slides a plate of toast to you. You drag your chair along the floor until it bumps against his, and lean on his arm. Through the open door behind you, his boots still wait on the mat. Beside his coffee lies a half-written note, \"Early shift. Home l...\", and Dad turns it face down with one long breath out. Voice: \"For the first time in months, you have breakfast together.\"\n\n78-90 s: Bright sun: you wake by yourself, the clock is dark with the battery beside it, and through your open door you see the mat, bare again. Your shoulders sink. Voice: \"Next morning, the clock is silent.\" Cut to blue night, the same view as the very first picture: you click the battery back in, the alarm time lights up at 7:00, and you turn it back past six, five and four to 3:32. Voice: \"That night, you set it yourself.\" After a moment of soft ticking you lie facing the orange light with a small smile, and behind you the door stands wide open, held by the toy box that once blocked it. Voice: \"It wasn't waking you for school. It was waking you for him.\" Cut on the last word.",
+   "hook": {
+    "first_line": "Your alarm rings at 4:10. You set it for seven.",
+    "first_frame": "Caught in the middle of a hard jolt: an enormous alarm clock, as big as your upper body, jumps off the bedside table. Its glowing orange face reads 4:10. Right beside it, your blocky face is lit orange, eyes wide and mouth open. Your hand is already pulling the battery out of the clock. Behind you the bedroom is cold blue night, and the bedroom door is shut."
+   },
+   "trap": "A clock with no battery wakes you earlier every morning, and only you seem to hear it. Each time, someone in the dark house is closer: first walking past, then leaving Dad's coffee warm, then turning your door handle. Dad works an early and a late shift, so you know him mostly from notes. Every morning his boots vanish from the mat before you can reach him, and nobody answers when you whisper his name. You want the ringing to stop, but the only way to find out who is walking there is to open the door you blocked yourself.",
+   "twist": "The footsteps are Dad. He gets ready for the early shift and looks in on you before he leaves. The clock was never a threat: it rang earlier each morning until you were up in time to find him at home. Then it falls silent, and you choose 3:32 by hand, one minute earlier than the morning you found him. Where it was planted: at 5 to 12 seconds the steps stay calm, because only you hear the ringing, and the boots are still on the mat. At 12 to 20 the boots are gone, and the fridge shows Dad's shifts and many notes that say \"Sleep well\". At 20 to 30 the boots vanish again and his coffee is still warm, while your small cup hangs dusty behind it. At 34 to 45 the door is closed very gently, the way you close it for someone who is sleeping, and the boots vanish a third time. At 45 to 52 the steps only pause at your door, because Dad thinks it is still stuck. At 52 to 59 the boots are still there, so for once you are not too late. At the end the dusty cup is filled, the half-written note is turned face down, and the toy box holds the door open.",
+   "last_line": "Last picture: blue night, the same view as the first picture. The huge clock glows orange at 3:32 with the battery back inside. You lie facing it with a small smile, and behind you the bedroom door, shut in the first picture, stands wide open, held by the toy box that once blocked it. Voice: \"It wasn't waking you for school. It was waking you for him.\" Cut on the last word.",
+   "scores": {
+    "originality": 76,
+    "hook": 82,
+    "audience_relevance": 83,
+    "emotion": 86,
+    "retention": 69,
+    "production_ease": 47
+   },
+   "similar_to": "year-photo (a father who is missing for a kind reason)",
+   "evidence": "Not among the 40 premises on https://clippie.ai/in-this-town-video-ideas (read 2026-12-23). YouTube's own search page could not be read: no data on how often this premise exists.",
+   "total": 64,
+   "status": "new",
+   "created": "2026-12-23",
+   "titles": [
+    "Your Alarm Has No Battery. Why Does It Still Ring?",
+    "What If Your Alarm Rang With No Battery?",
+    "Your Alarm Rings at 4:10. You Set It for Seven.",
+    "What If Your Alarm Woke You for a Secret Reason?"
+   ],
+   "cover": "A huge clock glowing orange at 3:33 AM fills the lower middle, its battery hatch hanging open and empty, with one fat loose battery lying right in front of it. Your blocky face rises close behind the clock, as big as the clock itself, lit orange from below, eyes wide on the battery and mouth open; in the cold blue dark behind you, one warm strip of light glows under the closed bedroom door. Big white words with a thick dark edge across the top: NO BATTERY?!",
+   "test": {
+    "change": "the first picture is one huge thing that is after you, not a row of small figures",
+    "because": "our two Shorts that opened on a line-up and a countdown had 49.4% and 48.0%",
+    "measure": "Stayed to watch %",
+    "against": "qO1EKDFuhI8",
+    "fails_if": "stayed to watch after 7 days is not above the 49.4% of The Floor Is Lava"
+   },
+   "animation": "blocky",
+   "sections": [
+    {
+     "from": 0,
+     "to": 5,
+     "name": "Rings At 4:10",
+     "text": "We start in the middle of a jolt. The huge clock jumps off the bedside table, its orange face reads 4:10, and your blocky face is lit up beside it, eyes wide, mouth open. Your hand is already tearing the battery out, and behind you the bedroom door is shut. Voice: \"Your alarm rings at 4:10. You set it for seven.\""
+    },
+    {
+     "from": 5,
+     "to": 12,
+     "name": "No Battery",
+     "text": "Close-up: the battery rolls across the wood and stops, but the clock still shakes and screams in your hands, then goes quiet by itself. In the silence we hear your breath, then slow, heavy steps, and a calm shadow slides through the light under your door. Cut to the dark hallway, low on the floor: at the far end, Dad's two big work boots stand on their mat. Voice: \"The battery is out. It keeps ringing. Then footsteps pass your door.\""
+    },
+    {
+     "from": 12,
+     "to": 20,
+     "name": "Dad's Empty Chair",
+     "text": "The same low picture of the mat, now in pale morning light: the boots are gone, and only two dusty prints are left. You run past with your school bag to tell Dad, but his chair is empty. On the fridge hang his work plan, with an early and a late shift marked on every day, and a crowd of notes. You press the newest one flat with your thumb, very carefully: \"Early shift. Home late. Sleep well. Dad.\" Voice: \"Dad works early and late. By seven, his boots are gone. You just get notes.\""
+    },
+    {
+     "from": 20,
+     "to": 30,
+     "name": "The Warm Cup",
+     "text": "The clock jolts again, now at 3:58, with the battery lying beside it. In the hallway the boots stand on the mat again, but steps creak, a door clicks shut far away, and in the same picture the mat is bare. You creep past it into the dark kitchen and whisper \"Dad?\", but the chair is empty, and steam rises from his big coffee cup. Your small cup hangs dusty on its hook behind it. Voice: \"Next morning, 3:58. Footsteps again. You wait, then look. Nobody. But Dad's coffee is still warm.\""
+    },
+    {
+     "from": 30,
+     "to": 34,
+     "name": "Blocking The Door",
+     "text": "Night again. You push your heavy toy box across the floor with your whole body until it thumps against the bedroom door. You climb into bed and stare at the handle. Voice: \"That night, you block your door.\""
+    },
+    {
+     "from": 34,
+     "to": 45,
+     "name": "It Stops Outside",
+     "text": "The clock rings at 3:46 and you smother it with your pillow. The steps come closer, and this time two feet stop in the strip of light under your door. The handle sinks, the door opens a finger wide and bumps the toy box, but nobody pushes: it is drawn shut softly, the way you close a door when someone is sleeping. Then the low picture of the mat once more: the boots are there, a door clicks far away, and the boots are gone. Voice: \"3:46. The footsteps stop outside your room. The handle turns. Then, very gently, the door closes.\""
+    },
+    {
+     "from": 45,
+     "to": 52,
+     "name": "3:33 AM",
+     "text": "The clock jolts and rings, and its orange face reads 3:33. A close-up glides from the clock to the battery still lying beside it. Steps pause at your door, but the handle does not move; then they go on, a switch clicks, and the strip of light under your door goes out. You are shaking, but you put your shoulder to the toy box and push it aside. Voice: \"3:33. Still no battery. Footsteps again. You move the box.\""
+    },
+    {
+     "from": 52,
+     "to": 59,
+     "name": "The Dark Hallway",
+     "text": "One slow tracking shot moves with you, your face always in view, one hand sliding along the blue wall. A board creaks and you freeze. Ahead, a thin strip of warm light glows under the kitchen door, and something is being poured. Then you look down: on the mat, the two big work boots have not vanished yet. Voice: \"You follow them. And this time, the boots are still there.\""
+    },
+    {
+     "from": 59,
+     "to": 70,
+     "name": "He Is Home",
+     "text": "You push the door and warm light spreads over your face. Dad sits alone at the table in his work jacket and socks, drinking coffee before work, the steaming pot beside him. He swallows, slowly lowers the big cup, and his tired eyes go wide. Dad: \"You're awake?\" You nod and whisper: \"My alarm rang.\" Dad: \"What alarm?\" He looks at you for a moment, then says quietly: \"I look in on you before every shift. Yesterday, your door was stuck.\" Your frightened face slowly gives way."
+    },
+    {
+     "from": 70,
+     "to": 78,
+     "name": "Breakfast For Two",
+     "text": "Dad takes your small cup off its hook, blows away the dust, fills it with warm milk and slides a plate of toast to you. You drag your chair along the floor until it bumps against his, and lean on his arm. Through the open door behind you, his boots still wait on the mat. Beside his coffee lies a half-written note, \"Early shift. Home l...\", and Dad turns it face down with one long breath out. Voice: \"For the first time in months, you have breakfast together.\""
+    },
+    {
+     "from": 78,
+     "to": 90,
+     "name": "One Minute Earlier",
+     "text": "Bright sun: you wake by yourself, the clock is dark with the battery beside it, and through your open door you see the mat, bare again. Your shoulders sink. Voice: \"Next morning, the clock is silent.\" Cut to blue night, the same view as the very first picture: you click the battery back in, the alarm time lights up at 7:00, and you turn it back past six, five and four to 3:32. Voice: \"That night, you set it yourself.\" After a moment of soft ticking you lie facing the orange light with a small smile, and behind you the door stands wide open, held by the toy box that once blocked it. Voice: \"It wasn't waking you for school. It was waking you for him.\" Cut on the last word."
+    }
+   ],
+   "hashtags": [
+    "#whatif",
+    "#wakingupearly",
+    "#dad",
+    "#animatedstory"
+   ],
+   "tags": [
+    "what if your alarm rang earlier every morning",
+    "waking up earlier every day",
+    "waking up early every day",
+    "waking up early",
+    "wake up early",
+    "what if",
+    "what if animation",
+    "animated story",
+    "alarm clock story",
+    "alarm rings without battery",
+    "alarm clock with no battery",
+    "footsteps at night story",
+    "breakfast with dad"
+   ],
+   "seconds": 90,
+   "style": "STYLE: Blocky, toy-like people of our own design with big, expressive faces, in a detailed block bedroom, hallway and kitchen made in Blender. Vertical 1080x1920, native 60 pictures a second.\n\nLIGHT: Dark cinematic lighting, with Ricks Clips as the director's reference for mood only; no picture, character or place is copied. In our scenes that means one small glowing light source per night picture, deep shadows around it, a clear edge of light around each figure, and faces that always stay readable. The night is cold blue, the clock glows orange and the kitchen is warm gold, so the warm light feels like a threat first and like home later. Before production, compare a test picture with the reference.\n\nCAMERA: It jerks with the clock, goes very close on battery, handle and feet, and glides slowly only in the hallway. The boot mat is always shown from the same low spot, so everyone sees at once whether the boots are there or gone.\n\nSOUND: Ticking, the alarm, steps, creaking boards, quiet breath and pouring coffee. Full silence after the handle lets go and just before Dad speaks. No music, no white flash, no jump scare.\n\nLOGAN SMITH LESSONS USED (from our study of 2026-12-23, advice and not a promise): The picture tells the hook: clock, battery and frightened face are clear without sound. One short clear hook: only the wrong time, the rule comes later. An idea with a payoff: we wait for the kitchen door to open. Let it go wrong: blocking the door keeps out the very person you miss. The answer comes last: the reason for the ringing is spoken only in the last line.\n\nFIVE HOOKS WRITTEN AND COMPARED: 1. \"Your alarm rings at 4:10. You set it for seven.\" 2. \"Your alarm has no battery. It still rings.\" 3. \"Every morning, your alarm rings earlier.\" 4. \"Only you can hear this alarm.\" 5. \"Something walks past your door at 4:10.\" Number 1 stays: the director fixed it, and it gives one clear problem in one breath. Number 2 lives on in the picture and on the cover.\n\nTITLE AND HASHTAGS: Working title: What If Your Alarm Rang Earlier Every Morning? Search phrases still to be checked: alarm clock story, alarm rings without battery, dad and child story, emotional animated story. No title or keyword research was done in this step, so none of these is proven. Hashtags to use: #shorts #animation #storytime #family. Never #horror, #scary or #creepypasta, because the story ends warm.\n\nCOVER: Your frightened face behind the clock at 3:33 AM, the loose battery beside it, warm light under the door, and the words NO BATTERY?!\n\nSTATUS: YouTube Short in our Roblox Style. Idea for review only. Production must not start before the director approves it."
+  },
+  {
+   "id": "skipped-stop",
+   "format": "short",
+   "title": "What If The School Bus Never Stopped For You?",
+   "logline": "Every child has got off, rain hammers the windows, and the silent driver speeds straight past the corner where you live.",
+   "hook": {
+    "first_line": "The bus just drove past your stop. On purpose.",
+    "first_frame": "Your hands flat on a wet bus window, your own stop sign sliding away, the driver's eyes in the mirror."
+   },
+   "trap": "The doors are locked, the radio is only noise, and he goes faster each time you pull the cord.",
+   "twist": "Planted early: he counts every child aloud, twice. At the hilltop the headlights show the valley: brown water where your road was, and your parents on the hill, waiting because he had radioed them.",
+   "last_line": "He didn't miss your stop. It was gone.",
+   "scores": {
+    "originality": 58,
+    "hook": 88,
+    "audience_relevance": 88,
+    "curiosity": 88,
+    "emotion": 76,
+    "retention": 84,
+    "animation": 72,
+    "thumbnail": 80,
+    "production_ease": 68
+   },
+   "similar_to": "street-dark (a scary act that is really a kindness)",
+   "evidence": "1 web search on 2026-12-23 showed no story with this twist. The nearest premise on https://clippie.ai/in-this-town-video-ideas is a town that claps when the bus arrives (read 2026-12-23). YouTube's own search page could not be read: no data on crowding.",
+   "total": 79.5,
+   "status": "new",
+   "created": "2026-12-23",
+   "titles": [
+    "The School Bus Drove Past Your House",
+    "Why Won't The Bus Driver Let You Off?"
+   ],
+   "cover": "Two hands and a wide-eyed face against a wet bus window. Big words: MISSED STOP.",
+   "test": {
+    "change": "it opens on you in danger with a big face, not on two people racing",
+    "because": "our other story Short opened on a race without words and had 45.4%",
+    "measure": "Stayed to watch %",
+    "against": "FnuO5snD5hM",
+    "fails_if": "stayed to watch after 7 days is not above the 45.4% of Your Twin Got ALL the Talent"
+   }
+  },
+  {
+   "id": "secret-weight",
+   "format": "short",
+   "title": "What If Every Secret Weighed Ten Pounds?",
+   "logline": "Whatever you hide drops into your backpack as a stone, and you must cross a cracking footbridge carrying nineteen of them.",
+   "hook": {
+    "first_line": "You kept one more secret. Your backpack just got heavier.",
+    "first_frame": "You bent double under a bulging backpack, a glowing stone dropping in, floor tiles cracking under your shoes."
+   },
+   "trap": "190 pounds, the planks are snapping, and telling the truth is the only way to drop a stone.",
+   "twist": "Planted early: some mornings the bag feels lighter, and your little brother always walks behind you, slowly. When the last plank breaks his bag splits open, and the stones that roll out have your name on them.",
+   "last_line": "It never got lighter. He was carrying it.",
+   "scores": {
+    "originality": 58,
+    "hook": 80,
+    "audience_relevance": 86,
+    "curiosity": 78,
+    "emotion": 88,
+    "retention": 82,
+    "animation": 80,
+    "thumbnail": 82,
+    "production_ease": 70
+   },
+   "similar_to": "lies (a price for not telling the truth), but the price is weight and somebody else pays it",
+   "evidence": "Rules with a visible count on a person are in demand: 'What If You Could See Everyone's Lie Count?' 1.0M, listed (third-party page) on https://outlierkit.com/channel/mikoif (read 2026-12-23). 1 web search on 2026-12-23 showed short films about heavy backpacks and luggage, none opened, none with this twist in its search text. YouTube's own search page could not be read: no data on crowding.",
+   "total": 78.5,
+   "status": "new",
+   "created": "2026-12-23",
+   "titles": [
+    "Every Secret You Keep Weighs Ten Pounds",
+    "19 Secrets. One Cracking Bridge."
+   ],
+   "cover": "The boy bent double under a bulging bag, planks breaking under him. Big words: 190 POUNDS.",
+   "test": {
+    "change": "a number grows in the first second",
+    "because": "our two Shorts with a live score at the start had 74.6% and 59.6%, but no story of ours had a number yet",
+    "measure": "Stayed to watch %",
+    "against": "FnuO5snD5hM",
+    "fails_if": "stayed to watch after 7 days is not above the 45.4% of Your Twin Got ALL the Talent"
+   }
+  },
+  {
+   "id": "extra-step",
+   "format": "short",
+   "title": "What If Your Front Door Climbed One Step Every Night?",
+   "logline": "Each dawn another stair appears below your porch, friends stop visiting because the climb is too long, and the neighbours laugh from their gardens.",
+   "hook": {
+    "first_line": "Yesterday your house had forty steps. Today it has forty-one.",
+    "first_frame": "A small house on top of an absurdly tall staircase at sunrise, you tiny in the doorway, a new step pushing out of the ground."
+   },
+   "trap": "A hundred steps, no visitors left, and one night the sea siren starts below.",
+   "twist": "Planted early: every garden wall in town looks a little shorter each day. Your home never moved. The ground under everyone else was sinking, and the stairs were growing down to reach them. Now they all run up.",
+   "last_line": "Your house never went up. It was reaching down for them.",
+   "scores": {
+    "originality": 68,
+    "hook": 82,
+    "audience_relevance": 68,
+    "curiosity": 86,
+    "emotion": 78,
+    "retention": 82,
+    "animation": 82,
+    "thumbnail": 90,
+    "production_ease": 60
+   },
+   "similar_to": "age-lift (counting upward), street-dark (a town and one house)",
+   "evidence": "Countable-rule stories are popular now: Gneef's 1,000,000 steps story, 36.9M views as reported on https://www.atlascloud.ai/de/blog/tips/huss-huss-huss.md (read 2026-12-23); that one counts footsteps, not stairs. No growing stairs or sinking town among the premises on https://clippie.ai/in-this-town-video-ideas (read 2026-12-23). YouTube's own search page could not be read: no data on crowding.",
+   "total": 78.3,
+   "status": "new",
+   "created": "2026-12-23",
+   "titles": [
+    "Your House Gets One Step Higher Every Night",
+    "365 Steps To Your Own Front Door"
+   ],
+   "cover": "A tiny house on top of an absurdly tall staircase at sunrise. Big words: 365 STEPS.",
+   "test": {
+    "change": "something impossible fills the first picture, with no title text on it",
+    "because": "No Shadow opened on something impossible under a title and had 36.6%, but it was also 2:21 long",
+    "measure": "Stayed to watch %",
+    "against": "Mb_gRJ099nQ",
+    "fails_if": "stayed to watch after 7 days is not above the 36.6% of No Shadow"
+   }
+  }
+ ]
+}

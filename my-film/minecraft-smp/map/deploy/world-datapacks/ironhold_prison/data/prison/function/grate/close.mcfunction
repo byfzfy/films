@@ -1,0 +1,21 @@
+scoreboard players set #grate pk 0
+execute in minecraft:map_ironhold_prison run setblock 61 55 38 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 55 39 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 55 40 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 55 41 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 55 42 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 54 38 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 54 39 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 54 40 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 54 41 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 54 42 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 53 38 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 53 39 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 53 40 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 53 41 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 53 42 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 52 38 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 52 39 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 52 40 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 52 41 minecraft:iron_bars
+execute in minecraft:map_ironhold_prison run setblock 61 52 42 minecraft:iron_bars

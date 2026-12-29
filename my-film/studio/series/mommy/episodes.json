@@ -1,0 +1,98 @@
+{
+ "made": [
+  {
+   "film": "underbed",
+   "title": "Mommy, There's Something Under My Bed!",
+   "state": "finished, not published",
+   "date": "2026-12-23",
+   "kind": "bunny",
+   "file": "out/underbed-final/FINAL_SHORT.mp4"
+  }
+ ],
+ "ideas": [
+  {
+   "title": "When Mommy Says Go to Sleep",
+   "story": "Tater hides his game under the blanket. A second controller joins the match.",
+   "last_line": "Now go to sleep.",
+   "kind": "story"
+  },
+  {
+   "title": "Mommy Reads My Report Card",
+   "story": "Tater brings a lawyer: Crumb.",
+   "last_line": "The defence would like a snack.",
+   "kind": "story"
+  },
+  {
+   "title": "We Have Food at Home",
+   "story": "At the supermarket everything Tater wants is already at home. Even the supermarket.",
+   "last_line": "We have a car at home.",
+   "kind": "bunny"
+  },
+  {
+   "title": "When Mommy Calls Your Full Name",
+   "story": "Every name she adds makes the house go quieter, until the birds stop.",
+   "last_line": "Coming.",
+   "kind": "bunny"
+  },
+  {
+   "title": "You Broke Something",
+   "story": "The vase, the glue, and eleven witnesses.",
+   "last_line": "That was already broken.",
+   "kind": "story"
+  },
+  {
+   "title": "Mommy Takes Away the Wi-Fi",
+   "story": "She carries it out of the house in a cage.",
+   "last_line": "It needs to rest too.",
+   "kind": "story"
+  },
+  {
+   "title": "The Hamster Snitches on You",
+   "story": "Crumb keeps a notebook.",
+   "last_line": "Page four.",
+   "kind": "bunny"
+  },
+  {
+   "title": "Guests Are Coming",
+   "story": "Nobody may sit on the sofa. Nobody has ever sat on the sofa.",
+   "last_line": "Not even the guests.",
+   "kind": "bunny"
+  },
+  {
+   "title": "Mommy Tries Your Favorite Game",
+   "story": "She has never played. She is first in the world.",
+   "last_line": "Is that good?",
+   "kind": "story"
+  },
+  {
+   "title": "Little Brother Gets Away With Everything",
+   "story": "He is one year old and has a getaway car.",
+   "last_line": "He is just a baby.",
+   "kind": "bunny"
+  },
+  {
+   "title": "Hidden Snacks",
+   "story": "Mommy eats in the dark, in the wardrobe. So does everybody else.",
+   "last_line": "Move over.",
+   "kind": "bunny"
+  },
+  {
+   "title": "Five More Minutes",
+   "story": "He gets them. They are in a jar, and there are only three left.",
+   "last_line": "Those are for Sunday.",
+   "kind": "bunny"
+  },
+  {
+   "title": "Mommy Checks Your Homework",
+   "story": "She gets it wrong. The teacher is Mommy.",
+   "last_line": "See me after dinner.",
+   "kind": "story"
+  },
+  {
+   "title": "Mommy Knows Before You Tell Her",
+   "story": "She answers before he asks, then before he thinks it.",
+   "last_line": "And no, not tomorrow either.",
+   "kind": "bunny"
+  }
+ ]
+}

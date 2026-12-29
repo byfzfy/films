@@ -1,0 +1,107 @@
+{
+ "prefix": "st",
+ "style": "performs a short, funny science story",
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "excited",
+   "lines": [
+    "You just became strong enough to lift a car."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "deadpan",
+   "lines": [
+    "There's only one problem.",
+    "The rest of your body is still completely normal."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "worried",
+   "lines": [
+    "And a kitten is stuck under that car."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "effort",
+   "lines": [
+    "So you grab the bumper, and pull."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "explain",
+   "lines": [
+    "But the tendon pulls right next to the joint, so your elbow takes far more than your hand."
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "deadpan",
+   "lines": [
+    "And nobody upgraded your elbow."
+   ]
+  },
+  {
+   "id": "s7",
+   "mood": "effort",
+   "lines": [
+    "So you push."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "deadpan",
+   "lines": [
+    "The car pushes back, exactly as hard.",
+    "And your shoes lose."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "explain",
+   "lines": [
+    "Grip depends on your weight and your shoes.",
+    "Not your muscles."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "effort",
+   "lines": [
+    "Fine. You get under it, and stand up."
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "explain",
+   "lines": [
+    "Now half a car stands on your spine, your knees, and two small feet."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "smug",
+   "lines": [
+    "Then a little girl walks up, with a car jack."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "smug",
+   "lines": [
+    "The leverage that hurt you, works for her."
+   ]
+  },
+  {
+   "id": "s14",
+   "mood": "payoff",
+   "lines": [
+    "Turns out, super strength is only one of the superpowers you'd actually need."
+   ]
+  }
+ ]
+}

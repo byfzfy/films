@@ -1,0 +1,128 @@
+{
+ "music": null,
+ "sfx_duck": 5,
+ "amb": [
+  {"file": "youtube/outside-night.mp3", "from": ["open", 0], "to": ["d1run", 0], "db": -15, "skip": 10, "in": 0.05, "out": 0.3, "lp": 1500},
+  {"file": "youtube/soft-wind.mp3", "from": ["d1run", 0], "to": ["d20bed", 0], "db": -12, "skip": 7, "in": 0.15, "out": 0.3},
+  {"file": "youtube/light-rain.mp3", "from": ["d20bed", 0], "to": ["d20foot", 0], "db": -14, "skip": 20, "in": 0.15, "out": 0.15, "lp": 1200},
+  {"file": "youtube/light-rain.mp3", "from": ["d20foot", 0], "to": ["d50offer", 0], "db": -13, "skip": 40, "in": 0.15, "out": 0.2},
+  {"file": "youtube/voices-murmur.mp3", "from": ["d50offer", 0], "to": ["d80rain", 0], "db": -17, "skip": 12, "in": 0.15, "out": 0.4, "lp": 2500},
+  {"file": "youtube/soft-wind.mp3", "from": ["d50out", 0.45], "to": ["d80rain", 0], "db": -15, "skip": 12, "in": 0.4, "out": 0.2, "lp": 3000},
+  {"file": "youtube/light-rain.mp3", "from": ["d80rain", 0], "to": ["d80fog", 0], "db": -12, "skip": 60, "in": 0.1, "out": 0.15},
+  {"file": "youtube/soft-wind.mp3", "from": ["d80fog", 0], "to": ["d80wind", 0], "db": -19, "skip": 8, "in": 0.1, "out": 0.15, "lp": 1000},
+  {"file": "youtube/soft-wind.mp3", "from": ["d80wind", 0], "to": ["d100", 0], "db": -11, "skip": 15, "in": 0.1, "out": 0.3},
+  {"file": "youtube/soft-wind.mp3", "from": ["d100", 0], "to": ["asleep", 0], "db": -14, "skip": 20, "in": 0.2, "out": 0.2},
+  {"file": "youtube/soft-wind.mp3", "from": ["asleep", 0], "to": ["breath", 0], "db": -17, "skip": 7, "in": 0.2, "out": 0.4, "lp": 700},
+  {"file": "youtube/light-rain.mp3", "from": ["breath", 0], "to": ["drop1", 0], "db": -20, "skip": 75, "in": 0.6, "out": 0.15, "lp": 900},
+  {"file": "youtube/light-rain.mp3", "from": ["drop1", 0], "to": ["start", 0.6], "db": -16, "skip": 80, "in": 0.15, "out": 0.25},
+  {"file": "youtube/light-rain.mp3", "from": ["drop", 0.2], "to": ["climb", 0], "db": -14, "skip": 90, "in": 0.1, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["climb", 0], "to": 999, "db": -14, "skip": 7, "in": 0.3, "out": 0.05}
+ ],
+ "sfx": [
+  {"s": "open", "t": 0.02, "file": "rubberduck/glass-break-06.ogg", "db": -2, "len": 0.9, "out": 0.4, "hp": 200},
+  {"s": "open", "t": 0.501, "file": "kenney-impact/impact-soft-heavy-001.ogg", "db": -6, "len": 0.4, "hp": 90},
+  {"s": "open", "t": 1.502, "file": "kenney-impact/impact-glass-heavy-000.ogg", "db": -5, "len": 0.6, "rate": 0.85, "rev": 0.2, "hp": 120},
+
+  {"s": "zero", "t": 0.501, "file": "kenney-impact/impact-soft-medium-001.ogg", "db": -13, "len": 0.35, "hp": 90},
+
+  {"s": "d1run", "t": 0.28, "file": "rubberduck/footstep-wet-01.ogg", "db": -14, "len": 0.3, "rate": 0.92, "pan": -0.1},
+  {"s": "d1run", "t": 0.35, "file": "youtube/short-breath-series.mp3", "db": -14, "skip": 0.4, "len": 1.1, "hp": 200, "lp": 6000, "in": 0.05, "out": 0.3},
+  {"s": "d1run", "t": 0.62, "file": "rubberduck/footstep-wet-02.ogg", "db": -14, "len": 0.3, "rate": 0.88, "pan": 0.05},
+  {"s": "d1run", "t": 0.98, "file": "rubberduck/footstep-wet-03.ogg", "db": -13, "len": 0.32, "rate": 0.85, "pan": -0.05},
+  {"s": "d1run", "t": 1.502, "file": "kenney-impact/impact-soft-heavy-001.ogg", "db": -6, "len": 0.4, "rate": 0.92, "hp": 90},
+  {"s": "d1run", "t": 1.502,"file": "rubberduck/splash-02.ogg", "db": -11, "len": 0.5, "out": 0.25, "pan": 0.1},
+
+  {"s": "d1far", "t": 0.6, "file": "rubberduck/breath.ogg", "db": -13, "hp": 200, "lp": 5000, "in": 0.04, "out": 0.25},
+
+  {"s": "d20bed", "t": 0.0, "file": "youtube/alarm-clock.mp3", "db": -13, "skip": 0.7, "len": 0.5, "in": 0.01, "out": 0.02, "on": 0, "lp": 6000, "pan": -0.15},
+  {"s": "d20bed", "t": 0.501, "file": "tinyworlds/step-wood-02.ogg", "db": -13, "len": 0.2, "pan": -0.15},
+  {"s": "d20bed", "t": 1.07, "file": "kenney/leather-drop.ogg", "db": -12, "len": 0.4, "pan": 0.05},
+
+  {"s": "d20foot", "t": 0.501, "file": "rubberduck/splash-01.ogg", "db": -6, "len": 0.7, "out": 0.3},
+  {"s": "d20foot", "t": 0.82, "file": "rubberduck/footstep-wet-02.ogg", "db": -15, "len": 0.3, "pan": 0.2},
+
+  {"s": "d50offer", "t": 0.02, "file": "kenney/leather-handle.ogg", "db": -13, "len": 0.3, "pan": 0.1},
+  {"s": "d50offer", "t": 1.0, "file": "kenney/book-place-01.ogg", "db": -7, "len": 0.35, "pan": 0.1},
+
+  {"s": "d50out", "t": 0.03, "file": "tinyworlds/step-wood-01.ogg", "db": -13, "len": 0.25, "pan": 0.1},
+  {"s": "d50out", "t": 0.49, "file": "kenney-impact/step-carpet-000.ogg", "db": -13, "len": 0.3, "pan": 0.2},
+  {"s": "d50out", "t": 0.9, "file": "kenney-impact/step-carpet-001.ogg", "db": -16, "len": 0.3, "lp": 4000, "pan": 0.25},
+
+  {"s": "d80rain", "t": 0.335, "file": "rubberduck/footstep-wet-03.ogg", "db": -11, "len": 0.3},
+  {"s": "d80fog", "t": 0.15, "file": "kenney-impact/step-concrete-000.ogg", "db": -13, "len": 0.25},
+  {"s": "d80fog", "t": 0.45, "file": "kenney-impact/step-concrete-001.ogg", "db": -14, "len": 0.25},
+  {"s": "d80wind", "t": 0.28, "file": "tinyworlds/step-leaves-01.ogg", "db": -12, "len": 0.35},
+  {"s": "d80rest", "t": 0.06, "file": "rubberduck/breath.ogg", "db": -14, "rate": 0.92, "hp": 200, "lp": 5000, "in": 0.04, "out": 0.25},
+
+  {"s": "d100", "t": 0.25, "file": "kenney-impact/step-concrete-002.ogg", "db": -14, "len": 0.25},
+  {"s": "d100", "t": 0.52, "file": "kenney-impact/step-concrete-003.ogg", "db": -14, "len": 0.25},
+  {"s": "d100", "t": 0.85, "file": "kenney-impact/step-concrete-000.ogg", "db": -15, "len": 0.25, "rate": 0.95},
+  {"s": "d100", "t": 1.15, "file": "kenney-impact/step-concrete-001.ogg", "db": -16, "len": 0.25, "rate": 0.95},
+  {"s": "d100", "t": 1.55, "file": "youtube/short-breath-series.mp3", "db": -14, "skip": 0.4, "len": 0.8, "rate": 0.9, "hp": 200, "lp": 5000, "in": 0.08, "out": 0.35},
+
+  {"s": "asleep", "t": 0.0, "file": "youtube/alarm-clock.mp3", "db": -15, "skip": 0.7, "len": 1.48, "in": 0.01, "out": 0.12, "on": 0, "lp": 4500, "pan": -0.15},
+  {"s": "asleep", "t": 1.42, "file": "kenney/cloth-move-01.ogg", "db": -13, "len": 0.4, "rate": 0.9},
+
+  {"s": "phone0", "t": 0.501, "file": "kenney-impact/impact-glass-light-000.ogg", "db": -10, "len": 0.4, "rate": 0.85, "lp": 5000},
+
+  {"s": "cold", "t": 0.501, "file": "kenney/cloth-move-02.ogg", "db": -14, "rate": 0.85},
+  {"s": "cold", "t": 1.002, "file": "kenney-impact/impact-soft-medium-001.ogg", "db": -11, "len": 0.35, "rate": 0.92, "hp": 90},
+  {"s": "cold", "t": 1.502,"file": "kenney/cloth-move-04.ogg", "db": -14, "rate": 0.8},
+
+  {"s": "tobin", "t": 0.28, "file": "kenney-impact/step-carpet-000.ogg", "db": -14, "len": 0.3, "rate": 0.88, "pan": 0.15},
+  {"s": "tobin", "t": 0.62, "file": "kenney-impact/step-carpet-001.ogg", "db": -14, "len": 0.3, "rate": 0.88},
+  {"s": "tobin", "t": 0.96, "file": "kenney-impact/step-carpet-000.ogg", "db": -14, "len": 0.3, "rate": 0.84, "pan": -0.1},
+
+  {"s": "piece", "t": 0.4, "file": "kenney-impact/impact-glass-light-002.ogg", "db": -12, "len": 0.4, "rev": 0.15},
+
+  {"s": "grip", "t": 0.3, "file": "kenney/cloth-belt.ogg", "db": -10, "len": 0.4, "rate": 0.85},
+
+  {"s": "breath", "t": 0.24, "file": "youtube/short-breath-series.mp3", "db": -11, "skip": 0.4, "len": 0.7, "rate": 0.88, "hp": 200, "lp": 6000, "in": 0.06, "out": 0.3},
+
+  {"s": "laces", "t": 0.501, "file": "kenney/cloth-belt.ogg", "db": -8, "len": 0.4, "rate": 1.15},
+
+  {"s": "drop1", "t": 0.501, "file": "rubberduck/splash-02.ogg", "db": -11, "len": 0.35, "rate": 1.4, "hp": 500, "rev": 0.25},
+
+  {"s": "start", "t": 0.3, "file": "kenney/cloth-move-03.ogg", "db": -14, "len": 0.4, "rate": 0.9},
+
+  {"s": "drop", "t": 0.0, "file": "rubberduck/splash-01.ogg", "db": -4.5, "rate": 0.85, "hp": 120, "out": 0.4},
+  {"s": "drop", "t": 0.02, "file": "rubberduck/air-02.ogg", "db": -7, "len": 1.0, "hp": 250, "out": 0.6},
+  {"s": "drop", "t": 0.501, "file": "rubberduck/splash-02.ogg", "db": -7, "len": 0.6, "rate": 0.9, "out": 0.3},
+  {"s": "drop", "t": 1.002, "file": "rubberduck/footstep-wet-01.ogg", "db": -12, "len": 0.3},
+  {"s": "drop", "t": 1.503, "file": "rubberduck/footstep-wet-02.ogg", "db": -12, "len": 0.3},
+
+  {"s": "ground", "t": 0.0, "file": "rubberduck/splash-02.ogg", "db": -9, "len": 0.5},
+  {"s": "ground", "t": 0.501, "file": "rubberduck/splash-02.ogg", "db": -9, "len": 0.5, "rate": 0.9, "pan": 0.1},
+
+  {"s": "puddle", "t": 0.05, "file": "rubberduck/splash-01.ogg", "db": -10, "rate": 0.8, "out": 0.35},
+
+  {"s": "side", "t": 0.0, "file": "rubberduck/footstep-wet-03.ogg", "db": -12, "len": 0.3, "pan": -0.1},
+
+  {"s": "orbit", "t": 0.0, "file": "rubberduck/footstep-wet-01.ogg", "db": -12, "len": 0.3},
+  {"s": "orbit", "t": 0.501, "file": "rubberduck/footstep-wet-02.ogg", "db": -12, "len": 0.3},
+  {"s": "orbit", "t": 1.502, "file": "rubberduck/splash-01.ogg", "db": -7, "len": 0.7, "rate": 0.95, "out": 0.3},
+
+  {"s": "shoulder", "t": 0.0, "file": "rubberduck/footstep-wet-03.ogg", "db": -13, "len": 0.3},
+  {"s": "shoulder", "t": 1.002, "file": "rubberduck/footstep-wet-02.ogg", "db": -13, "len": 0.3},
+
+  {"s": "climb", "t": 0.0, "file": "rubberduck/footstep-wet-01.ogg", "db": -12, "len": 0.3},
+  {"s": "stride", "t": 0.501, "file": "rubberduck/splash-02.ogg", "db": -8, "len": 0.5, "rate": 0.95},
+  {"s": "climb2", "t": 0.0, "file": "rubberduck/footstep-wet-02.ogg", "db": -13, "len": 0.3},
+
+  {"s": "lamp", "t": 0.501, "file": "rubberduck/footstep-wet-03.ogg", "db": -13, "len": 0.3, "pan": -0.2},
+
+  {"s": "past", "t": 0.0, "file": "rubberduck/footstep-wet-01.ogg", "db": -11, "len": 0.35, "rate": 0.8, "rev": 0.25},
+  {"s": "past", "t": 0.3, "file": "rubberduck/breath.ogg", "db": -11, "hp": 200, "lp": 4500, "rev": 0.3, "in": 0.05, "out": 0.3, "pan": -0.2},
+
+  {"s": "past", "t": 0.7, "file": "youtube/magic-chime.mp3", "db": -17, "len": 0.8, "in": 0.05, "out": 0.4, "hp": 400, "rev": 0.3},
+
+  {"s": "day1", "t": 0.0, "file": "rubberduck/footstep-wet-02.ogg", "db": -14, "len": 0.3},
+
+  {"s": "ridge", "t": 1.502, "file": "rubberduck/splash-02.ogg", "db": -7, "len": 0.5, "rate": 0.9},
+  {"s": "ridge", "t": 2.003, "file": "kenney-impact/step-concrete-002.ogg", "db": -13, "len": 0.25},
+  {"s": "ridge", "t": 2.504, "file": "kenney-impact/step-concrete-003.ogg", "db": -13, "len": 0.25},
+
+  {"s": "land", "t": 0.501, "file": "rubberduck/glass-break-04.ogg", "db": -9, "len": 0.6, "out": 0.25, "hp": 200},
+  {"s": "land", "t": 0.501, "file": "kenney-impact/impact-soft-heavy-001.ogg", "db": -10, "len": 0.4, "hp": 90}
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "v": 1,
+ "film": "auto12243",
+ "heard": true,
+ "at": "2026-12-25T10:42:29.114Z",
+ "of": "auto12243-mix.wav",
+ "mix": "23c6e694d664",
+ "by": "Gemini (free login on this PC)",
+ "tries": 2,
+ "proof": {
+  "kind": "the spoken words",
+  "found": 0.94,
+  "of": 17,
+  "duration": [
+   36.02,
+   36.02
+  ]
+ },
+ "ear": {
+  "found": 4,
+  "of": 4,
+  "note": "how often it found the place that was spoiled on purpose"
+ },
+ "join": {
+  "at": 30,
+  "noticed": 0,
+  "of": 4,
+  "note": "how often the weakest real join was called a bad cut"
+ },
+ "review": {
+  "scores": {
+   "music fits the story": 5,
+   "build-up before the turn": 6,
+   "force of the turn": 7,
+   "changes between passages": 5,
+   "voice easy to understand": 8,
+   "effects and music together": 4
+  },
+  "mean": 5.83,
+  "heard": [
+   "0-3 s: clear male voiceover saying 'Your best friend has to choose: you, or first place' over a dark, low-passed synth pulse",
+   "7-9 s: a resonant metallic pipe clang at 7 s and a male grunt at 8 s, followed abruptly at 9 s by an energetic chopped-synth beat",
+   "15-27 s: a heavily distorted, slammed phonk drop hits on 15 s and keeps hammering past 24 s until it pulls back at 27 s for 'You could have won'"
+  ],
+  "problems": [
+   {
+    "t": 9,
+    "say": "Right after the 8 s loss beat, a fast, hype chopped-synth groove kicks in at 9 s, clashing with Gold hanging alone and running straight over the 11 s memory reveal without a musical shift.",
+    "fix": "Keep the music sparse, dark, and tense across 8-11 s so the loss and flashback read emotionally, then start the percussive build after Purple halts at 12 s.",
+    "big": 2
+   },
+   {
+    "t": 19,
+    "say": "The brickwalled, heavily distorted drop completely buries the 19 s pipe-tearing metal hit so the break barely registers.",
+    "fix": "Reduce the heavy limiting/distortion and carve a brief music dip or sidechain pocket at 19 s so a sharp metallic tear cuts cleanly through the mix.",
+    "big": 3
+   },
+   {
+    "t": 21,
+    "say": "The relentless distorted kick and synth riff mask the 21 s wrist grab and the delayed weight jolt 0.375 s later, leaving the sacrifice beat with no audible payoff.",
+    "fix": "Drop or duck the beat right at 21 s for a clear hand-grip transient, followed 0.375 s later by a heavy low-end catch and strained weight impact.",
+    "big": 3
+   },
+   {
+    "t": 24,
+    "say": "The picture shifts to calm at 24 s when Purple falls back and Gold is safe, but the screaming distorted drop keeps blasting at full volume until 27 s, three seconds late.",
+    "fix": "Cut or filter down the heavy drop right at 24 s into a quiet, relieved bed so the release lands with the visual calm instead of lingering until 27 s.",
+    "big": 3
+   },
+   {
+    "t": 27,
+    "say": "During the dialogue at 27-31 s ('You could have won' and 'It's just a race'), the still-pumping club beat and synth stabs feel too upbeat and energetic for the tender aftermath.",
+    "fix": "Strip back the driving percussion at 27 s and use a gentle, warmer sustained pad beneath the lines before transitioning into the quiet 33 s reunion.",
+    "big": 2
+   }
+  ]
+ },
+ "say": "Gemini really listened (proved with the spoken words). It found the spoiled cut 4 of 4 times. The weakest real change of passage was noticed 0 of 4 times. Its opinion: 5.83 of 10, 5 problems. One listener is an opinion, not a measurement."
+}

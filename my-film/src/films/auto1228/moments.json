@@ -1,0 +1,42 @@
+[
+ {
+  "scene": "fall",
+  "at": 0.9,
+  "kind": "hit",
+  "who": "Y",
+  "what": "He lands in the snow at the foot of the ice, beside the friend",
+  "big": 1
+ },
+ {
+  "scene": "slip",
+  "at": 1.8,
+  "kind": "loss",
+  "who": "Y",
+  "what": "The fifth piece has broken out under his boot, he lands at the bottom again. FALLS jumps from 4 to 5",
+  "big": 2
+ },
+ {
+  "scene": "look",
+  "at": 0.85,
+  "kind": "calm",
+  "who": "Y",
+  "what": "Near silence. He lifts his head and sees a clean ledge",
+  "big": 1
+ },
+ {
+  "scene": "steps",
+  "at": 0,
+  "kind": "reveal",
+  "who": "Y",
+  "what": "Seen from the front the five broken pieces are a staircase to the lamp. FALLS turns into STEPS",
+  "big": 3
+ },
+ {
+  "scene": "top",
+  "at": 2.47,
+  "kind": "transformation",
+  "who": "M",
+  "what": "The friend who quit puts his boot on the first step",
+  "big": 2
+ }
+]

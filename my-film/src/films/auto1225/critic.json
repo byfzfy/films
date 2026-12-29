@@ -1,0 +1,202 @@
+{
+ "seen": {
+  "pictures": "strip sheet 1 (the only one, one picture a second, 0 to 44 s); both sheets of moving arms and legs (10 rows); 23 moments of twelve larger pictures: 16 that cover the whole film from 0 to 44.5 s without a gap, and closer ones at 18.2-19.6, 21.7-22.8, 24.9-26.1, 27-29.6, 36.1-37.2, 39-40.2 and 40.3-41.4 s",
+  "from": 0,
+  "to": 44.5,
+  "heard": false
+ },
+ "score": 6.5,
+ "story": "A boy climbs stairs to ring a rescue bell while his little brother is shut behind a gate in the water, and every step up lifts the water around the brother. He finds out that the water falls when he goes down, gives up the bell, walks down, and the gate opens.",
+ "strong": [
+  "20.4-24.8 s: the water really climbs from chest to shoulders, and the front view with only the head above the surface is the clearest danger of the film.",
+  "37.4-39.6 s: the water runs off, the floor and the wooden foot of the gate appear, the gate swings open. This needs no words.",
+  "10.9-11.8 s: the slip reads at once, with a new face, both arms thrown out and a clear drop of one step."
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 27,
+   "to": 29.4,
+   "what": "The turning point. The brother holds a thick block arm sideways out of the gate, towards a dark strip of wall with a few white specks; what he points at is not marked. Then the water sinks under two feet that stand completely still. The step down that caused it was already over at about 25.6 s, under the words 'You look back', where nobody is told to watch it.",
+   "why": "The whole film hangs on 'when you go down, the water goes down'. Here cause and effect are three seconds and two cuts apart, so without sound the water seems to fall by itself, and the pointing looks like one more wave of the arm.",
+   "fix": "In the feet picture at 28.2 s let the foot come down one step and let the water fall in the same moment. If the story needs him to stand there, move the step from 25.3 s to this picture. Give the pointing a visible target, for example a wide wet line on the wall that the picture includes.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "At 28.5 to 28.8 s the shoe now comes down one step and the water falls away under it in the same picture. The early step at 25.6 s is gone, he only looks back and bends towards his brother. The wet edge on the wall has a pale line, and from about 27.6 s the arm lies flat beside his head and points along it. The arm is still a thick block without a finger."
+   }
+  },
+  {
+   "n": 2,
+   "from": 18.3,
+   "to": 19.1,
+   "what": "On the word 'FASTER' the older brother lifts one foot and then hangs there: about six pictures in a row show the same pose, the shoe in the air above the step. Before that, from 17.6 to 18 s, he stands still under 'SO YOU CLIMB'. The foot lands only after the cut, at about 19.3 s.",
+   "why": "The picture says the opposite of the word. This is the moment the pace should rise, and it is the stillest body in the film.",
+   "fix": "Start the step on 'climb' and land it on 'faster' inside this wide picture, with the arms swinging through; begin the close picture of the feet with the next foot already moving.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "He bends his knees at about 17.7 s, the foot goes up and lands on the next step at about 18.3 s, on 'faster', and the water jumps up at the brother at once. In the close picture from 19.1 s the second shoe comes up right away. He still stands still for the first quarter of a second."
+   }
+  },
+  {
+   "n": 3,
+   "from": 25.7,
+   "to": 28.2,
+   "what": "The gate has only two thin bars, close together in front of the boy, and a wide empty opening beside them. His whole arm goes through that opening, and it looks wide enough for his body. The same opening is seen at 3.2-5.2 s and 12-13 s.",
+   "why": "A stranger asks why he does not simply climb out. That question weakens the danger that carries the story.",
+   "fix": "Add two or three bars so that they stand evenly over the whole width of the gate, with gaps that let an arm through but no body.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The gate has four bars, evenly spaced over the whole width, in every scene. An arm fits through, the body does not. I looked at the gate scenes again; hands that would have touched the new bar were moved into the gaps."
+   }
+  },
+  {
+   "n": 4,
+   "from": 2.9,
+   "to": 7.2,
+   "what": "Two front views of the brother follow the front view at 1.7 s: same side, same brown opening, same boy between the same bars. For most of the time he has a cross face with slanted brows while the words say that he is trapped, and the bars barely move when he pushes.",
+   "why": "After a good first two seconds nothing new is seen for about four seconds, and he reads as angry instead of in danger. Here I would think about leaving. The choice of face is partly a matter of taste.",
+   "fix": "Make one of the two pictures different: a side or low view at the bottom of the gate with the water pressing against it, or his hands shaking the bars so that the gate visibly jolts. Use the frightened face from 6.8 s already at 'trapped'.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "He is frightened or worried from 2.9 s on, never cross. At his second push the gate swings visibly. The picture from 5.1 s is taken from the other side, low over the water, and a wave runs in and presses against the gate. For a moment at about 4.4 s one bar stands in front of his eye."
+   }
+  },
+  {
+   "n": 5,
+   "from": 43.4,
+   "to": 44.5,
+   "what": "The last camera move pulls away until both brothers are small in the lower left, the little one cut by the left edge, and the empty brick wall fills most of the picture. The bell stands at the right edge, also cut.",
+   "why": "The warm moment, their hands meeting at about 42 s, is over and the film ends on a wall. The idea of showing the bell they gave up is good, but on a phone the people are too small to feel anything.",
+   "fix": "Stop the pull-back earlier and move the camera to the left, so that both brothers stand whole in the picture with the dry stairs beside them; the bell may stay a small detail.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "The camera pulls back much less and stands further left. From 42.4 to 44.6 s both brothers are large in the picture, with the dry stairs beside them. The bell is no longer in it. The little one's hand touches the left edge for a short moment at about 43 s."
+   }
+  }
+ ],
+ "movement": [
+  {
+   "scene": "jump",
+   "who": "Bro",
+   "at": 1.8,
+   "code": "FYK",
+   "elbows": "Hidden: the raised arm points at the camera, only sleeve and hand are seen. No bend to the wrong side is visible.",
+   "hands": "The hand on the right of the picture sinks towards the water and comes up again in a smooth arc; the other hand stays almost still beside the bars. No jump, no change of shape.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "shout",
+   "who": "Bro",
+   "at": 13.5,
+   "code": "YRY",
+   "elbows": "Hidden behind sleeve and hand, because the arm points at the camera.",
+   "hands": "One hand beats down, up and down again in even steps; the other hangs almost still. The hand passes beside the bar and does not cut through it.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "think",
+   "who": "Bro",
+   "at": 16.7,
+   "code": "GRA",
+   "elbows": "Hidden behind the hand that points at the camera.",
+   "hands": "A small wave of one hand, smooth from picture to picture; the other hand rests. Shape stays the same.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "climb",
+   "who": "You",
+   "at": 17.6,
+   "code": "DXX",
+   "elbows": "The near elbow bends with the forearm coming forward and up, the elbow itself stays behind; the bend is on the same side in every picture. The whole arm swings from the shoulder, forward and then back.",
+   "hands": "The near hand goes from the hip up to the chest and back past the hip without a jump and without changing its shape. The far hand appears in front when the near one goes back, so the arms are opposite. The near arm is back while the near leg is in front, which is right.",
+   "legs": "The knee bends the right way and the lifted foot lands flat on the next step at about 18.3 s. But the standing foot does not stay where it is: in the larger pictures of 17.85 to 18.3 s it rises off its step at about 17.95 s, while the other foot is already in the air, hangs behind the stone and is back on the step at about 18.15 s. For about a tenth to two tenths of a second he stands on nothing.",
+   "verdict": "wrong",
+   "fix": "Keep the standing foot on its step from 17.9 to 18.2 s; only the heel may come up. If the leg is too short for the height of the body there, lift the body less or later, after the front foot has landed.",
+   "done": {
+    "state": "fixed",
+    "say": "The standing shoe now stays flat on its step while the other one goes up and lands. Cause: three climbing poses had this shoe a few centimetres further back than the pose before, and the engine turned that shift into an extra step. It now has the same place in all of them. Seen in new pictures at 17.87, 17.97, 18.03 and 18.13 s, in twelve pictures of the whole scene and in the scenes before and after."
+   },
+   "earlier": [
+    {
+     "round": 1,
+     "verdict": "wrong",
+     "at": 18,
+     "fix": "Let the lifted foot go on moving and land on the step before the cut; no held pose in the middle of a step.",
+     "done": {
+      "state": "fixed",
+      "say": "The lifted foot goes on moving and stands flat on the next step at about 18.3 s. After that the weight goes over it and the back heel comes up until the cut. Seen in the new row of arms and legs and in twelve pictures of the scene."
+     }
+    }
+   ]
+  },
+  {
+   "scene": "climb",
+   "who": "Bro",
+   "at": 18.6,
+   "code": "UAV",
+   "elbows": "Hidden behind the hand that points at the camera.",
+   "hands": "A small slow wave of one hand; the other stays still. No jump.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "last",
+   "who": "You",
+   "at": 22.4,
+   "code": "ZAU",
+   "elbows": "The far elbow bends so that the forearm rises in front of him, as a real one does. The near elbow stays bent backwards, on the same side in every picture.",
+   "hands": "The far hand comes out from behind the body and rises smoothly to the height of his face, towards the bell rope, which it does not reach. The near hand hangs still at the hip.",
+   "legs": "He stands on the step and both legs stay still; the feet are outside this row and behind the caption in the larger pictures.",
+   "verdict": "right"
+  },
+  {
+   "scene": "water",
+   "who": "You",
+   "at": 36.2,
+   "code": "KXP",
+   "elbows": "Outside the picture for most of the row.",
+   "hands": "Both hands are held out for balance and sink a little; they do not swing with the legs. No jump, no change of shape.",
+   "legs": "The near foot lifts, goes down to the lower step and lands flat; the far knee bends forwards and the far foot follows. The landed foot stays where it is.",
+   "verdict": "right"
+  },
+  {
+   "scene": "open",
+   "who": "You",
+   "at": 39.3,
+   "code": "TWV",
+   "elbows": "The near elbow points backwards with the forearm forward, the right way, on the same side in all pictures. The angle hardly changes.",
+   "hands": "The near hand stays in front of the belly and drifts only a little. The far hand is not in the picture.",
+   "legs": "Outside this row. In the larger pictures of 39-40.2 s he goes from the last step to the floor with both feet close together; whether that is a hop or a slide cannot be decided from them.",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "open",
+   "who": "Bro",
+   "at": 38.9,
+   "code": "FYP",
+   "elbows": "Lightly bent, forearms in front of the body, no bend to the wrong side.",
+   "hands": "Both hands come together at the bars and push, then the gate swings away and one arm stays stretched out after it. The hands do not travel with the gate, which fits a push.",
+   "legs": "Hidden by the gate at first; in the last picture he stands on both feet.",
+   "verdict": "right"
+  },
+  {
+   "scene": "out",
+   "who": "Bro",
+   "at": 40.3,
+   "code": "LPX",
+   "elbows": "Both arms stay almost straight and swing from the shoulder. That is acceptable for a slow walk, only stiff; nothing bends the wrong way.",
+   "hands": "The arm on the right of the picture swings forward while the leg on the left is in front, so arm and leg are opposite. No jump.",
+   "legs": "Knees bend the right way, the feet are set down one after the other and the front foot stays on the floor while the other follows.",
+   "verdict": "right"
+  }
+ ],
+ "round": 2
+}

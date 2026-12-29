@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "s1",
+  "at": 0,
+  "kind": "sacrifice",
+  "who": "B",
+  "what": "slips at 7",
+  "big": 1
+ },
+ {
+  "scene": "s2",
+  "at": 2.43,
+  "kind": "turn",
+  "who": "R",
+  "what": "marks 8, 9, 10",
+  "big": 2
+ },
+ {
+  "scene": "s3",
+  "at": 3.81,
+  "kind": "turn",
+  "who": "B",
+  "what": "skids down",
+  "big": 1
+ },
+ {
+  "scene": "s4",
+  "at": 0,
+  "kind": "turn",
+  "who": "R",
+  "what": "mirrors height",
+  "big": 3
+ },
+ {
+  "scene": "s5",
+  "at": 4.2,
+  "kind": "turn",
+  "who": "B",
+  "what": "grabs fingers",
+  "big": 2
+ },
+ {
+  "scene": "s6",
+  "at": 4.2,
+  "kind": "turn",
+  "who": "R",
+  "what": "pulls to top",
+  "big": 2
+ }
+]

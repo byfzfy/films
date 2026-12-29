@@ -1,0 +1,331 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": 0,
+   "to": [
+    "open",
+    0.25
+   ],
+   "db": -20,
+   "skip": 6
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "open",
+    0.2
+   ],
+   "to": [
+    "open",
+    1.45
+   ],
+   "db": -19,
+   "skip": 5
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "open",
+    1.3
+   ],
+   "to": [
+    "heads",
+    0.1
+   ],
+   "db": -22,
+   "skip": 30
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "heads",
+    0
+   ],
+   "to": 999,
+   "db": -27,
+   "skip": 14
+  }
+ ],
+ "sfx": [
+  {
+   "s": "glow",
+   "t": 0.02,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -10,
+   "len": 0.3,
+   "on": 1,
+   "rev": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "glow",
+   "t": 0.22,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -10,
+   "len": 0.3,
+   "on": 1,
+   "rev": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "glow",
+   "t": 0.42,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -10,
+   "len": 0.3,
+   "on": 1,
+   "rev": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "wake",
+   "t": 0.62,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -18,
+   "len": 0.5
+  },
+  {
+   "s": "socks",
+   "t": 1.25,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -13,
+   "len": 0.3,
+   "on": 1,
+   "rev": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "socks",
+   "t": 1.42,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -13,
+   "len": 0.3,
+   "on": 1,
+   "rev": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "ask",
+   "t": 0.0,
+   "file": "rubberduck/switch-01.ogg",
+   "db": -12,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "old",
+   "t": 0.8,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -22,
+   "len": 0.4
+  },
+  {
+   "s": "look",
+   "t": 0.05,
+   "file": "kenney/cloth-move-01.ogg",
+   "db": -15,
+   "len": 0.6
+  },
+  {
+   "s": "look",
+   "t": 0.12,
+   "file": "kenney/cloth-move-04.ogg",
+   "db": -20,
+   "len": 0.5
+  },
+  {
+   "s": "night",
+   "t": 0.15,
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "db": -20,
+   "len": 0.3
+  },
+  {
+   "s": "night",
+   "t": 1.7,
+   "file": "rubberduck/switch-02.ogg",
+   "db": -11,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "fry",
+   "t": 0.3,
+   "file": "pixabay/crackling-fire.mp3",
+   "db": -15,
+   "len": 1.6,
+   "skip": 8,
+   "rate": 1.3,
+   "out": 0.5
+  },
+  {
+   "s": "fry",
+   "t": 0.92,
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "db": -15,
+   "len": 0.25,
+   "on": 1,
+   "rate": 1.4
+  },
+  {
+   "s": "fry",
+   "t": 1.18,
+   "file": "rubberduck/glass-02.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1,
+   "rate": 1.2
+  },
+  {
+   "s": "fork",
+   "t": 0,
+   "file": "pixabay/crackling-fire.mp3",
+   "db": -25,
+   "len": 2.6,
+   "skip": 20,
+   "rate": 1.3,
+   "out": 0.6
+  },
+  {
+   "s": "monsters",
+   "t": 0.02,
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "db": -20,
+   "len": 0.3
+  },
+  {
+   "s": "monsters",
+   "t": 0.2,
+   "file": "rubberduck/switch-01.ogg",
+   "db": -13,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "thisone",
+   "t": 0.14,
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "db": -15,
+   "len": 0.3,
+   "on": 1,
+   "rate": 1.5,
+   "rev": 0.2
+  },
+  {
+   "s": "bell",
+   "t": 0.1,
+   "file": "rubberduck/bell-02.ogg",
+   "db": -7,
+   "len": 1.2,
+   "on": 1,
+   "rev": 0.2,
+   "rate": 1.25
+  },
+  {
+   "s": "bell",
+   "t": 1.0,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -22,
+   "len": 0.4
+  },
+  {
+   "s": "scream",
+   "t": 0.02,
+   "file": "kenney/cloth-belt.ogg",
+   "db": -16,
+   "len": 0.4
+  },
+  {
+   "s": "open",
+   "t": 0.15,
+   "file": "kenney/cloth-move-04.ogg",
+   "db": -11,
+   "len": 0.9,
+   "rev": 0.1
+  },
+  {
+   "s": "open",
+   "t": 0.55,
+   "file": "rubberduck/dishes-04.ogg",
+   "db": -19,
+   "len": 0.5,
+   "rate": 1.2
+  },
+  {
+   "s": "open",
+   "t": 1.45,
+   "file": "rubberduck/glass-02.ogg",
+   "db": -15,
+   "len": 0.3,
+   "on": 1,
+   "rate": 1.25
+  },
+  {
+   "s": "table",
+   "t": 0.02,
+   "file": "kenney/book-open.ogg",
+   "db": -18,
+   "len": 0.3,
+   "rate": 1.3
+  },
+  {
+   "s": "coffee",
+   "t": 0.1,
+   "file": "rubberduck/glass-01.ogg",
+   "db": -24,
+   "len": 0.3,
+   "rate": 1.2
+  },
+  {
+   "s": "coffee",
+   "t": 2.62,
+   "file": "rubberduck/bell-02.ogg",
+   "db": -13,
+   "len": 1.2,
+   "on": 1,
+   "rev": 0.2,
+   "rate": 1.25
+  },
+  {
+   "s": "ask",
+   "t": 0.98,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -22,
+   "len": 0.4
+  },
+  {
+   "s": "six",
+   "t": 1.0,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -22,
+   "len": 0.4
+  },
+  {
+   "s": "shrink",
+   "t": 0.25,
+   "file": "kenney/cloth-move-01.ogg",
+   "db": -15,
+   "len": 0.7
+  },
+  {
+   "s": "scream",
+   "t": 0.16,
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "db": -20,
+   "len": 0.4,
+   "rate": 1.5
+  },
+  {
+   "s": "glow",
+   "t": 0.66,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -17,
+   "len": 0.35
+  }
+ ],
+ "behind": {
+  "c1": 2600
+ }
+}

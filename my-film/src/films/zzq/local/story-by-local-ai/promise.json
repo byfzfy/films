@@ -1,0 +1,18 @@
+{
+ "sentence": "Two stick figures face an unbreakable wall, until one learns to adapt instead of fighting.",
+ "wants": "curiosity",
+ "question": "Will he finally get over the wall?",
+ "title": "The Wall That Bounces Back",
+ "cover": {
+  "see": "Red bounces off a tall grey wall, falling hard while Blue watches from below.",
+  "words": ""
+ },
+ "goal": "Red successfully gets over the wall by changing his approach.",
+ "grows": "Red hits the wall harder, fails, then tries rolling, sliding, and finally climbing.",
+ "unsure": "The wall seems impossible until the turn.",
+ "better": {
+  "film": "auto1228",
+  "n": 5,
+  "now": "Give it a finished standing pose with straight legs, turned down to the friend, with one small movement such as a wave or a hand reaching down during the last second, and close the open joints at hip"
+ }
+}

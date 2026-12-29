@@ -1,0 +1,21 @@
+{
+ "setup (chunks unloaded) closes all 8 gates": true,
+ "setup (chunks unloaded) loads all 16 lock filters": true,
+ "setup (chunks unloaded) puts Exit Key + Warden Log in the chest": true,
+ "setup self-check reports no failure": true,
+ "toggle opens all 8 gates": true,
+ "bot with Block Key opens G4": true,
+ "no duplicate key left after bot": true,
+ "bot keeps its key": true,
+ "wrong banner rejected from G6": true,
+ "cell key flips hero lever + opens door": true,
+ "hero_cell_close really closes the door": true,
+ "loot restore (chunks unloaded) fills armory": true,
+ "loot restore counts exactly what it restored": true,
+ "story: cell closed at start": true,
+ "story: cell key slides in": true,
+ "story: beats 1-10 advance in order": true,
+ "story: warden key spawns near the hero": true,
+ "story: G5 slams shut behind the hero": true,
+ "no function errors": true
+}

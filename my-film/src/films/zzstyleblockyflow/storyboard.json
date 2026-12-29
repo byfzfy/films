@@ -1,0 +1,54 @@
+{
+ "scenes": [
+  {
+   "k": "come",
+   "line": "p1",
+   "word": "Look",
+   "picture": "picture of come",
+   "set": "home",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "think",
+   "line": "p2",
+   "word": "He",
+   "picture": "picture of think",
+   "set": "home",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "steps",
+   "line": "p3",
+   "word": "Wait",
+   "picture": "picture of steps",
+   "set": "park",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "leap",
+   "line": "",
+   "word": "",
+   "picture": "picture of leap",
+   "set": "yard",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "hug",
+   "line": "",
+   "word": "",
+   "picture": "picture of hug",
+   "set": "park",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  }
+ ]
+}

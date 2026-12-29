@@ -1,0 +1,5 @@
+item replace block 10000875 111 10000054 container.0 with minecraft:gray_banner[minecraft:custom_name={text:"Block Key",color:"dark_gray",italic:false},minecraft:custom_data={nkey:"block"},minecraft:banner_patterns=[{pattern:"minecraft:border",color:"black"},{pattern:"minecraft:cross",color:"light_gray"}],minecraft:lore=[{text:"Gates G4 + G6: side passages",color:"gray",italic:false},{text:"Null Prison",color:"dark_gray",italic:false}]]
+setblock 10000875 111 10000053 minecraft:polished_blackstone_button[face=wall,facing=north,powered=true]
+playsound minecraft:block.stone_button.click_on block @a 10000875.5 110 10000053.5 1 1
+scoreboard players set #cd_g4 np 40
+scoreboard players set #side_g4 np 0

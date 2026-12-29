@@ -1,0 +1,64 @@
+{
+ "scenes": [
+  {
+   "k": "fall",
+   "line": "s1",
+   "word": "Fourth",
+   "picture": "You slide face down, feet first, down the ice wall and land in the snow beside your friend, who sits on a crate.",
+   "set": "ice4",
+   "work": 4,
+   "in": "You are in the upper half of the ice, boots downhill, arms up the slope, a piece of ice breaks out under the boots. Yellow friend sits on the crate at the bottom left. Lamp at the top. Seen from the front left.",
+   "out": "You lie in the snow at the foot, head towards the ice; the friend leans back and laughs."
+  },
+  {
+   "k": "climb",
+   "line": "s2",
+   "word": "So",
+   "picture": "You go up again on hands and boots, higher than before, while the friend watches.",
+   "set": "ice4",
+   "work": 4,
+   "in": "You stand at the foot, both hands on the ice, seen from the side; the friend on his crate behind you.",
+   "out": "You are at the upper end of the ice, one hand reaches for the edge under the lamp."
+  },
+  {
+   "k": "slip",
+   "line": "s2",
+   "word": "ice",
+   "picture": "Close: the boot loses its hold and breaks a piece out, then you slide the whole way down.",
+   "set": "ice5",
+   "work": 5,
+   "in": "The same reach, closer, from the side: hand just below the edge.",
+   "out": "You are at the bottom, face in the snow, chips still rolling."
+  },
+  {
+   "k": "look",
+   "line": "s3",
+   "word": "Then",
+   "picture": "You lie still, then lift your head: a clean ledge in the ice right in front of you. The friend slaps his knee behind you.",
+   "set": "ice5",
+   "work": 2,
+   "in": "You lie in the snow, head towards the ice, camera low and near.",
+   "out": "Your head is up and looks at the ice, one hand on the first ledge."
+  },
+  {
+   "k": "steps",
+   "line": "",
+   "word": "",
+   "picture": "The camera swings to the front: five ledges, one above the other, a staircase to the lamp. You put a boot on the first and go up, one step a beat.",
+   "set": "ice5",
+   "work": 5,
+   "in": "From the front left and higher: all five ledges in the light. You stand before the first one, one boot already up.",
+   "out": "You step over the edge at the top into the warm light."
+  },
+  {
+   "k": "top",
+   "line": "s4",
+   "word": "He",
+   "picture": "You stand at the lamp. Far below the friend has got up and puts his boot on the first step.",
+   "set": "ice5",
+   "work": 3,
+   "in": "You stand in the warm light at the top, turned to the valley; the friend stands at the foot, small.",
+   "out": "Near: the yellow friend's boot is on the first ledge, his head looks up the steps."
+  }
+ ]
+}

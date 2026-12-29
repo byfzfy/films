@@ -1,0 +1,38 @@
+{
+ "parts": [
+  {
+   "at": 0.0,
+   "play": 78.029,
+   "db": -5,
+   "lp": 700
+  },
+  {
+   "at": 9.0,
+   "play": 87.029,
+   "on": 1
+  },
+  {
+   "at": 15.0,
+   "play": 93.029,
+   "on": 1,
+   "hush": 0.75
+  },
+  {
+   "at": 30.0,
+   "play": 72.029
+  },
+  {
+   "at": 33.0,
+   "play": 75.029,
+   "db": -5,
+   "lp": 700,
+   "on": 1,
+   "x": 0.9
+  }
+ ],
+ "turn": 15.0,
+ "why": "The turn at 15.0 s falls on the drop at 1:33.0 of the song, after a breath of half a bar. 2 passages: 1:18.0 for 30 s (drop), 1:12.0 for 6 s (end). Muffled where the story is quiet and the song is not: 0.0 to 9.0 s, 33.0 to 36.0 s. The end leads back into the beginning.",
+ "by": "program",
+ "option": "a",
+ "end": 36.0
+}

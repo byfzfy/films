@@ -1,0 +1,16 @@
+execute in minecraft:overworld if block 10000798 111 9999962 minecraft:air run tellraw @s {text:"G1 (Warden Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000762 111 9999989 minecraft:air run tellraw @s {text:"G2 (Exit Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000798 111 10000013 minecraft:air run tellraw @s {text:"G3 (Warden Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000877 111 10000052 minecraft:air run tellraw @s {text:"G4 (Block Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000724 111 10000107 minecraft:air run tellraw @s {text:"G5 (Exit Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000877 111 10000130 minecraft:air run tellraw @s {text:"G6 (Block Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000763 111 10000148 minecraft:air run tellraw @s {text:"G7 (Armory Key): OPEN",color:"yellow"}
+execute in minecraft:overworld if block 10000797 111 10000167 minecraft:air run tellraw @s {text:"G8 (Armory Key): OPEN",color:"yellow"}
+execute in minecraft:overworld unless block 10000798 111 9999962 minecraft:air run tellraw @s {text:"G1 (Warden Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000762 111 9999989 minecraft:air run tellraw @s {text:"G2 (Exit Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000798 111 10000013 minecraft:air run tellraw @s {text:"G3 (Warden Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000877 111 10000052 minecraft:air run tellraw @s {text:"G4 (Block Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000724 111 10000107 minecraft:air run tellraw @s {text:"G5 (Exit Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000877 111 10000130 minecraft:air run tellraw @s {text:"G6 (Block Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000763 111 10000148 minecraft:air run tellraw @s {text:"G7 (Armory Key): closed",color:"gray"}
+execute in minecraft:overworld unless block 10000797 111 10000167 minecraft:air run tellraw @s {text:"G8 (Armory Key): closed",color:"gray"}

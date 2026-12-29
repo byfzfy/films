@@ -1,0 +1,184 @@
+{
+  "lines": 12,
+  "pass": 8,
+  "results": [
+    {
+      "file": "D:/studio/voice/scene\\w1_t0.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.6,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w1_t1.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.92,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w1_t2.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left? Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 3.0,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w1_t3.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.92,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\e1_t0.wav",
+      "expected": "Because you would stay for me. That is how this works.",
+      "heard": "Because you'd stay for me, that's how this works",
+      "wer": 0.364,
+      "duration_s": 2.5,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "you would",
+              "heard": "you'd"
+            },
+            {
+              "expected": "that is",
+              "heard": "that's"
+            }
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/scene\\e1_t1.wav",
+      "expected": "Because you would stay for me. That is how this works.",
+      "heard": "Because you'd stay for me. That's how this works.",
+      "wer": 0.364,
+      "duration_s": 2.62,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "you would",
+              "heard": "you'd"
+            },
+            {
+              "expected": "that is",
+              "heard": "that's"
+            }
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/scene\\e1_t2.wav",
+      "expected": "Because you would stay for me. That is how this works.",
+      "heard": "Because you'd stay for me, that's how this works",
+      "wer": 0.364,
+      "duration_s": 2.54,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "you would",
+              "heard": "you'd"
+            },
+            {
+              "expected": "that is",
+              "heard": "that's"
+            }
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/scene\\e1_t3.wav",
+      "expected": "Because you would stay for me. That is how this works.",
+      "heard": "Because you'd stay for me, that's how this works",
+      "wer": 0.364,
+      "duration_s": 2.62,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "you would",
+              "heard": "you'd"
+            },
+            {
+              "expected": "that is",
+              "heard": "that's"
+            }
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w2_t0.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan. I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.32,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w2_t1.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan. I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.16,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w2_t2.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan. I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.04,
+      "issues": [
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Eggchan."
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/scene\\w2_t3.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggchan, I mean it.",
+      "wer": 0.0,
+      "duration_s": 2.16,
+      "issues": [
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Eggchan,"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    }
+  ]
+}

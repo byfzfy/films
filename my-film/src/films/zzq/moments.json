@@ -1,0 +1,50 @@
+[
+ {
+  "scene": "s1",
+  "at": 0,
+  "kind": "hit",
+  "who": "R",
+  "what": "shoulder",
+  "big": 1
+ },
+ {
+  "scene": "s2",
+  "at": 0,
+  "kind": "hit",
+  "who": "R",
+  "what": "fist",
+  "big": 1
+ },
+ {
+  "scene": "s3",
+  "at": 0,
+  "kind": "hit",
+  "who": "R",
+  "what": "arm wind",
+  "big": 1
+ },
+ {
+  "scene": "s4",
+  "at": 0,
+  "kind": "turn",
+  "who": "R",
+  "what": "fist drops",
+  "big": 3
+ },
+ {
+  "scene": "s5",
+  "at": 2,
+  "kind": "turn",
+  "who": "R",
+  "what": "hand on hold 1",
+  "big": 1
+ },
+ {
+  "scene": "s6",
+  "at": 1.5,
+  "kind": "turn",
+  "who": "R",
+  "what": "hand extended",
+  "big": 1
+ }
+]

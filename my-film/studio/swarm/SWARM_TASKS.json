@@ -1,0 +1,141 @@
+{
+ "updated": "2026-12-28",
+ "tasks": [
+  {
+   "id": "A1",
+   "what": "Short A (auto1228) with Claude through the website",
+   "owner": "lead",
+   "needs": [],
+   "done_when": "delivered file, qc ok, provider of every step listed",
+   "state": "doing"
+  },
+  {
+   "id": "L1",
+   "what": "brain.mjs: start, stop, measure the model server under the card lock",
+   "owner": "lead",
+   "needs": [],
+   "done_when": "starts, answers, unloads, render waits",
+   "state": "done"
+  },
+  {
+   "id": "L2",
+   "what": "benchmark on real step texts",
+   "owner": "lead",
+   "needs": [
+    "L1"
+   ],
+   "done_when": "MODEL_BENCHMARKS.md with measured numbers",
+   "state": "open"
+  },
+  {
+   "id": "L3",
+   "what": "agent.mjs: tool loop with deny list in code",
+   "owner": "lead",
+   "needs": [
+    "L1"
+   ],
+   "done_when": "idea and story of a test film pass good()",
+   "state": "doing"
+  },
+  {
+   "id": "L4",
+   "what": "form and compiler for plan and scenes",
+   "owner": "lead",
+   "needs": [
+    "L3"
+   ],
+   "done_when": "data, music, part check pass, pictures looked at",
+   "state": "built, not run with the model yet"
+  },
+  {
+   "id": "S1",
+   "what": "local eyes and ears behind one door",
+   "owner": "senses",
+   "needs": [],
+   "done_when": "every Gemini tool answers locally with the same format; faults planted in test files are found",
+   "state": "done: 24 of 24 planted faults, 13 of 13 question kinds, one false alarm in 6 real clips"
+  },
+  {
+   "id": "K1",
+   "what": "knowledge base with search",
+   "owner": "knowledge",
+   "needs": [],
+   "done_when": "20 test questions find the right file in the first 5",
+   "state": "built"
+  },
+  {
+   "id": "K2",
+   "what": "internet research without AI",
+   "owner": "knowledge",
+   "needs": [],
+   "done_when": "search, page, video, channel, trends return real data with address and time",
+   "state": "built"
+  },
+  {
+   "id": "P1",
+   "what": "provider manager: states, visible switching, off switches",
+   "owner": "lead",
+   "needs": [
+    "A1"
+   ],
+   "done_when": "tests",
+   "state": "tests pass, a real change of provider in a production is still open"
+  },
+  {
+   "id": "P2",
+   "what": "Activate Local AI button, dashboard, hardware meters",
+   "owner": "lead",
+   "needs": [
+    "L4",
+    "P1"
+   ],
+   "done_when": "works on PC and phone",
+   "state": "built, the button was not pressed for real yet"
+  },
+  {
+   "id": "B1",
+   "what": "Short B with every external provider off",
+   "owner": "lead",
+   "needs": [
+    "L4",
+    "S1",
+    "K1",
+    "K2",
+    "P2"
+   ],
+   "done_when": "delivered file, no external call in the logs",
+   "state": "open"
+  },
+  {
+   "id": "Q1",
+   "what": "comparison A and B",
+   "owner": "reviewer",
+   "needs": [
+    "A1",
+    "B1"
+   ],
+   "done_when": "QUALITY report with pictures",
+   "state": "open"
+  },
+  {
+   "id": "T1",
+   "what": "failure tests of the order, section 18",
+   "owner": "lead",
+   "needs": [
+    "P2"
+   ],
+   "done_when": "TEST_RESULTS.md",
+   "state": "open"
+  },
+  {
+   "id": "R1",
+   "what": "independent review",
+   "owner": "reviewer",
+   "needs": [
+    "T1"
+   ],
+   "done_when": "findings repaired or listed",
+   "state": "open"
+  }
+ ]
+}

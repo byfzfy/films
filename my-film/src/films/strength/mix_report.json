@@ -1,0 +1,174 @@
+{
+ "film": "strength",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "kenney-impact/impact-metal-heavy-002.ogg",
+   "shot": "drop",
+   "at_s": 3.7,
+   "db": -3
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "drop",
+   "at_s": 3.7,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "push",
+   "at_s": 20.2,
+   "db": -9
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "slip",
+   "at_s": 25.12,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "slip",
+   "at_s": 25.33,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "under",
+   "at_s": 31.5,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "under",
+   "at_s": 31.77,
+   "db": -18
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "spine",
+   "at_s": 34.15,
+   "db": -16
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "spine",
+   "at_s": 34.95,
+   "db": -18
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "feet",
+   "at_s": 38.35,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "girl",
+   "at_s": 39.27,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "girl",
+   "at_s": 39.57,
+   "db": -21
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "girl",
+   "at_s": 39.9,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "girl",
+   "at_s": 40.23,
+   "db": -21
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "girl",
+   "at_s": 40.5,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "jack",
+   "at_s": 40.87,
+   "db": -21
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "jack",
+   "at_s": 41.1,
+   "db": -21
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "jack",
+   "at_s": 41.27,
+   "db": -21
+  },
+  {
+   "file": "kenney/metal-click.ogg",
+   "shot": "jack",
+   "at_s": 41.23,
+   "db": -13
+  },
+  {
+   "file": "kenney/metal-click.ogg",
+   "shot": "pump",
+   "at_s": 42.02,
+   "db": -12
+  },
+  {
+   "file": "kenney/metal-click.ogg",
+   "shot": "pump",
+   "at_s": 42.48,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "loop",
+   "at_s": 48.07,
+   "db": -22
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "loop",
+   "at_s": 48.87,
+   "db": -24
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "loop",
+   "at_s": 49.37,
+   "db": -16
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "loop",
+   "at_s": 48.57,
+   "db": -14
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "loop",
+   "at_s": 49.97,
+   "db": -18
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "2278c04d3325",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -1.9,
+ "rms_while_talking_db": {
+  "dialogue": -16.6,
+  "music": -178.1,
+  "ambience": -44.6,
+  "sfx": -41.7
+ },
+ "voice_over_everything_db": 23.3
+}

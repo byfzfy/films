@@ -1,0 +1,102 @@
+{
+ "prefix": "pf",
+ "style": "tells a quiet, restrained story about being left out and being chosen, close to the microphone, never like a speech",
+ "seconds": 60.0,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "menace",
+   "speaker": "Narrator",
+   "act": "Close and low, no run-up. He knows the feeling. Weight on 'worse', the voice stays open at the end.",
+   "lines": ["You know what's worse than getting picked last?"]
+  },
+  {
+   "id": "s2",
+   "mood": "smug",
+   "speaker": "Red",
+   "act": "Thrown over the shoulder while walking away, loud enough for everybody. Not angry: Gold is not worth it.",
+   "lines": ["We can play without him."]
+  },
+  {
+   "id": "s3",
+   "mood": "discovery",
+   "speaker": "Purple",
+   "act": "Deep, short, not loud. It slips out of him before he has decided anything.",
+   "lines": ["Wait."]
+  },
+  {
+   "id": "s4",
+   "mood": "deadpan",
+   "speaker": "Purple",
+   "act": "Flat and final. No explanation, no smile.",
+   "lines": ["Him."]
+  },
+  {
+   "id": "s5",
+   "mood": "tender",
+   "speaker": "Purple",
+   "act": "Calm in the middle of the noise. Not an order and not comfort: he simply has no doubt.",
+   "lines": ["Again."]
+  },
+  {
+   "id": "s6",
+   "mood": "wonder",
+   "speaker": "Gold",
+   "act": "Lighter and younger than Purple, still out of breath. A real pause after 'anybody'. 'Why me' is almost too quiet.",
+   "lines": ["You could've picked anybody.", "Why me?"]
+  },
+  {
+   "id": "s7",
+   "mood": "relief",
+   "speaker": "Young Gold",
+   "act": "A child of about eight, bright and matter-of-fact. For him it is nothing special.",
+   "lines": ["You're on my team."]
+  },
+  {
+   "id": "s8",
+   "mood": "payoff",
+   "speaker": "Purple",
+   "act": "The first time he sounds warm. Soft, slow, with weight on 'me' and 'first'. Then nothing more.",
+   "lines": ["You picked me first."]
+  }
+ ],
+ "voice_note": "All eight lines (30 words) are the person's own, unchanged. They carry \"speaker\" and not \"who\" on purpose: with \"who\" the website's voice button starts cast_record.py, which refuses a story with a narrator. So the button records everything with our narrator. The story needs five voices: narrator, Red, Purple, Gold and young Gold. Record those separately and put them in with cut_whole.py auto12252 --final <take> s2=<file> s3=<file> and so on. Until then the picture must show who speaks. 'Wait.', 'Him.' and 'Again.' are single words, which our recordings do badly: record each inside a longer sentence of the same feeling (for example 'Wait, not yet.') and cut the word out. The words in the film stay exactly as written. Record s8 on its own.",
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film, estimates until the voice is recorded. Nobody speaks between s5 and s6. Set GAP, HEAD and TAIL in shots.py by hand from these times: fit() moves lines close together and would destroy the long silences.",
+  "s1": 0.1,
+  "s2": 2.9,
+  "s3": 9.5,
+  "s4": 12.9,
+  "s5": 33.1,
+  "s6": 46.6,
+  "s7": 53.7,
+  "s8": 55.9
+ },
+ "turn": {
+  "line": "s5",
+  "word": "Again",
+  "at": 34.356,
+  "note": "No word falls on the drop. 'Again.' ends at about 33.6 s, the pass leaves Purple's hands at about 33.8 s, and the ball smacks into Gold's hands on the drop at 34.356 s. The person's text puts this block at 33 s; 34.356 s is the nearest bar line that leaves room for the taps, the word and the pass."
+ },
+ "music_plan": [
+  { "from": 0, "to": 8.589, "song": "calm", "story": "Red knocks the ball away, Blue leaves with him. Gold fetches the ball, taps it twice (first tap about 5.73 s), Purple's head turns. Gold takes his backpack." },
+  { "from": 8.589, "to": 17.178, "song": "calm", "story": "Gold walks to the gate, 'Wait.' The team selection: Purple walks past Red, points at Gold, 'Him.' Gold looks behind himself. The violet jersey flies until it fills the picture." },
+  { "from": 17.178, "to": 22.904, "song": "build", "story": "Cut out of the jersey into the final, 18-18, clock running. Purple passes, Gold is open, shoots, the ball hits the rim at about 21.47 s, Red laughs." },
+  { "from": 22.904, "to": 25.767, "song": "calm", "story": "The crowd is muffled, time runs slowly, the ball still hangs high above the rim. Gold looks at the open gate. Blue's hands close on the rebound at about 25.05 s and time is back." },
+  { "from": 25.767, "to": 34.356, "song": "build", "story": "Purple steps into Blue's pass to Red and drives back, low camera beside him. He could score. Gold falls behind. Purple stops, taps the ball twice, 'Again.', and passes. The song holds its breath before the catch." },
+  { "from": 34.356, "to": 37.219, "song": "drop", "story": "THE TURN. The ball smacks into Gold's hands. His eyes light up golden, the mist is pushed away from him, his shoulders settle. Red comes running." },
+  { "from": 37.219, "to": 45.808, "song": "high", "story": "Crossover, a golden afterimage runs the wrong way and Red follows it. Foot plant at about 38.65 s, Red falls. Step-back behind the line, eyes, slow release, buzzer after it. Silence, swish at about 43.7 s, 21-18, the crowd erupts." },
+  { "from": 45.808, "to": 57.26, "song": "calm", "story": "Gold walks past the celebration and asks why. Through the golden cloth into the childhood court: small Purple alone, small Gold ties the band, taps twice, 'You're on my team.' Back to the worn band, 'You picked me first.'" },
+  { "from": 57.26, "to": 60.0, "song": "end", "story": "Gold recognises him. Purple knocks the ball towards Gold's waiting hands, with the turn, size and sound of the first picture. The film ends in the middle of that movement and starts again." }
+ ],
+ "music_note": "One bar is 2.863 s, so 21 bars are 60.12 s. The person asks for exactly 60 s and 3,600 pictures, so the last bar is 0.12 s short and the join from the end to the beginning has to be checked. About half a second of real silence before the swish is wanted by the text: the song has to be pulled out there, which the mixer may not be able to do yet (compare task 51).",
+ "story_check": {
+  "problem": { "ok": true, "say": "In the first picture the ball is knocked out of Gold's hands and his best friend turns his back on him, which needs no sound." },
+  "goal": { "ok": true, "say": "At first Gold only wants to belong; from 17 seconds on he has to make the shot at 18-18, and everybody can see whether it goes in." },
+  "stakes": { "ok": true, "say": "If he misses twice, Red was right about him and Purple's choice was a mistake in front of everybody, and the gate he nearly left through is still open." },
+  "grows": { "ok": true, "say": "He loses a friend, gets a chance nobody understands, wastes it, and then has to take a longer shot with less time and Red in his face." },
+  "picture": { "ok": true, "say": "Only 30 words are spoken in 60 seconds; the blow, the pick, the miss, the pass and the band are all things that hands do." },
+  "ending": { "ok": true, "say": "The band is on Purple's wrist from the first picture and the two taps are heard twice before the memory joins them, so the answer is a surprise that was prepared." },
+  "cut": { "ok": true, "say": "Only the person's own lines are left, and no sentence explains the taps, the miss, the winning shot or the lesson." }
+ }
+}

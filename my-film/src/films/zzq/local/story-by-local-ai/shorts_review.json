@@ -1,0 +1,47 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "Yes. The fall, the hurt, and the immovable wall are instantly readable without sound."
+  },
+  "stop": {
+   "ok": true,
+   "say": "Three reasons: 1. Physical failure is relatable. 2. The wall seems impossible. 3. The second figure watching adds social stakes."
+  },
+  "question": {
+   "ok": true,
+   "say": "How will he get over the wall if he can't break it? Opens at 0:01, answered at 0:18."
+  },
+  "leave": {
+   "ok": true,
+   "say": "Scene 2 might drag if not paced well. Scene 4 needs clear movement. I will ensure the cut lands on the beat at 0:06 and the climb starts exactly on the drop at 0:16.",
+   "lines": [
+    "s4"
+   ],
+   "done": "Paced cuts to hit beats; added clear climbing mechanics to keep attention."
+  },
+  "needed": {
+   "ok": true,
+   "say": "All lines advance the story. No filler.",
+   "cut": []
+  },
+  "scene": {
+   "ok": true,
+   "say": "Each scene shows a new attempt or reaction. Nothing is repeated without purpose."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "The turn is earned by changing approach, not strength, and matches the hook."
+  },
+  "again": {
+   "ok": true,
+   "say": "The way Red's body adapts mirrors the song's drop at 0:16. The last frame matches the first frame's composition, showing the same place transformed."
+  }
+ },
+ "uses": [
+  "idea-with-a-payoff",
+  "let-it-go-wrong",
+  "join-with-but",
+  "answer-comes-last"
+ ]
+}

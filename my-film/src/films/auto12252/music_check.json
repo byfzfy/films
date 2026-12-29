@@ -1,0 +1,169 @@
+{
+ "ok": false,
+ "sync": "auto",
+ "song": "bd442162e394",
+ "beat": true,
+ "cuts": {
+  "n": 50,
+  "on": 49,
+  "share": 0.98,
+  "bars": 0.32,
+  "chance": 0.15,
+  "as_good_by_luck": 0.0,
+  "dice": 1.8e-39,
+  "need": 0.4
+ },
+ "drop": {
+  "want": 34.361,
+  "got": 34.363,
+  "by": "slow",
+  "off_ms": 2
+ },
+ "slow": [
+  [
+   22.9,
+   24.33
+  ],
+  [
+   33.83,
+   34.36
+  ]
+ ],
+ "hits": {
+  "n": 12,
+  "on": 9,
+  "chance": 0.15
+ },
+ "end": {
+  "on_bar": false,
+  "loops": false,
+  "off_ms": -366,
+  "want": 60.133
+ },
+ "chance": 0.15,
+ "moments": {
+  "n": 5,
+  "on": 5,
+  "chance": 0.06,
+  "list": [
+   {
+    "t": 12.883,
+    "scene": "him",
+    "kind": "decision",
+    "who": "Purple",
+    "what": "The left arm is out: Purple picks Gold",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 17.167,
+    "scene": "final",
+    "kind": "reveal",
+    "who": "Gold",
+    "what": "The violet cloth is on Gold and the final has begun",
+    "big": 2,
+    "on": "the song opens",
+    "off_ms": -14,
+    "ok": true,
+    "chance": 0.06
+   },
+   {
+    "t": 22.9,
+    "scene": "hang",
+    "kind": "loss",
+    "who": "Gold",
+    "what": "Time stands still over the missed shot, Gold gives up and looks for the gate",
+    "big": 3,
+    "on": "the song goes behind a door",
+    "off_ms": -8,
+    "ok": true,
+    "chance": 0.05
+   },
+   {
+    "t": 25.067,
+    "scene": "rebound",
+    "kind": "turn",
+    "who": "Blue",
+    "what": "Hands clap on the ball, time runs again",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 31.5,
+    "scene": "taps2",
+    "kind": "calm",
+    "who": "Purple",
+    "what": "The same two taps, now from Purple",
+    "big": 2,
+    "on": "the song steps back",
+    "off_ms": 2,
+    "ok": true,
+    "chance": 0.06
+   },
+   {
+    "t": 34.367,
+    "scene": "catch",
+    "kind": "transformation",
+    "who": "Gold",
+    "what": "The ball smacks into Gold's hands on the drop, the eyes turn golden",
+    "big": 3,
+    "on": "the drop",
+    "off_ms": 6,
+    "ok": true,
+    "chance": 0.05
+   },
+   {
+    "t": 38.649,
+    "scene": "plant",
+    "kind": "hit",
+    "who": "Gold",
+    "what": "Foot down, light over the wet court, Red falls",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 43.683,
+    "scene": "swish",
+    "kind": "hit",
+    "who": "Gold",
+    "what": "The ball goes through without touching the rim",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 57.267,
+    "scene": "know",
+    "kind": "reunion",
+    "who": "Gold",
+    "what": "Gold looks from the band to the face and recognises Purple",
+    "big": 2,
+    "on": "a strong bass hit on the bar",
+    "off_ms": -2,
+    "ok": true,
+    "chance": 0.06
+   }
+  ]
+ },
+ "faults": [
+  {
+   "scene": "knock",
+   "say": "The film stops 366 ms beside the bar, so the song breaks when the video starts again.",
+   "fix": "Make the film 60.13 s long (shots.TAIL); now it is 59.77 s.",
+   "level": "must"
+  }
+ ],
+ "made_from": "3548ba92b5eb",
+ "note": "Measured on the plan, before drawing. music_verify.py measures the finished video."
+}

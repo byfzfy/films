@@ -1,0 +1,4690 @@
+{
+ "films": {
+  "fallup": {
+   "film": "fallup",
+   "title": "What If You Fell Up One Second Longer Every Day?",
+   "seconds": 218.2,
+   "scenes": 100,
+   "middle": 2.1,
+   "tech": {
+    "pull": {
+     "n": 10,
+     "scenes": [
+      {
+       "k": "sky"
+      },
+      {
+       "k": "letgo"
+      },
+      {
+       "k": "outnine"
+      },
+      {
+       "k": "eleven"
+      },
+      {
+       "k": "nevercomes"
+      },
+      {
+       "k": "dont"
+      }
+     ]
+    },
+    "hit": {
+     "n": 16,
+     "scenes": [
+      {
+       "k": "sky"
+      },
+      {
+       "k": "slips"
+      },
+      {
+       "k": "ceiling"
+      },
+      {
+       "k": "floor"
+      },
+      {
+       "k": "two"
+      },
+      {
+       "k": "lamp"
+      }
+     ]
+    },
+    "push": {
+     "n": 64,
+     "scenes": [
+      {
+       "k": "waist"
+      },
+      {
+       "k": "nine"
+      },
+      {
+       "k": "ceiling"
+      },
+      {
+       "k": "floor"
+      },
+      {
+       "k": "what"
+      },
+      {
+       "k": "nothing"
+      }
+     ]
+    },
+    "crane": {
+     "n": 16,
+     "scenes": [
+      {
+       "k": "slips"
+      },
+      {
+       "k": "house"
+      },
+      {
+       "k": "teeth"
+      },
+      {
+       "k": "keeps"
+      },
+      {
+       "k": "inside"
+      },
+      {
+       "k": "shoefall"
+      }
+     ]
+    },
+    "track": {
+     "n": 2,
+     "scenes": [
+      {
+       "k": "sister"
+      },
+      {
+       "k": "running"
+      }
+     ]
+    },
+    "turn": {
+     "n": 4,
+     "scenes": [
+      {
+       "k": "outdoors"
+      },
+      {
+       "k": "ft16"
+      },
+      {
+       "k": "ninesixty"
+      },
+      {
+       "k": "thruceil"
+      }
+     ]
+    },
+    "hold": {
+     "n": 3,
+     "scenes": [
+      {
+       "k": "ft64"
+      },
+      {
+       "k": "ft400"
+      },
+      {
+       "k": "slip2"
+      }
+     ]
+    },
+    "orbit": {
+     "n": 1,
+     "scenes": [
+      {
+       "k": "breaks"
+      }
+     ]
+    },
+    "over": {
+     "n": 57,
+     "scenes": []
+    },
+    "sounds": {
+     "n": 88,
+     "scenes": []
+    },
+    "beds": {
+     "n": 21,
+     "scenes": []
+    },
+    "nomusic": {
+     "n": 1,
+     "scenes": []
+    },
+    "hooks": {
+     "n": 5,
+     "scenes": []
+    },
+    "looks": {
+     "n": 6,
+     "scenes": []
+    },
+    "places": {
+     "n": 4,
+     "scenes": []
+    }
+   },
+   "from": [
+    "film.json",
+    "camera.json",
+    "sound.json",
+    "hooks.json"
+   ],
+   "open": [],
+   "lessons": [
+    "first-move",
+    "voice-must-be-seen",
+    "words-per-second",
+    "too-many-pushes",
+    "springs-settle",
+    "limb-flicker",
+    "prop-hides-person",
+    "rubble-once",
+    "cut-on-word",
+    "compare-cut",
+    "damage-stays",
+    "talkers-share-picture",
+    "hide-reveal-place",
+    "change-every-3",
+    "no-music-story",
+    "effects-few-soft",
+    "effects-under-voice",
+    "strain-sound-rare",
+    "impact-needs-sound",
+    "day-night-sound",
+    "acting-transfer",
+    "pitch-is-acting",
+    "pause-cut-place",
+    "reviewer-on-frames"
+   ],
+   "at": "2026-12-23",
+   "first": "2026-12-23"
+  },
+  "shadow2": {
+   "film": "shadow2",
+   "title": null,
+   "seconds": 57.3,
+   "scenes": 37,
+   "middle": 1.5,
+   "tech": {
+    "orbit": {
+     "n": 3,
+     "scenes": [
+      {
+       "k": "clash"
+      },
+      {
+       "k": "puddle"
+      },
+      {
+       "k": "grow"
+      }
+     ]
+    },
+    "hit": {
+     "n": 16,
+     "scenes": [
+      {
+       "k": "clash"
+      },
+      {
+       "k": "clash"
+      },
+      {
+       "k": "tear"
+      },
+      {
+       "k": "tear"
+      },
+      {
+       "k": "rip"
+      },
+      {
+       "k": "gatefalls"
+      }
+     ]
+    },
+    "push": {
+     "n": 18,
+     "scenes": [
+      {
+       "k": "tear"
+      },
+      {
+       "k": "ran"
+      },
+      {
+       "k": "gatefalls"
+      },
+      {
+       "k": "lost"
+      },
+      {
+       "k": "infront"
+      },
+      {
+       "k": "clock"
+      }
+     ]
+    },
+    "pull": {
+     "n": 3,
+     "scenes": [
+      {
+       "k": "rip"
+      },
+      {
+       "k": "enormous"
+      },
+      {
+       "k": "nothing"
+      }
+     ]
+    },
+    "crane": {
+     "n": 10,
+     "scenes": [
+      {
+       "k": "giant"
+      },
+      {
+       "k": "picks"
+      },
+      {
+       "k": "rule"
+      },
+      {
+       "k": "night"
+      },
+      {
+       "k": "swings"
+      },
+      {
+       "k": "caught"
+      }
+     ]
+    },
+    "track": {
+     "n": 2,
+     "scenes": [
+      {
+       "k": "left"
+      },
+      {
+       "k": "follow"
+      }
+     ]
+    },
+    "turn": {
+     "n": 1,
+     "scenes": [
+      {
+       "k": "right"
+      }
+     ]
+    },
+    "over": {
+     "n": 24,
+     "scenes": []
+    },
+    "ahead": {
+     "n": 1,
+     "scenes": [
+      {
+       "k": "caught"
+      }
+     ]
+    },
+    "sounds": {
+     "n": 65,
+     "scenes": []
+    },
+    "beds": {
+     "n": 8,
+     "scenes": []
+    },
+    "nomusic": {
+     "n": 1,
+     "scenes": []
+    },
+    "hooks": {
+     "n": 5,
+     "scenes": []
+    },
+    "looks": {
+     "n": 6,
+     "scenes": []
+    },
+    "places": {
+     "n": 2,
+     "scenes": []
+    }
+   },
+   "from": [
+    "film.json",
+    "camera.json",
+    "sound.json",
+    "hooks.json"
+   ],
+   "open": [],
+   "lessons": [
+    "impossible-opening",
+    "five-hooks",
+    "two-hits-first-second",
+    "rule-seen-first",
+    "object-returns",
+    "arm-at-lens",
+    "too-many-pushes",
+    "frozen-in-strip",
+    "tug-rest-tug",
+    "hug-kneel-run",
+    "punch-three",
+    "freeze-after-contact",
+    "dodge-low",
+    "springs-settle",
+    "feet-on-ground",
+    "heads-touch",
+    "dark-rim",
+    "one-readable-cause",
+    "blur-six",
+    "cut-on-word",
+    "nothing-teleports",
+    "helper-keeps-holding",
+    "next-actor-present",
+    "match-cut",
+    "no-music-story",
+    "one-take",
+    "last-line-alone",
+    "cover-one-face",
+    "cover-no-backs",
+    "test-heaviest",
+    "read-render-log",
+    "crops-not-strips"
+   ],
+   "at": "2026-12-23",
+   "first": "2026-12-23"
+  },
+  "underbed": {
+   "film": "underbed",
+   "title": "Mommy, There's Something Under My Bed!",
+   "seconds": 46.9,
+   "scenes": 22,
+   "middle": 2,
+   "tech": {
+    "push": {
+     "n": 15,
+     "scenes": [
+      {
+       "k": "glow"
+      },
+      {
+       "k": "wake"
+      },
+      {
+       "k": "socks"
+      },
+      {
+       "k": "ask"
+      },
+      {
+       "k": "old"
+      },
+      {
+       "k": "night"
+      }
+     ]
+    },
+    "hold": {
+     "n": 6,
+     "scenes": [
+      {
+       "k": "beat"
+      },
+      {
+       "k": "look"
+      },
+      {
+       "k": "six"
+      },
+      {
+       "k": "table"
+      },
+      {
+       "k": "heads"
+      },
+      {
+       "k": "pancakes"
+      }
+     ]
+    },
+    "crane": {
+     "n": 1,
+     "scenes": [
+      {
+       "k": "coffee"
+      }
+     ]
+    },
+    "over": {
+     "n": 3,
+     "scenes": []
+    },
+    "sounds": {
+     "n": 33,
+     "scenes": []
+    },
+    "beds": {
+     "n": 4,
+     "scenes": []
+    },
+    "nomusic": {
+     "n": 1,
+     "scenes": []
+    },
+    "looks": {
+     "n": 5,
+     "scenes": []
+    },
+    "places": {
+     "n": 1,
+     "scenes": []
+    }
+   },
+   "from": [
+    "film.json",
+    "camera.json",
+    "sound.json"
+   ],
+   "open": [],
+   "lessons": [
+    "no-music-story"
+   ],
+   "at": "2026-12-23",
+   "first": "2026-12-23"
+  }
+ },
+ "lessons": [
+  {
+   "id": "titles-about-one-person-and-you",
+   "cat": "search",
+   "text": "Titles about one person and you (friend, rival, brother, twin) may bring more views than trait battles.",
+   "status": "untested",
+   "evidence": "4 Shorts with such a word, middle 5,451 views, against 18 without, 1,455 (2026-12-26). Rests on two hits, ages and story kinds differ.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "type-every-phrase-into-the-search",
+   "cat": "search",
+   "text": "Type every phrase into the search box first and drop it when a game, film or song has the same words.",
+   "status": "checked",
+   "evidence": "Search box 2026-12-26: cut the rope shows the phone game, silent friend shows a cinema film.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "spend-minutes-on-tags-and-the",
+   "cat": "search",
+   "text": "Spend minutes on tags and the real time on title and first second: search is about 3% of our Short views.",
+   "status": "checked",
+   "evidence": "studio.db yt_sources: 896 of 28,695 counted views from search, 27,139 from the Shorts feed; YouTube help says tags play a minimal role (read 2026-12-26).",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "do-not-crop-away-the-opponent",
+   "cat": "thumbnails",
+   "text": "Do not crop away the opponent or the danger to make one face bigger.",
+   "status": "checked",
+   "evidence": "ME? with one big face came last in 6 of 6 blind Gemini rounds, behind the cover with all three figures (2026-12-26). 2026-12-26: Not settled. Basketball: the one big face came last in 6 of 6 blind Gemini rounds (picture, crop and words all changed). Water: the one big face beat the old cover with both brothers in 4 of 6 (2026-12-26).",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "let-the-cover-words-be-something",
+   "cat": "thumbnails",
+   "text": "Let the cover words be something a person in the picture could say, fitting the gesture, with the last word biggest.",
+   "status": "checked",
+   "evidence": "NOT YOU. HIM. beat PICKED HIM FIRST? in 6 of 6 blind Gemini rounds on the same picture (2026-12-26, fourth wording tried). No clicks measured.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "on-a-tall-cover-put-the",
+   "cat": "thumbnails",
+   "text": "On a tall cover put the words in the empty space at the top, never in the bottom fifth.",
+   "status": "checked",
+   "evidence": "Same picture, only the words moved: first in 6 of 6 blind Gemini rounds at 270 px (water cover, 2026-12-26). One model's preference, no clicks.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "keep-the-person-in-trouble-in",
+   "cat": "camera",
+   "text": "Keep the person in trouble in every picture of a short story, also when somebody else speaks.",
+   "status": "untested",
+   "evidence": "The Quiet Friend, our best Short (16054 views, 74.3 percent stayed, studio.db read 2026-12-26), has YOU in all 10 shots (heads.json). One film only.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "before-the-drawing-run-studio-tools",
+   "cat": "camera",
+   "text": "Before the drawing, run studio/tools/eyetrace.py on the film and aim the camera again at every cut marked search, unless the jump is a shock on purpose.",
+   "status": "checked",
+   "evidence": "Tried on auto12243, auto12242 and auto1225 on 2026-12-26: the points sat on the heads, 7 of 8 named cuts were right, 5 of 5 calm cuts were calm. It cannot judge hands, captions or light. 2026-12-26: Correction on 2026-12-26: 4 of 5 calm cuts were calm, not 5. In mem1 to mem2 the scene is about the person further away; the tool now names this as other person, which is a note and often harmless.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "after-a-cut-let-the-next",
+   "cat": "editing",
+   "text": "After a cut, let the next head stand near the place where the eyes already are, above all when the new scene is shorter than 1.2 seconds.",
+   "status": "checked",
+   "evidence": "Measured with studio/tools/eyetrace.py and looked at on 2026-12-26: 8 cuts named in auto12243 and auto12242, 7 really made the eyes search, for example mem2 to stop at 11.6 s. This proves the search, not an effect on views.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "do-not-cut-faster-just-to",
+   "cat": "editing",
+   "text": "Do not cut faster just to hold viewers: choose the number of cuts from the story.",
+   "status": "untested",
+   "evidence": "studio.db read 2026-12-26: The Quiet Friend has 0.32 cuts a second and 16054 views, When your rival 0.83 and 8711. Over 14 Shorts more cuts did not go with more stayed to watch (rank correlation -0.49, p 0.08). Pattern, no proof.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "end-a-short-within-about-two",
+   "cat": "editing",
+   "text": "End a Short within about two seconds after the winner or the answer is seen, or open a new question first.",
+   "status": "untested",
+   "evidence": "Our curves, studio.db read 2026-12-26: in 6 of 7 Shorts the loss per second grew in the 2.5 s after the result (middle value 1.7 to 3.9 percent a second). Small sample, moment chosen by hand, Ice and Lava are nearly the same edit. research/night-2026-12-26/camera-editing/REPORT.md 2026-12-26: Correction on 2026-12-26 after a control: the rise stands out from other late moments in only 4 of 7 Shorts (Ice and Lava nearly the same edit), not in Cliff, Wall and Flood, and it depends on which moment counts as the result. Only a hint to test.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "stick-people-with-thick-arms-build",
+   "cat": "characters",
+   "text": "Stick people with thick arms (build 1 or more): the underside of hands and forearms is partly skinned to the chest, so hands look like blades; give arm points weights of the arm only (body_ in auto12252/shots.py)",
+   "status": "checked",
+   "evidence": "auto12252: limbs sheet before and after, Red in away, pick, laugh, rush",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "style": "stick",
+   "films": [
+    "auto12252"
+   ],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "open-the-retention-graph-of-your",
+   "cat": "story",
+   "text": "Open the retention graph of your last long video, find the strongest top moment that comes late, and in the next film place a moment of that kind near the start; then check each dip and spike by watching that exact scene before deciding what to change.",
+   "status": "untested",
+   "evidence": "YouTube Help says strong material that lands late may work better near the start, because fewer viewers remain by then. It also says dips mean people skipped or left, and that spikes are ambiguous: strong interest, or a confusing passage people replay. Typical retention compares against your 10 most recent uploads of similar length. The page gives no official recipe for the middle of a long video. Read from search excerpts, not the full page. (https://support.google.com/youtube/answer/9314415?hl=en, read 2026-12-26)",
+   "source": "Morning research 2026-12-26",
+   "date": "2026-12-26",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "cut-in-the-middle-of-a",
+   "cat": "editing",
+   "text": "Cut in the middle of a movement, not before or after it: render both shots with the whole action, line up hands and head on both sides of the cut, then compare a version with no overlap against one that repeats 2 frames of the action (at 24 fps) and keep the one that looks smoother.",
+   "status": "untested",
+   "evidence": "Hecht & Kalkofen (2009), a perception paper reviewing editing rules, reports that Anderson (1996) and Reisz & Millar (1968) advise about 2 frames of overlap (roughly 83 ms) and Dmytryk (1984) 3 to 5 frames, while Levin & Simons (2000) argue viewers do not notice a small gap or repeat. So the number is a starting point, not a law, and it comes from live-action film, not animation. The mid-movement cut with hands and heads aligned is Videomaker's advice (https://www.videomaker.com/article/13536?amp=1). Read from search excerpts, not the full pages. (https://experimental.psychologie.uni-mainz.de/files/2024/06/2009hecht-kalkofen.pdf, read 2026-12-26)",
+   "source": "Morning research 2026-12-26",
+   "date": "2026-12-26",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "a-what-if-story-must-show",
+   "cat": "retention",
+   "text": "A What If story must show its rule and its danger in the first five seconds, because that is where we lost many people.",
+   "status": "untested",
+   "evidence": "'What If You Had No Shadow?' fell from 102.2 to 65.3 in 5.7 seconds at 0:05 and was watched 33.1% on average, the least of 20 Shorts. Shorts always fall fastest early, so this is only a hint.",
+   "source": "Morning research 2026-12-26",
+   "date": "2026-12-26",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "a-short-quiet-story-about-friendship",
+   "cat": "story",
+   "text": "A short, quiet story about friendship can do better for us than a contest, so keep making some.",
+   "status": "untested",
+   "evidence": "'The Quiet Friend Left Without A Word...' (29 s) was watched 142.9% on average and has 16,054 views after 3 days, the most of our 24 public Shorts; the middle one has 1,455.",
+   "source": "Morning research 2026-12-26",
+   "date": "2026-12-26",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "in-a-contest-short-name-the",
+   "cat": "swipe",
+   "text": "In a contest Short, name the figures and a clear finish that people can count. This is a hint from a few videos, not a law.",
+   "status": "untested",
+   "evidence": "'Talent vs. Ego vs. Discipline | Who Wins in 10 Shots?' kept 74.6%, while 'Only One Crosses the Bridge 🌉 Which One Are You?' kept 34.2%.",
+   "source": "Morning research 2026-12-26",
+   "date": "2026-12-26",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "after-every-mix-look-at-most",
+   "cat": "sound",
+   "text": "After every mix look at most_limiting_db. Far below the song alone means one very short click is pushing everything down for a moment: body-hit-05 and cloth-move-01 (rubberduck, kenney) need about -9 dB or lower, or another recording. Find it by switching blocks of sound.json off, not by guessing.",
+   "status": "checked",
+   "evidence": "auto12252, 2026-12-26: -16.4 dB with these clips at -3 to -6 dB, -6.6 dB after the change; the song without any effects gives -6.4 dB. Measured by mix.py, nobody listened.",
+   "source": "Claude Code",
+   "date": "2026-12-26",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "auto12252"
+   ],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "uploads-through-google-s-api-do",
+   "cat": "mistakes",
+   "text": "Uploads through Google's API do not get the channel's Studio upload defaults. The site keeps them as a list and lib/tags.mjs puts them first on every upload and in UPLOAD_INFO.txt. Never send or write a tag list without them.",
+   "status": "untested",
+   "evidence": "Watch page of 9Kcay1dxnGE on 2026-12-25: exactly the 12 generated tags, none of the 9 defaults read in Studio",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "on-stairs-the-standing-foot-needs",
+   "cat": "blocky",
+   "text": "On stairs the standing foot needs the same feet value in every pose of the climb: a shift of more than 5 cm between two poses becomes an extra step and the person stands on nothing.",
+   "status": "checked",
+   "evidence": "auto1225 scene climb, 17.95 s: shoe hung in the air with feet x -.08 after -.04, flat on the stone with -.04 (pictures 17.87 to 18.13 s, motion.py Plan)",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "style": "blocky",
+   "films": [
+    "auto1225"
+   ],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "when-a-rule-is-cause-and",
+   "cat": "animation",
+   "text": "When a rule is cause and effect (a step makes the water fall), show both in the same picture and only once; an earlier silent step makes the effect look random",
+   "status": "checked",
+   "evidence": "auto1225 critic.json weak 1, scenes back and line, seen in the new strips",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "when-shorts-stop-near-1-000",
+   "cat": "swipe",
+   "text": "When Shorts stop near 1,000 views again and again, change the topic or the form of the next one instead of posting more of the same.",
+   "status": "untested",
+   "evidence": "vidIQ's examples (youtube fEeZhVkvywI), not measured by us: research/youtube-lessons/2026-12-25-vidiq.md",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "shorts-and-long-videos-must-look",
+   "cat": "strategy",
+   "text": "Shorts and long videos must look like one channel: same world, voice, kind of story and energy, or Shorts viewers do not follow to the long ones.",
+   "status": "untested",
+   "evidence": "vidIQ's examples (youtube vi4PAtKsaCU), not measured by us: research/youtube-lessons/2026-12-25-vidiq.md",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "story",
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "show-the-reaction-first-and-the",
+   "cat": "story",
+   "text": "Show the reaction first and the fact that explains it later, so the viewer understands an earlier scene in a new way.",
+   "status": "untested",
+   "evidence": "vidIQ on storytelling (youtube g-ZugbSsi5o), not measured by us: research/youtube-lessons/2026-12-25-vidiq.md",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "in-a-long-film-a-new",
+   "cat": "retention",
+   "text": "In a long film a new question opens about every 60 to 90 seconds, before the last one is answered.",
+   "status": "untested",
+   "evidence": "vidIQ's advice (youtube DiZnbihU4NM), not measured by us: research/youtube-lessons/2026-12-25-vidiq.md",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "long"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "glance-test-small-on-a-phone",
+   "cat": "thumbnails",
+   "text": "Glance test: small on a phone and seen for one second, title and cover together must tell a stranger what happens and whom it is for.",
+   "status": "untested",
+   "evidence": "vidIQ's advice (youtube x5i6KdBSPOA), not measured by us: research/youtube-lessons/2026-12-25-vidiq.md",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "animate-eye-darts-as-quick-jumps",
+   "cat": "animation",
+   "text": "Animate eye darts as quick jumps, not slow slides: 2 to 3 frames each, with about 80% of the distance covered in one frame and a small settle after, and use them sparingly.",
+   "status": "untested",
+   "evidence": "The AnimSchool blog gives 2-3 frames on average for an eye dart, with roughly 80% of the travel in a single frame and then a small settle. The summary did not state the frame rate, so check it by eye at your own. (Read from a search summary, not the full page.) (https://blog.animschool.edu/2022/08/, read 2026-12-25)",
+   "source": "Morning research 2026-12-25",
+   "date": "2026-12-25",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "do-not-change-a-character-s",
+   "cat": "acting",
+   "text": "Do not change a character's main expression during a fast head turn: put the change just before the turn or just after it, while the head is nearly still, so the audience sees the thought land.",
+   "status": "untested",
+   "evidence": "Shawn Kelly of Animation Mentor says viewers miss key expression changes made during fast head moves, with rare exceptions. Changing after the turn lets the audience watch the thought arrive before the emotion; on a bouncing character, Kelly favours the top of the bounce, where the head is almost still. (Read from a search summary, not the full page.) (https://newsletters.animationmentor.com/newsletter/0206/feature_geek.html, read 2026-12-25)",
+   "source": "Morning research 2026-12-25",
+   "date": "2026-12-25",
+   "parts": [
+    "scenes",
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "in-a-what-if-story-look",
+   "cat": "retention",
+   "text": "In a 'What If' story, look hardest at the first six seconds: the danger must keep growing there and not stop for an explanation. The numbers show where people left, not why.",
+   "status": "untested",
+   "evidence": "'What If You Had No Shadow?' falls from 102.6 to 66 in 5.7 seconds at 0:05, and it has our lowest average watched part with 32.2%.",
+   "source": "Morning research 2026-12-25",
+   "date": "2026-12-25",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "a-quiet-story-about-one-friend",
+   "cat": "story",
+   "text": "A quiet story about one friend can beat a contest on our channel, so keep making some of them, short enough to watch twice.",
+   "status": "untested",
+   "evidence": "'The Quiet Friend Left Without A Word...' (29 s) was watched 215.4% on average and has 14,863 views after 2 days, while the middle one of our 22 public Shorts has 1,421.",
+   "source": "Morning research 2026-12-25",
+   "date": "2026-12-25",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "for-contest-shorts-name-the-figures",
+   "cat": "swipe",
+   "text": "For contest Shorts, name the figures and the exact test in the title. This is a hint from a few videos, not a law.",
+   "status": "untested",
+   "evidence": "'Who Wins in 10 Shots?' kept 74.6% and 'Who Wins in Sudden Death?' kept 59.6%, while 'Only One Crosses the Bridge' kept 34.2% and 'Only One Escapes the Flood' kept 43%.",
+   "source": "Morning research 2026-12-25",
+   "date": "2026-12-25",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "a-loud-drop-before-the-turn",
+   "cat": "sound",
+   "text": "A loud drop before the turn takes the force out of the turn: keep the song thin or muffled before it, and give half a bar of near silence right before the drop",
+   "status": "untested",
+   "style": "stick",
+   "evidence": "Gemini, proven to hear, named the early drop in two reviews of the same race story (2026-12-25); after holding the bass back it gave the turn 8 instead of 4 of 10. One listener, one story, so weak proof",
+   "source": "Claude Code",
+   "date": "2026-12-25",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "when-a-hand-holds-something-that",
+   "cat": "animation",
+   "text": "When a hand holds something that moves suddenly, look at every single tick of the jolt, not only at a 12-picture strip: the hand can lag behind and the fingers flip open for two ticks",
+   "status": "checked",
+   "evidence": "auto12243 scene tear, ticks 568 to 570: the strip looked right, single pictures showed the open hand; fixed with r4_SNAP in shots.py",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "a-hand-that-holds-something-in",
+   "cat": "animation",
+   "text": "A hand that holds something in front of the body while running must move with the chest, not stay at one height: the head dips at every step and runs into it",
+   "status": "checked",
+   "evidence": "everything, scene passlamp: phone and fist went into the face at 294.8 and 295.1 s; after the hand followed the shoulders it was clear in all 20 test pictures",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "style": "stick",
+   "films": [
+    "everything"
+   ],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "a-corrected-file-must-become-the",
+   "cat": "mistakes",
+   "text": "A corrected file must become the current version by itself; player, download and upload never choose a file on their own",
+   "status": "checked",
+   "evidence": "2026-12-24: Download gave the original of the 100-Day Streak Short and it was uploaded by mistake; with lib/versions.mjs the downloaded file has the same SHA-256 as the corrected one",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "last-line-of-a-stickman-shots",
+   "cat": "animation",
+   "text": "Last line of a Stickman shots.py is: import stick_body; stick_body.on(globals()) It replaces stick_joints.on(SHOTS), because the part tools refuse a film that uses the name SHOTS after the list. It also turns walking shoulders against the legs and stops the body sinking to the road when one run goes over into another.",
+   "status": "checked",
+   "evidence": "everything 2026-12-24: 0 joint problems in 39 running scenes, 18 of 18 walks right, part check accepted, scene again looked at before and after",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "style": "stick",
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "a-test-an-agent-runs-after",
+   "cat": "efficiency",
+   "text": "A test an agent runs after every change must only look at that agent's own scenes; check the whole film once, when it is joined",
+   "status": "checked",
+   "evidence": "Film everything, 2026-12-24: 123 movement tests had a median of 116 s and 44 were cut off at 120 s; the same test over the asked scenes takes 3 to 15 s and finds the same faults",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "render",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "running-arms-in-stickman-films-are",
+   "cat": "animation",
+   "text": "Running arms in Stickman films are turned from shoulder and elbow angles (stick_joints.on(SHOTS) as last line of shots.py), never by moving the hand around a fixed point: when the body leans the elbow flips backwards. Always look at a run without glow and blur too.",
+   "status": "checked",
+   "evidence": "auto12242 2026-12-24: 1360 arms in 20 running scenes, elbow +73 to +102 degrees, 0 joint problems; old arms in zzstickrun reached -146 degrees; everything 414 problems without, 13 with",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "style": "stick",
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "when-the-person-s-text-names",
+   "cat": "checking",
+   "text": "When the person's text names files to deliver, check that a step really makes each one; a list that says 'made in the last step' is not proof",
+   "status": "checked",
+   "evidence": "auto12242: FINAL_SHORT_NO_MUSIC.mp4 was in the list, but no step made it (2026-12-24)",
+   "source": "Claude Code",
+   "date": "2026-12-24",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "give-a-small-character-its-own",
+   "cat": "sound",
+   "text": "Give a small character its own footsteps: perform them with small real objects that match its size instead of using library human footsteps, and test two or three props on a clip of a few seconds before doing the whole film.",
+   "status": "untested",
+   "evidence": "In A Sound Effect's interview, Ruy Garcia, supervising sound editor of Marcel the Shell with Shoes On, describes trying ideas on brief clips before the full feature; the first prop for the outdoor steps was a pair of keychain-size miniature Converse. A separate Yahoo-hosted article on the film notes that library footsteps fit poorly because they all come from people. Seen as search excerpts only; they do not confirm which props stayed in the final mix. (https://asoundeffect.com/marcel-the-shell-sound-design/, read 2026-12-24)",
+   "source": "Morning research 2026-12-24",
+   "date": "2026-12-24",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "just-before-the-biggest-hit-of",
+   "cat": "sound",
+   "text": "Just before the biggest hit of the scene, cut all sound (music, ambience, effects) for a very short breath, then let the impact land at full level. Start with a few frames and adjust by ear.",
+   "status": "untested",
+   "evidence": "Boom Box Post, an animation sound studio, recommends a \"breath of silence before a huge hit or explosion so it sounds even bigger.\" Separate search excerpts agree: Sound On Sound says a short gap resets the listener's hearing so the hit lands harder, and Michael Geisler in Animation World Magazine credits the pause before impact with adding distance and pain to a gag. The pages were seen as search excerpts only, and none gives a frame count; 'a few frames' is our starting suggestion. (https://boombox-post.squarespace.com/blog/2020/2/27/wip, read 2026-12-24)",
+   "source": "Morning research 2026-12-24",
+   "date": "2026-12-24",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "a-town-with-one-strange-rule",
+   "cat": "niche",
+   "text": "A town with one strange rule can also carry a long video, not only a Short.",
+   "status": "untested",
+   "evidence": "'In This Town, EVERYONE Has a RANK' runs 628 seconds and has 1,284,992 views, 60.1 times its channel's usual of 21,367.",
+   "source": "Morning research 2026-12-24",
+   "date": "2026-12-24",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "put-the-huge-danger-high-in",
+   "cat": "thumbnails",
+   "text": "Put the huge danger high in the picture and the small character low, with one to three main things and few or no words.",
+   "status": "untested",
+   "evidence": "In covers 4 and 5 that worked, the giant's face is above a small character at the bottom. Most show one to three main things, and 1, 2, 4 and 8 have no words at all.",
+   "source": "Morning research 2026-12-24",
+   "date": "2026-12-24",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "name-the-characters-and-the-contest",
+   "cat": "swipe",
+   "text": "Name the characters and the contest in the title. Our 'Only One...' titles held fewer people, though the films themselves differ too, so this is a strong hint and not certain.",
+   "status": "untested",
+   "evidence": "Our three best name the characters: 74.6%, 63.4% and 59.6% stay. Our three worst all start with 'Only One': 34.2%, 43% and 44.5%.",
+   "source": "Morning research 2026-12-24",
+   "date": "2026-12-24",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "compare-a-short-only-with-public",
+   "cat": "shorts",
+   "text": "Compare a Short only with public Shorts older than two days, never with private ones",
+   "status": "checked",
+   "evidence": "2026-12-23, yt_videos and yt_seen: middle of 16 public Shorts older than 2 days 1,419 views; with 156 private Shorts mixed in the site had said 43 to 44 and called Flood (1,424) and Boulder (1,315) outliers. Both are ordinary for this channel.",
+   "source": "Claude Code",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "when-somebody-rides-on-a-washed",
+   "cat": "animation",
+   "text": "When somebody rides on a washed or see-through person, hide the ghost lines behind the rider's face, or they look like scars on it",
+   "status": "checked",
+   "evidence": "auto12232 holdit strip before and after the hid key, 2026-12-23",
+   "source": "Claude Code",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "do-not-call-a-video-an",
+   "cat": "mistakes",
+   "text": "Do not call a video an outlier from the hourly alert alone: first compare it with the middle of the public videos, and check its stayed-to-watch",
+   "status": "checked",
+   "evidence": "2026-12-23 16:35: alert said Bridge 1,253 views vs middle 44, but the 15 public videos older than 2 days have a middle of 1,357 (studio YouTube list); Bridge stayed to watch 34.2%, lowest of 14 measured (Studio 2026-12-21)",
+   "source": "Claude Code",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "when-a-last-scene-must-return",
+   "cat": "animation",
+   "text": "When a last scene must return to the first picture, start it from the exact end state of the scene before (same camera, places, poses) and let everybody leave the frame on screen, instead of cutting to a new setup",
+   "status": "checked",
+   "evidence": "strength, scene loop: 2026-12-23 quick check shows no problem left in loop, and stills of the last tick of end and the first tick of loop match",
+   "source": "Claude Code",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "trim-the-head-of-the-shot",
+   "cat": "editing",
+   "text": "Trim the head of the shot so the character is already moving on frame one, with no logo, greeting or still establishing pose before it.",
+   "status": "untested",
+   "evidence": "The search summary says this guide suggests trimming the start of a clip so the action begins on frame one. It is a third-party blog with no measured data seen, and I did not open the full page. (https://slushybros.com/how-to-hook-viewers-in-the-first-second-of-a-youtube-short/, read 2026-12-23)",
+   "source": "Morning research 2026-12-23",
+   "date": "2026-12-23",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "build-the-opening-on-suspense-or",
+   "cat": "story",
+   "text": "Build the opening on suspense or surprise, and make clear what the video is about within the first 3 seconds.",
+   "status": "untested",
+   "evidence": "TikTok's Creative Best Practices help page, as quoted in the search result: \"Prioritize your hook in the first 6 seconds... by creating suspense, surprise, or other emotions. Introduce your content proposition in the first 3 seconds for better recall and awareness.\" This is advice for ads, not measured on organic animation. I read it through the search result only, not the full page. (https://ads.tiktok.com/help/article/creative-best-practices?q=creative+best&redirected=2, read 2026-12-23)",
+   "source": "Morning research 2026-12-23",
+   "date": "2026-12-23",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "use-two-or-three-very-large",
+   "cat": "thumbnails",
+   "text": "Use two or three very large words at the top, and set one calm character against one strong threat.",
+   "status": "untested",
+   "evidence": "In the covers that worked, 1, 3, 6, 7 and 8 use two or three big words with a dark outline, and 1, 3, 4, 6, 7 and 8 set a calm or plain character against a strong threat or reaction.",
+   "source": "Morning research 2026-12-23",
+   "date": "2026-12-23",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "say-the-rule-and-the-price",
+   "cat": "story",
+   "text": "Say the rule and the price of breaking it in one short sentence, and make the price a person you love.",
+   "status": "untested",
+   "evidence": "Sorry About The Ending, 9,640 subscribers: If I Let Go Of Her Hand, Her Heart Stops has 2,588,938 views (117.0 times usual), and If My Bride's Feet Touch The Ground Before We're Home, She Dies has 1,098,183 (36.2 times).",
+   "source": "Morning research 2026-12-23",
+   "date": "2026-12-23",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "put-the-viewer-in-one-clear",
+   "cat": "niche",
+   "text": "Put the viewer in one clear role inside a school with bullies. The same world can carry several long videos.",
+   "status": "untested",
+   "evidence": "What If Hours, 3,090 subscribers: teacher 1,103,698 views (567.6 times usual), undercover 142,853 (82.2 times), principal 102,387 (52.7 times), biggest bully 75,703 (38.9 times).",
+   "source": "Morning research 2026-12-23",
+   "date": "2026-12-23",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "when-something-small-must-pass-a",
+   "cat": "animation",
+   "text": "When something small must pass a prop with an arm or handle, choose a high camera from the side so the parts open like a V and lay the whole path inside it",
+   "status": "checked",
+   "evidence": "strength scene free: the kitten crossed the jack twice in review from the low front camera; from the high left camera the strip shows a clear path and the check reports 0 problems",
+   "source": "Claude Code",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "change-the-size-by-more-than",
+   "cat": "editing",
+   "text": "Change the size by more than a quarter or turn the camera 30 degrees at a cut on the same person.",
+   "status": "checked",
+   "evidence": "cuts.py found this jump cut in our own test scene on 2026-12-23 (size 1.21 times, nearly the same angle).",
+   "source": "studio/tools/cuts.py",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "keep-a-drawn-head-away-from",
+   "cat": "animation",
+   "text": "Keep a drawn head away from the angle where the far eye appears (59 degrees from the camera), or it flips back and forth.",
+   "status": "checked",
+   "evidence": "Gemini saw head flips in both versions of the test scene in 5 of 5 rounds; the pictures showed the far eye for five frames. steady_view() removed it.",
+   "source": "studio/blender/cinema.py steady_view()",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "a-glowing-bulb-must-not-throw",
+   "cat": "lighting",
+   "text": "A glowing bulb must not throw a shadow, or a hanging lamp never reaches the floor.",
+   "status": "checked",
+   "evidence": "Room library, 2026-12-23: no light pool in studio, warehouse and arena until visible_shadow was turned off on the bulbs.",
+   "source": "studio/blender/rooms/kit.py Lamp",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "the-drawn-people-must-take-the",
+   "cat": "lighting",
+   "text": "The drawn people must take the real light of the room: stripes from blinds, a lamp near them, shadow when it goes out.",
+   "status": "checked",
+   "evidence": "Test scene of the template, 2026-12-23: old against new, blind, new won 5 of 5 rounds (Gemini watched both clips, no sound). Camera, framing and acting were changed at the same time.",
+   "source": "studio/blender/cinema.py lit_people()",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "change-the-thing",
+   "cat": "editing",
+   "text": "Explain by changing the thing in the scene (see-through body, cut-open ground), not by laying a chart over it. One to three words of text.",
+   "status": "untested",
+   "evidence": "Seen in three Ricks Clips videos: X-ray sweep, sea as a scale, ground cut like a cake.",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "environment-design",
+    "professional-film-director"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "person-thicker-line",
+   "cat": "composition",
+   "text": "Draw the outline of the person much thicker than the outlines of the room.",
+   "status": "untested",
+   "evidence": "Measured in one Ricks Clips video: 9 to 11 pixels against 1 to 3 at 608 pixels width.",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "shot-composition",
+    "character-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "floor-with-lines",
+   "cat": "environments",
+   "text": "Give the floor one pattern with clear lines. It shows depth and points at the person.",
+   "status": "untested",
+   "evidence": "Seen in two Ricks Clips videos (rug with rings, boards, tiles).",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "environment-design",
+    "shot-composition"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-set-two-lights",
+   "cat": "environments",
+   "text": "Use one place twice with different light, and let the light change on a word.",
+   "status": "untested",
+   "evidence": "Seen in two Ricks Clips videos: a cell by day and by night, a lift that goes dark on the word \"deep\".",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "environment-design",
+    "cinematic-lighting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "blue-darks-orange-lights",
+   "cat": "lighting",
+   "text": "Let the dark parts lean to blue-violet and the lit parts to orange. No pure black and no pure grey.",
+   "status": "untested",
+   "evidence": "Colours read from frames of one Ricks Clips video.",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "bulb-in-picture",
+   "cat": "lighting",
+   "text": "Show the lamp that lights a dark room, with a weak soft cone and its own pool of light on the floor.",
+   "status": "untested",
+   "evidence": "Seen in one Ricks Clips video; the cone is only about 50 of 255 brighter than the wall beside it.",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting",
+    "environment-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "dark-room-not-black",
+   "cat": "lighting",
+   "text": "A dark room is not a black picture: about a third to half nearly black, 1 to 4 % really bright.",
+   "status": "untested",
+   "evidence": "Measured on single frames of one Ricks Clips video: middle brightness 24 to 37 of 255.",
+   "source": "research/studio-upgrade/creators/ricks-rooms.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting",
+    "environment-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Seen on one channel, never compared by us.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "no-flash-rewind",
+   "cat": "swipe",
+   "text": "Never open a Short with a white or grey flash or with \"X seconds earlier\".",
+   "status": "viewers",
+   "evidence": "Our two Shorts that did this were among the worst: Bridge 34.2 %, Flood 43.0 % stayed to watch (YouTube Studio, 2026-12-21). The cause is our reading, not something YouTube says.",
+   "source": "studio/knowledge/FAILED_HOOKS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes",
+    "edit",
+    "check"
+   ],
+   "formats": [
+    "short",
+    "lanes"
+   ],
+   "films": [
+    "bridge",
+    "flood"
+   ],
+   "skill": [
+    "hook-lab",
+    "shorts-editing"
+   ],
+   "mistake": true,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "rivals-question",
+   "cat": "swipe",
+   "text": "In a battle Short, show the question, the named rivals and who is ahead in the very first picture, with the action already running.",
+   "status": "viewers",
+   "evidence": "10 Shots opened this way and held 74.6 %, our best. Boulder, with a question and four rivals already pushing, held 59.1 % (YouTube Studio, 2026-12-21). A pattern in a few videos, not proof.",
+   "source": "studio/knowledge/SUCCESSFUL_HOOKS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "lanes"
+   ],
+   "films": [
+    "penalty",
+    "boulder"
+   ],
+   "skill": [
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "stayed-moves-views",
+   "cat": "psychology",
+   "text": "Work on the share of people who stay past the first seconds before anything else.",
+   "status": "viewers",
+   "evidence": "In our 10 Shorts above 900 views, \"stayed to watch\" and views moved together (correlation 0.8, Studio export 2026-12-22). A strong hint, not proof.",
+   "source": "studio/knowledge/STUDIO_LEARNING.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "short",
+    "lanes"
+   ],
+   "films": [],
+   "skill": [
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-big-subject",
+   "cat": "composition",
+   "text": "Show one big subject near the middle in the first two seconds, and make the danger easy to see.",
+   "status": "checked",
+   "evidence": "Trap opened with small falling figures and held 44.5 %; No Shadow put title and captions up together and held 36.6 % (Studio, 2026-12-22). The openings were checked on frames, the cause is inferred.",
+   "source": "studio/knowledge/FAILED_HOOKS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "trap"
+   ],
+   "skill": [
+    "hook-lab",
+    "shot-composition"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "impossible-opening",
+   "cat": "swipe",
+   "text": "Open a story on something impossible that is already happening to \"you\", without title text.",
+   "status": "untested",
+   "evidence": "Shadow v2 is built this way. It is not posted yet, so there are no numbers.",
+   "source": "studio/knowledge/tests.json",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "short"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "hook-lab",
+    "viral-story-formula"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Needs viewers: waiting for the upload of Shadow v2.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "loop-ending",
+   "cat": "swipe",
+   "text": "Let the last line lead back into the first one, so the Short can be watched twice.",
+   "status": "untested",
+   "evidence": "Planned test, no numbers yet.",
+   "source": "studio/knowledge/tests.json",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "edit"
+   ],
+   "formats": [
+    "short",
+    "lanes"
+   ],
+   "films": [],
+   "skill": [
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Needs a clean test: change only the ending.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "five-hooks",
+   "cat": "swipe",
+   "text": "Write five openings and compare them on eight points before one is chosen.",
+   "status": "untested",
+   "evidence": "The scores are our own estimates. No chosen opening has viewer numbers yet.",
+   "source": "src/films/strength/hooks.json",
+   "date": "2026-12-22",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2",
+    "strength"
+   ],
+   "skill": [
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "We do not know yet if our scores agree with viewers.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "first-move",
+   "cat": "swipe",
+   "text": "Let the picture move strongly in the first half second; start inside a jerk instead of a slow drift.",
+   "status": "checked",
+   "evidence": "Fell Up: movement 0.0168 with a jerk, the opening check wants more than 0.003.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "hook-lab",
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "two-hits-first-second",
+   "cat": "swipe",
+   "text": "Try two strong events inside the first second.",
+   "status": "untested",
+   "evidence": "Looks good in our frames (Shadow v2), no viewers yet.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "short"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "stranger-test",
+   "cat": "story",
+   "text": "Every person, thing and event in the last three beats must have been shown or said before.",
+   "status": "checked",
+   "evidence": "The first one-minute cut of No Shadow talked about a fire nobody had seen. Found by reading the script as a stranger.",
+   "source": "studio/knowledge/STORYTELLING_RULES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "blank"
+   ],
+   "skill": [
+    "cinematic-screenwriting",
+    "viral-story-formula"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "rule-seen-first",
+   "cat": "story",
+   "text": "Show the strange rule of the world as a picture before the voice explains it.",
+   "status": "untested",
+   "evidence": "The big story hits we opened show the rule within the first second (about ten videos, picked because they were big).",
+   "source": "studio/knowledge/COMPETITOR_RESEARCH.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "short",
+    "long"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "object-returns",
+   "cat": "story",
+   "text": "One object from the first scene comes back in the last scene and means something new.",
+   "status": "untested",
+   "evidence": "Used in Shadow v2 (the torn shadow) and seen in long hits by other channels. Not measured.",
+   "source": "studio/knowledge/STORYTELLING_RULES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "turn-before-35",
+   "cat": "story",
+   "text": "In a one-minute story, let the turn come before 0:35.",
+   "status": "untested",
+   "evidence": "One number only: No Shadow was watched for 0:37 of 2:21 on average (Studio).",
+   "source": "studio/knowledge/STORYTELLING_RULES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "check"
+   ],
+   "formats": [
+    "short"
+   ],
+   "films": [],
+   "skill": [
+    "viral-story-formula"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Built on one video. Needs more average view times.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "but-so-until",
+   "cat": "story",
+   "text": "Join story lines with but, so or until. If only \"and then\" fits, one of them is weak.",
+   "status": "untested",
+   "evidence": "A known writing rule from Trey Parker and Matt Stone (read as a search summary). We use it as a check, it is not measured.",
+   "source": ".claude/skills/viral-story-formula/SKILL.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-screenwriting",
+    "viral-story-formula"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-line-one-turn",
+   "cat": "story",
+   "text": "Every scene must change what the viewer knows or what somebody wants. Delete lines that only explain.",
+   "status": "untested",
+   "evidence": "Rule of the director and of one creator with 16 measured videos (youtube twPFzwcJNhY). Not measured by us.",
+   "source": "CLAUDE.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "viewer-knows-more",
+   "cat": "psychology",
+   "text": "Let the viewer know something the hero does not know, and wait before it comes out.",
+   "status": "untested",
+   "evidence": "Seen in one hit (\"I Told My Cat Everything\", 2.2M views on 2026-12-22). One example.",
+   "source": "studio/knowledge/COMPETITOR_RESEARCH.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story"
+   ],
+   "formats": [
+    "short",
+    "long"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "danger-you-can-count",
+   "cat": "story",
+   "text": "Give the danger something the eye can count: seconds, floors, water, lights going out.",
+   "status": "untested",
+   "evidence": "Shared by several hits of other channels. Confidence medium, not measured by us.",
+   "source": "studio/knowledge/COMPETITOR_RESEARCH.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "voice-must-be-seen",
+   "cat": "story",
+   "text": "What the voice says must be in the picture at that moment.",
+   "status": "checked",
+   "evidence": "In Fell Up, \"hand over hand\", \"fingers are opening\", \"on her back\" and \"brushing your teeth\" were said before they were drawn. Found by reading the script next to big pictures.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-film-director",
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "words-per-second",
+   "cat": "story",
+   "text": "Plan 2 to 2.6 spoken words a second.",
+   "status": "checked",
+   "evidence": "Fell Up runs at 2.7 and the estimate marks it as fast (retention.py, 2026-12-23). The aim itself is a studio rule, not a viewer number.",
+   "source": "studio/knowledge/RETENTION_REPORTS/fallup-before-upload.md",
+   "date": "2026-12-23",
+   "parts": [
+    "story",
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "cinematic-screenwriting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "move-needs-reason",
+   "cat": "camera",
+   "text": "Give every camera move one reason from the story. No reason means the camera stands still.",
+   "status": "untested",
+   "evidence": "Taught in a camera lecture at AnimSchool (page read 2026-12-23). Our older films moved in nearly every scene.",
+   "source": "https://blog.animschool.edu/tag/camera-tips/",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera",
+    "professional-film-director"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "New rule: no finished film was made with it yet.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "hold-for-words",
+   "cat": "camera",
+   "text": "Stand still while an important line is spoken. Cut to the next picture instead of moving.",
+   "status": "untested",
+   "evidence": "AnimSchool lecture, and seen in the TikTok study of 2026-12-23. Not tested by us.",
+   "source": "https://blog.animschool.edu/tag/camera-tips/",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-push",
+   "cat": "camera",
+   "text": "Use one fast push-in per scene, about 1.3 seconds, on the line that changes the scene, then rest.",
+   "status": "untested",
+   "evidence": "Measured by eye in one TikTok video (about 240 pictures looked at). We cannot see its retention.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "return-to-places",
+   "cat": "camera",
+   "text": "Plan two or three camera places per scene and come back to them.",
+   "status": "untested",
+   "evidence": "The TikTok study counted about 120 cuts between roughly ten places.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "long",
+    "short"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera",
+    "scene-continuity"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "listener-in-frame",
+   "cat": "composition",
+   "text": "Keep the listener in the picture: a shoulder at the edge or a face behind the speaker.",
+   "status": "untested",
+   "evidence": "Seen in the TikTok study. It gives depth and shows the reaction without a cut.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "shot-composition",
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "wide-as-punchline",
+   "cat": "camera",
+   "text": "After a close face, cut to a wide picture of everybody who is watching.",
+   "status": "untested",
+   "evidence": "Seen in the TikTok study.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera",
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "fifty-mm-two",
+   "cat": "camera",
+   "text": "Use a lens of 50 mm or less when two people share a picture.",
+   "status": "untested",
+   "evidence": "AnimSchool lecture (page read 2026-12-23).",
+   "source": "https://blog.animschool.edu/tag/camera-tips/",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "rack-focus",
+   "cat": "camera",
+   "text": "Move the focus from one person to another only when the story moves to that person.",
+   "status": "untested",
+   "evidence": "AnimSchool lecture. Our engine can do it, but no finished film uses it for a story turn yet.",
+   "source": "https://blog.animschool.edu/tag/camera-tips/",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Never tried in a finished film.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "arm-at-lens",
+   "cat": "camera",
+   "text": "Do not point an arm or a weapon straight at the camera. Film the attack from the side.",
+   "status": "checked",
+   "evidence": "The arm disappears in flat drawn people. Seen in pictures of Shadow v2.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-camera",
+    "advanced-character-animation"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "side-stays-side",
+   "cat": "camera",
+   "text": "Keep both people on their own side of the picture during a talk.",
+   "status": "untested",
+   "evidence": "Classic 180 degree rule; Murch puts it at 5 of 100, far below the feeling of the cut.",
+   "source": "https://cloud.wikis.utexas.edu/wiki/display/rtf318/Murch%27s+Rule+of+Six",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "scene-continuity",
+    "professional-film-director"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "camera-keys-even",
+   "cat": "camera",
+   "text": "With three or more camera positions, space them evenly in time, or the speed jumps at the middle one.",
+   "status": "checked",
+   "evidence": "The camera path in our engine runs each part at one steady speed (campose in studio/blender/shadow/film.py).",
+   "source": "studio/blender/shadow/film.py",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-camera"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "too-many-pushes",
+   "cat": "camera",
+   "text": "Do not push the camera in on nearly every scene. Mix in scenes where it stands still.",
+   "status": "checked",
+   "evidence": "Measured from our own camera paths: Fell Up pushes in on 64 of 100 scenes and stands still in 3; Strength pushes in on 20 of 28 and never stands still; Shadow v2 pushes in on 18 of 37.",
+   "source": "src/films/fallup/camera.json",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup",
+    "strength",
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-camera",
+    "professional-film-director"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "Every finished film does this. The next one has to show the change.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "frozen-in-strip",
+   "cat": "animation",
+   "text": "Look at pictures 3 frames apart before the full render. A single picture hides a frozen scene.",
+   "status": "checked",
+   "evidence": "The first Shadow v2 opening held one pose for 1.8 s. Only the strip showed it.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation",
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "tug-rest-tug",
+   "cat": "animation",
+   "text": "Give weight with a tug, a rest, a harder tug and then the release.",
+   "status": "checked",
+   "evidence": "Replaced a held pose in the Shadow v2 opening, checked in the frame strip.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "hug-kneel-run",
+   "cat": "animation",
+   "text": "For a hug on the ground, one kneels, the other runs in, the first rocks back and both breathe. Nobody is lifted.",
+   "status": "checked",
+   "evidence": "Blind test, new against old: 4 to 0. \"Floats in mid-air\" was said 4 of 4 times before and 0 of 4 after.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "punch-three",
+   "cat": "animation",
+   "text": "Show a punch in three pictures: wind-up 0.3 s, fist on the face 0.3 s, then wide with the loser flying through empty space 1.1 s.",
+   "status": "checked",
+   "evidence": "Checked in the frames of Shadow v2 and compared side by side with the old version.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation",
+    "cinematic-vfx"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "freeze-after-contact",
+   "cat": "animation",
+   "text": "Freeze only after the arm has arrived. Start the swing about 0.15 s before the cut.",
+   "status": "checked",
+   "evidence": "A freeze in the middle of the swing showed crossed arms.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation",
+    "cinematic-vfx"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "dodge-low",
+   "cat": "animation",
+   "text": "In a dodge, turn the body toward where it goes, stay low and keep one foot on the ground.",
+   "status": "checked",
+   "evidence": "Three reviews named the old star jump; the slide and the dive replaced it.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "springs-settle",
+   "cat": "animation",
+   "text": "Let hands, hips and head overshoot a little and settle. Switch this off when a pose must hold.",
+   "status": "checked",
+   "evidence": "follow_through() in the film engine, seen in frames.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2",
+    "strength",
+    "fallup"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "fall-knees-hands-belly",
+   "cat": "animation",
+   "text": "Let a fall go knees, hands, belly instead of one flat dive.",
+   "status": "checked",
+   "evidence": "Worked out on Superhuman Strength and seen in frames.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "noant-ground",
+   "cat": "animation",
+   "text": "Set noant=1 on scenes that start on the ground, and stand up through a squat.",
+   "status": "checked",
+   "evidence": "Fast pose changes get an automatic wind-up that pushed hands and knees under the road (Strength).",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "release-grip-late",
+   "cat": "animation",
+   "text": "Let go of a grip only when the body is already in its next pose.",
+   "status": "checked",
+   "evidence": "Otherwise the hands sweep through the face (Strength, seen in frames).",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "limb-flicker",
+   "cat": "animation",
+   "text": "Run the flip check before the full render and turn a flickering person by 3 to 6 degrees.",
+   "status": "checked",
+   "evidence": "Arms and legs jumped in front of and behind the body in calm scenes of Fell Up and Strength.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup",
+    "strength"
+   ],
+   "skill": [
+    "advanced-character-animation",
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "feet-on-ground",
+   "cat": "animation",
+   "text": "Put the shadow exactly under the sole and look at big crops of the feet.",
+   "status": "checked",
+   "evidence": "Feet hovered in every daylight scene of Shadow v2 until the contact shadow was moved.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "advanced-character-animation",
+    "cinematic-lighting"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "heads-touch",
+   "cat": "acting",
+   "text": "Two heads that will touch start apart, and the eyes close before contact.",
+   "status": "checked",
+   "evidence": "Seen in pictures of Shadow v2.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "facial-animation",
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "heavy-needs-prep",
+   "cat": "animation",
+   "text": "The heavier the thing, the wider the feet, the lower the body and the longer the wind-up.",
+   "status": "untested",
+   "evidence": "Search summary of an Animation Mentor tutorial, page not opened. Fits what we saw in Strength.",
+   "source": "studio/blender/strength/shots.py",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength"
+   ],
+   "skill": [
+    "advanced-character-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "eye-darts",
+   "cat": "acting",
+   "text": "Let the eyes snap: no pictures in between, one soft frame at the end. Slow eyes look tired.",
+   "status": "untested",
+   "evidence": "Animation Apprentice, page read 2026-12-23. Our engine adds small eye darts by itself; their look was not tested.",
+   "source": "https://www.animationapprentice.org/blog/how-to-animate-eye-darts.html",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "facial-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "blink-with-thought",
+   "cat": "acting",
+   "text": "Place a blink where a thought ends or the head turns fast. A person who concentrates blinks less.",
+   "status": "untested",
+   "evidence": "PremiumBeat article about Walter Murch (read 2026-12-23). Our blinks are still random, 1.6 to 4.4 s apart.",
+   "source": "studio/blender/toon25.py",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "facial-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Blinks are random in the engine. They do not follow the acting yet.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "face-changes-early",
+   "cat": "acting",
+   "text": "Change the face just before the word that causes it, and let the listener react too.",
+   "status": "untested",
+   "evidence": "Studio rule, seen in the TikTok study (the person behind reacts first). Not measured.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "facial-animation"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "light-has-owner",
+   "cat": "lighting",
+   "text": "Every light comes from something in the place: lamp, window, fire, moon.",
+   "status": "untested",
+   "evidence": "Rule of the director for the look of the channel.",
+   "source": "CLAUDE.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "fire-under-15",
+   "cat": "lighting",
+   "text": "Keep the flicker of a fire under 15 % up or down, or skin burns out to white.",
+   "status": "checked",
+   "evidence": "Found in the 3D showcase of 2026-12-13 and fixed.",
+   "source": "REVIEW_HISTORY.md",
+   "date": "2026-12-13",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "dark-rim",
+   "cat": "lighting",
+   "text": "Give dark people a bright line only on the outer edge.",
+   "status": "checked",
+   "evidence": "Seen in pictures of Shadow v2; a line around each limb looked wrong in an older film.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-lighting",
+    "shot-composition"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-colour-per-place",
+   "cat": "environments",
+   "text": "Give each place one main colour and keep the faces in one warm colour.",
+   "status": "untested",
+   "evidence": "Seen in the TikTok study. Its weak spot: hair changed colour between pictures, so keep skin and hair the same.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting",
+    "environment-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "light-with-shape",
+   "cat": "lighting",
+   "text": "Let window or blind light fall in a shape across the place.",
+   "status": "untested",
+   "evidence": "Seen in the TikTok study. In our engine shaped light does not reach the drawn people by itself.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Drawn people do not receive shaped light yet.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "light-ratio",
+   "cat": "lighting",
+   "text": "Friendly scenes: main light about twice the soft light. Tense scenes: four to eight times.",
+   "status": "untested",
+   "evidence": "Search summary of several photography guides, pages not opened.",
+   "source": ".claude/skills/cinematic-lighting/SKILL.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-lighting"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "prop-hides-person",
+   "cat": "composition",
+   "text": "Check that nobody stands or lands behind a post or inside a thing.",
+   "status": "checked",
+   "evidence": "In Fell Up a person landed inside a prop and the prop seemed to vanish.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "shot-composition",
+    "environment-design"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "own-lane",
+   "cat": "environments",
+   "text": "Give every moving thing its own path, nearer to the camera than the people, seen from a little higher.",
+   "status": "checked",
+   "evidence": "The car jack in Strength rolled through the boy's shoes and the kitten.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength"
+   ],
+   "skill": [
+    "environment-design",
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-readable-cause",
+   "cat": "effects",
+   "text": "Show one big cause, like a burning beam, instead of a puff of dust.",
+   "status": "checked",
+   "evidence": "Two reviews of Shadow v2 could not tell why the sister ran.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-vfx"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "rubble-once",
+   "cat": "effects",
+   "text": "Rubble falls once. Two scenes that both throw rubble look like a jump back in time.",
+   "status": "checked",
+   "evidence": "Seen in Fell Up.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "cinematic-vfx",
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "blur-six",
+   "cat": "effects",
+   "text": "Use 6 samples for motion blur. With 3, ghost copies show.",
+   "status": "checked",
+   "evidence": "Seen in the frame strip.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "render"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "cinematic-vfx"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "shake-only-on-hit",
+   "cat": "effects",
+   "text": "Shake the picture only on a real hit, and let it fade within a third of a second.",
+   "status": "untested",
+   "evidence": "Studio rule. Not compared with viewers.",
+   "source": ".claude/skills/cinematic-vfx/SKILL.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "cinematic-vfx"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "cut-on-word",
+   "cat": "editing",
+   "text": "Cut on the word that changes the picture, a few frames early.",
+   "status": "checked",
+   "evidence": "Used in every film since 2026-12-22 and checked on frames.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2",
+    "strength",
+    "fallup"
+   ],
+   "skill": [
+    "shorts-editing",
+    "remotion-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "compare-cut",
+   "cat": "editing",
+   "text": "Compare the last picture of a scene with the first of the next one, for every cut.",
+   "status": "checked",
+   "evidence": "Found runs that ended in the wrong place, a kitten that jumped onto a head and an empty floor (Fell Up, Strength).",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup",
+    "strength"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "damage-stays",
+   "cat": "editing",
+   "text": "A torn glove, a dirty face or a lost shoe stays that way in every later scene.",
+   "status": "checked",
+   "evidence": "Seen in Fell Up and Strength.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup",
+    "strength"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "nothing-teleports",
+   "cat": "editing",
+   "text": "If a person or thing changes place, show the way or let the next picture be the plain result.",
+   "status": "checked",
+   "evidence": "The kitten jumped onto the boy's head between two scenes; three reviews named a \"teleport\" in Shadow v2.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength",
+    "shadow2"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "helper-keeps-holding",
+   "cat": "editing",
+   "text": "A person who holds something never lets go between two pictures.",
+   "status": "checked",
+   "evidence": "Three reviews of Shadow v2 named it.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "next-actor-present",
+   "cat": "editing",
+   "text": "Whoever acts in the next scene already stands in this one.",
+   "status": "checked",
+   "evidence": "Seen in pictures of Shadow v2.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "talkers-share-picture",
+   "cat": "editing",
+   "text": "People who talk to each other share at least one picture of the talk.",
+   "status": "checked",
+   "evidence": "An empty place beside a speaker looked like a mistake in Strength and Fell Up.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "strength",
+    "fallup"
+   ],
+   "skill": [
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "hide-reveal-place",
+   "cat": "composition",
+   "text": "Before a reveal, frame so tightly that the empty spot is not visible.",
+   "status": "checked",
+   "evidence": "Seen in Fell Up.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "shot-composition",
+    "scene-continuity"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "match-cut",
+   "cat": "editing",
+   "text": "Cut between two times with the same place and the same pose.",
+   "status": "untested",
+   "evidence": "Shadow v2 uses it once. Judged on still pictures only.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "scenes",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "shorts-editing",
+    "scene-continuity"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Never judged in motion.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "feeling-before-rules",
+   "cat": "editing",
+   "text": "When a cut cannot be perfect, keep the feeling first, then the story, then the rhythm. Give up the space first.",
+   "status": "untested",
+   "evidence": "Walter Murch's order: feeling 51, story 23, rhythm 10, eye 7, sides 5, space 4 (page read 2026-12-23).",
+   "source": "https://cloud.wikis.utexas.edu/wiki/display/rtf318/Murch%27s+Rule+of+Six",
+   "date": "2026-12-23",
+   "parts": [
+    "edit",
+    "scenes"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "shorts-editing",
+    "scene-continuity"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "sound-leads-picture",
+   "cat": "editing",
+   "text": "Let the sound of the next place start a little before its picture, or a line run on over the listener's face.",
+   "status": "untested",
+   "evidence": "Known as J cut and L cut (search summary, pages not opened). No comparison made by us.",
+   "source": ".claude/skills/remotion-editing/SKILL.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "shorts-editing",
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "change-every-3",
+   "cat": "editing",
+   "text": "Let something new happen every 1 to 3 seconds, and nothing just for the sake of moving.",
+   "status": "untested",
+   "evidence": "The estimate program marks longer calm parts. No viewer curve confirms the number yet.",
+   "source": "studio/knowledge/RETENTION_REPORTS/fallup-before-upload.md",
+   "date": "2026-12-23",
+   "parts": [
+    "scenes",
+    "edit",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "Needs our first second-by-second curve.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "no-end-card",
+   "cat": "editing",
+   "text": "Stop when the story stops: no end card, no recap, no closing question.",
+   "status": "untested",
+   "evidence": "Rule of the director. Not measured by us.",
+   "source": "CLAUDE.md",
+   "date": "2026-12-22",
+   "parts": [
+    "story",
+    "edit"
+   ],
+   "formats": [
+    "short",
+    "lanes"
+   ],
+   "films": [],
+   "skill": [
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "rewind-long-only",
+   "cat": "editing",
+   "text": "Only in a long video, and only after a full opening scene, a freeze with a jump back in time may be tried.",
+   "status": "untested",
+   "evidence": "Seen at 31 to 41 s in one TikTok video. In our Shorts a rewind did badly.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "story",
+    "edit"
+   ],
+   "formats": [
+    "long"
+   ],
+   "films": [],
+   "skill": [
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "captions-on-chest",
+   "cat": "editing",
+   "text": "Keep captions near the face but never over the eyes: one to three words.",
+   "status": "untested",
+   "evidence": "Seen in the TikTok study and in other channels' Shorts.",
+   "source": "studio/knowledge/studies/2026-12-23-roommate-tiktok.md",
+   "date": "2026-12-23",
+   "parts": [
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "remotion-captions",
+    "shorts-editing"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "no-music-story",
+   "cat": "sound",
+   "text": "Stories have no music: only the voice, the sound effects and quiet background sound.",
+   "status": "untested",
+   "evidence": "Decision of the director, 2026-12-23. Not compared with viewers.",
+   "source": "CLAUDE.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound",
+    "edit"
+   ],
+   "formats": [
+    "short",
+    "long",
+    "mommy"
+   ],
+   "films": [
+    "shadow2",
+    "strength",
+    "fallup",
+    "underbed"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "effects-few-soft",
+   "cat": "sound",
+   "text": "Use few, soft, recorded sounds with a licence.",
+   "status": "checked",
+   "evidence": "The director found many effects annoying. In a blind test of the long video the calmer mix won the opening (8.7 against 6) and the ending (8.5 against 7).",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": true,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "effects-under-voice",
+   "cat": "sound",
+   "text": "Turn the effects down by 9 dB while somebody speaks.",
+   "status": "checked",
+   "evidence": "Part of the calmer mix that won the blind test of Fell Up (Gemini listened, 2 to 3 rounds per part).",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "strain-sound-rare",
+   "cat": "sound",
+   "text": "Play a straining sound once every few scenes, never every two seconds, and vary the times.",
+   "status": "checked",
+   "evidence": "At even times a gripping hand sounded like a steam train.",
+   "source": "studio/knowledge/SOUND_WINNERS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "quiet-under-feeling",
+   "cat": "sound",
+   "text": "Put nothing under a quiet emotional line, and leave a short silence before a joke or a big moment.",
+   "status": "untested",
+   "evidence": "Studio rule from the sound tests; the silence itself was not compared.",
+   "source": "studio/knowledge/SOUND_WINNERS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound",
+    "edit"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "The effect of the silence was never tested alone.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "impact-needs-sound",
+   "cat": "sound",
+   "text": "Every landing, joke or hit that is seen needs its own sound on the same frame.",
+   "status": "checked",
+   "evidence": "Missing sounds were named by listeners in the Fell Up tests.",
+   "source": "studio/knowledge/SOUND_WINNERS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "day-night-sound",
+   "cat": "sound",
+   "text": "Stop the night sounds when the story says it is day.",
+   "status": "checked",
+   "evidence": "Crickets ran into the morning in a mix of Fell Up.",
+   "source": "studio/knowledge/SOUND_WINNERS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "background-has-holes",
+   "cat": "sound",
+   "text": "Look at the level of a background recording before you repeat it.",
+   "status": "checked",
+   "evidence": "soft-wind.mp3 is nearly silent for 10 s, ambient-hum-pitched.mp3 fades out at 46 s.",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "far-sounds-dull",
+   "cat": "sound",
+   "text": "A far sound is not only quieter: take away high tones and add a little room.",
+   "status": "untested",
+   "evidence": "Search summary of several sound guides, pages not opened. Our mixer can do it with lp.",
+   "source": "studio/sound/README.md",
+   "date": "2026-12-23",
+   "parts": [
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "professional-sound-design"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-take",
+   "cat": "voice",
+   "text": "Record the whole story in one take.",
+   "status": "checked",
+   "evidence": "Won 4 of 4 blind rounds. Line by line, the same voice sounded like different people.",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "own-narrator",
+   "cat": "voice",
+   "text": "Use our own designed narrator; Chatterbox is the backup and Kokoro is for drafts.",
+   "status": "checked",
+   "evidence": "First in 6 of 6 blind rounds: 8.67 human, 9.0 expressive, 9.0 clear (Gemini listened).",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "acting-transfer",
+   "cat": "voice",
+   "text": "For shouting, straining and crying lines, transfer the acting of a designed take to the character's voice.",
+   "status": "checked",
+   "evidence": "9 / 9 / 8.5 to 9 where the plain copy had 4 to 6.5 (2 blind rounds, Gemini).",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "pitch-is-acting",
+   "cat": "voice",
+   "text": "Do not choose takes by pitch. A strained voice is higher.",
+   "status": "checked",
+   "evidence": "The higher take won 9 / 9 / 8.7 against 3.7 / 2.7 / 9.3 (3 blind rounds).",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "last-line-alone",
+   "cat": "voice",
+   "text": "Record the emotional last line on its own, softly, and test it after the line before it.",
+   "status": "checked",
+   "evidence": "Tenderness 8.5 against 3.3 over 6 blind rounds.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "two-voice-families",
+   "cat": "voice",
+   "text": "Give two characters voices with a clearly different sound, not two mixes of the same kind.",
+   "status": "checked",
+   "evidence": "Listeners called two mixed voices \"the same voice\" until one was replaced (2026-12-13).",
+   "source": "REVIEW_HISTORY.md",
+   "date": "2026-12-13",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "pause-cut-place",
+   "cat": "voice",
+   "text": "Cut an extra pause into the quiet place after a word, and look at the level first.",
+   "status": "checked",
+   "evidence": "Twice the cut landed inside the word \"three\".",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "one-word-garbled",
+   "cat": "voice",
+   "text": "Do not record a line of one word. Use two or three.",
+   "status": "checked",
+   "evidence": "Single words like \"Ivy?\" came out garbled.",
+   "source": ".claude/skills/viral-story-formula/SKILL.md",
+   "date": "2026-12-22",
+   "parts": [
+    "voice",
+    "story"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "blank"
+   ],
+   "skill": [
+    "emotional-voice-direction"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "cover-one-face",
+   "cat": "thumbnails",
+   "text": "A cover shows one face with a clear feeling, one impossible thing, warm against cold colours and two to four words.",
+   "status": "checked",
+   "evidence": "\"Your shadow ran away\" won 4 of 4 blind rounds at phone size. No click numbers yet.",
+   "source": "studio/knowledge/THUMBNAIL_EXPERIMENTS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "youtube-thumbnail-system"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "No click rate from real viewers.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "cover-no-backs",
+   "cat": "thumbnails",
+   "text": "No backs, no dark shapes on dark ground, no cover without a human face.",
+   "status": "checked",
+   "evidence": "Three of our five new covers with these faults placed behind the old one.",
+   "source": "studio/knowledge/THUMBNAIL_EXPERIMENTS.md",
+   "date": "2026-12-22",
+   "parts": [
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "youtube-thumbnail-system"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "test-heaviest",
+   "cat": "efficiency",
+   "text": "Put the heaviest scene into every speed test.",
+   "status": "checked",
+   "evidence": "Settings chosen on ten easy seconds failed in the heavy night scenes.",
+   "source": "studio/knowledge/STUDIO_LEARNING.md",
+   "date": "2026-12-22",
+   "parts": [
+    "render"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "resource-management"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "read-render-log",
+   "cat": "rendering",
+   "text": "Read the log after a render: one that ends without an error can still be wrong.",
+   "status": "checked",
+   "evidence": "Blender only wrote \"missing shadows\" into its log. The engine now draws such pictures again.",
+   "source": "studio/knowledge/STUDIO_LEARNING.md",
+   "date": "2026-12-22",
+   "parts": [
+    "render",
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "resource-management",
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "three-workers",
+   "cat": "efficiency",
+   "text": "Draw the final version with 3 Blenders at once, not 4.",
+   "status": "checked",
+   "evidence": "3 with a shadow pool of 1024 gave 3.0 pictures a second; 4 with 512 lost shadows at night.",
+   "source": "studio/render/BENCHMARK.md",
+   "date": "2026-12-22",
+   "parts": [
+    "render"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "resource-management"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "no-rife",
+   "cat": "rendering",
+   "text": "Draw all 60 pictures of a second. Do not let a program invent the ones between.",
+   "status": "checked",
+   "evidence": "RIFE smeared faces and hands in fast scenes: worst similarity 0.81.",
+   "source": "studio/render/BENCHMARK.md",
+   "date": "2026-12-22",
+   "parts": [
+    "render"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "resource-management"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "cache-outside-onedrive",
+   "cat": "efficiency",
+   "text": "Keep the drawn pictures outside OneDrive, and draw only scenes that changed.",
+   "status": "checked",
+   "evidence": "With nothing changed, a new render takes about 4 s.",
+   "source": "studio/render/BENCHMARK.md",
+   "date": "2026-12-22",
+   "parts": [
+    "render"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "resource-management"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "crops-not-strips",
+   "cat": "checking",
+   "text": "Look at big crops of feet, hands and faces, not only at small strips.",
+   "status": "checked",
+   "evidence": "The first full Shadow v2 passed 14 of 14 programs and still had 7 faults.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-22",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "shadow2"
+   ],
+   "skill": [
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "reviewer-on-frames",
+   "cat": "checking",
+   "text": "Check every complaint of an outside reviewer on real pictures before fixing it.",
+   "status": "checked",
+   "evidence": "For Fell Up 4 complaints were real and 4 of the loudest were wrong; such reviews see about one picture a second.",
+   "source": "studio/knowledge/EDITING_TECHNIQUES.md",
+   "date": "2026-12-23",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [
+    "fallup"
+   ],
+   "skill": [
+    "visual-quality-control"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "blind-pairs",
+   "cat": "checking",
+   "text": "Compare two versions blind and in both orders. Differences under one point mean nothing.",
+   "status": "checked",
+   "evidence": "The same sound under two names differed by 0.3 to 0.7 points.",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "check",
+    "sound",
+    "voice"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "visual-quality-control",
+    "production-learning"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "reviewer-got-files",
+   "cat": "checking",
+   "text": "Make sure the reviewer really received the files.",
+   "status": "checked",
+   "evidence": "A tool that answered \"0 rounds\" had reviewed nothing.",
+   "source": "studio/knowledge/STUDIO_LEARNING.md",
+   "date": "2026-12-22",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "whole-film-question",
+   "cat": "checking",
+   "text": "Judge the whole film with the same fixed question each time, not only the fault you repaired.",
+   "status": "checked",
+   "evidence": "Asking about one fault only proves that this fault is gone.",
+   "source": "studio/knowledge/STUDIO_LEARNING.md",
+   "date": "2026-12-22",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "visual-quality-control",
+    "production-learning"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "name-six-faults",
+   "cat": "checking",
+   "text": "Ask \"which sounds disturb you most?\" only once.",
+   "status": "checked",
+   "evidence": "It always gives six answers, even a splash that was already gone.",
+   "source": "studio/knowledge/AUDIO_EXPERIMENTS.md",
+   "date": "2026-12-23",
+   "parts": [
+    "check",
+    "sound"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "visual-quality-control"
+   ],
+   "mistake": true,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "wait-1000-views",
+   "cat": "retention",
+   "text": "Under about 1,000 views, write \"too early\" instead of a conclusion.",
+   "status": "untested",
+   "evidence": "Studio rule: small numbers jump around.",
+   "source": "studio/knowledge/EXPERIMENT_HISTORY.md",
+   "date": "2026-12-22",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "production-learning",
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "curve-shapes",
+   "cat": "retention",
+   "text": "Read the curve: flat means people watch to the end, a dip means they skipped or left, a peak means they watched again or shared.",
+   "status": "checked",
+   "evidence": "Official YouTube help, read 2026-12-23. Second-by-second curves exist only for dates from 2026-11-25.",
+   "source": "https://support.google.com/youtube/answer/9314415",
+   "date": "2026-12-23",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "production-learning"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "We have no second-by-second curve of our own yet.",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "stayed-meaning",
+   "cat": "retention",
+   "text": "Average watched only counts people who stayed. Read it together with \"stayed to watch\".",
+   "status": "checked",
+   "evidence": "Official YouTube help, read 2026-12-23.",
+   "source": "https://support.google.com/youtube/answer/12220281",
+   "date": "2026-12-23",
+   "parts": [
+    "check"
+   ],
+   "formats": [
+    "short",
+    "lanes"
+   ],
+   "films": [],
+   "skill": [
+    "production-learning",
+    "hook-lab"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "hours-only-long",
+   "cat": "strategy",
+   "text": "Only public long videos bring the 4,000 watch hours. Shorts in the feed bring none.",
+   "status": "checked",
+   "evidence": "Official YouTube help, read 2026-12-23.",
+   "source": "https://support.google.com/youtube/answer/72851",
+   "date": "2026-12-23",
+   "parts": [
+    "story",
+    "pack"
+   ],
+   "formats": [
+    "all"
+   ],
+   "films": [],
+   "skill": [
+    "production-learning"
+   ],
+   "mistake": false,
+   "rule": false,
+   "weak": "",
+   "updated": "2026-12-23"
+  }
+ ],
+ "about": "Everything the studio has learned, one rule per entry. This file is the only source: the website, the learn command and every production step read it. status: viewers = real viewer numbers stand behind it, checked = seen in our own pictures, measured, or won a blind test, untested = seen elsewhere or a studio rule without proof. rule = the director decided it, so it always applies. The .md files here keep the full story behind an entry."
+}

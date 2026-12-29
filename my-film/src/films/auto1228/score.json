@@ -1,0 +1,35 @@
+{
+ "parts": [
+  {
+   "at": 0.0,
+   "play": 55.824
+  },
+  {
+   "at": 5.4,
+   "play": 61.224,
+   "db": -2,
+   "hp": 190,
+   "on": 1
+  },
+  {
+   "at": 7.2,
+   "play": 84.622,
+   "db": -2,
+   "hp": 190
+  },
+  {
+   "at": 10.8,
+   "play": 88.222,
+   "on": 1
+  },
+  {
+   "at": 14.4,
+   "play": 50.425
+  }
+ ],
+ "turn": 12.6,
+ "why": "The turn at 12.6 s falls on the drop at 1:30.0 of the song, straight after near silence. 3 passages: 0:55.8 for 7 s (calm), 1:24.6 for 7 s (drop), 0:50.4 for 5 s (end). The join at 14.4 s is the weakest: the music changes more there than it usually does. The bass is held back before the turn: 5.4 to 7.2 s, 7.2 to 10.8 s. The end leads back into the beginning.",
+ "by": "program",
+ "option": "a",
+ "end": 19.8
+}

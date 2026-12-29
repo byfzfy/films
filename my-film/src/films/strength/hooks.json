@@ -1,0 +1,56 @@
+{
+ "film": "strength",
+ "note": "The director chose the opening and the ending. The other four were written as a check. Scores 1 to 5 are the assistant's own estimates, not measurements.",
+ "hooks": [
+  {
+   "line": "You just became strong enough to lift a car. There's only one problem. The rest of your body is still completely normal.",
+   "picture": "You hold up the front of a car with a huge grin. Then your knees, arms and shoes start to tremble",
+   "type": "impossible event + problem in one breath",
+   "clear_muted": 5,
+   "question": 5,
+   "honest": 5,
+   "chosen": true,
+   "why": "The director's opening. Rule and problem in one breath; the picture is clear without sound."
+  },
+  {
+   "line": "Your muscles can lift a car now. Nobody asked your elbow.",
+   "picture": "A glowing arm lifts a car while the elbow gets a worried little face",
+   "type": "danger, body part named",
+   "clear_muted": 5,
+   "question": 4,
+   "honest": 4,
+   "chosen": false,
+   "why": "Punchier and still clear muted, but naming 'elbow' first risks the no-single-part-always-fails rule by anchoring the whole film on one joint"
+  },
+  {
+   "line": "You can lift a car. You cannot stand on wet ground and lift one.",
+   "picture": "Feet sliding out from under you as you brace to lift",
+   "type": "odd limitation",
+   "clear_muted": 3,
+   "question": 4,
+   "honest": 5,
+   "chosen": false,
+   "why": "Friction/footing is a real beat later, but opening on it first is less universal than the car line and needs the muscle-strength rule established first"
+  },
+  {
+   "line": "Super strength just got switched on. Nobody switched on the rest of you.",
+   "picture": "Glowing arms next to a completely ordinary, unlit rest of the body",
+   "type": "rule stated abstractly",
+   "clear_muted": 2,
+   "question": 4,
+   "honest": 5,
+   "chosen": false,
+   "why": "Clear on paper but the picture needs on-screen text to land muted; weaker than showing an actual car lift"
+  },
+  {
+   "line": "Ten seconds to get the kitten out. You can lift the car. You just can't hold on to the road.",
+   "picture": "Shoes slide backwards on the road while the car does not move",
+   "type": "clock + danger",
+   "clear_muted": 4,
+   "question": 5,
+   "honest": 4,
+   "chosen": false,
+   "why": "Strong clock and stakes but skips straight past the 'in it' beat of just discovering the strength exists; better suited mid-film than as the open"
+  }
+ ]
+}

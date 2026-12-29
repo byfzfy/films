@@ -1,0 +1,2394 @@
+{
+ "about": "Lessons from Logan Smith's YouTube channel, in our own words. kind: opinion = he says so, his_example = he shows a video or a number (his claim). ours: what our own numbers really say; a handful of videos is a hint, not proof, and all our Shorts with numbers were made before these lessons, so \"fits\" means consistent, not tested. status: in use = a rule or tool of ours did this before 2026-12-23, planned = new or not a fixed step yet, not used = left out on purpose. His \"retention\" is average percentage viewed; most of our numbers are \"stayed to watch\", which judges only the opening.",
+ "teacher": {
+  "name": "Logan Smith",
+  "channel": "https://www.youtube.com/@LoganEdwardSmith/videos",
+  "read": "2026-12-23"
+ },
+ "videos": [
+  {
+   "id": "ABwt_wQKtvk",
+   "title": "How to completely take over your shorts niche",
+   "url": "https://www.youtube.com/watch?v=ABwt_wQKtvk",
+   "length": "9:19",
+   "views": "79,826",
+   "date": "Mar 13, 2025",
+   "read": "2026-12-23",
+   "transcript": true,
+   "pictures": 11,
+   "about": "How to find a place in a niche: compare rivals, join working parts, find one format, repeat it, become recognisable."
+  },
+  {
+   "id": "T5i1zrb9qLw",
+   "title": "How to make shorts that people literally can't stop watching",
+   "url": "https://www.youtube.com/watch?v=T5i1zrb9qLw",
+   "length": "12:56",
+   "views": "134K",
+   "date": "2 years ago (exact day not shown)",
+   "read": "2026-12-23",
+   "transcript": true,
+   "pictures": 16,
+   "about": "How to choose ideas with an awaited moment or a strong feeling, how to present them as a story, and how to read the retention curve."
+  },
+  {
+   "id": "IPW-MF8Kp0I",
+   "title": "How to get retention SO HIGH your shorts always go viral",
+   "url": "https://www.youtube.com/watch?v=IPW-MF8Kp0I",
+   "length": "11:16",
+   "views": "401,004",
+   "date": "Jul 23, 2024",
+   "read": "2026-12-23",
+   "transcript": true,
+   "pictures": 18,
+   "about": "Hook, storytelling and payoff as one line, then speed, sound and a few tricks around comments and links."
+  },
+  {
+   "id": "gEQ0BLyVJhY",
+   "title": "How to make shorts that go viral every time",
+   "url": "https://www.youtube.com/watch?v=gEQ0BLyVJhY",
+   "length": "9:41",
+   "views": "3,244,739",
+   "date": "Jun 18, 2024",
+   "read": "2026-12-23",
+   "transcript": true,
+   "pictures": 12,
+   "about": "Subject for the right audience, not paying off too early, his system of hook, progression and climax, and when and how often to post."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "idea-with-a-payoff",
+   "topic": "Viral idea generation",
+   "name": "Pick an idea with a moment to wait for",
+   "rule": "Choose only ideas that contain one event the viewer sees coming and wants to see. Write that event down before anything else.",
+   "why": "People stay because they expect something. He calls the event the payoff and the best tool for keeping attention.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "2:05",
+     "seconds": 125
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "2:13",
+     "seconds": 133
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:09",
+     "seconds": 189
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "He plays a Short of another creator in which a rope is slowly cut before a jump, and says the big moment at the end is why people stayed. No retention curve is shown for it.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "idea",
+    "story"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A boy's reflection starts blinking one second late. Every morning the gap is longer. The awaited event: the morning it does not blink at all.",
+   "check": "One sentence names the event, and it is on screen in the last quarter of the video.",
+   "status": "in use",
+   "status_why": "The eight beats in .claude/skills/viral-story-formula/SKILL.md already ask for a planted question and a last line that answers it."
+  },
+  {
+   "id": "or-one-strong-feeling",
+   "topic": "Emotional engagement",
+   "name": "No big event? Then one strong feeling",
+   "rule": "If the story has no big event, choose one feeling (tender, funny, tense) and let every scene serve it. An idea with neither is dropped.",
+   "why": "He says expectation is not the only thing that holds people; a clear feeling can do it too.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "3:08",
+     "seconds": 188
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "3:25",
+     "seconds": 205
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A kind scene in a gym, shown as the most popular Short of the channel he studies, although it has no big ending. He explains it with the warm feeling; that is his reading.",
+   "ours": {
+    "state": "no data",
+    "text": "Our two story Shorts with a number (Twin 45.4 %, No Shadow 36.6 % stayed, Studio 2026-12-22) only tell us about their openings, not about feeling."
+   },
+   "steps": [
+    "idea",
+    "story",
+    "scenes",
+    "sound"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A blocky lighthouse keeper leaves the light on for a ship that sank years ago. Nothing explodes. Every scene is about waiting, and the last one is a small boat with a lamp.",
+   "check": "A person who sees the video once names the same feeling we wrote down.",
+   "status": "planned",
+   "status_why": "The formula asks for one feeling, but nobody writes it down and checks it at the end yet."
+  },
+  {
+   "id": "three-reasons-to-watch",
+   "topic": "Viral idea generation",
+   "name": "Three reasons, written as a stranger",
+   "rule": "Before the script, write three different reasons why a stranger would watch, using only the idea and the first picture. Fewer than three real ones: change the idea.",
+   "why": "It tests the idea while it is still cheap to throw away.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "4:46",
+     "seconds": 286
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "4:55",
+     "seconds": 295
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "5:02",
+     "seconds": 302
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "An exercise. He lets the viewer practise on a cover picture of a sword against a bullet (837M views shown on it).",
+   "ours": {
+    "state": "no data",
+    "text": "Never done for one of our films, so there is nothing to compare."
+   },
+   "steps": [
+    "idea",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Idea: your lunchbox gets heavier every time you lie. Reasons: what happens at the hundredth lie, how do you carry it in school, and who finds out.",
+   "check": "The three reasons stand in hooks.json, and each one is answered in the video.",
+   "status": "planned",
+   "status_why": "New step; it belongs next to the five hooks in src/films/<film>/hooks.json."
+  },
+  {
+   "id": "core-audience-first",
+   "topic": "Audience psychology",
+   "name": "Make it for the people who already watch",
+   "rule": "Before choosing an idea, look at our own best videos and name who liked them and why. A new idea must work for the same people.",
+   "why": "He says views fall when a channel makes videos for somebody else and come back when it returns to its people.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "1:59",
+     "seconds": 119
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "2:17",
+     "seconds": 137
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "2:41",
+     "seconds": 161
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "He scrolls through a gaming channel: its most viewed Shorts for school kids show 1.2M to 9.3M views, a later group of other topics shows 14K to 33K. He picked the channel himself.",
+   "ours": {
+    "state": "no data",
+    "text": "YouTube Studio's audience data for our channel has not been read into the studio, so we do not know who our viewers are."
+   },
+   "steps": [
+    "idea",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "If our viewers came for \"who holds out longest\", a story about a night watchman becomes \"who stays awake longest in the museum\".",
+   "check": "The idea names one earlier video of ours that the same viewer would have liked.",
+   "status": "planned",
+   "status_why": "The ideas in studio/knowledge/ideas.json get an estimated score for audience fit, but name no viewer and no earlier video."
+  },
+  {
+   "id": "viewer-profile",
+   "topic": "Audience psychology",
+   "name": "One page about the viewer",
+   "rule": "Keep a short written profile: age, what they live through every day, what they find funny, what bores them. Check every idea and every joke against it.",
+   "why": "He says the easiest way to please people is to write down who they are and make things that fit.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:09",
+     "seconds": 189
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:40",
+     "seconds": 220
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:49",
+     "seconds": 229
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He describes it as a habit of his and of other creators. No result is shown.",
+   "ours": {
+    "state": "no data",
+    "text": "We have no age or interest data of our viewers in studio/knowledge/. The profile would be our guess until YouTube Studio is read."
+   },
+   "steps": [
+    "idea",
+    "story",
+    "rivals",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Profile line: \"has an alarm they hate\". So the monster in the story wakes up when an alarm is snoozed, not when a spell is spoken.",
+   "check": "Every everyday thing in the story is something from the profile.",
+   "status": "planned",
+   "status_why": "No profile exists yet. Facts from Studio and guesses must be kept apart in it."
+  },
+  {
+   "id": "wide-not-divisive",
+   "topic": "Viral idea generation",
+   "name": "A wide idea that pushes nobody away",
+   "rule": "Take subjects almost everybody knows, and leave out what splits, disgusts or bores most people.",
+   "why": "He says a Short with good numbers still stops growing when the idea interests only a few.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "12:15",
+     "seconds": 735
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "12:24",
+     "seconds": 744
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Said without an example. He repeats the point about wide ideas in a channel post (see posts in this file).",
+   "ours": {
+    "state": "no data",
+    "text": "Wide against narrow subjects was never compared on our channel."
+   },
+   "steps": [
+    "idea"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Not \"the rules of a card game\", but \"the last seat on the bus\". Everybody has wanted that seat.",
+   "check": "Somebody who knows nothing about the subject understands what is at stake without help.",
+   "status": "in use",
+   "status_why": "First point of the idea test in .claude/skills/viral-story-formula/SKILL.md."
+  },
+  {
+   "id": "thrill-before-teaching",
+   "topic": "Content positioning",
+   "name": "Let them feel it, do not teach it",
+   "rule": "When the same subject can be explained or be experienced, choose the experience. Facts come in as events.",
+   "why": "He says the same subject reaches far more people when it is a pleasure to watch than when it is a lesson.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "0:37",
+     "seconds": 37
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "0:52",
+     "seconds": 52
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "1:06",
+     "seconds": 66
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Two invented cooking channels, one teaching and one only pleasing to watch. A thought experiment, not a test.",
+   "ours": {
+    "state": "no data",
+    "text": "We have not published a teaching Short, so nothing can be compared."
+   },
+   "steps": [
+    "idea",
+    "story",
+    "scenes"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Gravity stops for ten seconds: no narrator explains gravity. A fish tank empties upwards and the fish looks confused.",
+   "check": "There is no sentence whose only job is to explain.",
+   "status": "in use",
+   "status_why": "CLAUDE.md section 19, point 4: delete every line that only explains."
+  },
+  {
+   "id": "map-the-niche",
+   "topic": "Niche selection",
+   "name": "Open the rivals side by side",
+   "rule": "Collect the channels of the niche in one list, sort each by most viewed, and note which kinds of video work and which kind nobody makes.",
+   "why": "He says you cannot find your place without first seeing what everybody else does.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "1:32",
+     "seconds": 92
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "1:47",
+     "seconds": 107
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "1:55",
+     "seconds": 115
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "2:08",
+     "seconds": 128
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "He shows how he searches a game niche, opens channels in tabs and compares them. He shows the method, not a measured result.",
+   "ours": {
+    "state": "no data",
+    "text": "The list exists (studio/knowledge/competitors.json), but no video was yet made and measured because of a gap found in it."
+   },
+   "steps": [
+    "rivals",
+    "daily",
+    "idea"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Note in the list: many \"who survives the trap\" videos, hardly any where the trap wants to be friends. That gap becomes an idea.",
+   "check": "Each idea names the gap and the channels that were compared.",
+   "status": "in use",
+   "status_why": "studio/knowledge/competitors.json, studio/knowledge/niche.json and the skill video-research."
+  },
+  {
+   "id": "join-two-working-parts",
+   "topic": "Content positioning",
+   "name": "Join two things that work, in a new way",
+   "rule": "Take one working part from one kind of video and one from another, and join them into something nobody in the niche makes. Take parts of the form, never story, characters or pictures.",
+   "why": "He says copying the biggest channels does not beat them; a new mix can.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "2:04",
+     "seconds": 124
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "2:12",
+     "seconds": 132
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "2:45",
+     "seconds": 165
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "2:52",
+     "seconds": 172
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "Three game channels: story scenes without a voice, documentaries with a voice, and one that joins both. He says the third grew into one of the biggest; he shows no growth numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "Our mix (a strange rule told as a drawn story with a narrator) has no numbers that could be compared with either part."
+   },
+   "steps": [
+    "idea",
+    "rivals"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Live score of a battle Short plus the feeling of a story: two sisters race paper boats, the score counts the days until one moves away.",
+   "check": "We can say in one sentence which two parts were joined and what is ours.",
+   "status": "planned",
+   "status_why": "The daily ideas do not state the two parts yet."
+  },
+  {
+   "id": "take-the-move-not-the-story",
+   "topic": "Building repeatable successful formats",
+   "name": "Learn the move, leave the story",
+   "rule": "When a rival's Short works, write down the move (for example: the danger grows inside one picture) and use it in a story of our own. Never reuse plot, characters, words or look.",
+   "why": "He encourages learning from successful channels, and also says a plain copy is not the best content you can make.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "7:05",
+     "seconds": 425
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "2:04",
+     "seconds": 124
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Advice without a test.",
+   "ours": {
+    "state": "no data",
+    "text": "We do not mark which borrowed move is used in which of our films, so it cannot be measured."
+   },
+   "steps": [
+    "rivals",
+    "daily",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Move: a number on the body that everybody can read. Ours: a blocky baker whose apron shows how many people still remember him.",
+   "check": "The film's notes name the move and the video it was seen in; a side by side shows no shared story or design.",
+   "status": "in use",
+   "status_why": "The studies in studio/knowledge/studies/ already separate what was seen from what it means for us."
+  },
+  {
+   "id": "one-winning-format",
+   "topic": "Building repeatable successful formats",
+   "name": "Find one format and stay recognisable",
+   "rule": "Look for one repeatable kind of video (same promise, same build) and make most Shorts in it. Change the story, the place and the problem every time.",
+   "why": "He points out that the videos of successful channels are alike because they found something that works.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "4:16",
+     "seconds": 256
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "4:25",
+     "seconds": 265
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "4:42",
+     "seconds": 282
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "The Shorts page of a game channel in which nearly every cover has the same build. Their views differ widely on the same screen, about 14K to 402K.",
+   "ours": {
+    "state": "no data",
+    "text": "Battle Shorts are our only repeated format: 13 of them held 53.1 % on average, from 34.2 % to 74.6 % (Studio, 2026-12-21/22). The spread shows that a format alone decides nothing."
+   },
+   "steps": [
+    "idea",
+    "rivals"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Format: \"one house rule that must not be broken\". Film 1: never answer the third knock. Film 2: never sit in grandpa's chair. New family, new house, new reason.",
+   "check": "The promise fits the same sentence as the last film; plot, place and ending do not.",
+   "status": "in use",
+   "status_why": "CLAUDE.md section 25: one strange rule, told as a story."
+  },
+  {
+   "id": "small-planned-tests",
+   "topic": "Building repeatable successful formats",
+   "name": "Change one thing, then look",
+   "rule": "Make Shorts that differ in one planned point, write the question down before the upload, and read the numbers afterwards.",
+   "why": "He finds his format by posting many slightly different Shorts and doing more of what gets better numbers.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:07",
+     "seconds": 307
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:14",
+     "seconds": 314
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Described as a method. No before and after is shown.",
+   "ours": {
+    "state": "no data",
+    "text": "Two tests are written down (shadow-opening and loop-ending), neither has a result yet (2026-12-23)."
+   },
+   "steps": [
+    "idea",
+    "check",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The same lighthouse story twice as an opening: once with the wave already breaking, once with the lamp going out. Only the first scene differs.",
+   "check": "studio/knowledge/tests.json holds the question, the one change and the end date before the upload.",
+   "status": "in use",
+   "status_why": "studio/knowledge/tests.json and studio/tools/learn.py."
+  },
+  {
+   "id": "reuse-the-best-part",
+   "topic": "Building repeatable successful formats",
+   "name": "Keep the good part, change the weak one",
+   "rule": "If a Short had a strong opening and a weak middle, use the kind of opening again with a different kind of middle. The other way round as well.",
+   "why": "He builds a better Short out of the parts that worked in earlier ones.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:21",
+     "seconds": 321
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:30",
+     "seconds": 330
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:37",
+     "seconds": 337
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Drawn as a green and a red part of one Short. No numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "10 Shots has both numbers (74.6 % stayed, 112 % viewed). No other battle Short has the second one, so weak middles cannot be found yet."
+   },
+   "steps": [
+    "idea",
+    "storyboard",
+    "edit"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The score-on-screen opening of a battle Short, but the middle is a story: the score counts lies, and the losing side is the one who tells the truth.",
+   "check": "The film's notes say which part comes from which earlier film and what replaced the weak part.",
+   "status": "planned",
+   "status_why": "Needs average percentage viewed for more of our Shorts."
+  },
+  {
+   "id": "repeat-a-winner-with-limits",
+   "topic": "Building repeatable successful formats",
+   "name": "Repeat a winner, but never the same video",
+   "rule": "When a format really worked twice, make more of it. Keep the promise and the build; story, problem, place and ending must be new every time.",
+   "why": "He says to stay with a working kind of Short with only small differences, whatever the comments say.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:46",
+     "seconds": 346
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "5:55",
+     "seconds": 355
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "6:04",
+     "seconds": 364
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "A promise from his experience, no numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "Same format, one day apart: 10 Shots 74.6 %, then Sudden Death 59.6 % stayed (Studio, 2026-12-21). The repeat was 15 points lower and still the third best of 15. Two videos prove nothing."
+   },
+   "steps": [
+    "idea",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "After \"who holds the door shut\", not the same door in another colour, but \"who keeps the secret at dinner\": again one task, one clock, three characters.",
+   "check": "Side by side with the last film of the format, at least story, place, problem and ending are different.",
+   "status": "planned",
+   "status_why": "Used in a limited form: see the conflict about repeating."
+  },
+  {
+   "id": "same-feel-on-the-channel",
+   "topic": "Building repeatable successful formats",
+   "name": "Same hand, same voice, same feeling",
+   "rule": "A viewer who knows us must recognise a new Short in a second: same drawing, same narrator, same caption look, same kind of story. Try new things inside that.",
+   "why": "He says people follow a certain style, not only a subject, and that a constant look makes a channel easy to remember.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "11:12",
+     "seconds": 672
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "11:37",
+     "seconds": 697
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "12:00",
+     "seconds": 720
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "7:45",
+     "seconds": 465
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "7:54",
+     "seconds": 474
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A cooking channel whose Shorts show 1M to 5.4M views on the page, and one restaurant visit among them with 659K. One example that he chose.",
+   "ours": {
+    "state": "fits",
+    "text": "Our viewers met us through battle Shorts: 13 battles held 53.1 % on average, the first two stories 41.0 % (Twin 45.4, No Shadow 36.6; Studio 2026-12-21/22). It could also be the openings or the length: only two stories."
+   },
+   "steps": [
+    "idea",
+    "scenes",
+    "captions",
+    "sound"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Normal and Roblox Style tell the same kind of story with the same narrator and the same captions, so the change of bodies does not feel like another channel.",
+   "check": "Put the first picture next to our last nine covers: does it belong to them, and is it still a new picture?",
+   "status": "in use",
+   "status_why": "Shared narrator studio/voice/narrate.py and captions src/studio/Captions.tsx."
+  },
+  {
+   "id": "picture-tells-the-hook",
+   "topic": "First-second hooks",
+   "name": "The picture alone tells who, where and what",
+   "rule": "Choose the first picture so that a stranger sees the subject and the problem without voice or text. No close detail that could be anything.",
+   "why": "He shows a good idea that fails because the first seconds show almost nothing one can recognise.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "3:50",
+     "seconds": 230
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "4:05",
+     "seconds": 245
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "4:13",
+     "seconds": 253
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "4:21",
+     "seconds": 261
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "2:44",
+     "seconds": 164
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A golf Short that opens on a ball in the grass: for about five seconds one sees green and a white dot. As the opposite he shows a game scene that explains itself without a voice.",
+   "ours": {
+    "state": "no data",
+    "text": "Our numbers show no clear difference: openings noted as small figures held 50.1 % on average (n=4: Trap 44.5, Ice 48.0, Lava 49.4, Last One Standing 58.4), the others 52.0 % (n=11) (Studio, 2026-12-21/22). How readable the first picture is was never tested alone."
+   },
+   "steps": [
+    "storyboard",
+    "camera",
+    "scenes",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A curse makes a boy's shoes walk home alone. First picture: the whole boy in socks on a wet road, his shoes ten steps ahead of him, walking. Not a close view of a shoe.",
+   "check": "Show the first frame for one second without sound. The person says who, where and what is wrong.",
+   "status": "in use",
+   "status_why": "Muted test in .claude/skills/hook-lab/SKILL.md, done by a person or with studio/tools/gemini_review.mjs."
+  },
+  {
+   "id": "one-short-clear-hook",
+   "topic": "First-second hooks",
+   "name": "One thought in the hook",
+   "rule": "The opening says one thing in one short sentence. Names, reasons and rules come later, one at a time.",
+   "why": "He says a crowded beginning confuses people, and confused people leave.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "1:55",
+     "seconds": 115
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "2:03",
+     "seconds": 123
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "2:10",
+     "seconds": 130
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Explained, then shown with two openings of other creators.",
+   "ours": {
+    "state": "no data",
+    "text": "One video only: No Shadow opened with a title, captions and a strong picture at once and held 36.6 % (Studio, 2026-12-22), but it was also our longest."
+   },
+   "steps": [
+    "story",
+    "captions",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "\"Your shadow is three seconds late.\" Not: \"In the town of Mill, where shadows are alive, a boy named Tom ...\"",
+   "check": "The first sentence has 9 words or fewer, holds one new fact, and there is one thing to look at.",
+   "status": "in use",
+   "status_why": "Point about two things in the first second, .claude/skills/hook-lab/SKILL.md."
+  },
+  {
+   "id": "hook-makes-a-promise",
+   "topic": "First-second hooks",
+   "name": "The hook promises the ending",
+   "rule": "Within the opening it must be clear what will be shown or decided at the end. Promise it with a picture, a goal or a clock, never by saying that something amazing will happen.",
+   "why": "He says the hook has two jobs: tell what the video is about and set up what people will wait for.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "2:10",
+     "seconds": 130
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:01",
+     "seconds": 181
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:09",
+     "seconds": 189
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "4:58",
+     "seconds": 298
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A Short of another creator that names its goal and its limit in one sentence. No curve is shown.",
+   "ours": {
+    "state": "no data",
+    "text": "Openings with a question or stakes in text held 51.4 % on average (n=11), those without 51.6 % (n=4) (Studio, 2026-12-21/22): no difference. So a question on the screen alone did not help our Shorts. Whether the hook promised the real ending was not noted."
+   },
+   "steps": [
+    "story",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A blocky clockmaker winds the town clock backwards by one minute. We see his empty chair at the family table. The promise: will the chair be filled at the end?",
+   "check": "Write the promise and the last scene next to each other. A stranger says they belong together.",
+   "status": "in use",
+   "status_why": "hook-lab already demands that the hook promises the real ending."
+  },
+  {
+   "id": "hook-opens-questions",
+   "topic": "Curiosity gaps",
+   "name": "Say the goal, leave the how open",
+   "rule": "The first line tells what is going on and leaves two or three concrete questions open. Write the questions down and mark the second at which each one is answered.",
+   "why": "He says a good hook introduces the subject and still leaves the viewer full of questions.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "4:58",
+     "seconds": 298
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:23",
+     "seconds": 323
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:31",
+     "seconds": 331
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "The opening of a Short with 72,174,973 views (his screen): the goal sounds impossible in that place, so one wants to know how. That the hook is the reason is his reading.",
+   "ours": {
+    "state": "no data",
+    "text": "Openings with a question or stakes in text held 51.4 % on average (n=11), those without 51.6 % (n=4) (Studio, 2026-12-21/22): no difference. So a question on the screen alone did not help our Shorts. Whether concrete questions stayed open was not noted."
+   },
+   "steps": [
+    "story",
+    "storyboard",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "\"You have to give your birthday back by midnight.\" Open: to whom, why, and what happens to your age?",
+   "check": "A list in script notes: question, second it opens, second it is answered. No question stays open by accident.",
+   "status": "planned",
+   "status_why": "The list of questions with times is new."
+  },
+  {
+   "id": "no-pause-at-the-start",
+   "topic": "First-second hooks",
+   "name": "Start in the middle of the movement",
+   "rule": "Something is already moving and the voice already speaks when the video begins. No waiting, no greeting, no getting ready.",
+   "why": "He praises an opening for being quick, without pauses, with words on the screen.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:16",
+     "seconds": 316
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:23",
+     "seconds": 323
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "The same Short with 72,174,973 views. He names speed, music and captions together, so no single reason can be separated.",
+   "ours": {
+    "state": "fits",
+    "text": "Shorts whose action was already running held 53.9 % on average (n=10, from 36.6 to 74.6 %), Shorts that made people wait first (rewind or line-up with a countdown) 46.7 % (n=5) (Studio, 2026-12-21/22). A small, weak hint; other things differed too."
+   },
+   "steps": [
+    "scenes",
+    "edit",
+    "sound",
+    "captions"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The bridge is already breaking under the blocky postman's second step, and the first word falls on that step.",
+   "check": "hook-check.py finds movement within 0.5 s, and retention.py does not report a late voice.",
+   "status": "in use",
+   "status_why": "scripts/hook-check.py and studio/tools/retention.py."
+  },
+  {
+   "id": "three-sentences-first",
+   "topic": "Audience retention",
+   "name": "Hook, road, answer: three sentences",
+   "rule": "Before the script, write the Short as three sentences: how it starts, how it gets there, what the viewer finally gets. If they do not belong together, the script will not either.",
+   "why": "He draws every Short as a line from the hook to the payoff, with the story as the line in between.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "1:41",
+     "seconds": 101
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "1:48",
+     "seconds": 108
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "4:43",
+     "seconds": 283
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "4:50",
+     "seconds": 290
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "A drawing and a system of three letters (hook, progression, climax). A way of thinking, not a measurement.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story",
+    "idea"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Start: your house key opens every door except yours. Road: you spend the night in the homes of people you never greeted. Answer: behind your own door they are waiting, because now they know you.",
+   "check": "The three sentences stand above the script, and each scene belongs to one of them.",
+   "status": "planned",
+   "status_why": "The eight beats exist; the three sentences as a first test are new."
+  },
+  {
+   "id": "answer-comes-last",
+   "topic": "Curiosity gaps",
+   "name": "Never give the answer early",
+   "rule": "The thing people are waiting for comes in the last quarter. Before that, give parts of it that make it more interesting, never the answer itself.",
+   "why": "He says that people leave the moment they have what they came for.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "3:37",
+     "seconds": 217
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "3:45",
+     "seconds": 225
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "4:00",
+     "seconds": 240
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:39",
+     "seconds": 579
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A Short that promises a famous person's secret and tells it about five seconds later, although it runs on for 20 more. He says it could never do well; he shows no curve for it.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story",
+    "storyboard",
+    "edit",
+    "captions"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The parcel ticks. The blocky postman hears it, hides it, runs with it. What is inside is seen in the last three seconds, and no caption or cover shows it before.",
+   "check": "Search script, captions, pictures and cover for the answer. Its first appearance is in the last quarter.",
+   "status": "in use",
+   "status_why": "Beats 3 and 8 in .claude/skills/viral-story-formula/SKILL.md. New here: also search captions and cover."
+  },
+  {
+   "id": "keep-the-promise-in-full",
+   "topic": "Payoff timing",
+   "name": "Pay in full: no draw, no shortcut",
+   "rule": "Show exactly what the hook promised, clearly and big. No draw, no \"it was a dream\", no easy way out that makes the road pointless.",
+   "why": "He says a weak ending loses people who would have come back, and that the content must match the opening.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "5:28",
+     "seconds": 328
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "5:45",
+     "seconds": 345
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "5:53",
+     "seconds": 353
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:52",
+     "seconds": 352
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "6:16",
+     "seconds": 376
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "6:23",
+     "seconds": 383
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He explains it with imagined bad endings for two well known Shorts.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything. We have no numbers about returning viewers."
+   },
+   "steps": [
+    "story",
+    "storyboard",
+    "scenes",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "If the hook asks who opens the vault, somebody opens it on screen and we see what is inside. If all three fail, the vault opens by itself for the one who apologised, and that was prepared.",
+   "check": "Put the hook sentence and the last scene side by side: the promised thing is seen, and one clear result stands.",
+   "status": "in use",
+   "status_why": "Rule about hooks the ending does not answer, .claude/skills/viral-story-formula/SKILL.md."
+  },
+  {
+   "id": "show-the-road",
+   "topic": "Story progression",
+   "name": "Every middle scene brings the answer nearer",
+   "rule": "The middle shows the attempt itself: each scene brings the goal a step nearer or costs something. A scene after which nothing is different goes out.",
+   "why": "He praises a Short because it really shows the effort that its beginning promised.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:38",
+     "seconds": 338
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:45",
+     "seconds": 345
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "5:59",
+     "seconds": 359
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "6:08",
+     "seconds": 368
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "The middle of the Short with 72,174,973 views: a problem, a journey, doubt. The effect of the middle is not shown separately.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story",
+    "storyboard",
+    "scenes"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The blocky girl must carry one candle to the top of the tower. Floor 1: wind. Floor 2: she shields it with her map and the map burns. Floor 3: she no longer knows the way.",
+   "check": "Write next to each scene what is nearer or lost after it. Empty lines are scenes to cut.",
+   "status": "planned",
+   "status_why": "cinematic-screenwriting asks what is different at the end of a scene; the written list for Shorts is new."
+  },
+  {
+   "id": "let-it-go-wrong",
+   "topic": "Story progression",
+   "name": "Let the plan fail first",
+   "rule": "Give the hero a plan, let it go wrong, and let the solution grow out of the failure.",
+   "why": "He recommends putting conflict into the script: things fail, then the problem is solved.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:39",
+     "seconds": 219
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:48",
+     "seconds": 228
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Advice for spoken and original videos, without a test.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "You tape your runaway reflection to the mirror. It holds, until you see that you are now on the inside. The tape on the wrong side is what gets you out.",
+   "check": "One scene shows the failure, and the solution uses something from it.",
+   "status": "in use",
+   "status_why": "Beat 5 in .claude/skills/viral-story-formula/SKILL.md."
+  },
+  {
+   "id": "join-with-but",
+   "topic": "Story progression",
+   "name": "Join sentences with \"but\"",
+   "rule": "Turn the story with words like but, until and however. If two sentences only fit together with \"and then\", one of them is weak.",
+   "why": "He says such words keep people waiting for what comes next.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:48",
+     "seconds": 228
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "3:56",
+     "seconds": 236
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Said in one sentence, no example.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "\"The door has no handle. But it knocks back. So you knock again, until it asks who you are.\"",
+   "check": "Count the turning words in the script: at least three in a Short of 45 seconds, and never two \"and then\".",
+   "status": "in use",
+   "status_why": "Lines rule in .claude/skills/viral-story-formula/SKILL.md and in cinematic-screenwriting."
+  },
+  {
+   "id": "two-sides-build-tension",
+   "topic": "Emotional engagement",
+   "name": "Two sides make a small thing tense",
+   "rule": "Put two sides, two tries or two worlds next to each other and keep the comparison open until the end. This makes even a quiet subject tense.",
+   "why": "He calls tension the most important tool of storytelling and shows that the subject itself does not have to be dramatic.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "4:38",
+     "seconds": 278
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "4:46",
+     "seconds": 286
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "5:03",
+     "seconds": 303
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "5:11",
+     "seconds": 311
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "Two shops that are played against each other. He says nearly 100 million views; on his screen the view number is blurred and 5.4M likes are readable.",
+   "ours": {
+    "state": "fits",
+    "text": "Our openings with named rivals held 57.7 % on average (n=6, from 44.5 to 74.6 %), the others 47.3 % (n=9) (Studio, 2026-12-21/22). This speaks for rivals in the opening, not for tension later in the video."
+   },
+   "steps": [
+    "idea",
+    "story",
+    "storyboard",
+    "sound"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Two grandmothers knit for the same newborn. One scarf keeps growing, the other gets shorter. Which one will the baby wear home?",
+   "check": "Pause at half time: a stranger can name both sides and does not know who wins.",
+   "status": "planned",
+   "status_why": "In use for battles; for stories the open comparison is new."
+  },
+  {
+   "id": "progress-you-can-see",
+   "topic": "Story progression",
+   "name": "Show how far we are",
+   "rule": "Give the story a visible progress: ages, floors, days, a thing that fills up or breaks. The viewer always sees how far it is to the end.",
+   "why": "He says storytelling is mostly presentation: a simple activity becomes a journey when it moves toward something.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "5:50",
+     "seconds": 350
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "6:25",
+     "seconds": 385
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "7:00",
+     "seconds": 420
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "7:09",
+     "seconds": 429
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A dish that is put together without a word, and a block game in which the player's age counts up on the screen. No curves are shown.",
+   "ours": {
+    "state": "no data",
+    "text": "10 Shots and Sudden Death had a live score and held 74.6 and 59.6 %, first and third of 15 (Studio, 2026-12-21). Stayed to watch judges the opening, so it does not show whether the progress helped later."
+   },
+   "steps": [
+    "storyboard",
+    "scenes",
+    "camera",
+    "captions"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "With every lie one button falls off the blocky mayor's coat. Eight buttons at the start, and everybody can count.",
+   "check": "Stop at any second of the middle: the picture shows how far we are, without a caption that says it.",
+   "status": "planned",
+   "status_why": "Scores exist in battle Shorts; a progress object in stories is new."
+  },
+  {
+   "id": "film-more-keep-the-best",
+   "topic": "Audience retention",
+   "name": "Plan more, keep only the strong moments",
+   "rule": "Plan more scenes and lines than fit, then keep the ones where most happens. Cut whole weak scenes instead of making all of them a little shorter.",
+   "why": "He gets a quick rhythm by collecting far more than he needs.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "6:49",
+     "seconds": 409
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "6:58",
+     "seconds": 418
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "From his own game channel: about an hour of recording for one minute. He shows an editing screen, no retention numbers for it.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "story",
+    "storyboard",
+    "edit"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Fourteen small tricks of the haunted lift as sketches, five in the film: the five in which the lift wants something.",
+   "check": "The shot list keeps the dropped scenes with one word why. Nothing in the film has a dropped scene that was better.",
+   "status": "planned",
+   "status_why": "For drawn films this happens in the preview, because every finished second costs render time."
+  },
+  {
+   "id": "no-empty-second",
+   "topic": "Information pacing",
+   "name": "No second without something new",
+   "rule": "Every second needs something new that matters: an event, a fact, a look, a sound or a chosen silence. Everything else is cut.",
+   "why": "He says people compare every second with the next video that is one swipe away.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "6:34",
+     "seconds": 394
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "6:42",
+     "seconds": 402
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "7:05",
+     "seconds": 425
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "7:14",
+     "seconds": 434
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He argues with short attention. No source is given for it.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "edit",
+    "scenes",
+    "camera",
+    "sound"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "While the blocky diver sinks, the depth number runs, his lamp loses one light, and a shape swims past the last one. Three seconds, three news.",
+   "check": "retention.py lists still pictures, long shots and silent gaps. Each entry is either fixed or has a written reason.",
+   "status": "in use",
+   "status_why": "studio/tools/retention.py; its numbers are estimates from the file."
+  },
+  {
+   "id": "effects-follow-the-video",
+   "topic": "Visual stimulation",
+   "name": "No trick for its own sake",
+   "rule": "Zooms, transitions and caption moves are used only when they show something in the story. Look at what works in our kind of video, then decide.",
+   "why": "He says there is no single answer for captions, transitions and zooms; it depends on the kind of content.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "7:14",
+     "seconds": 434
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "7:26",
+     "seconds": 446
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He gives no answer and sends people to the creators of their own niche.",
+   "ours": {
+    "state": "no data",
+    "text": "Not tested on our channel."
+   },
+   "steps": [
+    "edit",
+    "camera",
+    "captions"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The camera goes closer only when the blocky girl reads the name on the stone. The next cut is a plain one.",
+   "check": "Every camera move in the shot list has a reason in why=, and a still picture is allowed as a choice.",
+   "status": "in use",
+   "status_why": "CLAUDE.md section 25 and studio/blender/cinema.py; checked by studio/tools/cuts.py for films with a plan.json."
+  },
+  {
+   "id": "speed-fits-the-viewer",
+   "topic": "Information pacing",
+   "name": "The speed fits the viewer and the feeling",
+   "rule": "Decide the speed for each story: quicker for young, playful subjects, calmer for serious ones. Write the middle scene length into the shot list.",
+   "why": "He says a young audience wants newer trends and a quicker edit, an older one something calmer.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:16",
+     "seconds": 196
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:25",
+     "seconds": 205
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "3:32",
+     "seconds": 212
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Two niches compared as a thought, no numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "Middle scene length so far: Shadow v2 1.5 s, Strength 1.6 s, Fell Up 2.1 s. None of these three has viewer numbers yet (2026-12-23)."
+   },
+   "steps": [
+    "storyboard",
+    "edit"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A blocky playground chase: about 1.2 s per scene. A farewell at the station: about 3 s, with one long look.",
+   "check": "cuts.py or the shot list shows the middle scene length, and it matches the note.",
+   "status": "planned",
+   "status_why": "We measure scene lengths, but do not choose them for the viewer yet."
+  },
+  {
+   "id": "sound-changes-with-the-part",
+   "topic": "Emotional engagement",
+   "name": "Each part of the story sounds different",
+   "rule": "When the mood changes, the sound changes with it. In our stories this is done with place sound, room, distance and silence, never with music.",
+   "why": "He says a new soundtrack for each part gives each part its own feeling, and that the wrong one does harm.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:05",
+     "seconds": 485
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:12",
+     "seconds": 492
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:20",
+     "seconds": 500
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "8:13",
+     "seconds": 493
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "8:26",
+     "seconds": 506
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "A Short of another creator that changes its music with every section. We read this in his words and saw the pictures; we did not hear the sound.",
+   "ours": {
+    "state": "no data",
+    "text": "Our Shorts with numbers had other music and other stories; sound was never tested alone."
+   },
+   "steps": [
+    "sound",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Outside the cave: rain and far thunder. One step inside: only drops and his own breath. At the turn even the drops stop.",
+   "check": "Close your eyes: one hears when the place or the mood changes. Said by a person or by Gemini, because the assistant cannot hear.",
+   "status": "planned",
+   "status_why": "Place sound is in use; planning it for each part of the mood is new."
+  },
+  {
+   "id": "sound-that-builds",
+   "topic": "Emotional engagement",
+   "name": "Let the sound climb to the big moment",
+   "rule": "Let tension grow by ear and break exactly on the big moment. Battle Shorts: the drop of the supplied phonk on the win. Stories: a quiet sound that comes nearer, then silence, then the event.",
+   "why": "He says rising music with the drop on the ending holds attention, even when little happens in the picture.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "7:42",
+     "seconds": 462
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "7:50",
+     "seconds": 470
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "8:05",
+     "seconds": 485
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:29",
+     "seconds": 509
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:37",
+     "seconds": 517
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "Two Shorts with the same song that builds up, and one channel he recommends for it. In the second video he says he cannot play an example because of rights.",
+   "ours": {
+    "state": "no data",
+    "text": "Phonk in our battle Shorts was never tested against a version without it."
+   },
+   "steps": [
+    "sound",
+    "edit",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The ticking gets a little closer with every floor of the lift. The doors open: no sound for half a second. Then a hand takes his.",
+   "check": "In the mix, the level rises toward the big moment, and the break lies within two pictures of the event.",
+   "status": "planned",
+   "status_why": "For battles skill phonk-beat-sync does it already; the version for stories without music is new."
+  },
+  {
+   "id": "sounds-only-where-they-matter",
+   "topic": "Emotional engagement",
+   "name": "A few sounds, at the right moments",
+   "rule": "Give a sound to the few moments that carry the story and leave the others quiet.",
+   "why": "He says sound effects help at certain moments, and that a video can do without them if they do not fit.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:42",
+     "seconds": 522
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "8:51",
+     "seconds": 531
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Two sentences, no example.",
+   "ours": {
+    "state": "no data",
+    "text": "Not tested alone."
+   },
+   "steps": [
+    "sound"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "In the attic chase of the blocky twins only three things are loud: the first falling box, the window, and the door that opens.",
+   "check": "Each sound in sound.json belongs to a moment of the shot list. Take one out: is something missing?",
+   "status": "in use",
+   "status_why": ".claude/skills/professional-sound-design/SKILL.md and CLAUDE.md section 21: few and soft."
+  },
+  {
+   "id": "people-staying-decides",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Whether people stay is the main number",
+   "rule": "Judge a Short first by whether people start watching and keep watching. Do not look for the reason in hashtags, the weekday or luck before that.",
+   "why": "He says retention is the biggest single factor in how far YouTube shows a Short.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "0:36",
+     "seconds": 36
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "0:47",
+     "seconds": 47
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "0:44",
+     "seconds": 44
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "0:51",
+     "seconds": 51
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "His own curves with 91, 93.4 and 97.1 % average viewed (0:01 to 0:05 in the video). That these numbers caused the views is his belief; YouTube is not quoted.",
+   "ours": {
+    "state": "fits",
+    "text": "In our 10 Shorts above 900 views, stayed to watch and views went together (correlation 0.8, Studio export, 2026-12-22). That is stayed to watch, not his average viewed, and only ten videos."
+   },
+   "steps": [
+    "check",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Two weeks after the lighthouse story we first read stayed and average viewed, and only then talk about the title.",
+   "check": "The report on a video starts with these two numbers, their date and the number of views.",
+   "status": "in use",
+   "status_why": "studio/tools/learn.py and skill hook-lab."
+  },
+  {
+   "id": "read-the-curve",
+   "topic": "Understanding why videos underperform",
+   "name": "Read the curve, flat is good",
+   "rule": "When YouTube shows the retention curve, compare it with the shot list second by second. Flat is good. Write down what was on screen 1 to 3 seconds before every fall.",
+   "why": "He uses the curves of older videos to find mistakes for the next one.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "8:42",
+     "seconds": 522
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "8:51",
+     "seconds": 531
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:06",
+     "seconds": 546
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:14",
+     "seconds": 554
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "He opens his own analytics and explains the curve. Even his best curves (91 to 97 %) fall steeply in the first seconds and are flat only after that.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "check",
+    "daily",
+    "edit"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The curve of the clockmaker film falls at 0:19. At 0:17 the narrator explained how the clock works. In the next film the hand of the clock shows it.",
+   "check": "For each fall there is a line: time, what was on screen, probable reason, what changes in the next film.",
+   "status": "planned",
+   "status_why": "The tools exist (skill yt-retention, studio/tools/learn.py), but no curve of ours has been read yet."
+  },
+  {
+   "id": "sudden-fall",
+   "topic": "Understanding why videos underperform",
+   "name": "A sudden fall: answer given, or lost the subject",
+   "rule": "If many people leave at one point, look first at two reasons: the question was answered too early, or the scene left the subject.",
+   "why": "He names these as the causes he sees most often.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:23",
+     "seconds": 563
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:39",
+     "seconds": 579
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:46",
+     "seconds": 586
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "9:55",
+     "seconds": 595
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "One of his own curves: 67.6 % average viewed of a one-minute Short, flat parts and two clear falls. The reasons are his experience, not shown in the curve.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "check",
+    "edit",
+    "story"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "In the preview of the lift story the reason for the ghost is told at half time. We move it to the last scene before anybody can leave because of it.",
+   "check": "Before the upload: mark each second where a question is answered and each scene without the main subject. After it: compare with the falls.",
+   "status": "planned",
+   "status_why": "The marks before the upload are new; no curve of ours exists yet."
+  },
+  {
+   "id": "slow-fall",
+   "topic": "Understanding why videos underperform",
+   "name": "A slow slide: weak from the start",
+   "rule": "If the curve only slides down slowly, no single scene is guilty. Look at the hook, the subject, the reason to stay, and whether the video is dull.",
+   "why": "He says such a curve usually comes from a weak hook, a weak subject or a missing payoff.",
+   "sources": [
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "10:04",
+     "seconds": 604
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "10:11",
+     "seconds": 611
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "One of his own curves: 63.1 % average viewed of a 49 second Short, with the first steep piece marked in red.",
+   "ours": {
+    "state": "no data",
+    "text": "No retention curve of our own videos has been read yet (checked 2026-12-23). Average percentage viewed is known for two Shorts only: 10 Shots 112 % and No Shadow 26 %. That is too little to say anything."
+   },
+   "steps": [
+    "check",
+    "idea"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "If the bus-seat story slides like this, we do not cut it shorter. The next film gets a reason to wait: who will be sitting there at the last stop?",
+   "check": "The report says: sudden or slow, and then only the causes that belong to it.",
+   "status": "planned",
+   "status_why": "Belongs into the review at 48 hours and 7 days; no curve of ours exists yet."
+  },
+  {
+   "id": "few-views-ask-why",
+   "topic": "Understanding why videos underperform",
+   "name": "Good numbers, few views: ask three things",
+   "rule": "Before calling a Short a failure, ask: are there enough views to judge it, is the percentage good for its length, and does the idea interest many people? Do not drop a format after one weak Short.",
+   "why": "He says growth takes time, and gives these three reasons for Shorts with good numbers and few views.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "6:13",
+     "seconds": 373
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "6:21",
+     "seconds": 381
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Patience is in the video. The three reasons are from a post on his channel (about two years old): there he calls 80 % bad for 20 seconds and good for 60. No source for the limits.",
+   "ours": {
+    "state": "no data",
+    "text": "10 Shots: 20 s long, 112 % viewed, 1,600 views (public count and Studio, 2026-12-22). No Shadow: 141 s, 26 % viewed, 405 views after some hours (Studio, 2026-12-22). Two videos cannot show where the limit lies."
+   },
+   "steps": [
+    "check",
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The first Roblox Style story has 300 views after a day. The report says \"too early\", not \"the style does not work\".",
+   "check": "The report names views, length and percentage together, and under about 1,000 views it says \"too early\".",
+   "status": "planned",
+   "status_why": "hook-lab has the limit of 1,000 views; the three questions are new.",
+   "posts": [
+    "https://www.youtube.com/post/Ugkx1OmX2TD2FbsYRADn9-oOFDQHlr9UzmIH"
+   ]
+  },
+  {
+   "id": "lead-to-the-next-video",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Give them the next video",
+   "rule": "Every Short gets a linked related video. For us this is always a long video that continues the same feeling or question.",
+   "why": "He says people who follow the link already like us and watch longer.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "10:43",
+     "seconds": 643
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "10:51",
+     "seconds": 651
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "11:00",
+     "seconds": 660
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He shows where the setting is. No click numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "No click numbers from our Shorts to long videos have been read yet."
+   },
+   "steps": [
+    "idea",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The Short about the knocking door leads to the long film about the house in which that door stands.",
+   "check": "The upload sheet names the long video. The director sets the link by hand.",
+   "status": "in use",
+   "status_why": "CLAUDE.md sections 19 and 22. He links another Short, we link a long video."
+  },
+  {
+   "id": "a-moment-to-talk-about",
+   "topic": "Audience psychology",
+   "name": "One moment people want to talk about",
+   "rule": "Build in one honest moment that makes people want to say something: a hard choice, a detail that explains everything, a surprise. No wrong facts on purpose.",
+   "why": "He says a Short goes on playing while somebody writes a comment, and that this raises the watch time.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "9:36",
+     "seconds": 576
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "9:44",
+     "seconds": 584
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "9:54",
+     "seconds": 594
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He asks people to try it on their phone. The effect on his numbers is claimed, not shown. His own example is a deliberate mistake, which we do not use.",
+   "ours": {
+    "state": "no data",
+    "text": "Comments and percentage viewed were never read together for our Shorts."
+   },
+   "steps": [
+    "story",
+    "storyboard"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "In the first scene a third toothbrush stands in the bathroom of the lonely blocky man. The last scene explains it. Some people will have seen it.",
+   "check": "We can name the moment and its second, and everything in it is true inside the story.",
+   "status": "planned",
+   "status_why": "Not a step in our scripts yet."
+  },
+  {
+   "id": "no-fake-viewers",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Never pretend to be a viewer",
+   "rule": "Do not comment on our own videos from another account, and do not put in mistakes on purpose to get corrections. If we write, we write openly as the channel.",
+   "why": "He recommends such a comment because people read the comments first and then wait for the ending. He himself calls the trick underhanded.",
+   "sources": [
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "10:02",
+     "seconds": 602
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "10:11",
+     "seconds": 611
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "10:20",
+     "seconds": 620
+    },
+    {
+     "video": "IPW-MF8Kp0I",
+     "at": "9:36",
+     "seconds": 576
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "He shows on screen how he writes such a comment about the ending. No numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "Never done and not planned."
+   },
+   "steps": [
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Instead: the director may pin one comment as the channel, for example \"Who saw the third toothbrush?\"",
+   "check": "The upload sheet holds no text that is meant to look like a viewer's.",
+   "status": "not used",
+   "status_why": "It deceives viewers. The honest part (curiosity about the ending) belongs into the video."
+  },
+  {
+   "id": "posting-time",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Time of day: only a side matter",
+   "rule": "Look at the hours when our viewers are online if you like, but never explain a weak Short with them.",
+   "why": "He found his morning Shorts did better and advises posting when the audience is active; the weekday made no difference for him.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "7:46",
+     "seconds": 466
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "7:55",
+     "seconds": 475
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "8:02",
+     "seconds": 482
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "8:09",
+     "seconds": 489
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "His own channel and the audience chart in his Studio, no numbers side by side. The same Studio panel says that the time is not known to directly affect how a video does in the long run.",
+   "ours": {
+    "state": "no data",
+    "text": "Our upload times are in SHORTS_ANALYTICS.json, but format and opening changed at the same time, so they say nothing."
+   },
+   "steps": [
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The lighthouse story is ready at night: it waits for quality checks, not for an hour.",
+   "check": "No report gives the hour as a reason without a clean comparison.",
+   "status": "not used",
+   "status_why": "The director uploads by himself, and the panel in his own video speaks against a big effect."
+  },
+  {
+   "id": "quality-before-number",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Fewer, but good",
+   "rule": "Publish only as often as every video can pass all checks. If quality drops, make fewer.",
+   "why": "He tried two uploads a week up to four a day: four were too many and got worse, one a day suited him, and he says less is fine.",
+   "sources": [
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "8:34",
+     "seconds": 514
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "8:41",
+     "seconds": 521
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "8:49",
+     "seconds": 529
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "9:04",
+     "seconds": 544
+    },
+    {
+     "video": "gEQ0BLyVJhY",
+     "at": "9:21",
+     "seconds": 561
+    }
+   ],
+   "kind": "his_example",
+   "evidence": "His own two channels: at four a day only about half were picked up. He says himself that the results were not very clear.",
+   "ours": {
+    "state": "no data",
+    "text": "Cannot be read from our numbers: 12 of our videos have no stayed number yet, so we do not know which Shorts were alone on their day."
+   },
+   "steps": [
+    "daily",
+    "check"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "Two blocky stories are half finished. We finish the one whose first picture works and leave the other.",
+   "check": "No video leaves the studio with an open problem because of a date.",
+   "status": "in use",
+   "status_why": "Checks before delivery are fixed (studio/editor/qc.py). His one Short a day is not our goal: long videos come first."
+  },
+  {
+   "id": "talk-with-the-viewers",
+   "topic": "Audience psychology",
+   "name": "Ask the viewers, as the channel",
+   "rule": "Read what viewers write and ask them now and then what they want to see. Use the answers for ideas, not as orders.",
+   "why": "He says a relationship brings people back, and that returning viewers watch longer.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "8:11",
+     "seconds": 491
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "8:20",
+     "seconds": 500
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "8:35",
+     "seconds": 515
+    },
+    {
+     "video": "T5i1zrb9qLw",
+     "at": "12:33",
+     "seconds": 753
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "Recommended about once a week. The better numbers are claimed, not shown.",
+   "ours": {
+    "state": "no data",
+    "text": "No numbers about returning viewers have been read."
+   },
+   "steps": [
+    "daily",
+    "idea"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "A comment asks what the lost shadow did in all those years: that is a new film.",
+   "check": "An idea that came from a comment says so in ideas.json.",
+   "status": "not used",
+   "status_why": "Posting and answering is public and belongs to the director. Reading comments for ideas is allowed."
+  },
+  {
+   "id": "other-platforms-later",
+   "topic": "Shorts algorithm and distribution",
+   "name": "Other platforms only when this one runs",
+   "rule": "Think about TikTok or Instagram only when the channel has steady views. Until then, all work goes into YouTube.",
+   "why": "He recommends posting the same Shorts there once the channel is stable.",
+   "sources": [
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "8:43",
+     "seconds": 523
+    },
+    {
+     "video": "ABwt_wQKtvk",
+     "at": "8:51",
+     "seconds": 531
+    }
+   ],
+   "kind": "opinion",
+   "evidence": "He says many big channels do it. No numbers.",
+   "ours": {
+    "state": "no data",
+    "text": "We only have YouTube numbers."
+   },
+   "steps": [
+    "daily"
+   ],
+   "styles": [
+    "normal",
+    "blocky"
+   ],
+   "example": "The Roblox Style stories are made without YouTube signs in the picture, so they could be used elsewhere later.",
+   "check": "No step in our production waits for another platform.",
+   "status": "not used",
+   "status_why": "The goal is 4,000 watch hours on YouTube, and publishing elsewhere is the director's decision."
+  }
+ ],
+ "not_covered": [
+  "First-frame optimization (he only says that a viewer must understand within seconds; he never talks about frame 0)",
+  "Reducing swipe-away rates (the number is never mentioned; only general advice about hooks)",
+  "Increasing stayed-to-watch (the number is never mentioned; his \"retention\" is average percentage viewed)",
+  "Rehooking viewers (no technique; he only says that leaving the subject makes people go)",
+  "Looping and rewatches (never mentioned, although his own curves start above 100 %)",
+  "Video duration (not in any video; one channel post says a percentage must be judged by the length, and no best length is given)",
+  "Titles and packaging (he says that is only a small part and moves on; he speaks of the look of a channel, not of titles or covers)"
+ ],
+ "conflicts": [
+  {
+   "what": "Music",
+   "ours": "Stories have no music, only voice, effects and quiet place sound.",
+   "his": "Music that climbs and drops on the ending, or music that carries the mood (T5i1zrb9qLw 7:42, IPW-MF8Kp0I 8:05).",
+   "decision": "Our rule stays. In stories, place sound, a sound that comes nearer and silence do this work. A drop is only for battle Shorts with the director's phonk.",
+   "why": "Fixed rule of the director (2026-12-23). The idea behind it, sound that climbs to the big moment, can be kept."
+  },
+  {
+   "what": "Repeating a winner",
+   "ours": "Originality: no near copies of our own Shorts.",
+   "his": "Repeat a working kind of Short with only small differences until nothing is left in it (ABwt_wQKtvk 5:46).",
+   "decision": "Repeat the promise and the build. Story, place, problem and ending are new each time.",
+   "why": "Fixed rule of the director, and the formula warns about YouTube judging repetitive channels."
+  },
+  {
+   "what": "Learning from others",
+   "ours": "Learn from rivals, never copy stories, characters, words or look.",
+   "his": "He says both: plain copying is not the best way (ABwt_wQKtvk 2:04), but also just do what others in the niche do (IPW-MF8Kp0I 7:26) and do not be afraid to imitate (gEQ0BLyVJhY 7:05).",
+   "decision": "We take the move and nothing else, and note where it was seen.",
+   "why": "Fixed rule of the director. He contradicts himself here."
+  },
+  {
+   "what": "Comments from a second account",
+   "ours": "Honest with viewers.",
+   "his": "Comment on your own Short from another account so that people wait for the ending (IPW-MF8Kp0I 10:11).",
+   "decision": "Never.",
+   "why": "It pretends to be a viewer. He calls it underhanded himself."
+  },
+  {
+   "what": "Mistakes on purpose",
+   "ours": "Facts and stories are checked; no tricks.",
+   "his": "Build in a mistake so that people correct it in the comments (IPW-MF8Kp0I 9:36).",
+   "decision": "Not used. Instead one honest moment that people want to talk about.",
+   "why": "It costs trust, and our checks would have to let a known mistake pass."
+  },
+  {
+   "what": "How long the hook may take",
+   "ours": "Trouble is visible in the first picture and said by the first sentence, within 2 seconds.",
+   "his": "The hook is the first 5 seconds (gEQ0BLyVJhY 4:50, IPW-MF8Kp0I 2:10).",
+   "decision": "Our stricter limit stays.",
+   "why": "Our own weakest openings lost people at the start (Bridge 34.2 %, Flood 43.0 % stayed, Studio 2026-12-21)."
+  },
+  {
+   "what": "Vague teaser text",
+   "ours": "No sentence that only says something amazing will come, and no title over the first picture of a story.",
+   "his": "A caption that only says that something unbelievable happened counts as a strong hook for him (IPW-MF8Kp0I 2:32).",
+   "decision": "Not used. The picture shows the strange thing itself.",
+   "why": "Rule of the formula. In another video he shows a Short with exactly such a sentence as a weak beginning, although he blames the picture (T5i1zrb9qLw 3:50)."
+  },
+  {
+   "what": "Announcing the start",
+   "ours": "No greeting and no \"let's go\"; the event is already running.",
+   "his": "One of his model hooks ends by announcing that it begins now (IPW-MF8Kp0I 3:01).",
+   "decision": "Our rule stays.",
+   "why": "Such a sentence tells the viewer nothing."
+  },
+  {
+   "what": "As fast as possible",
+   "ours": "Something new every 1 to 2 seconds, but one quiet moment before the turn is wanted. Effects few and soft.",
+   "his": "Always as fast-paced as possible (IPW-MF8Kp0I 6:42).",
+   "decision": "No empty second, but silence and one long look are allowed when they have a reason.",
+   "why": "A chosen silence is something new. He gives no numbers for speed alone."
+  },
+  {
+   "what": "When the big moment comes",
+   "ours": "The turn comes about half way, by 0:35 at the latest.",
+   "his": "Hold the answer back until the end (gEQ0BLyVJhY 4:00).",
+   "decision": "Both: the turn changes the situation in the middle, the answer to the first question comes last.",
+   "why": "Turn and answer are two different things."
+  },
+  {
+   "what": "Where a Short leads",
+   "ours": "To a long video, because only long videos count for the 4,000 hours.",
+   "his": "To another Short (IPW-MF8Kp0I 10:51).",
+   "decision": "Always a long video.",
+   "why": "Goal of the director, CLAUDE.md section 22."
+  },
+  {
+   "what": "How often to publish",
+   "ours": "Long videos first, and nothing leaves before it passes the checks.",
+   "his": "One Short a day was best for him; just keep posting (gEQ0BLyVJhY 9:04, ABwt_wQKtvk 6:21).",
+   "decision": "No fixed number of Shorts.",
+   "why": "Shorts in the feed add no hours. He also saw quality fall when he made too many."
+  },
+  {
+   "what": "Best time to post",
+   "ours": "Not used as a reason.",
+   "his": "Post when your audience is online; mornings were better for him (gEQ0BLyVJhY 8:02).",
+   "decision": "Not used.",
+   "why": "The Studio panel in his own picture (gEQ0BLyVJhY, about 8:21) says the time is not known to directly affect the long-term result."
+  },
+  {
+   "what": "Promises of success",
+   "ours": "Never promise that something goes viral.",
+   "his": "Good retention makes success nearly guaranteed and luck plays no part (gEQ0BLyVJhY 0:44).",
+   "decision": "We never repeat this.",
+   "why": "He gives counterexamples himself: about half of his Shorts were not picked up at four a day (gEQ0BLyVJhY 8:49), and a post on his channel explains good numbers with few views."
+  },
+  {
+   "what": "Flat curve",
+   "ours": "Percentages are only given with date and number of views.",
+   "his": "The line must be as flat as possible (IPW-MF8Kp0I 0:58).",
+   "decision": "Goal: flat after the first seconds. The early fall is judged with stayed to watch.",
+   "why": "His own best curves fall steeply at the start, too (IPW-MF8Kp0I 0:01 to 0:05)."
+  },
+  {
+   "what": "Listening to comments",
+   "ours": "Comments are ideas, not orders.",
+   "his": "He says to ignore complaints about a format (ABwt_wQKtvk 5:55), and later to ask for feedback and follow the interests of viewers (ABwt_wQKtvk 8:11).",
+   "decision": "Read them, look for repeated wishes, decide by the numbers.",
+   "why": "He contradicts himself."
+  }
+ ],
+ "review": {
+  "before": [
+   {
+    "k": "first-frame",
+    "ask": "Would someone understand the first frame immediately? Show only frame 0, without sound, for one second: can a stranger say who, where and what is wrong?",
+    "good": "The whole blocky boy in socks on a wet road, his shoes walking away in front of him.",
+    "bad": "A close view of a shoe in the dark, or two tiny figures in a big room."
+   },
+   {
+    "k": "stop-scrolling",
+    "ask": "Why would someone stop scrolling? Write three different reasons, using only the idea and the first picture.",
+    "good": "A strange thing that is already happening, somebody who can lose something, and a clock.",
+    "bad": "\"It looks good\", \"it is exciting\", or three times the same reason."
+   },
+   {
+    "k": "open-question",
+    "ask": "What question keeps them watching? Write it as one sentence, with the second it opens and the second it is answered.",
+    "good": "\"Will the chair be filled at midnight?\" opens at 0:01, is answered at 0:46.",
+    "bad": "The question is answered at half time, or nobody can say it."
+   },
+   {
+    "k": "where-they-leave",
+    "ask": "Where might viewers lose interest? Mark every second where an answer is given, the subject is left, or nothing is nearer than before.",
+    "good": "Three marks, and each has a change: moved, shortened or given a new problem.",
+    "bad": "\"Nowhere.\" Or the reason for everything is told in the middle."
+   },
+   {
+    "k": "every-sentence",
+    "ask": "Is every sentence necessary? Leave it out: is something missing that the picture does not show?",
+    "good": "\"But it knocks back.\" Without this line nobody would know.",
+    "bad": "A sentence that describes the picture or explains the feeling."
+   },
+   {
+    "k": "every-scene",
+    "ask": "Does every scene advance the story? Write next to each scene what is nearer, lost or known after it.",
+    "good": "\"The map burns: now she does not know the way.\"",
+    "bad": "A nice view, a second escape like the first one, a joke that changes nothing."
+   },
+   {
+    "k": "payoff",
+    "ask": "Is the payoff satisfying? Put the first sentence and the last scene next to each other: is exactly this promise kept, big and clear, and only at the end?",
+    "good": "The vault opens on screen, for the one nobody expected, and it was prepared.",
+    "bad": "A draw, a dream, a rescue nobody has seen before, or the cover already shows it."
+   },
+   {
+    "k": "rewatch",
+    "ask": "Would someone want to rewatch? Name one detail that means something else the second time, and check whether the last line runs into the first. (He does not teach this; it is our own rule and still untested.)",
+    "good": "The third toothbrush in the first scene, explained by the last one.",
+    "bad": "The end only stops, or it says goodbye."
+   }
+  ],
+  "after": [
+   {
+    "k": "opening",
+    "ask": "Do picture, movement and voice start at once, without a flash, a dark start or a rewind?",
+    "how": "python -X utf8 -I scripts/hook-check.py <video>. Then look at the frames at 0.0, 0.5, 1.0 and 2.0 s."
+   },
+   {
+    "k": "first-frame-muted",
+    "ask": "Does the first frame of the finished video say who, where and what is wrong?",
+    "how": "Show frame 0 without sound to a person, or ask Gemini with a fixed question (studio/tools/gemini_review.mjs image)."
+   },
+   {
+    "k": "weak-seconds",
+    "ask": "Which seconds are weak: still picture, long scene, no word, nothing new?",
+    "how": "D:/studio/venvs/audio/Scripts/python -I studio/tools/retention.py <film> <video>. These are estimates. Fix each entry or write down why it stays."
+   },
+   {
+    "k": "pauses",
+    "ask": "Is every pause wanted?",
+    "how": "Go through the gaps in the same report. A pause stays only before a turn, a joke or a truth, and only if picture or sound tells something."
+   },
+   {
+    "k": "confusing-scenes",
+    "ask": "Is there a scene in which a stranger does not know who does what, or why?",
+    "how": "Let a person or Gemini retell the video in two sentences (gemini_review.mjs video). Its times can be off by 1 to 2.5 s: look for the place yourself."
+   },
+   {
+    "k": "answer-leak",
+    "ask": "Is the answer seen, said or written anywhere before the last quarter?",
+    "how": "Search captions, voice.json, pictures and cover for it. Write down the second of the first appearance."
+   },
+   {
+    "k": "left-the-subject",
+    "ask": "Is there a scene without the main person, the main thing or the main question?",
+    "how": "Go through a contact sheet of all scenes and mark each one that belongs to none of the three."
+   },
+   {
+    "k": "middle",
+    "ask": "Is something nearer, lost or more dangerous after every scene, and can we see how far we are?",
+    "how": "Compare the list from the storyboard with the finished picture. Stop at 25, 50 and 75 %."
+   },
+   {
+    "k": "turn-and-payoff",
+    "ask": "Does the turn come by half time (0:35 at the latest), and does the last scene keep the promise of the first?",
+    "how": "Write down both seconds. Put frame 0 and the last scene next to each other."
+   },
+   {
+    "k": "cuts",
+    "ask": "Do people, sides, hands and light fit across every cut, and has every camera move a reason?",
+    "how": "python -X utf8 studio/tools/cuts.py <film> --probe (only films with a plan.json: made from studio/blender/base/, or Roblox Style from Blender). Otherwise look at strips of pictures 3 to 7 apart."
+   },
+   {
+    "k": "captions",
+    "ask": "Do the captions match the words, are they readable on a phone, and do they cover no face and no acting hand?",
+    "how": "Caption times and width: studio/editor/qc.py. Position: look at stills; keep out of the lowest 22 % and the right 12 %."
+   },
+   {
+    "k": "sound",
+    "ask": "Is every word clear, does the sound climb to the big moment, and does silence stand where it was planned?",
+    "how": "studio/editor/qc.py measures loudness and words. Somebody has to listen: a person, or Gemini. Say who it was."
+   },
+   {
+    "k": "loop",
+    "ask": "Can the video start again without a jump, and does it end when the story ends?",
+    "how": "Play the last 2 s and the first 2 s one after the other. No closing question, no goodbye, no title card."
+   },
+   {
+    "k": "fix-and-repeat",
+    "ask": "Were the real weaknesses corrected and checked again?",
+    "how": "Change only the scenes concerned, render again, repeat the check that found the problem, and write down what changed. Never give a predicted number of views."
+   }
+  ]
+ },
+ "posts": [
+  {
+   "url": "https://www.youtube.com/post/Ugkx1OmX2TD2FbsYRADn9-oOFDQHlr9UzmIH",
+   "date": "2 years ago",
+   "read": "2026-12-23",
+   "about": "Three reasons for good percentages with few views: the length, an idea for too few people, too few views to judge."
+  }
+ ]
+}

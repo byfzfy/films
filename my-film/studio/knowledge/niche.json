@@ -1,0 +1,574 @@
+{
+ "about": "Shown on the Ideas page. Every number was read on the date next to it. Details: research/NICHE_AND_HASHTAGS.md and studio/knowledge/COMPETITOR_RESEARCH.md.",
+ "niche": {
+  "name": "One strange rule",
+  "what": "One rule changes an ordinary life, and it happens to you. Told as a long story in a home, a school or a whole city. The danger is visible at once and the ending turns the rule around.",
+  "why": [
+   "Only long videos add qualified watch hours, and the biggest long animated films read this week are What If stories.",
+   "TOI: 31M views in 3 days for a grandma who trains you in secret, 5.2M for a city where sleep is forbidden (read 2026-12-23).",
+   "A small channel does it too: Sorry About The Ending with 9.6K subscribers got 2.5M with a two-minute rule story (read 2026-12-23)."
+  ],
+  "against": [
+   "At two small channels rule films lost. MIRKFALL: 2.7K to 19K with rules, 150K to 855K with a legend as a parent. Little Dex: 1.9K to 27K against 66K to 1M (read 2026-12-23).",
+   "The wave is copied within days. MIRKFALL's sixth and seventh film with a legend fell back to about 20K.",
+   "Many of these hits have very few likes, 0.2 to 0.7 per 100 views. Nobody outside knows why.",
+   "Plain \"What if you\" Shorts mostly got 1K to 2K views. Our own \"No Shadow\" kept 36.6% from swiping, below our average.",
+   "We only see the ones that worked. Judge after five long films, not after one.",
+   "Length is open: TOI runs 14 to 26 minutes, our own rule says 3 to 5. Longer only when people stay to the end."
+  ],
+  "read": "2026-12-23"
+ },
+ "second": {
+  "name": "Battles with a live score",
+  "what": "Named rivals, one question, a score that changes from the first second.",
+  "why": [
+   "Our best Short, 10 Shots, kept 74.6% from swiping. Sudden Death, also with a live score, 59.6%.",
+   "Good for finding viewers. Adds nothing to the watch hours."
+  ]
+ },
+ "no": [
+  [
+   "Fake friend vs real friend",
+   "18M on a 117K channel, 25K to 61K on tiny ones",
+   "Most copies get 1K to 2K and no long version was found. Worth one test"
+  ],
+  [
+   "Good dad vs bad dad",
+   "758K in 4 days on 546 subscribers",
+   "One channel's hit, others 1K to 5K"
+  ],
+  [
+   "\"Who escapes\" mindsets",
+   "981K at best, most 1K to 2K",
+   "Crowded"
+  ],
+  [
+   "Discipline explainers",
+   "Mostly under 1K as long videos",
+   "No sign of demand"
+  ]
+ ],
+ "noread": "2026-12-22",
+ "channels": [
+  {
+   "name": "TOI",
+   "subs": "360K",
+   "does": "What If stories of about 20 minutes in bright 3D worlds",
+   "best": "Grandma trained you in secret: 31M in 3 days",
+   "rest": "Middle value of 27 films: 1.3M",
+   "take": "Show the rule as an action of a hand in the first second",
+   "url": "https://www.youtube.com/@TOI-Histoire/videos"
+  },
+  {
+   "name": "Sorry About The Ending",
+   "subs": "9.63K",
+   "does": "Whole stories in about two minutes, one strange rule each",
+   "best": "If I Let Go Of Her Hand, Her Heart Stops: 2.5M in 2 weeks",
+   "rest": "Middle value of 30 films: 34K",
+   "take": "Show the rule happening in the first second",
+   "url": "https://www.youtube.com/@SorryAboutTheEnding/shorts"
+  },
+  {
+   "name": "Varkyn",
+   "subs": "67.8K",
+   "does": "Lane battles with one question",
+   "best": "Stuck In Prison: 30M in 3 weeks",
+   "rest": "Middle value of 21 films: 479K",
+   "take": "The scene is already collapsing within 2 seconds",
+   "url": "https://www.youtube.com/@Varkynyt/shorts"
+  },
+  {
+   "name": "Zack D. Films",
+   "subs": "30M",
+   "does": "Now also short fiction",
+   "best": "McDonald's as organic food: 11M in 6 days",
+   "rest": "Middle value of 26 Shorts: 3.9M",
+   "take": "One object fills the first picture",
+   "url": "https://www.youtube.com/@zackdfilms/shorts"
+  },
+  {
+   "name": "Day One Films",
+   "subs": "128K",
+   "does": "Quiet films about habits, long and short",
+   "best": "DISCIPLINE (long): 7.6M in 2 months",
+   "rest": "Middle value of 29 long films: 74K",
+   "take": "The word in the title was the hit, the format alone was not",
+   "url": "https://www.youtube.com/@dayonefilmsofficial"
+  }
+ ],
+ "channelsread": "2026-12-23",
+ "openings": [
+  [
+   "If I Let Go Of Her Hand",
+   "2,570,819",
+   "Hospital bed, two children holding hands, numbers on their wrists jump on the word",
+   "https://www.youtube.com/watch?v=UReWujcfcKU"
+  ],
+  [
+   "A Mask Follows Everyone",
+   "3,180,664",
+   "A child alone on a road, a tall masked figure at 1 second",
+   "https://www.youtube.com/watch?v=7Sjl-iHvOak"
+  ],
+  [
+   "Every Friend Makes You Taller",
+   "3,016,633",
+   "A boy grows on the rule words",
+   "https://www.youtube.com/watch?v=CLWOJ9C-_-0"
+  ],
+  [
+   "I Told My Cat Everything",
+   "2,175,217",
+   "The twist told in the first line, close-up of a cat at 1.5 seconds",
+   "https://www.youtube.com/watch?v=p0ywrZwR6MQ"
+  ],
+  [
+   "My Wife Woke Up Next To Me",
+   "1,185,138",
+   "A couple in bed, the rule written on the wall, spoken from the first frame",
+   "https://www.youtube.com/watch?v=Kcm4KE5gVf0"
+  ]
+ ],
+ "openingsread": "2026-12-22",
+ "tags": {
+  "short": [
+   "#shorts",
+   "#whatif",
+   "#animation"
+  ],
+  "long": [
+   "#whatif",
+   "#animatedstory",
+   "#animation"
+  ],
+  "battle": [
+   "#shorts",
+   "#animation",
+   "#discipline"
+  ],
+  "mommy": [
+   "#shorts",
+   "#animation",
+   "#comedy"
+  ]
+ },
+ "tagnote": [
+  "YouTube shows up to three hashtags by the title. Above 60, it ignores all of them (YouTube Help, read 2026-12-23).",
+  "Never #roblox: our videos are not Roblox, and unrelated hashtags can get a video removed.",
+  "Hashtags did not explain why the hits worked. Title, cover and the first second matter more."
+ ],
+ "series": [
+  {
+   "name": "The Price",
+   "what": "A power in ordinary life that takes something every time. Superhuman Strength is the first."
+  },
+  {
+   "name": "House Rules",
+   "what": "A warm family or school with one rule nobody may break, and somebody strange in it. Every film stands alone."
+  },
+  {
+   "name": "The City Where",
+   "what": "One thing is forbidden for everybody. The place itself tells the rule."
+  }
+ ],
+ "table": [
+  {
+   "n": "Animated What If stories",
+   "q": "what if you animated story",
+   "sample": {
+    "n": 20,
+    "median": 83117,
+    "over100k": 8,
+    "read": "2026-12-23"
+   },
+   "evidence": "TOI 31M in 3 days, Miko 8.6M, and channels under 5K subscribers with 855K to 1M",
+   "competition": "High: and still rising. Several copy the same idea within a week",
+   "originality": "Medium",
+   "fit": "High",
+   "difficulty": "Medium",
+   "story": "High",
+   "long": "High",
+   "shorts": "Low: the same words as a Short mostly get 1K to 2.3K",
+   "repeat": "High",
+   "watch": "High",
+   "own": "No Shadow (2:21) kept 36.6%. Twin: 34 views in its first 12 hours",
+   "say": "main"
+  },
+  {
+   "n": "Everyday situations with strange rules",
+   "q": "in this world rule animated story",
+   "sample": {
+    "n": 20,
+    "median": 101640,
+    "over100k": 10,
+    "read": "2026-12-23"
+   },
+   "evidence": "Sorry About The Ending 2.5M with 9.6K subscribers. TOI's forbidden cities 4M to 5.1M. The search also shows other kinds of videos",
+   "competition": "Medium",
+   "originality": "High",
+   "fit": "High",
+   "difficulty": "Medium",
+   "story": "High",
+   "long": "High",
+   "shorts": "Medium: works when the rule is visible at once",
+   "repeat": "High",
+   "watch": "High",
+   "own": "The same two films as above",
+   "say": "main"
+  },
+  {
+   "n": "Superpowers with unexpected disadvantages",
+   "q": "what if power but every time you use it animated",
+   "sample": {
+    "n": 20,
+    "median": 201344,
+    "over100k": 11,
+    "read": "2026-12-23"
+   },
+   "evidence": "Mostly the same films as What If stories. TOI speed 21M, jump 6.3M",
+   "competition": "High",
+   "originality": "High when the price is new",
+   "fit": "High",
+   "difficulty": "Medium",
+   "story": "High",
+   "long": "High",
+   "shorts": "Medium",
+   "repeat": "High",
+   "watch": "High",
+   "own": "Superhuman Strength is in production",
+   "say": "series"
+  },
+  {
+   "n": "Impossible superpowers",
+   "q": "what if you had superpower animated",
+   "sample": {
+    "n": 20,
+    "median": 25467,
+    "over100k": 8,
+    "read": "2026-12-23"
+   },
+   "evidence": "Every Animal's Superpower 1.2M in 4 weeks",
+   "competition": "High: many use famous heroes",
+   "originality": "Low",
+   "fit": "Medium",
+   "difficulty": "Medium",
+   "story": "Medium",
+   "long": "High",
+   "shorts": "Low",
+   "repeat": "Medium",
+   "watch": "High",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Relatable school and family situations",
+   "q": "school animated story relatable",
+   "sample": {
+    "n": 20,
+    "median": 723,
+    "over100k": 2,
+    "read": "2026-12-23"
+   },
+   "evidence": "What If Hours: bully school 74K to 1M, their other topics 1K to 6K",
+   "competition": "Medium",
+   "originality": "High",
+   "fit": "High",
+   "difficulty": "Low",
+   "story": "High",
+   "long": "High",
+   "shorts": "No data",
+   "repeat": "High",
+   "watch": "High",
+   "own": "No data",
+   "say": "series"
+  },
+  {
+   "n": "Emotional life stories",
+   "q": "emotional animated short story life",
+   "sample": {
+    "n": 16,
+    "median": 11,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "Not found by this search. Inside What If films it carries the hits (grandma, broken family 969K)",
+   "competition": "Low: hardly anybody makes only this",
+   "originality": "High",
+   "fit": "High",
+   "difficulty": "Medium",
+   "story": "High",
+   "long": "High",
+   "shorts": "Medium",
+   "repeat": "Medium",
+   "watch": "High",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Survival challenges",
+   "q": "survival animated story",
+   "sample": {
+    "n": 18,
+    "median": 39,
+    "over100k": 3,
+    "read": "2026-12-23"
+   },
+   "evidence": "30 Days in an RV 591K, 7 Days in a Gas Station 344K. Varkyn's traps 30M as Shorts",
+   "competition": "Medium",
+   "originality": "Medium",
+   "fit": "Medium",
+   "difficulty": "High",
+   "story": "High",
+   "long": "High",
+   "shorts": "High",
+   "repeat": "Medium",
+   "watch": "High",
+   "own": "Flood 43.0%, Lava 49.4%, Bridge 34.2% stayed",
+   "say": "part"
+  },
+  {
+   "n": "Animated competitions",
+   "q": "who wins animation battle mindset",
+   "sample": {
+    "n": 20,
+    "median": 13,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "Varkyn 30M as Shorts. As long films 6K to 255K",
+   "competition": "High: above all as Shorts",
+   "originality": "Low",
+   "fit": "Medium",
+   "difficulty": "Low",
+   "story": "Low",
+   "long": "Low",
+   "shorts": "High",
+   "repeat": "Medium",
+   "watch": "Low",
+   "own": "10 Shots 74.6% stayed, our best",
+   "say": "shorts"
+  },
+  {
+   "n": "Talent versus discipline",
+   "q": "talent vs discipline animation",
+   "sample": {
+    "n": 20,
+    "median": 22,
+    "over100k": 2,
+    "read": "2026-12-23"
+   },
+   "evidence": "126K and 120K at best as long films this month",
+   "competition": "High",
+   "originality": "Low",
+   "fit": "Medium",
+   "difficulty": "Low",
+   "story": "Low",
+   "long": "Low",
+   "shorts": "Medium",
+   "repeat": "Low",
+   "watch": "Low",
+   "own": "Last One Standing 58.4% stayed",
+   "say": "shorts"
+  },
+  {
+   "n": "Family-friendly comedy",
+   "q": "funny family cartoon animation 3d",
+   "sample": {
+    "n": 19,
+    "median": 68009,
+    "over100k": 9,
+    "read": "2026-12-23"
+   },
+   "evidence": "Elf mornings 1.8M, talking food 1.6M. Mostly made for small children",
+   "competition": "High: and videos for children have no comments",
+   "originality": "Medium",
+   "fit": "Medium: Mommy Shorts is its own show",
+   "difficulty": "High",
+   "story": "Medium",
+   "long": "Medium",
+   "shorts": "High",
+   "repeat": "High",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "own show"
+  },
+  {
+   "n": "Psychological stories",
+   "q": "psychology animated story",
+   "sample": {
+    "n": 18,
+    "median": 12,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "Psych2Go 38K. Ricks' mind topics do well as Shorts (Insane Time Test 6.9M)",
+   "competition": "High",
+   "originality": "Medium",
+   "fit": "Medium",
+   "difficulty": "Low",
+   "story": "Medium",
+   "long": "Medium",
+   "shorts": "High",
+   "repeat": "Medium",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Friendship and betrayal",
+   "q": "friend betrayal animated story",
+   "sample": {
+    "n": 20,
+    "median": 24,
+    "over100k": 1,
+    "read": "2026-12-23"
+   },
+   "evidence": "One spoken story 592K. Fake friend 18M was a Short on a 117K channel (2026-12-22)",
+   "competition": "Medium",
+   "originality": "Medium",
+   "fit": "High",
+   "difficulty": "Low",
+   "story": "High",
+   "long": "Medium",
+   "shorts": "Medium",
+   "repeat": "Medium",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Animated science explanations",
+   "q": "animated science explained",
+   "sample": {
+    "n": 18,
+    "median": 15,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "This search finds school videos. Zack D. Films shows that demand exists for a giant",
+   "competition": "High",
+   "originality": "Low",
+   "fit": "Low",
+   "difficulty": "High",
+   "story": "Low",
+   "long": "Medium",
+   "shorts": "High",
+   "repeat": "High",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "no"
+  },
+  {
+   "n": "Human body mysteries",
+   "q": "what happens inside your body animation",
+   "sample": {
+    "n": 20,
+    "median": 17,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "Hardly anything recent found, but Zack's body Shorts get 3M to 8.5M",
+   "competition": "High: one giant at the top, few below",
+   "originality": "Medium",
+   "fit": "Medium",
+   "difficulty": "High",
+   "story": "Low",
+   "long": "Medium",
+   "shorts": "High",
+   "repeat": "High",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "no"
+  },
+  {
+   "n": "Unexpected historical facts",
+   "q": "history animated story strange",
+   "sample": {
+    "n": 18,
+    "median": 28,
+    "over100k": 3,
+    "read": "2026-12-23"
+   },
+   "evidence": "True stories in Roblox 2.7M, long battles film 1.4M, Ricks 5M to 36M as Shorts",
+   "competition": "High",
+   "originality": "Medium",
+   "fit": "Low",
+   "difficulty": "High",
+   "story": "Medium",
+   "long": "High",
+   "shorts": "High",
+   "repeat": "High",
+   "watch": "High",
+   "own": "No data",
+   "say": "no"
+  },
+  {
+   "n": "Alternate realities",
+   "q": "parallel universe animated story",
+   "sample": {
+    "n": 20,
+    "median": 20,
+    "over100k": 1,
+    "read": "2026-12-23"
+   },
+   "evidence": "One 330K. Most below 5K",
+   "competition": "Medium",
+   "originality": "Medium",
+   "fit": "High",
+   "difficulty": "High",
+   "story": "High",
+   "long": "High",
+   "shorts": "Low",
+   "repeat": "Medium",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Animated experiments",
+   "q": "animation experiment what happens if",
+   "sample": {
+    "n": 20,
+    "median": 7,
+    "over100k": 2,
+    "read": "2026-12-23"
+   },
+   "evidence": "Earth never stopped growing 237K, everything cost cents 134K",
+   "competition": "Medium",
+   "originality": "High",
+   "fit": "High",
+   "difficulty": "Medium",
+   "story": "Medium",
+   "long": "High",
+   "shorts": "Low",
+   "repeat": "High",
+   "watch": "Medium",
+   "own": "No data",
+   "say": "part"
+  },
+  {
+   "n": "Educational entertainment",
+   "q": "fun facts animation why",
+   "sample": {
+    "n": 19,
+    "median": 3,
+    "over100k": 0,
+    "read": "2026-12-23"
+   },
+   "evidence": "This search finds films for small children",
+   "competition": "High",
+   "originality": "Low",
+   "fit": "Low",
+   "difficulty": "Medium",
+   "story": "Low",
+   "long": "Medium",
+   "shorts": "Medium",
+   "repeat": "High",
+   "watch": "Low",
+   "own": "No data",
+   "say": "no"
+  }
+ ],
+ "tableread": "2026-12-23",
+ "tablenote": "The search sample is one YouTube search per niche, videos of this month, about 20 results, Shorts mostly missing. It is not a measure of demand. The other columns are our judgement."
+}

@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "The rain is erasing your dad. You're completely dry.",
+   "frame": "Evening street, close and large: you and Dad hurry toward us under one red umbrella. His outer arm and shoulder are already washed out to a clean see-through outline, and the colour runs down in soft streaks into the puddles. He smiles at you. You are dry and whole. The umbrella leans clearly toward you. Behind you a parked car is half gone. No title.",
+   "camera": "The camera moves backwards in front of you at your running speed, and drifts a little toward his missing arm on the word 'erasing', because the arm is the problem and the clock.",
+   "sound": "Heavy rain drumming on the umbrella, close, from the first frame, and quick wet steps.",
+   "problem": "Dad's arm is washing away while he smiles as if nothing is wrong.",
+   "question": "Why is the rain taking him and not you, and will any of him be left at the door?",
+   "stay": "You can see how much of Dad is left, and two people under one umbrella with only one of them fading is a riddle.",
+   "weakness": "Whoever knows a parent who tilts the umbrella may guess the reason early. The fading must look like wet paint at once, or it is unclear or unpleasant.",
+   "scores": { "firstframe": 9, "conflict": 9, "curiosity": 9, "emotion": 9, "movement": 8, "mute": 8, "reason": 9, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "line": "Rain erases whatever it touches now. And you left school with one umbrella.",
+   "frame": "Wide view from the school door: a street in the rain where a bicycle, a bench and half a car are only outlines. You and Dad stand small in the doorway and look at one red umbrella.",
+   "camera": "A slow push past your shoulders toward the street, to show what is waiting out there.",
+   "sound": "Rain on stone, and a bicycle bell that rings once and thins out as the bicycle goes.",
+   "problem": "You have to go through rain that deletes things.",
+   "question": "How do two people get home under one umbrella?",
+   "stay": "The rule is clear, and you want to see what happens to somebody who gets wet.",
+   "weakness": "It explains first and nobody is losing anything yet. The figures are small, and small figures held badly in our own Shorts.",
+   "scores": { "firstframe": 6, "conflict": 6, "curiosity": 7, "emotion": 4, "movement": 5, "mute": 6, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h3",
+   "line": "You put one finger in the rain. Now it's gone.",
+   "frame": "Close: your surprised face, and your hand held out past the edge of a red umbrella. The tip of your finger is an empty outline and skin colour drips from it.",
+   "camera": "Still, then a quick small push toward the finger when the colour lets go.",
+   "sound": "One single clear drop, then the whole rain.",
+   "problem": "Your own fingertip has washed off.",
+   "question": "Does it come back, and what does this rain do to a whole person?",
+   "stay": "It happens to you, it is strange and a little funny.",
+   "weakness": "A small detail in the first picture that could be anything on a phone. Dad, who carries the story, is missing.",
+   "scores": { "firstframe": 5, "conflict": 7, "curiosity": 8, "emotion": 4, "movement": 5, "mute": 6, "reason": 6, "payoff": 6 }
+  },
+  {
+   "id": "h4",
+   "line": "The rain just took your dad's smile.",
+   "frame": "Dad's face fills the picture under the edge of a red umbrella. Where his mouth was there is only a pale outline, and the colour runs off his chin. His eyes are still kind and look at you.",
+   "camera": "A slow pull back that shows how much more of him is missing.",
+   "sound": "Rain, and Dad's humming that stops in the middle of a note.",
+   "problem": "A face you love is losing its parts.",
+   "question": "Can he get it back?",
+   "stay": "It is a strong and sad picture, and you want it undone.",
+   "weakness": "It spends the lowest point of the story in the first second, so the middle can only be weaker. A face without a mouth can look creepy when nobody has explained the rain.",
+   "scores": { "firstframe": 7, "conflict": 9, "curiosity": 8, "emotion": 8, "movement": 5, "mute": 7, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h5",
+   "line": "One more house, and your dad is only an outline.",
+   "frame": "From behind: you sit on the back of a father who is almost only a white line, and hold a red umbrella over both of you. A warm orange window shines at the end of the wet street.",
+   "camera": "Following close behind him, so that the warm window comes nearer with every step.",
+   "sound": "His heavy steps in the puddles, close, with the rain further away.",
+   "problem": "The man who carries you is nearly gone.",
+   "question": "Does he reach the door?",
+   "stay": "A finish line you can see, and somebody who may not reach it.",
+   "weakness": "It shows the solution, the ride on his back, before the problem. The story would then have to rewind, and rewinds lost viewers on our channel. No face is visible.",
+   "scores": { "firstframe": 6, "conflict": 8, "curiosity": 7, "emotion": 7, "movement": 8, "mute": 6, "reason": 7, "payoff": 5 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only opening with the person, the problem and the riddle in one large picture: one fades, one is dry, under the same umbrella. The answer is already in the picture as the lean of the umbrella, so the last line can change the first one. h2 explains before anything happens, h3 is a small detail without Dad, h4 uses up the lowest point and can look creepy, h5 gives the solution away and needs a rewind."
+}

@@ -1,0 +1,369 @@
+{
+ "music": null,
+ "sfx_duck": 10,
+ "amb": [
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "fall",
+    0
+   ],
+   "to": [
+    "slip",
+    0
+   ],
+   "db": -18,
+   "skip": 7,
+   "lp": 1400,
+   "in": 0.02,
+   "out": 0.4
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "slip",
+    0
+   ],
+   "to": [
+    "look",
+    0
+   ],
+   "db": -22,
+   "skip": 12,
+   "lp": 1200,
+   "in": 0.4,
+   "out": 0.5
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "look",
+    -0.2
+   ],
+   "to": [
+    "look",
+    3.1
+   ],
+   "db": -17,
+   "skip": 15,
+   "lp": 1400,
+   "in": 0.5,
+   "out": 0.5
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "look",
+    3
+   ],
+   "to": [
+    "top",
+    1.8
+   ],
+   "db": -25,
+   "skip": 9,
+   "lp": 900,
+   "in": 0.6,
+   "out": 0.6
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "top",
+    1.6
+   ],
+   "to": [
+    "top",
+    3.6
+   ],
+   "db": -17,
+   "skip": 7,
+   "lp": 1400,
+   "in": 0.6,
+   "out": 0.02
+  }
+ ],
+ "sfx": [
+  {
+   "s": "fall",
+   "t": 0,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -12,
+   "len": 0.95,
+   "skip": 10,
+   "lp": 6500,
+   "hp": 250,
+   "pan": 0.1,
+   "out": 0.2
+  },
+  {
+   "s": "fall",
+   "t": 0.05,
+   "file": "rubberduck/rock-break-02.ogg",
+   "db": -13,
+   "rate": 1.15,
+   "hp": 120,
+   "pan": 0.15
+  },
+  {
+   "s": "fall",
+   "t": 0.9,
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "db": -6,
+   "lp": 3500,
+   "pan": -0.15
+  },
+  {
+   "s": "fall",
+   "t": 0.9,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -9,
+   "rate": 0.8,
+   "pan": -0.15
+  },
+  {
+   "s": "fall",
+   "t": 1.71,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -13,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0.1
+  },
+  {
+   "s": "climb",
+   "t": 0.31,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -17,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0
+  },
+  {
+   "s": "climb",
+   "t": 0.76,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -16,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0.05
+  },
+  {
+   "s": "climb",
+   "t": 1.21,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -17,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0.1
+  },
+  {
+   "s": "slip",
+   "t": 0.44,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -19,
+   "len": 0.3,
+   "lp": 4000,
+   "pan": -0.3
+  },
+  {
+   "s": "slip",
+   "t": 0.86,
+   "file": "rubberduck/rock-break-01.ogg",
+   "db": -9,
+   "hp": 100,
+   "pan": 0.2
+  },
+  {
+   "s": "slip",
+   "t": 0.9,
+   "file": "kenney-impact/impact-glass-medium-002.ogg",
+   "db": -17,
+   "rate": 0.8,
+   "lp": 5000,
+   "pan": 0.2
+  },
+  {
+   "s": "slip",
+   "t": 1,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -11,
+   "len": 0.85,
+   "skip": 11.2,
+   "lp": 6500,
+   "hp": 250,
+   "pan": 0.05,
+   "out": 0.15
+  },
+  {
+   "s": "slip",
+   "t": 1.8,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -5,
+   "lp": 3200,
+   "pan": -0.15
+  },
+  {
+   "s": "slip",
+   "t": 1.82,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -9,
+   "rate": 0.75,
+   "pan": -0.15
+  },
+  {
+   "s": "slip",
+   "t": 2.25,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -17,
+   "len": 0.3,
+   "lp": 4000,
+   "pan": -0.3
+  },
+  {
+   "s": "slip",
+   "t": 2.54,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -15,
+   "len": 0.25,
+   "lp": 3200,
+   "pan": -0.3
+  },
+  {
+   "s": "slip",
+   "t": 2.67,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -13,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0
+  },
+  {
+   "s": "look",
+   "t": 1.1,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -18,
+   "rate": 0.8,
+   "lp": 4500,
+   "pan": 0.05
+  },
+  {
+   "s": "look",
+   "t": 1.62,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -17,
+   "rate": 0.8,
+   "pan": -0.15
+  },
+  {
+   "s": "look",
+   "t": 2.15,
+   "file": "pixabay/reverse-cymbal-riser.mp3",
+   "db": -15,
+   "skip": 3.4,
+   "len": 1.5,
+   "lp": 7000,
+   "in": 0.4,
+   "out": 0.06
+  },
+  {
+   "s": "look",
+   "t": 2.72,
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "db": -15,
+   "rate": 0.8,
+   "lp": 4500,
+   "rev": 0.2,
+   "pan": 0.2
+  },
+  {
+   "s": "steps",
+   "t": 0.85,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -8,
+   "rate": 1,
+   "pan": 0
+  },
+  {
+   "s": "steps",
+   "t": 1.34,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -8,
+   "rate": 1.03,
+   "pan": 0.05
+  },
+  {
+   "s": "steps",
+   "t": 1.79,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -8,
+   "rate": 1.06,
+   "pan": 0.1
+  },
+  {
+   "s": "steps",
+   "t": 2.24,
+   "file": "kenney-impact/step-snow-003.ogg",
+   "db": -8,
+   "rate": 1.09,
+   "pan": 0.15000000000000002
+  },
+  {
+   "s": "steps",
+   "t": 2.69,
+   "file": "kenney-impact/step-snow-002.ogg",
+   "db": -8,
+   "rate": 1.12,
+   "pan": 0.2
+  },
+  {
+   "s": "steps",
+   "t": 3.55,
+   "file": "kenney-impact/step-snow-004.ogg",
+   "db": -7,
+   "rate": 0.9,
+   "pan": 0.2
+  },
+  {
+   "s": "top",
+   "t": 0.22,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -17,
+   "rate": 1.05,
+   "lp": 4500,
+   "pan": 0.1
+  },
+  {
+   "s": "top",
+   "t": 2.47,
+   "file": "kenney-impact/step-snow-000.ogg",
+   "db": -5,
+   "rate": 0.9,
+   "rev": 0.1
+  },
+  {
+   "s": "top",
+   "t": 2.47,
+   "file": "kenney-impact/impact-glass-light-003.ogg",
+   "db": -20,
+   "rate": 0.75,
+   "lp": 4000,
+   "rev": 0.15
+  },
+  {
+   "s": "top",
+   "t": 3.33,
+   "file": "kenney-impact/step-snow-001.ogg",
+   "db": -10,
+   "rate": 1.15,
+   "len": 0.25,
+   "lp": 5000,
+   "pan": 0
+  }
+ ]
+}

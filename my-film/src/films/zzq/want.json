@@ -1,0 +1,23 @@
+{
+ "engine": "code:desktop",
+ "idea": "He throws himself at the wall and falls. Each time he changes how he hits it.\nFirst line: He tries to break the wall.\nFirst picture: Upright, close: Red stands before a tall, unmarked grey wall. He winds up his arm and throws himself forward. The wall does not move. He bounces off and hits the floor hard.\nTrap: The wall is too strong for him. He will never break it if he keeps hitting it the same way.\nTwist: He does not try to break it harder. He rolls with the impact, then slides under the top, then climbs the side. He changes his body to the wall, not the wall to his body.\nLast line: He walks over the top.",
+ "animation": "stick",
+ "type": "motivation",
+ "kind": "short",
+ "seconds": 20,
+ "song": "auto",
+ "refs": [],
+ "rules": 6,
+ "auto": true,
+ "wish": "Keep it small and clear: about 20 seconds, 5 to 6 scenes, two stick figures, one simple idea about not giving up. Family friendly.",
+ "recipe": "custom",
+ "track": {
+  "id": "dc9229863d59",
+  "name": "CRUSH TEKK - (Super Slowed) - silver seraph",
+  "from": 0,
+  "to": 96.184,
+  "volume": 70,
+  "sync": "auto",
+  "pick": "auto"
+ }
+}

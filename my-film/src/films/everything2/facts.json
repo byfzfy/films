@@ -1,0 +1,35 @@
+{
+ "real": true,
+ "claims": [
+  {
+   "line": "s12",
+   "claim": "When people begin to get stronger, the nervous system adapts first and clear muscle growth comes later.",
+   "verdict": "supported",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12183069/",
+   "find": "strength gains in novice athletes are primarily driven by neural adaptations",
+   "note": "Simplified. It holds for beginners, and other reviews say that muscle also begins to change early."
+  },
+  {
+   "line": "s25",
+   "claim": "Bone gets stronger where it is loaded.",
+   "verdict": "supported",
+   "url": "https://en.wikipedia.org/wiki/Wolff%27s_law",
+   "find": "the bone will remodel itself over time to become stronger"
+  },
+  {
+   "line": "s25",
+   "claim": "Bone that is not loaded gets weaker.",
+   "verdict": "supported",
+   "url": "https://en.wikipedia.org/wiki/Wolff%27s_law",
+   "find": "the bone will become less dense and weaker",
+   "note": "Second source: the Canadian Space Agency on astronauts, https://www.asc-csa.gc.ca/eng/astronauts/space-medicine/bones.asp"
+  },
+  {
+   "line": "s31",
+   "claim": "Old injuries and scars can ache in the cold.",
+   "verdict": "supported",
+   "url": "https://www.upmc.com/healthbeat/family-health/cold-weather-affect-injuries",
+   "find": "cause older injuries and sensitive areas to act up"
+  }
+ ]
+}

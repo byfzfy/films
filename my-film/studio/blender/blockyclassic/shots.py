@@ -1,0 +1,15 @@
+"""Test of the classic body: Bo walks to a present and lifts it, Pip sits on a stool and speaks, Bo's face snaps on a word, Pip jumps for joy."""
+from cinema import *
+import os
+BODY = "classic"
+WIDE = bool(os.environ.get("SH_WIDE")); SIZE = dict(Bo=1.0, Pip=.78); HEAD, TAIL = 3.7, 4.4; VOICE = dict(Pip="pip")
+K = .80 if WIDE else 1.   # a wide picture may stand nearer
+FLOOR, SEAT, P = (1.02, -.26, .225), dict(stool=[(0, (2.30, .15, 0))]), (2.30, .15)
+def sh(at, key, cam, act, **k): h = dict(SEAT, **k.pop("hold", {})); return dict(at=at, key=key, set="yard", cam=cam, act=act, hold=h, **k)
+SHOTS = [
+    sh(0, "walk", track("Bo", "we walk with him to the present", off=(.55, -5.6 * K, .20), h=1.02, lens=44), dict(Bo=[(0, "idle", -1.8, .1, -30), (.10, "idle", .36, .1, -30, 1.60)], Pip=[(0, "situp", *P, -120)]), hold=dict(gift=[(0, FLOOR)]), eyes=dict(Bo=[(0, FLOOR)], Pip=[(0, "Bo")]), face=dict(Bo=[(0, "happy"), (1.35, "grin")], Pip="hopeful"), focus="Bo", fstop=4),
+    sh(2.05, "lift", push((.62, -4.7 * K, 1.10), (.66, .1, .95), 44, "the weight comes off the ground", by=.10), dict(Bo=[(0, "idle", .36, .1, -30), (.12, "pickup", .36, .1, -30, .40), (.80, "heavy", .36, .1, -30, .36), (1.25, "carry", .36, .1, -30, .24)], Pip=[(0, "situp", *P, -120)]), hold=dict(gift=[(0, FLOOR), (.62, ("Bo", "both"), .16)]), eyes=dict(Bo=[(0, FLOOR), (1.1, "camera")], Pip=[(0, "Bo")]), face=dict(Bo=[(0, "neutral"), (.70, "determined"), (1.20, "grin")], Pip="hopeful"), focus="Bo", fstop=4),
+    sh(("p1", None, -.12), "say", push((2.06, -2.95 * K, 1.12), (2.20, .1, 1.00), 48, "we come close to the question", by=.14), dict(Pip=[(0, "situp", *P, -118), (1.15, "situp", *P, -106, .22)], Bo=[(0, "carry", .36, .1, -20)]), hold=dict(gift=[(0, ("Bo", "both"))]), eyes=dict(Pip=[(0, (-.2, -.4, 1.4)), (1.15, "camera")], Bo=[(0, "Pip")]), face=dict(Pip=[(0, "hopeful"), (("p1", "something", 0), "scared"), (("p1", "bed", 0), "shocked")], Bo="happy"), focus="Pip", fstop=2.6),
+    sh(("p1", ">", .10), "face", hold((.50, -1.95 * K, 1.80), (.43, .1, 1.66), 55, "his smile falls, nothing else moves"), dict(Bo=[(0, "carry", .36, .1, -72)]), hold=dict(gift=[(0, ("Bo", "both"))]), eyes=dict(Bo=[(0, "camera")]), face=dict(Bo=[(0, "grin"), (.45, "neutral"), (.95, "worried")]), focus="Bo", fstop=2.2),
+    sh(("p1", ">", 1.65), "joy", hold((1.35, -6.6 * K, 1.25), (1.35, .1, 1.05 if WIDE else 1.58), 40, "a still picture, so the jump is the only thing that moves"), dict(Bo=[(0, "carry", .36, .1, -40)], Pip=[(0, "idle", 2.05, -.35, -110), (.42, "celebrate", 2.05, -.35, -100, .36), (1.50, "happy", 2.05, -.35, -110, .5)]), hold=dict(gift=[(0, ("Bo", "both"))]), jump=dict(Pip=[(.50, .52, .55)]), gest=dict(Bo=[(.95, "laugh")]), fx=[dict(k="confetti", t=.52, at=(2.05, -.2, 1.1), n=110), dict(k="ring", t=1.02, at=(2.05, -.35, 0), power=.5)], face=dict(Bo=[(0, "worried"), (.60, "laugh")], Pip=[(0, "hopeful"), (.42, "laugh")]), eyes=dict(Bo=[(0, "Pip")]), puff=[(1.02, 2.05, -.35, .02, .5)], focus="Pip", fstop=5.6, later=True),
+]

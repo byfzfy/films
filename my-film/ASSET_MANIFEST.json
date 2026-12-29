@@ -1,0 +1,34 @@
+{
+  "updated": "2026-12-13",
+  "policy": "No downloaded audio, images or video in films. Every visual is made in code (Remotion SVG or Blender procedural). Every sound and all music is synthesised in code. Voices are synthetic performances made offline.",
+  "engines": [
+    {"name": "Remotion", "use": "2D films, Style C, editing", "license": "Remotion licence (free for individuals/small teams)"},
+    {"name": "Blender 5.2.3", "use": "3D styles A/B/D", "license": "GPL-3.0 (outputs are ours)"},
+    {"name": "Kokoro v1.0 (kokoro-onnx)", "use": "voice identity / reference clips", "license": "Apache-2.0"},
+    {"name": "Chatterbox TTS 0.1.7", "use": "acted dialogue (exaggeration control)", "license": "MIT (adds an inaudible Perth watermark)"},
+    {"name": "faster-whisper small.en", "use": "speech QA and word timing", "license": "MIT"},
+    {"name": "FFmpeg", "use": "encode, loudness, analysis", "license": "LGPL/GPL build"},
+    {"name": "Gemini via Antigravity CLI", "use": "perceptual review only (no generation)", "license": "Google terms; free tier, no paid API"}
+  ],
+  "rejected": [
+    {"name": "F5-TTS", "reason": "weights cc-by-nc-4.0 (non-commercial)"},
+    {"name": "Piper NC voices (ryan, hfc_*)", "reason": "non-commercial licence"},
+    {"name": "vidIQ / cloud video generation", "reason": "paid credits and AI video; not approved by the producer"}
+  ],
+  "assets": {
+    "scene_stayed": {
+      "script": "studio/voice/scene_stayed.json",
+      "voices": {
+        "w1": "D:/studio/voice/scene/w1.wav (Chatterbox, Wemmbu v2, sad, take 1)",
+        "e1": "D:/studio/voice/scene/e1.wav (Chatterbox, Eggchan v3, warm, take 3)",
+        "w2": "D:/studio/voice/scene/w2.wav (Chatterbox, Wemmbu v2, relief, take 1)"
+      },
+      "sound": "studio/tools/sound_lib.py -> D:/studio/audio/stayed (stems: dialogue, music, sfx, ambience; master.wav)",
+      "music": "original cue generated in sound_lib.music_stayed (D - Bm - G - A - D, synthesised piano and pad)",
+      "blender": "studio/blender/scene_stayed.py + lib.py -> D:/studio/renders/stayed_{A,B,D}.mp4",
+      "2d": "src/films/stayed/StayedC.tsx (composition Stayed-C) -> D:/studio/renders/stayed_C.mp4",
+      "showcase": "D:/studio/showcase/showcase_raw-youtube.mp4"
+    }
+  },
+  "labels": "Fan-made. Synthetic character voices (no real creator's voice cloned). Sound and music made in code."
+}

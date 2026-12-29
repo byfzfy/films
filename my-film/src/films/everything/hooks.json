@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "Yesterday, you could run all the way up that hill.",
+   "frame": "A dark bedroom, wide. A golden 100 as wide as the room hangs over it and is already breaking, big pieces fall. Small under it stands a golden figure beside a metal bin and holds two worn, taped running shoes over it. Behind him a much taller dark violet hooded shadow.",
+   "camera": "Slow push from the breaking number down to the hand with the shoes: from what is lost to what he is about to throw away.",
+   "sound": "Thick glass and metal giving way, already in the first picture, then single pieces on a wooden floor.",
+   "problem": "Something huge that belonged to him is destroyed, and now he is giving up the shoes too.",
+   "question": "Did he lose everything, or only the number?",
+   "stay": "Yesterday he could, today he believes he cannot. That contradiction needs an answer, and the hand is still open over the bin when we leave it.",
+   "weakness": "Number, figure, shoes, bin and shadow are five things in one picture. The number and the figure have to win; the shadow may only be found when the voice speaks of it.",
+   "scores": { "firstframe": 9, "conflict": 9, "curiosity": 9, "emotion": 8, "movement": 8, "mute": 8, "reason": 9, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "line": "The number got too big for your bedroom.",
+   "frame": "A golden 99 fills a small bedroom from floor to ceiling. The figure is squeezed between a digit and the wall, flat on his back in bed, eyes open, everything glows.",
+   "camera": "Sideways past the digits, until we find him behind them: we look for him as he has lost himself.",
+   "sound": "A deep hum like an electric box, and a bed that creaks.",
+   "problem": "He cannot sleep beside the thing he is proud of.",
+   "question": "What is this number, and why does he not throw it out?",
+   "stay": "A strange picture nobody has seen before.",
+   "weakness": "It needs an explanation first. Nobody knows yet what the number counts, nothing is lost, and the film would have to go back in time from a riddle and not from a loss.",
+   "scores": { "firstframe": 8, "conflict": 6, "curiosity": 9, "emotion": 5, "movement": 4, "mute": 6, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h3",
+   "line": "It's seven o'clock, and you are still asleep.",
+   "frame": "Close: a red alarm clock jumps on a nightstand at seven. Behind it, out of focus, a golden figure sleeps on. Above the bed a golden 100 gets its first crack.",
+   "camera": "Focus goes from the clock to the crack: the sound is not the danger, the crack is.",
+   "sound": "An alarm bell that nobody turns off.",
+   "problem": "Every ring costs him something, and we cannot wake him.",
+   "question": "Will he wake up in time?",
+   "stay": "We see the danger and he does not.",
+   "weakness": "The answer comes after ten seconds. It is a good small suspense but no question for nine minutes, and it uses up the missed alarm that has to hurt later.",
+   "scores": { "firstframe": 7, "conflict": 8, "curiosity": 7, "emotion": 6, "movement": 7, "mute": 8, "reason": 6, "payoff": 6 }
+  },
+  {
+   "id": "h4",
+   "line": "Halfway up this hill, there is a broken streetlamp.",
+   "frame": "Steep wet road before sunrise. A golden figure crashes to the ground beside a bent streetlamp whose head swings on its cable. The road goes on far above him.",
+   "camera": "Falls down with him, then stays on the ground and looks up the road.",
+   "sound": "Hands and knees on wet stone, then only breath and the creaking lamp.",
+   "problem": "He cannot get up a hill.",
+   "question": "Will he ever pass this lamp?",
+   "stay": "A fall that hurts and a clear goal in one picture.",
+   "weakness": "It promises a sports film. The number, the shadow and the title are missing, and the lamp would no longer be a surprise at the end.",
+   "scores": { "firstframe": 7, "conflict": 8, "curiosity": 6, "emotion": 7, "movement": 9, "mute": 9, "reason": 6, "payoff": 7 }
+  },
+  {
+   "id": "h5",
+   "line": "Somebody just moved over for you, and you didn't see it.",
+   "frame": "Summit at sunrise, a whole city in gold below. On a bench a woman with a long white braid slides to the side and leaves a place. The golden figure stands with his back to all of it, his face lit cold by his phone.",
+   "camera": "Slowly round him from the phone to the sun: what he looks at, and what he misses.",
+   "sound": "Wind and first birds, and one small sound from the phone.",
+   "problem": "He misses the best morning of his life while he stands in it.",
+   "question": "Will he look up?",
+   "stay": "We want to shout at him.",
+   "weakness": "Quiet and beautiful, but nothing is breaking. It also gives away the sunrise that the last picture needs.",
+   "scores": { "firstframe": 7, "conflict": 5, "curiosity": 7, "emotion": 8, "movement": 3, "mute": 6, "reason": 6, "payoff": 8 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "These are the director's own first words, and against the other four they also make the strongest start: the only opening in which something breaks, somebody is about to give up and a contradiction is spoken in the first ten seconds. Its question stays open for the whole film, because the hand over the bin is left open and we come back to it after six minutes. The others are not lost: h2 becomes the night before the fall, h3 the missed alarm, h4 Day 1, h5 Day 100."
+}

@@ -1,0 +1,101 @@
+{
+ "idea": "Repaired B and R first move 'at' to -0.5 as requested. Adjusted 'takes' durations to maintain timeline continuity.",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "slipping",
+     "x": -2.3,
+     "y": 1.8,
+     "faces": "right",
+     "takes": 0.74
+    },
+    {
+     "at": 0.24,
+     "do": "dance",
+     "x": -2.3,
+     "y": 1.8,
+     "faces": "right",
+     "takes": 4.772
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "wall"
+    }
+   ]
+  },
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "faces": "right",
+     "takes": 1.1
+    },
+    {
+     "at": 0.6,
+     "do": "stand",
+     "x": 1.1,
+     "y": 3.3,
+     "faces": "right",
+     "takes": 4.412
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "wall"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "B",
+   "R"
+  ],
+  "x": -2.3,
+  "y": 1.8,
+  "z": 2.1,
+  "size": "medium",
+  "side": 0,
+  "height": 0,
+  "end_size": "full",
+  "end_side": 0,
+  "end_height": 0,
+  "lens": 35,
+  "why": "pull back to hold the slip, revealing the wall's scale"
+ },
+ "things": [
+  {
+   "thing": "wall",
+   "size": 0.15,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "B",
+     "hand": "both",
+     "x": -2.3,
+     "y": 2.1,
+     "z": 2.1,
+     "takes": 5.012,
+     "arc": 0
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": [
+  0.24
+ ]
+}

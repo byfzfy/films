@@ -1,0 +1,30 @@
+{
+ "about": "Narrators for our Roblox Style Shorts of the kind 'one strange rule in a town'. Original voices, designed from a written description; nobody is imitated or cloned. Measured on 3 strong Shorts of the kind (2026-12-26, research/roblox-town/VOICE.md): the storyteller speaks around 285 Hz in the middle, ours for What If films around 125 Hz.",
+ "cast": {
+  "kid": {
+   "voice": "TOWN_KID",
+   "name": "The kid who tells it",
+   "audition": "In our town, nobody is allowed to be late. Not even one second. My brother was late once. Now he is a lamp post. I say good morning to him every day. He blinks twice. That means, bring me a sandwich. So yesterday, I did something really, really stupid.",
+   "act": "Tells it fast and straight to a friend, like the strangest things are completely normal. Quick, clear words, almost no pauses, big ups and downs in the melody. Deadpan on the joke. The last sentence is a guilty secret, a little slower.",
+   "candidates": {
+    "a": "A boy of about twelve with a bright, clear, slightly raspy voice. Natural American English. Cheeky, quick, full of energy, sounds like a real kid telling a crazy story at school, not a cartoon and not an announcer.",
+    "b": "A girl of about twelve with a bright, light, quick voice. Natural American English. Smart and dry, a little sarcastic, very expressive melody, sounds like a real kid, not a cartoon.",
+    "c": "A young teenage boy, thirteen, light high voice that sometimes jumps up when he is excited. Natural American English. Fast, funny, very expressive, close to the microphone."
+   }
+  }
+ },
+ "chosen": {
+  "boy": {
+   "wav": "D:/studio/voice/town/refs/boy.wav",
+   "txt": "D:/studio/voice/town/refs/boy.txt",
+   "from": "kid-c2",
+   "heard": "Gemini, blind, 2 rounds, 2026-12-26: human 8, expressive 8, clear 9.5; quick and crisp, good timing"
+  },
+  "girl": {
+   "wav": "D:/studio/voice/town/refs/girl.wav",
+   "txt": "D:/studio/voice/town/refs/girl.txt",
+   "from": "kid-b0",
+   "heard": "Gemini, blind, 2 rounds, 2026-12-26: human 9, expressive 8, clear 9; real kid, dry, a little slow and breathy"
+  }
+ }
+}

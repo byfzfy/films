@@ -1,0 +1,6 @@
+{
+ "title": "Joint check of another Stickman film (test tool)",
+ "series": "stick",
+ "wide": true,
+ "blender": "studio/blender/zzjointcheck/film.py"
+}

@@ -1,0 +1,47 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "Red's fist hits the wall. Blue's hand is on the other side. It is clear."
+  },
+  "stop": {
+   "ok": true,
+   "say": "A wall that does not break. A hand on the other side."
+  },
+  "question": {
+   "ok": true,
+   "say": "Can he break it? Will he find another way?"
+  },
+  "leave": {
+   "ok": true,
+   "say": "No obvious drop-off points. The story moves every second.",
+   "lines": [
+    "s4"
+   ],
+   "done": "No changes needed. The story is tight."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Every line adds to the story.",
+   "cut": []
+  },
+  "scene": {
+   "ok": true,
+   "say": "Every scene advances the story."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "Red reaches Blue on top. The wall is behind them."
+  },
+  "again": {
+   "ok": true,
+   "say": "The first picture shows the wall. The last shows them together. The wall is the same, but the result is different."
+  }
+ },
+ "uses": [
+  "hook-makes-a-promise",
+  "answer-comes-last",
+  "let-it-go-wrong",
+  "join-with-but"
+ ]
+}

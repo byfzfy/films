@@ -1,0 +1,112 @@
+{
+ "note": "Judgement of the local AI on this PC, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "He climbs. She counts.",
+   "frame": "Close on a stick figure's hand slipping at grip 7, slamming against the wall, fingers skidding as they dangle.",
+   "camera": "Starts tight on the impact, shakes hard, then pulls back to show the dangling body against the tall wall.",
+   "sound": "Sharp scrape, heavy thud, a sharp intake of breath.",
+   "problem": "The climber slips hard at seven. The wall feels unclimbable.",
+   "question": "Can they still make it to the top?",
+   "stay": "Immediate failure creates tension. We want to see if they recover.",
+   "weakness": "Might be too violent for a split second, but the pain is brief and earned.",
+   "scores": {
+    "firstframe": 9,
+    "conflict": 9,
+    "curiosity": 8,
+    "emotion": 8,
+    "movement": 9,
+    "mute": 9,
+    "reason": 8,
+    "payoff": 8
+   }
+  },
+  {
+   "id": "h2",
+   "line": "On the seventh slip, she marks the wall.",
+   "frame": "Close on a wall with grip 7 showing fresh scratches. A red hand presses firmly against 8, 9, and 10, leaving bright chalk marks.",
+   "camera": "Pans slowly up the wall, tracking the chalk marks as they appear.",
+   "sound": "Rhythmic thuds of palms hitting rock, soft chalk scrape.",
+   "problem": "The marks appear out of nowhere. Who made them and why?",
+   "question": "What do the marks mean for the climber?",
+   "stay": "A clear visual solution appears, sparking curiosity about how it helps.",
+   "weakness": "Lacks the immediate emotional punch of the fall; feels slightly detached.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 6,
+    "curiosity": 8,
+    "emotion": 5,
+    "movement": 7,
+    "mute": 8,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h3",
+   "line": "The wall seemed impossible.",
+   "frame": "Wide shot from below. Two small stick figures stand at the base of a towering wall, looking up at the ten faint grips.",
+   "camera": "Tilts up slowly from their feet to the top grip, emphasizing scale.",
+   "sound": "Wind whistling, distant echo of a single footstep.",
+   "problem": "The task looks overwhelmingly large for two small figures.",
+   "question": "Is there any way up this sheer face?",
+   "stay": "Establishes the epic scale of the obstacle immediately.",
+   "weakness": "Static and passive; doesn't show action or failure until too late.",
+   "scores": {
+    "firstframe": 8,
+    "conflict": 5,
+    "curiosity": 7,
+    "emotion": 4,
+    "movement": 6,
+    "mute": 7,
+    "reason": 6,
+    "payoff": 6
+   }
+  },
+  {
+   "id": "h4",
+   "line": "She marked the way.",
+   "frame": "Close on the red figure's hands pressing against the wall at 8, 9, 10. Their body is tense, muscles straining against the rock.",
+   "camera": "Side profile, steady, focusing on the alignment of the hands and the chalk dust puffing out.",
+   "sound": "Heavy breathing, solid creak of hands gripping, subtle music swell.",
+   "problem": "The red figure is doing the hard work while the blue one dangles.",
+   "question": "Will the marks hold? Will the blue one trust them?",
+   "stay": "Shows the sacrifice and preparation required, building respect.",
+   "weakness": "Misses the initial hook of the fall; feels like a middle beat.",
+   "scores": {
+    "firstframe": 6,
+    "conflict": 7,
+    "curiosity": 7,
+    "emotion": 6,
+    "movement": 7,
+    "mute": 7,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h5",
+   "line": "He climbs. She counts.",
+   "frame": "Close on the blue figure's head, eyes wide with frustration, looking at the gap between grip 7 and the next hold.",
+   "camera": "Static close-up, holding on the expression of defeat.",
+   "sound": "Sharp intake of breath, muffled heartbeat.",
+   "problem": "The climber is trapped by their own limits and fear.",
+   "question": "How do they break through the mental block?",
+   "stay": "Focuses on the internal struggle, which is relatable.",
+   "weakness": "Too internal for a fast scroll; lacks the external action that stops thumbs.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 6,
+    "curiosity": 6,
+    "emotion": 7,
+    "movement": 4,
+    "mute": 6,
+    "reason": 6,
+    "payoff": 6
+   }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It starts exactly where the prompt demands: the fall itself, seen close, at the moment it hurts most. It immediately establishes the stakes and the failure, forcing the viewer to watch how the characters respond."
+}

@@ -1,0 +1,23 @@
+{
+ "sentence": "Nothing hurts you twice, so you can't feel where your best friend lies under the ice.",
+ "wants": "curiosity",
+ "question": "How do you find somebody when you can no longer feel anything?",
+ "title": "What If Your Body Adapted to Everything That Hurt You?",
+ "cover": {
+  "see": "A huge pale hand presses against the ice from below; above it, small and with his back to it, a lone figure with an orange scarf looks the wrong way",
+  "words": "YOU CAN'T FEEL HER"
+ },
+ "goal": "Find Juno under the ice before it is too late. Everybody can see whether his hand reaches hers.",
+ "grows": "First it is a funny list of things that cannot hurt you, then a second list of things you cannot feel, and that one ends with her name.",
+ "unsure": "Everything that made him strong is useless here, and every wrong blow can bring the ice down on her.",
+ "first30": {
+  "premise": "Juno's hand slides away under the ice while the strongest person alive smashes one hole after another in the wrong place",
+  "stakes": "Juno dies if he looks in the wrong place, and a wrong blow drops the ice on her",
+  "matters": "She is his best friend, and he notices that he is not even cold and not shaking"
+ },
+ "better": {
+  "film": "auto12252",
+  "n": 2,
+  "now": "The cup, the notebook and the glove carry this story, so every picture of hands holding them is taken from a little further away with both arms in it, finger and thumb really close on the edge of the thing from the first picture on, and no forearm crosses in front of it. The glove is pulled off by its fingertips with the other hand and stays in that hand until it is dropped."
+ }
+}

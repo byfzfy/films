@@ -1,0 +1,12 @@
+{
+ "blender": "studio/blender/zzstyleblockyflow/film.py",
+ "composition": "Zzstyleblockyflow-Short",
+ "plate": "life/zzstyleblockyflow.mp4",
+ "public": [],
+ "audio": "public/audio/zzstyleblockyflow-mix.wav",
+ "overlay": [
+  "src/films/zzstyleblockyflow/ZzstyleblockyflowShort.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/zzstyleblockyflow-final"
+}

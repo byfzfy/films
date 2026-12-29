@@ -1,0 +1,173 @@
+{
+ "about": "Five cover ideas. python -X utf8 studio/covers/make.py fallup out/fallup-final/covers [id]",
+ "items": [
+  {
+   "id": "1-day60",
+   "idea": "He hangs upside down over the roofs on one rope",
+   "wide": {
+    "base": "D:/studio/covers/fallup/pictures/f_00005.jpg",
+    "crop": [
+     1.45,
+     -60,
+     -10
+    ],
+    "shade": [
+     [
+      "left",
+      0.75
+     ]
+    ],
+    "text": [
+     [
+      "DAY",
+      170,
+      265,
+      150,
+      -4,
+      "white"
+     ],
+     [
+      "60",
+      330,
+      270,
+      390,
+      -4,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-lamp",
+   "idea": "One hand on a street lamp, his feet to the sky",
+   "wide": {
+    "base": "D:/studio/covers/fallup/pictures/f_02378.jpg",
+    "crop": [
+     1.05,
+     30,
+     60
+    ],
+    "shade": [
+     [
+      "left",
+      0.6
+     ],
+     [
+      "bottom",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "DON'T LET GO",
+      150,
+      640,
+      640,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-slipping",
+   "idea": "The rope is slipping and he looks at you",
+   "wide": {
+    "base": "D:/studio/covers/fallup/pictures/f_05511.jpg",
+    "crop": [
+     1.25,
+     -60,
+     -60
+    ],
+    "shade": [
+     [
+      "left",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "IT'S",
+      170,
+      300,
+      250,
+      -4,
+      "white"
+     ],
+     [
+      "SLIPPING",
+      170,
+      330,
+      430,
+      -4,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-roof",
+   "idea": "He breaks through his own roof, feet first",
+   "wide": {
+    "base": "D:/studio/covers/fallup/pictures/f_03643.jpg",
+    "crop": [
+     1.25,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "DAY 44",
+      220,
+      960,
+      590,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-up",
+   "idea": "He falls up out of his house",
+   "wide": {
+    "base": "D:/studio/covers/fallup/pictures/f_05291.jpg",
+    "crop": [
+     1.5,
+     170,
+     70
+    ],
+    "shade": [
+     [
+      "left",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "FALLING",
+      190,
+      300,
+      130,
+      -3,
+      "white"
+     ],
+     [
+      "UP",
+      330,
+      250,
+      370,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

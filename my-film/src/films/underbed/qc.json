@@ -1,0 +1,106 @@
+{
+ "video": "C:/Users/gabri/OneDrive/Escritorio/films/my-film/out/underbed-final/FINAL_SHORT.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1080x1920 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "46.87 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "179.6 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "2812 of 2812",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "9 doubled of 1347 moving pairs; smaller step is 85% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": [
+    "0.80 s",
+    "6.17 s",
+    "6.67 s",
+    "8.60 s",
+    "18.03 s",
+    "32.17 s",
+    "35.30 s",
+    "35.47 s",
+    "35.60 s"
+   ]
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.1 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-2.8 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "62 of 62 words",
+   "at": []
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference -0 ms, 100% within 0.2 s",
+   "at": []
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS out/underbed-final/FINAL_SHORT.mp4  motion 0.0153",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

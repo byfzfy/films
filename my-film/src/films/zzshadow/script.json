@@ -1,0 +1,74 @@
+{
+ "prefix": "sk",
+ "style": "tells a quiet, restrained story about loss and coming back, close to the microphone, never like a speech",
+ "seconds": 48.06,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "grief",
+   "lines": [
+    "You worked a hundred days for this.",
+    "And yesterday, you lost it."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "dread",
+   "lines": [
+    "You have to start all over."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "tender",
+   "lines": [
+    "Your streak started over."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "payoff",
+   "lines": [
+    "You didn't."
+   ]
+  }
+ ],
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film. The long pauses are on purpose: set GAP, HEAD and LENGTH = 48.06 in shots.py so that the lines begin here. Estimates until the voice is recorded.",
+  "s1": 0.2,
+  "s2": 22.2,
+  "s3": 42.3,
+  "s4": 44.6
+ },
+ "turn": {
+  "line": "s2",
+  "word": "over",
+  "at": 30.04,
+  "note": "No word falls on the drop. s2 is the last line before it and ends at about 24 s; his foot answers it on the drop at 30.04 s. So do not use fit(turn=(\"s2\", \">\")): it would move the whisper to just before the drop, but the person's order is whisper, shoes, bin, decision."
+ },
+ "music_plan": [
+  { "from": 0, "to": 4.0, "song": "high", "story": "The golden 100 breaks, his knees hit the floor, the number slams into a red 0, the shadow begins to smile. One piece flies into the camera." },
+  { "from": 4.0, "to": 8.01, "song": "high", "story": "DAY 1 inside the piece: his legs shake on the bass hit at 4.57 s and give way at 5.69 s beside the broken streetlamp. The camera backs off and shows how much hill is left." },
+  { "from": 8.01, "to": 10.51, "song": "high", "story": "DAY 20: alarm, warm bed, a hand that hesitates and takes the shoes. Match cut to the foot in a puddle." },
+  { "from": 10.51, "to": 13.01, "song": "high", "story": "DAY 50: friends play in a warm room, the shadow holds out the controller. He puts it down and goes out into the cold." },
+  { "from": 13.01, "to": 15.02, "song": "high", "story": "DAY 80: the same stretch of road in three different mornings, one beat each, then one beat in which he stretches and rests. The shoes are worn." },
+  { "from": 15.02, "to": 17.52, "song": "high", "story": "DAY 100: the summit, the sun, the city below. The counter reaches 100 and he only breathes." },
+  { "from": 17.52, "to": 20.02, "song": "high", "story": "The alarm rings and he does not wake. The next morning the phone turns 100 into 0." },
+  { "from": 20.02, "to": 22.03, "song": "high", "story": "Back beside the broken number. The colour leaves the room, his shoulders fall, and on the bass hits at 20.59, 21.26, 21.59 and 21.91 s the shadow grows." },
+  { "from": 22.03, "to": 26.03, "song": "calm", "story": "The song thins out. The shadow whispers. He picks up the shoes, goes to the bin and holds them over it. Nothing moves. The last golden piece on the floor shows the lamp, and his fingers close." },
+  { "from": 26.03, "to": 28.03, "song": "calm", "story": "His breath slows, his shoulders come up, gold runs over the walls, the shadow stops smiling and steps back. He sits and pulls the laces tight." },
+  { "from": 28.03, "to": 30.04, "song": "calm", "story": "Outside, rain. One drop falls. He goes down into the start position and looks ahead. Slow motion that ends exactly on the drop." },
+  { "from": 30.04, "to": 40.05, "song": "drop", "story": "His foot hits the road: gold, water, a wave over the ground, the shadow stays behind. Ten seconds of running without a word, down the street and up the hill." },
+  { "from": 40.05, "to": 44.05, "song": "high", "story": "The same picture as on Day 1. His see-through past self lies at the lamp, lifts his head, and he runs past. For a moment both are in one picture. Then the counter appears: DAY 1." },
+  { "from": 44.05, "to": 48.06, "song": "end", "story": "He goes on towards the summit, stronger on the bass hit at 45.74 s. The last line. On the last beat his foot lands, gold flies at the camera, and these pieces are the pieces of the first picture." }
+ ],
+ "story_check": {
+  "problem": { "ok": true, "say": "A golden 100 DAY STREAK breaks into a red 0 while he falls to his knees, which can be understood without sound." },
+  "goal": { "ok": true, "say": "He wants to get up the hill, shown on Day 1 when he fails halfway, and he runs for it every morning." },
+  "stakes": { "ok": true, "say": "A hundred mornings of work, and then the shoes themselves, which hang over the bin." },
+  "grows": { "ok": true, "say": "Tired legs, a warm bed, friends, then success, one missed morning, a growing shadow and the bin: each problem is of another kind and costs more." },
+  "picture": { "ok": true, "say": "Only 24 words are spoken in 48 seconds, and each of the four lines has its own picture that shows it." },
+  "ending": { "ok": true, "say": "The hill, the lamp and his fall were shown on Day 1, so running past his old self proves the last line before it is spoken." },
+  "cut": { "ok": true, "say": "Only the lines the person wrote are left; the five days are told by pictures and a day number, and no sentence explains the ending." }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "note": "Judgement of the local AI on this PC, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "You throw yourself at the wall to get to him.",
+   "frame": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+   "camera": "Hard push in on impact, then cut to Blue's fear.",
+   "sound": "Heavy thud, then a sharp gasp from Blue.",
+   "problem": "Red is attacking the wall. Blue is terrified of the impact.",
+   "question": "Is Red trying to rescue Blue, or is he the danger?",
+   "stay": "We need to see if the wall breaks, and why Blue is so scared.",
+   "weakness": "The reason for Blue's fear is hidden.",
+   "scores": {
+    "firstframe": 9,
+    "conflict": 8,
+    "curiosity": 7,
+    "emotion": 8,
+    "movement": 9,
+    "mute": 9,
+    "reason": 8,
+    "payoff": 8
+   }
+  },
+  {
+   "id": "h2",
+   "line": "He's on top. But the wall won't break.",
+   "frame": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+   "camera": "Low angle on Red, then tilt up to Blue's panic.",
+   "sound": "Wind-up whoosh, heavy breath.",
+   "problem": "Red is determined to smash through. Blue is trying to stop him.",
+   "question": "Will Red listen, or will he keep hitting?",
+   "stay": "The conflict escalates. Blue's reaction suggests a hidden risk.",
+   "weakness": "Still feels like a simple obstacle course.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 9,
+    "curiosity": 6,
+    "emotion": 7,
+    "movement": 8,
+    "mute": 8,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h3",
+   "line": "So you stop.",
+   "frame": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+   "camera": "Static close on Red's face, then pan to the holds.",
+   "sound": "Silence, then a faint creak from the wall.",
+   "problem": "Red realizes the wall is unstable or Blue is in real danger.",
+   "question": "What will he do now?",
+   "stay": "The turn is set. Will he adapt?",
+   "weakness": "A bit abrupt.",
+   "scores": {
+    "firstframe": 8,
+    "conflict": 7,
+    "curiosity": 8,
+    "emotion": 9,
+    "movement": 5,
+    "mute": 9,
+    "reason": 9,
+    "payoff": 8
+   }
+  },
+  {
+   "id": "h4",
+   "line": "You climb.",
+   "frame": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+   "camera": "Tracking shot following Red's movement up the holds.",
+   "sound": "Grunts of effort, careful placement of feet.",
+   "problem": "Red changes strategy. Blue is relieved but still anxious.",
+   "question": "Will climbing work?",
+   "stay": "The shift from force to skill.",
+   "weakness": "Standard progression.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 6,
+    "curiosity": 7,
+    "emotion": 8,
+    "movement": 8,
+    "mute": 8,
+    "reason": 8,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h5",
+   "line": "You climb the wall to hold him.",
+   "frame": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+   "camera": "Wide shot showing both figures safe on top, then push in on their joined hands.",
+   "sound": "Soft thud of Blue stepping up, then calm ambient sound.",
+   "problem": "Resolved. Red's adaptation saved them both.",
+   "question": "None. The promise is kept.",
+   "stay": "The emotional payoff lands.",
+   "weakness": "None.",
+   "scores": {
+    "firstframe": 8,
+    "conflict": 5,
+    "curiosity": 6,
+    "emotion": 9,
+    "movement": 7,
+    "mute": 9,
+    "reason": 9,
+    "payoff": 9
+   }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It immediately establishes conflict, hidden stakes, and a clear visual turn. The misdirection (Red vs Wall vs Blue) hooks the viewer faster than a simple obstacle description."
+}

@@ -1,0 +1,527 @@
+{
+ "prefix": "fup",
+ "title": "What If You Fell Up One Second Longer Every Day?",
+ "format": "long, 1920x1080 60 fps, no music",
+ "state": "draft 2, not recorded",
+ "roles": {
+  "narrator": "the channel voice",
+  "mara": "big sister, 17, dry, tired, never sentimental (own voice, to be designed here)",
+  "you": "12, own voice, to be designed here"
+ },
+ "facts": {
+  "fall": "d = 1/2 g t^2 with g = 9.81, no air: 1 s 4.9 m (16 ft), 2 s 19.6 m (64 ft), 5 s 122.6 m (402 ft). After t seconds up you also carry the speed g t, so you rise the same distance again.",
+  "boiler": "Old cast-iron house boilers: heating forum estimates of 400 to 1,250 lb (forum.heatinghelp.com, read 2026-12-23), so 600 is a fair story number."
+ },
+ "segments": [
+  {
+   "id": "c1",
+   "who": "narrator",
+   "mood": "terror",
+   "lines": [
+    "It is nine o'clock, and you are falling into the sky.",
+    "There is one rope around your waist.",
+    "And it is slipping."
+   ]
+  },
+  {
+   "id": "a1",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "The first night, it lasts one second.",
+    "You are brushing your teeth. The clock says nine.",
+    "And the floor lets go of you."
+   ]
+  },
+  {
+   "id": "a2",
+   "who": "narrator",
+   "mood": "discovery",
+   "lines": [
+    "You hit the ceiling. One second later, you hit the floor."
+   ]
+  },
+  {
+   "id": "a3a",
+   "who": "mara",
+   "mood": "dialogue",
+   "lines": [
+    "What did you break?"
+   ],
+   "act": "Annoyed, from the doorway, not surprised at all."
+  },
+  {
+   "id": "a3b",
+   "who": "you",
+   "mood": "dialogue",
+   "lines": [
+    "Nothing. I fell up."
+   ],
+   "act": "Quick and embarrassed, lying on the floor, out of breath."
+  },
+  {
+   "id": "a3c",
+   "who": "mara",
+   "mood": "dialogue",
+   "lines": [
+    "I am so sick of your drama."
+   ],
+   "act": "Flat and tired, already walking away."
+  },
+  {
+   "id": "a4",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "That is Mara, your big sister. She says that every day."
+   ]
+  },
+  {
+   "id": "b1",
+   "who": "narrator",
+   "mood": "wonder",
+   "lines": [
+    "Night two, it lasts two seconds. Night three, three.",
+    "And it is only you. The toothbrush stays in the cup. The cat just watches you go."
+   ]
+  },
+  {
+   "id": "b2",
+   "who": "narrator",
+   "mood": "discovery",
+   "lines": [
+    "Indoors, a ceiling catches you. Outdoors, nothing does.",
+    "One second is sixteen feet. Two seconds is sixty-four. Five seconds is four hundred.",
+    "And when gravity comes back, you don't stop. You keep rising, just as far again."
+   ]
+  },
+  {
+   "id": "b3",
+   "who": "narrator",
+   "mood": "dread",
+   "lines": [
+    "So you make one rule. At nine o'clock, be inside."
+   ]
+  },
+  {
+   "id": "d1",
+   "who": "narrator",
+   "mood": "urgent",
+   "lines": [
+    "Night twelve. The bus is late.",
+    "Eight fifty-nine, and you are still running.",
+    "You can see your own front door."
+   ]
+  },
+  {
+   "id": "d2",
+   "who": "narrator",
+   "mood": "terror",
+   "lines": [
+    "Nine.",
+    "You catch the street lamp with one hand.",
+    "Your shoe slips off, and lands on the road, like a normal shoe.",
+    "Ten more seconds. Your fingers are opening."
+   ]
+  },
+  {
+   "id": "d3",
+   "who": "narrator",
+   "mood": "relief",
+   "lines": [
+    "Eleven. Twelve.",
+    "The hedge is softer than it looks."
+   ]
+  },
+  {
+   "id": "d4a",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "Mara is standing in the doorway. She saw all of it."
+   ]
+  },
+  {
+   "id": "d4b",
+   "who": "mara",
+   "mood": "dialogue",
+   "lines": [
+    "Get inside."
+   ],
+   "act": "Very quiet and serious. Frightened, but hiding it."
+  },
+  {
+   "id": "e1a",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "The next day there is a hole in your bedroom floor, and a red rope coming out of it."
+   ]
+  },
+  {
+   "id": "e1b",
+   "who": "mara",
+   "mood": "mystery",
+   "lines": [
+    "It's tied to the boiler. Don't touch it. Don't ask."
+   ],
+   "act": "Short, dry, ending the conversation. A tiny pause between the sentences."
+  },
+  {
+   "id": "e2",
+   "who": "narrator",
+   "mood": "tender",
+   "lines": [
+    "The boiler weighs six hundred pounds.",
+    "That night you sit on the ceiling, tied to something that can't move, and for the first time, you are not scared."
+   ]
+  },
+  {
+   "id": "f1",
+   "who": "narrator",
+   "mood": "discovery",
+   "lines": [
+    "Night twenty. You do your homework on the ceiling.",
+    "Night twenty-five. You learn that soup was a mistake.",
+    "Night thirty. Half a minute, and you're bored."
+   ]
+  },
+  {
+   "id": "g1",
+   "who": "narrator",
+   "mood": "dread",
+   "lines": [
+    "Night forty-four. The ceiling cracks, and so does the roof. You can see stars.",
+    "Somebody built it to keep the rain out. Nobody built it to be a floor."
+   ]
+  },
+  {
+   "id": "g1b",
+   "who": "narrator",
+   "mood": "relief",
+   "lines": [
+    "The next night, the rope is shorter.",
+    "Now you stop halfway up, like a balloon on a string."
+   ]
+  },
+  {
+   "id": "f2a",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "Mara never comes up to look. At nine she is always downstairs, doing the laundry.",
+    "And she has started wearing gloves. Even at breakfast."
+   ]
+  },
+  {
+   "id": "f2b",
+   "who": "mara",
+   "mood": "suspicion",
+   "lines": [
+    "My hands are cold."
+   ],
+   "act": "Too quick, casual, a small lie."
+  },
+  {
+   "id": "f2c",
+   "who": "narrator",
+   "mood": "mystery",
+   "lines": [
+    "It is June."
+   ]
+  },
+  {
+   "id": "g2a",
+   "who": "you",
+   "mood": "hurt",
+   "lines": [
+    "You could check on me. Just once."
+   ],
+   "act": "Hurt, trying not to show it."
+  },
+  {
+   "id": "g2b",
+   "who": "narrator",
+   "mood": "grief",
+   "lines": [
+    "She looks at her gloves."
+   ]
+  },
+  {
+   "id": "g2c",
+   "who": "mara",
+   "mood": "hurt",
+   "lines": [
+    "I have laundry."
+   ],
+   "act": "Quiet, looking down. It costs her something not to say more."
+  },
+  {
+   "id": "g2d",
+   "who": "narrator",
+   "mood": "grief",
+   "lines": [
+    "So that is that. You are alone in this, and you know it."
+   ]
+  },
+  {
+   "id": "h1",
+   "who": "narrator",
+   "mood": "menace",
+   "lines": [
+    "Night sixty. One whole minute.",
+    "Eight fifty-nine. You check the knot."
+   ]
+  },
+  {
+   "id": "h2",
+   "who": "narrator",
+   "mood": "terror",
+   "lines": [
+    "Nine.",
+    "You float up. You stop halfway, like always.",
+    "And then you don't.",
+    "Through the ceiling. Through the roof. And you are falling into the sky."
+   ]
+  },
+  {
+   "id": "h3",
+   "who": "narrator",
+   "mood": "wonder",
+   "lines": [
+    "The rope snaps tight, just above the chimney.",
+    "Twenty seconds. You hang upside down over your own house."
+   ]
+  },
+  {
+   "id": "h4",
+   "who": "narrator",
+   "mood": "terror",
+   "lines": [
+    "It slips. One foot. Then another."
+   ]
+  },
+  {
+   "id": "h5",
+   "who": "narrator",
+   "mood": "discovery",
+   "lines": [
+    "Boilers don't slip."
+   ]
+  },
+  {
+   "id": "i1",
+   "who": "narrator",
+   "mood": "action",
+   "lines": [
+    "So you climb. Hand over hand, toward the ground.",
+    "Thirty seconds. Through the roof. Forty. Through your room. Through the hole in the floor."
+   ]
+  },
+  {
+   "id": "i2",
+   "who": "narrator",
+   "mood": "dread",
+   "lines": [
+    "There is no knot on the boiler."
+   ]
+  },
+  {
+   "id": "i3a",
+   "who": "narrator",
+   "mood": "tender",
+   "lines": [
+    "There is Mara, on her back, with her feet jammed under the pipes, and the rope wrapped twice around her waist.",
+    "Her gloves are worn right through."
+   ]
+  },
+  {
+   "id": "i3b",
+   "who": "mara",
+   "mood": "tender",
+   "lines": [
+    "Fifty-one. Fifty-two."
+   ],
+   "act": "Through clenched teeth, holding a terrible weight, counting slowly."
+  },
+  {
+   "id": "i3c",
+   "who": "narrator",
+   "mood": "tender",
+   "lines": [
+    "She is counting. She has counted every night."
+   ]
+  },
+  {
+   "id": "i4a",
+   "who": "mara",
+   "mood": "relief",
+   "lines": [
+    "Fifty-nine. Sixty."
+   ],
+   "act": "Nearly at the end of her strength; the last number breaks into a breath of relief."
+  },
+  {
+   "id": "i4b",
+   "who": "narrator",
+   "mood": "relief",
+   "lines": [
+    "And you both land on the laundry room floor."
+   ]
+  },
+  {
+   "id": "j1a",
+   "who": "you",
+   "mood": "tender",
+   "lines": [
+    "Why didn't you tell me?"
+   ],
+   "act": "Very quiet, shaken."
+  },
+  {
+   "id": "j1b",
+   "who": "mara",
+   "mood": "tender",
+   "lines": [
+    "Because you finally stopped being scared."
+   ],
+   "act": "Soft, honest, out of breath, almost a whisper, a small tired smile."
+  },
+  {
+   "id": "j2",
+   "who": "narrator",
+   "mood": "payoff",
+   "lines": [
+    "The rope was never tied to the house.",
+    "It was tied to her."
+   ]
+  }
+ ],
+ "world_rules": [
+  "Only you and what you wear fall up. Everything else stays.",
+  "Night n lasts n seconds, always at nine.",
+  "One rope. Nights 13 to 44: long, and the spare rope lies on the floor below, because the rope does not fall up. From night 45 it is short, so somebody carries your whole weight every night: that is when the gloves start.",
+  "Night 60: her strength gives out and the spare rope runs through her hands until her feet catch under the pipes. You pass the hole that has been in the roof since night 44.",
+  "The viewer sees the rope go into the hole in the floor, and never the other end, until i2."
+ ],
+ "stranger_test": {
+  "Mara": "a4",
+  "boiler": "e1",
+  "hole in the floor": "e1",
+  "laundry room": "f2",
+  "gloves": "f2",
+  "she counts": "only shown in i3, explained by its own line",
+  "not scared": "e2, paid off in j1",
+  "rope": "c1"
+ },
+ "voices": "src/films/fallup/voices.json",
+ "style": "tells a four minute story about a kid, a rope and a big sister",
+ "originality": "Searched 2026-12-23 (1 web search): no video with this idea found. Closest: the short Reverso, a man whose gravity is always inverted. Keep away from living upside down as normal life.",
+ "about": "a four minute animated story, funny at first and moving at the end",
+ "cast_notes": {
+  "mara": "a dry, tired seventeen year old girl who secretly saves her little brother every night",
+  "you": "a twelve year old boy, embarrassed, brave and a bit hurt"
+ },
+ "beats": {
+  "c1": [
+   [
+    "waist.",
+    0.25
+   ]
+  ],
+  "b1": [
+   [
+    "three,",
+    0.15
+   ]
+  ],
+  "d2": [
+   [
+    "hand.",
+    0.15
+   ],
+   [
+    "seconds.",
+    0.35
+   ]
+  ],
+  "d3": [
+   [
+    "Twelve.",
+    0.3
+   ]
+  ],
+  "f1": [
+   [
+    "mistake.",
+    0.5
+   ]
+  ],
+  "g1": [
+   [
+    "stars.",
+    0.3
+   ],
+   [
+    "out.",
+    0.2
+   ]
+  ],
+  "h2": [
+   [
+    "always.",
+    0.3
+   ],
+   [
+    "don't.",
+    0.45
+   ]
+  ],
+  "h3": [
+   [
+    "seconds.",
+    0.2
+   ]
+  ],
+  "h4": [
+   [
+    "slips.",
+    0.3
+   ],
+   [
+    "foot.",
+    0.3
+   ]
+  ],
+  "i3a": [
+   [
+    "waist.",
+    0.35
+   ]
+  ],
+  "i3c": [
+   [
+    "counting.",
+    0.35
+   ]
+  ],
+  "j2": [
+   [
+    "house.",
+    0.6
+   ]
+  ],
+  "g2a": [
+   [
+    "me.",
+    0.2
+   ]
+  ],
+  "e1b": [
+   [
+    "boiler.",
+    0.25
+   ]
+  ]
+ }
+}

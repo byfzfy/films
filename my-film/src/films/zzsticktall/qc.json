@@ -1,0 +1,90 @@
+{
+ "video": "C:/Users/gabri/studio-cache/zzsticktall/zzsticktall-production.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1080x1920 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "25.83 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "80.3 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "1550 of 1550",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "0 doubled of 768 moving pairs; smaller step is 94% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": []
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.2 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-2.7 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "words",
+   "ok": true,
+   "value": "a film without words: nothing to compare",
+   "at": null
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS C:/Users/gabri/studio-cache/zzsticktall/zzsticktall-production.mp4  motion 0.0084",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

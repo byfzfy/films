@@ -1,0 +1,1 @@
+Keep it small and clear: about 20 seconds, 5 to 6 scenes, two stick figures, one simple idea about not giving up. Family friendly.

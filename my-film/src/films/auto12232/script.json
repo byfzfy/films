@@ -1,0 +1,123 @@
+{
+ "prefix": "rain",
+ "style": "tells a short, tense and tender story to one friend",
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "menace",
+   "lines": [
+    "The rain is erasing your dad.",
+    "You're completely dry."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "deadpan",
+   "lines": [
+    "Dad says the umbrella's just too small for two."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "wonder",
+   "lines": [
+    "Your fingertip washes off.",
+    "You blow it dry, and it's back."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "dread",
+   "lines": [
+    "But the car loses its last outline, and it's gone for good."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "worried",
+   "lines": [
+    "Home is ten houses away."
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "urgent",
+   "lines": [
+    "You try a shop awning.",
+    "The rain erases that too."
+   ]
+  },
+  {
+   "id": "s7",
+   "mood": "urgent",
+   "lines": [
+    "So you squeeze closer and run faster.",
+    "But he only fades quicker."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "discovery",
+   "lines": [
+    "Then you look up.",
+    "The umbrella is barely over him."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "effort",
+   "lines": [
+    "So you push it over him.",
+    "But now your sleeve is fading."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "grief",
+   "lines": [
+    "He pushes it right back.",
+    "And the rain takes his smile."
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "rising",
+   "lines": [
+    "So you climb on his back.",
+    "And you hold the umbrella."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "urgent",
+   "lines": [
+    "But he's still wet. Still fading."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "tender",
+   "lines": [
+    "By the heater, you blow on his hand.",
+    "Nothing. Then, one finger."
+   ]
+  },
+  {
+   "id": "s14",
+   "mood": "payoff",
+   "lines": [
+    "The umbrella was never too small.",
+    "He was just holding it over you."
+   ]
+  }
+ ],
+ "story_check": {
+  "problem": { "ok": true, "say": "The first sentence and the first picture say the same thing: rain is washing Dad away, and only Dad." },
+  "goal": { "ok": true, "say": "Get Dad home, ten houses away, before his outline is gone; the houses and the warm window can be seen coming nearer." },
+  "stakes": { "ok": true, "say": "The car shows what happens when the last outline goes: it never comes back, and Dad is already partly an outline." },
+  "grows": { "ok": true, "say": "Shelter fails, speed makes it worse, sharing costs your own sleeve, then his smile goes, and only that failure leads to the ride on his back." },
+  "picture": { "ok": true, "say": "Every line is something that can be seen happening: a finger, a car, an awning, a sleeve, a smile, a hand that comes back." },
+  "ending": { "ok": true, "say": "Blowing things dry is shown with your fingertip, the lean of the umbrella is in the first picture, and his excuse is the second sentence, so nothing new is needed at the end." },
+  "cut": { "ok": true, "say": "Lines that explained why the ride works, that the umbrella holds and how the houses count down were taken out, because the pictures show them." }
+ }
+}

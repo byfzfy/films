@@ -1,0 +1,420 @@
+{
+ "c1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "It is 9 o 'clock and you are falling into the sky, there is one rope around your waist and it is slipping",
+  "seconds": 5.97
+ },
+ "a1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "The first night, it lasts one second, you are brushing your teeth, the clock says 9, and the floor lets go of you",
+  "seconds": 6.35
+ },
+ "a2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "You hit the ceiling, one second later, you hit the floor",
+  "seconds": 3.01
+ },
+ "a3a": {
+  "source": "D:/studio/voice/fallup/a3a-c12.wav",
+  "heard": "What did you break?",
+  "seconds": 1.05
+ },
+ "a3b": {
+  "source": "D:/studio/voice/fallup/a3b-c12.wav",
+  "heard": "Nothing. I fell up.",
+  "seconds": 1.87
+ },
+ "a3c": {
+  "source": "D:/studio/voice/fallup/a3c-c2.wav",
+  "heard": "I am so sick of your drama.",
+  "seconds": 1.9
+ },
+ "a4": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "That is Mara, your big sister, she says that every day",
+  "seconds": 3.27
+ },
+ "b1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Knight 2, it lasts 2 seconds, Knight 3 -3, and it is only you, the toothbrush stays in the cup. The cat just watches you go.",
+  "seconds": 7.43
+ },
+ "b2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Indoors. A ceiling catches you. Outdoors. Nothing does. One second is 16 feet. Two seconds is 64. Five seconds is 400. And when gravity comes back, you don't stop. You keep rising just as far again.",
+  "seconds": 15.58
+ },
+ "b3": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "So you make one rule, at 9 o 'clock, be inside",
+  "seconds": 3.09
+ },
+ "d1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Night 12. The bus is late. 859 and you are still running. You can see your own front door.",
+  "seconds": 5.75
+ },
+ "d2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "9. You catch the street lamp with one hand, your shoe slips off and lands on the road like a normal shoe. 10 more seconds, your fingers are opening.",
+  "seconds": 8.61
+ },
+ "d3": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "11, 12. The hedge is softer than it looks.",
+  "seconds": 3.42
+ },
+ "d4a": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Mara is standing in the doorway. She saw all of it.",
+  "seconds": 2.94
+ },
+ "d4b": {
+  "source": "D:/studio/voice/fallup/d4b-x7.wav",
+  "heard": "Get inside!",
+  "seconds": 1.13
+ },
+ "e1a": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "The next day there is a hole in your bedroom floor and a red rope coming out of it.",
+  "seconds": 4.15
+ },
+ "e1b": {
+  "source": "D:/studio/voice/fallup/e1b-c13.wav",
+  "heard": "It's tied to the boiler, don't touch it, don't ask.",
+  "seconds": 3.56
+ },
+ "e2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "The boiler weighs 600 pounds. That night, you sit on the ceiling, tied to something that can't move, and for the first time, you are not scared.",
+  "seconds": 8.12
+ },
+ "f1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Night 20. You do your homework on the ceiling. Night 25, you learn that soup was a mistake. Night 30, half a minute, and you're bored.",
+  "seconds": 9.31
+ },
+ "g1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Night 44, the ceiling cracks, and so does the roof, you can see stars, somebody built it to keep the rain out, nobody built it to be a floor",
+  "seconds": 8.69
+ },
+ "g1b": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "The next night, the rope is shorter, now you stop halfway up, like a balloon on a string",
+  "seconds": 4.59
+ },
+ "f2a": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Mara never comes up to look, at 9 she is always downstairs doing the laundry, and she has started wearing gloves, even at breakfast.",
+  "seconds": 7.52
+ },
+ "f2b": {
+  "source": "D:/studio/voice/fallup/f2b-c17.wav",
+  "heard": "My hands are cold",
+  "seconds": 1.36
+ },
+ "f2c": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "It is June.",
+  "seconds": 0.98
+ },
+ "g2a": {
+  "source": "D:/studio/voice/fallup/g2a-c13.wav",
+  "heard": "You could check on me, just once",
+  "seconds": 2.16
+ },
+ "g2b": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "She looks at her gloves",
+  "seconds": 1.35
+ },
+ "g2c": {
+  "source": "D:/studio/voice/fallup/g2c-c15.wav",
+  "heard": "I have laundry.",
+  "seconds": 1.18
+ },
+ "g2d": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "So that is that. You are alone in this, and you know it.",
+  "seconds": 3.03
+ },
+ "h1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Night 60, one whole minute, 8 .59, you check the knot.",
+  "seconds": 4.26
+ },
+ "h2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "9. You float up, you stop halfway, like always, and then you don't. Through the ceiling, through the roof, and you're falling into the sky.",
+  "seconds": 8.66
+ },
+ "h3": {
+  "source": "D:/studio/voice/fallup/pick/h3-t2.wav",
+  "heard": "The rope snaps tight, just above the chimney, twenty seconds, you hang upside down over your own house.",
+  "seconds": 5.68
+ },
+ "h4": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "It slips, one foot, then another",
+  "seconds": 2.61
+ },
+ "h5": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "Boilers don't slip.",
+  "seconds": 1.29
+ },
+ "i1": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "So you climb, hand over hand, toward the ground, 30 seconds, through the roof, 40, through your room, through the hole in the floor",
+  "seconds": 7.76
+ },
+ "i2": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "There is no knot on the boiler.",
+  "seconds": 1.64
+ },
+ "i3a": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "There is Mara on her back with her feet jammed under the pipes and the rope wrapped twice around her waist. Her gloves are worn right through.",
+  "seconds": 7.88
+ },
+ "i3b": {
+  "source": "D:/studio/voice/fallup/i3b-x0.wav",
+  "heard": "51, 52",
+  "seconds": 2.86
+ },
+ "i3c": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "She is counting, she is counted every night",
+  "seconds": 2.62
+ },
+ "i4a": {
+  "source": "D:/studio/voice/fallup/i4a-x3.wav",
+  "heard": "59, 60",
+  "seconds": 2.95
+ },
+ "i4b": {
+  "source": [
+   "D:/studio/voice/fallup/whole/w60_t1.wav",
+   "D:/studio/voice/fallup/whole/w61_t3.wav",
+   "D:/studio/voice/fallup/whole/w62_t2.wav",
+   "D:/studio/voice/fallup/whole/w63_t1.wav",
+   "D:/studio/voice/fallup/whole/w64_t3.wav",
+   "D:/studio/voice/fallup/whole/w65_t4.wav"
+  ],
+  "heard": "and you both land on the laundry room floor.",
+  "seconds": 2.09
+ },
+ "j1a": {
+  "source": "D:/studio/voice/fallup/j1a-c15.wav",
+  "heard": "Why didn't you tell me?",
+  "seconds": 1.17
+ },
+ "j1b": {
+  "source": "D:/studio/voice/fallup/j1b-x5.wav",
+  "heard": "Because you finally stopped being scared.",
+  "seconds": 2.49
+ },
+ "j2": {
+  "source": "D:/studio/voice/fallup/pick/j2-t2.wav",
+  "heard": "The rope was never tied to the house. It was tied to her.",
+  "seconds": 3.16
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "prefix": "lava",
+  "lines": [
+    { "id": "ego-easy", "role": "ego", "text": "Lava? Please. Too easy." },
+    { "id": "talent-wake", "role": "talent", "text": "Wake me when it's over." },
+    { "id": "disc-cracks", "role": "discipline", "text": "It cracks first. Then it sinks." },
+    { "id": "lust-heart", "role": "lust", "text": "Ooh! A heart!" },
+    { "id": "anger-still", "role": "anger", "text": "Hold still, you stupid rock!" },
+    { "id": "ego-camera", "role": "ego", "text": "Is that a camera? Get my good side!" },
+    { "id": "disc-now", "role": "discipline", "text": "Not yet. Now." },
+    { "id": "ego-who", "role": "ego", "text": "Wait. Where did HE learn that?" },
+    { "id": "narr-which", "role": "narrator", "text": "Which one are you?" }
+  ]
+}

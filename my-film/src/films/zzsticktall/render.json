@@ -1,0 +1,15 @@
+{
+ "title": "Stickman proof: One Miss = Lava",
+ "series": "stick",
+ "blender": "studio/blender/zzsticktall/film.py",
+ "composition": "Zzsticktall-Short",
+ "plate": "life/zzsticktall.mp4",
+ "public": [],
+ "overlay": [
+  "src/films/zzsticktall/Overlay.tsx",
+  "src/stick/StickFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/zzsticktall",
+ "audio": "public/audio/zzsticktall-mix.wav"
+}

@@ -1,0 +1,80 @@
+{
+ "prefix": "fb",
+ "title": "Your Best Friend Just Cut Your Rope",
+ "style": "tells a quiet, tense story about a friend who seems to betray you, close to the microphone, restrained, never like a speech",
+ "seconds": 29.783,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "menace",
+   "speaker": "Narrator",
+   "act": "Low, close, no run-up. He can hardly believe it himself. Weight on 'cut', then he lets the sentence stand. Not brave at the end, only flat.",
+   "lines": ["Your best friend just cut your rope."]
+  },
+  {
+   "id": "s2",
+   "mood": "action",
+   "speaker": "Red",
+   "act": "One raw scream through a storm, while pulling with the whole body. Desperate, not angry. He means well.",
+   "lines": ["Hold on!"]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "Almost a whisper, hurt more than afraid. Weight on 'look'. Then breath held.",
+   "lines": ["He won't even look at you."]
+  },
+  {
+   "id": "s4",
+   "mood": "discovery",
+   "speaker": "Gold",
+   "act": "The same voice, but now it is the one who lived through it. Very quiet, still out of breath, understanding it while he speaks.",
+   "lines": ["He never said a word."]
+  },
+  {
+   "id": "s5",
+   "mood": "payoff",
+   "speaker": "Gold",
+   "act": "Warm and simple, no pride, no lesson. A small weight on 'light', slow on 'where I would land'. Then nothing more.",
+   "lines": ["He just put his light where I would land."]
+  }
+ ],
+ "voice_note": "29 words. s1, s2, s4 and s5 are the person's own words, unchanged; s4 and s5 together are their last line, split only so that the pause between the two sentences can be set. s3 is the only line that was added: it can be taken out without breaking anything. The narrator says 'you' at the start and 'I' at the end, as the person wrote it: at the end Gold himself is speaking, so the pictures must be on him when s4 begins. The lines carry \"speaker\" and not \"who\" on purpose: with \"who\" the website's voice button starts cast_record.py, which refuses a story with a narrator. The order says 'our own narrator', so he records all five, Red's scream too. If a second voice is wanted for 'Hold on!', record it separately and put it in with cut_whole.py friend2 --final <take> s2=<file>. Red must be seen screaming in any case.",
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film, estimates until the voice is recorded. The long silence between s2 and s3 is on purpose. Set GAP, HEAD and TAIL in shots.py by hand from these times: fit() moves the lines close together and would destroy the silences.",
+  "s1": 0.15,
+  "s2": 2.7,
+  "s3": 13.85,
+  "s4": 23.0,
+  "s5": 25.2
+ },
+ "song": {
+  "id": "fcb507fd6971",
+  "why": "It has a long measured build-up of about 18 seconds straight into its strongest drop for the moment the rope snaps, quiet parts for the storm and the last look, one beat as long as Gold's fall, and your last two videos with music did not use it."
+ },
+ "turn": {
+  "line": "s3",
+  "word": "you",
+  "at": 16.037,
+  "note": "No word falls on the drop. s3 ends at about 15.5 s, then half a second of held breath, and the last strand of the rope snaps on the drop at 16.037 s (bar 7). Gold's feet hit the ledge one beat later, at 16.61 s. Do not use fit(turn=(\"s3\", \">\")): it would pull all lines together."
+ },
+ "music_plan": [
+  { "from": 0, "to": 4.582, "song": "calm", "story": "The blade halfway through the rope, Blue's calm face, Gold far below, a warm light in the fog. The first strand snaps. Then the whole place: the huge rock on the edge with the rope round it, Red screams 'Hold on!' and pulls, Purple pulls." },
+  { "from": 4.582, "to": 16.037, "song": "build", "story": "Every pull lifts Gold and lengthens the crack in the rock. Gold rises and hopes. Blue kneels, snow on knees and hands, the hook on his belt empty, his eyes on the rock. The second strand goes at 11.455 s. The crack runs all the way through. 'He won't even look at you.' Gold swings over the light, Blue breathes in." },
+  { "from": 16.037, "to": 18.328, "song": "drop", "story": "THE TURN. The last strand snaps on the drop. The song has to be pulled out at once: Gold falls in silence for one beat, lands on both feet on a hidden ledge at 16.61 s, sees the lamp beside him and looks up." },
+  { "from": 18.328, "to": 20.619, "song": "high", "story": "The rock breaks off at 18.328 s and at about 19.47 s crashes through the exact place where Gold was hanging, with the cut rope still tied round it. The song is back with full force." },
+  { "from": 20.619, "to": 27.492, "song": "calm", "story": "Snow dust sinks. Red and Purple look over the edge, safe. Gold looks at the clean cut end in his hand. Blue climbs down out of the fog, 'He never said a word.' He takes the lamp and hangs it on the empty hook, 'He just put his light where I would land.'" },
+  { "from": 27.492, "to": 29.783, "song": "end", "story": "Blue holds out his open hand, the knife in the other one turned away. Gold's arm comes up. Face, knife hand and reaching arm stand where they stand in the first picture, and the film starts again." }
+ ],
+ "music_note": "One bar is 2.291 s, 13 bars are 29.783 s. The person wants silence while Gold falls, but the arranger only makes a breath before the drop. So after the arrangement the song must be pulled out from about 16.15 s to 18.328 s: only the hit of the drop, then wind, breath and the squeak of the lamp. In score.json that is \"hush\" on the part that begins at 18.328 s (about 2.1 s); mix.py already knows this word. If a part does not begin there, the sound step has to say so and not leave the song playing.",
+ "story_check": {
+  "problem": { "ok": true, "say": "A knife is halfway through the rope a person hangs on, and the one who cuts is calm; that needs no sound." },
+  "goal": { "ok": true, "say": "Gold has to get out of the drop alive, and two friends are visibly working on it from the third second on." },
+  "stakes": { "ok": true, "say": "He can lose his life, and he believes he has already lost his best friend." },
+  "grows": { "ok": true, "say": "Three strands become two and one, the crack runs further in every picture, and the help itself brings him closer to the danger." },
+  "picture": { "ok": true, "say": "29 words in 30 seconds, and none of them mentions the rock, the ledge, the hook or the climb: the falling rock with the cut rope round it tells why." },
+  "ending": { "ok": true, "say": "The light, the empty hook, the snow on knees and hands and the crack are all seen before the rope snaps, so the answer is a surprise that was prepared." },
+  "cut": { "ok": true, "say": "Lines about the crack, the fall, the rock and the climb were considered and left out, because the picture already shows them." }
+ }
+}

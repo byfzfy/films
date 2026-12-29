@@ -1,0 +1,171 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py auto12242 out/auto12242-covers [id]",
+ "best": "1-gone",
+ "why": "Judged on the plain pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the only picture where the loss is happening: the golden 100 cracks, he reaches for it with a frightened face, gold stands against blue, and picture and lettering read as one sentence: 100 DAY STREAK, GONE. The chosen cover uses a full 1080x1920 picture of the finished video; the other bases are 540x960 and enlarged twice.",
+ "items": [
+  {
+   "id": "1-gone",
+   "idea": "The loss itself: the golden 100 breaks while he reaches for it, the shadow watches",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12242/look/cover-base-full.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "GONE",
+      290,
+      540,
+      1530,
+      -2,
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-now-what",
+   "idea": "The title as a picture: red 0, he kneels, the shadow smiles",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12242/look/now-cold-607-my1f8qpg.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "NOW WHAT?",
+      200,
+      435,
+      1815,
+      -2,
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-start-over",
+   "idea": "The whisper: the shadow bends down to him and enjoys it",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12242/look/now-whisper-674-my1f9l9a.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "START ALL",
+      190,
+      540,
+      110,
+      -2,
+      "white"
+     ],
+     [
+      "OVER?",
+      220,
+      540,
+      280,
+      -2,
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-day-one",
+   "idea": "The impossible thing: he runs past his own exhausted self from Day 1",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12242/look/now-past-1258-my1f9z07.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "BACK TO",
+      190,
+      540,
+      1640,
+      -2,
+      "white"
+     ],
+     [
+      "DAY 1",
+      265,
+      540,
+      1810,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-again",
+   "idea": "The comeback: his foot hits the wet road, gold bursts up, the shadow stays behind",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12242/look/now-drop-911-my1fbd0p.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "START",
+      230,
+      540,
+      180,
+      -3,
+      "white"
+     ],
+     [
+      "AGAIN",
+      290,
+      540,
+      420,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

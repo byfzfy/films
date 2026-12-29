@@ -1,0 +1,636 @@
+{
+ "prefix": "ev",
+ "title": "I Lost My 100-Day Streak. Did I Lose Everything?",
+ "style": "tells a quiet, close and honest story to one friend, with dry humour in the small moments and real hurt in the big ones, never like a motivational speech",
+ "seconds": 550,
+ "voice_note": "One narrator, our own. Lines with \"speaker\": \"shadow\" are what the violet shadow says: the same narrator, lower, slower and close to a whisper, like a thought. There is deliberately no \"who\" field: the voice step of the website would then look for a cast voice and stop at the narrator.",
+ "important_lines": [
+  "s1",
+  "s32",
+  "s40",
+  "s46",
+  "s50",
+  "s51",
+  "s52"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "grief",
+   "lines": [
+    "Yesterday, you could run all the way up that hill.",
+    "This morning, a number on your phone convinced you that you couldn't."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "grief",
+   "lines": [
+    "One hundred mornings.",
+    "One alarm you didn't hear."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "lines": [
+    "So now the shoes are going in the trash.",
+    "And the one behind you is already smiling."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "deadpan",
+   "lines": [
+    "These shoes were new once.",
+    "They spent seven months in the box."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "smug",
+   "lines": [
+    "You were good at starting things.",
+    "A guitar. Nine pages of Spanish. A diet that lasted until lunch."
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "worried",
+   "lines": [
+    "Then one evening, you run for the bus.",
+    "Eleven steps. That is all you have."
+   ]
+  },
+  {
+   "id": "s7",
+   "speaker": "shadow",
+   "mood": "smug",
+   "lines": [
+    "Sit down. There's always another one."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "rising",
+   "lines": [
+    "But at the end of town, there is a hill.",
+    "And for once, you don't sit down."
+   ]
+  },
+  {
+   "id": "s8b",
+   "mood": "deadpan",
+   "lines": [
+    "You run as if somebody is chasing you.",
+    "It lasts one minute."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "deadpan",
+   "lines": [
+    "There's a broken streetlamp halfway up.",
+    "You know that, because you fall down next to it."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "tender",
+   "lines": [
+    "You lie there until you can talk again.",
+    "Then you promise the lamp one thing. Tomorrow."
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "deadpan",
+   "lines": [
+    "You've made that promise a thousand times.",
+    "This time, you set an alarm."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "explain",
+   "lines": [
+    "The app has one rule. Up before seven, every morning.",
+    "Miss one, and you're back to zero."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "worried",
+   "lines": [
+    "Day two, it rains.",
+    "Day four, your legs refuse the stairs."
+   ]
+  },
+  {
+   "id": "s14",
+   "speaker": "shadow",
+   "mood": "smug",
+   "lines": [
+    "Nobody would even notice."
+   ]
+  },
+  {
+   "id": "s15",
+   "mood": "wonder",
+   "lines": [
+    "Day nine. Frost.",
+    "And somebody goes past you as if the ground were moving for her."
+   ]
+  },
+  {
+   "id": "s16",
+   "mood": "deadpan",
+   "lines": [
+    "She isn't even breathing hard.",
+    "You pretend to tie your shoe."
+   ]
+  },
+  {
+   "id": "s17",
+   "mood": "effort",
+   "lines": [
+    "Every morning, you get as far as the lamp.",
+    "Every morning, you stop there."
+   ]
+  },
+  {
+   "id": "s18",
+   "mood": "tender",
+   "lines": [
+    "You don't notice.",
+    "The lamp does."
+   ]
+  },
+  {
+   "id": "s18b",
+   "mood": "deadpan",
+   "lines": [
+    "And the bus? You don't run for it anymore.",
+    "You run beside it."
+   ]
+  },
+  {
+   "id": "s19",
+   "mood": "excited",
+   "lines": [
+    "Then your phone lights up.",
+    "Three friends. One sofa. One free seat."
+   ]
+  },
+  {
+   "id": "s20",
+   "speaker": "shadow",
+   "mood": "smug",
+   "lines": [
+    "One night. What could it cost?"
+   ]
+  },
+  {
+   "id": "s21",
+   "mood": "relief",
+   "lines": [
+    "You stay for two hours. You laugh until it hurts.",
+    "And at ten, you stand up."
+   ]
+  },
+  {
+   "id": "s22",
+   "mood": "relief",
+   "lines": [
+    "Work. Friends. Sleep. Run.",
+    "For a while, it all fits into one day."
+   ]
+  },
+  {
+   "id": "s23",
+   "mood": "tender",
+   "lines": [
+    "Some mornings you only walk.",
+    "That counts too."
+   ]
+  },
+  {
+   "id": "s24",
+   "mood": "worried",
+   "lines": [
+    "Day fifty-eight. In the rain, your shoe falls apart."
+   ]
+  },
+  {
+   "id": "s25",
+   "speaker": "shadow",
+   "mood": "smug",
+   "lines": [
+    "There it is. A good reason."
+   ]
+  },
+  {
+   "id": "s26",
+   "mood": "wonder",
+   "lines": [
+    "Then she stops. The one who never stops.",
+    "She hands you her tape, and you see her shoes."
+   ]
+  },
+  {
+   "id": "s27",
+   "mood": "wonder",
+   "lines": [
+    "After that, she is gone. Nine mornings, nobody on that hill but you.",
+    "Then she's back, as if nothing had happened."
+   ]
+  },
+  {
+   "id": "s28",
+   "mood": "worried",
+   "lines": [
+    "And all you can think is: her number must be back at zero."
+   ]
+  },
+  {
+   "id": "s29",
+   "mood": "menace",
+   "lines": [
+    "Because yours is getting big.",
+    "You check it at work. At dinner. At three in the morning."
+   ]
+  },
+  {
+   "id": "s30",
+   "mood": "grief",
+   "lines": [
+    "The free seat on the sofa stays free."
+   ]
+  },
+  {
+   "id": "s31",
+   "mood": "menace",
+   "lines": [
+    "And the voice behind you has changed its mind."
+   ]
+  },
+  {
+   "id": "s32",
+   "speaker": "shadow",
+   "mood": "dread",
+   "lines": [
+    "Don't lose it. It's all you are."
+   ]
+  },
+  {
+   "id": "s33",
+   "mood": "rising",
+   "lines": [
+    "Day one hundred.",
+    "The whole hill, without stopping once."
+   ]
+  },
+  {
+   "id": "s34",
+   "mood": "wonder",
+   "lines": [
+    "Behind your phone, the sun comes up over the entire city."
+   ]
+  },
+  {
+   "id": "s35",
+   "mood": "grief",
+   "lines": [
+    "You are looking at a number."
+   ]
+  },
+  {
+   "id": "s36",
+   "mood": "tender",
+   "lines": [
+    "On the bench, somebody moves over to make room.",
+    "You don't see that either."
+   ]
+  },
+  {
+   "id": "s37",
+   "mood": "grief",
+   "lines": [
+    "By the time you look up, it's just a morning."
+   ]
+  },
+  {
+   "id": "s38",
+   "mood": "dread",
+   "lines": [
+    "That night, the number is too big for your room.",
+    "And too bright to sleep. It has been all week."
+   ]
+  },
+  {
+   "id": "s38b",
+   "mood": "dread",
+   "lines": [
+    "The shadow stands guard.",
+    "It never sleeps."
+   ]
+  },
+  {
+   "id": "s39",
+   "mood": "deadpan",
+   "lines": [
+    "Seven o'clock comes. You don't."
+   ]
+  },
+  {
+   "id": "s40",
+   "speaker": "shadow",
+   "mood": "dread",
+   "lines": [
+    "You have to start all over."
+   ]
+  },
+  {
+   "id": "s41",
+   "mood": "grief",
+   "lines": [
+    "All that rain. All that frost. For nothing."
+   ]
+  },
+  {
+   "id": "s42",
+   "mood": "grief",
+   "lines": [
+    "So you pick up the shoes.",
+    "And you carry them to the trash."
+   ]
+  },
+  {
+   "id": "s43",
+   "mood": "discovery",
+   "lines": [
+    "Then the tape catches the light."
+   ]
+  },
+  {
+   "id": "s44",
+   "mood": "tender",
+   "lines": [
+    "Her tape.",
+    "From the day your shoe fell apart, and you ran anyway."
+   ]
+  },
+  {
+   "id": "s45",
+   "mood": "wonder",
+   "lines": [
+    "Nine mornings, she was gone. And then she ran up that hill.",
+    "Nobody asked for her number."
+   ]
+  },
+  {
+   "id": "s46",
+   "mood": "discovery",
+   "lines": [
+    "When was the last time you stopped at the lamp?"
+   ]
+  },
+  {
+   "id": "s47",
+   "speaker": "shadow",
+   "mood": "worried",
+   "lines": [
+    "It says zero."
+   ]
+  },
+  {
+   "id": "s48",
+   "mood": "relief",
+   "lines": [
+    "You turn it over.",
+    "And for the first time in weeks, it's dark enough to sleep."
+   ]
+  },
+  {
+   "id": "s49",
+   "speaker": "shadow",
+   "mood": "worried",
+   "lines": [
+    "You'll only lose it again."
+   ]
+  },
+  {
+   "id": "s49b",
+   "mood": "calm",
+   "lines": [
+    "Your legs still know this road."
+   ]
+  },
+  {
+   "id": "s49c",
+   "mood": "dread",
+   "lines": [
+    "You're on day one."
+   ],
+   "speaker": "shadow"
+  },
+  {
+   "id": "s49d",
+   "mood": "calm",
+   "lines": [
+    "They kept your seat."
+   ]
+  },
+  {
+   "id": "s49e",
+   "mood": "worried",
+   "lines": [
+    "Slow down. Please."
+   ],
+   "speaker": "shadow"
+  },
+  {
+   "id": "s49f",
+   "mood": "calm",
+   "lines": [
+    "Halfway up, somebody is still lying next to the lamp."
+   ]
+  },
+  {
+   "id": "s50",
+   "mood": "tender",
+   "lines": [
+    "All you ever promised it was tomorrow."
+   ]
+  },
+  {
+   "id": "s50b",
+   "mood": "calm",
+   "lines": [
+    "This time, you see her move over."
+   ]
+  },
+  {
+   "id": "s50c",
+   "mood": "deadpan",
+   "lines": [
+    "Your phone has news."
+   ]
+  },
+  {
+   "id": "s51",
+   "mood": "tender",
+   "lines": [
+    "Your streak started over."
+   ]
+  },
+  {
+   "id": "s52",
+   "mood": "payoff",
+   "lines": [
+    "You didn't."
+   ]
+  }
+ ],
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film. Estimates (about 2.5 words a second) until the voice is recorded. The long pauses are on purpose, they belong to the pictures in brief.md. When a line is longer than planned, move the lines after it inside the same part.",
+  "s1": 0.4,
+  "s2": 13.0,
+  "s3": 19.0,
+  "s4": 30.0,
+  "s5": 37.0,
+  "s6": 47.0,
+  "s7": 56.0,
+  "s8": 61.0,
+  "s9": 77.0,
+  "s10": 87.0,
+  "s11": 96.0,
+  "s12": 102.8,
+  "s13": 114.5,
+  "s14": 123.0,
+  "s15": 129.0,
+  "s16": 138.5,
+  "s17": 148.0,
+  "s18": 168.0,
+  "s19": 181.0,
+  "s20": 189.5,
+  "s21": 195.0,
+  "s22": 205.0,
+  "s23": 213.5,
+  "s24": 219.5,
+  "s25": 225.5,
+  "s26": 231.0,
+  "s27": 243.0,
+  "s28": 254.0,
+  "s29": 261.0,
+  "s30": 271.0,
+  "s31": 277.0,
+  "s32": 282.5,
+  "s33": 290.0,
+  "s34": 301.0,
+  "s35": 308.0,
+  "s36": 314.5,
+  "s37": 328.0,
+  "s38": 337.0,
+  "s39": 354.0,
+  "s40": 366.0,
+  "s41": 371.5,
+  "s42": 378.0,
+  "s43": 392.0,
+  "s44": 396.5,
+  "s45": 405.0,
+  "s46": 417.0,
+  "s47": 429.0,
+  "s48": 433.5,
+  "s49": 447.5,
+  "s50": 510.5,
+  "s51": 538.0,
+  "s52": 541.6
+ },
+ "parts": [
+  {
+   "name": "The failure",
+   "from": 0,
+   "to": 29,
+   "lines": "s1 to s3"
+  },
+  {
+   "name": "The beginning",
+   "from": 29,
+   "to": 113,
+   "lines": "s4 to s12"
+  },
+  {
+   "name": "The first improvement",
+   "from": 113,
+   "to": 180,
+   "lines": "s13 to s18"
+  },
+  {
+   "name": "The temptation",
+   "from": 180,
+   "to": 288,
+   "lines": "s19 to s32"
+  },
+  {
+   "name": "The achievement",
+   "from": 288,
+   "to": 335,
+   "lines": "s33 to s37"
+  },
+  {
+   "name": "Everything falls apart",
+   "from": 335,
+   "to": 385,
+   "lines": "s38 to s42"
+  },
+  {
+   "name": "The decision",
+   "from": 385,
+   "to": 452,
+   "lines": "s43 to s49"
+  },
+  {
+   "name": "The comeback",
+   "from": 452,
+   "to": 516,
+   "lines": "s50"
+  },
+  {
+   "name": "The payoff",
+   "from": 516,
+   "to": 550,
+   "lines": "s51 and s52"
+  }
+ ],
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "A huge golden 100 breaks above a figure who holds his worn running shoes over a bin, so everybody sees that he lost something and is about to give up."
+  },
+  "goal": {
+   "ok": true,
+   "say": "He wants to get up the hill at the end of town, first past the lamp where he collapsed, then to the top."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "First a number, then his friends, his sleep and the one morning he worked for, and in the end the shoes themselves."
+  },
+  "grows": {
+   "ok": true,
+   "say": "Every 20 to 30 seconds the trouble is of another kind: weak legs, shame, a nice evening, a broken shoe, then success itself becomes the problem because the number grows until he cannot sleep beside it."
+  },
+  "picture": {
+   "ok": true,
+   "say": "Every line has its own action to look at, and the most important moments (the lamp he does not notice, the place on the bench, his past self) are told without the voice or before it."
+  },
+  "ending": {
+   "ok": true,
+   "say": "The lamp, the bench, the tape, the runner and the nine missing mornings are all shown long before, so the last two words only say what we have just seen."
+  },
+  "cut": {
+   "ok": true,
+   "say": "Lines that explained the lesson were taken out; about 585 words are left for 550 seconds, and the comeback has a single sentence."
+  }
+ }
+}

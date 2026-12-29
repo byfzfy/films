@@ -1,0 +1,171 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py auto1228 out/auto1228-covers [id]. The bases are full 1080x1920 pictures from studio/blender/zzcover1228 (same figures, ice and light as the film, own camera and poses; covers 1, 2 and 4 show no ledges; 3 and 5 show broken ice from the side, as in the film before the turn). If a base is gone (pictures in look/ are kept 14 days): node studio/web/cli.mjs look zzcover1228 slide 0 | quit 0 | reach 0 | count 0 | touch 0",
+ "best": "2-just-quit",
+ "why": "Claude's choice on 2026-12-28 after looking at all five finished covers side by side at 300 pixels: both figures are largest here, one lies in the snow, the other points him back, and nothing shows the ending. Cover 1 is the promised picture, but its figures are smaller. No blind ranking and no viewer numbers.",
+ "items": [
+  {
+   "id": "1-fall-5",
+   "idea": "The promise: you slide feet first down the ice, chips fly, your friend laughs from his crate and counts",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1228/look/now-slide-0-my783j09.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "FALL",
+      300,
+      540,
+      170,
+      -3,
+      "white"
+     ],
+     [
+      "#5",
+      330,
+      540,
+      440,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-just-quit",
+   "idea": "You lie face down in the snow and your friend points back at the ice",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1228/look/now-quit-30-my780sss.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "JUST",
+      270,
+      540,
+      160,
+      -3,
+      "white"
+     ],
+     [
+      "QUIT!",
+      310,
+      540,
+      410,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-so-close",
+   "idea": "One hand is nearly at the light, the ice under your boot breaks",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1228/look/now-reach-60-my78307k.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "SO CLOSE",
+      250,
+      540,
+      190,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-he-counts",
+   "idea": "Your friend sits large in front and counts, you slide behind him",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1228/look/now-count-90-my7845dw.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "HE COUNTS",
+      220,
+      540,
+      170,
+      -3,
+      "white"
+     ],
+     [
+      "EVERY FALL",
+      205,
+      540,
+      370,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-wait",
+   "idea": "On your knees in front of the ice, your hand has found something. No words on the picture tell what",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1228/look/now-touch-120-my781grl.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "WAIT...",
+      300,
+      540,
+      200,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

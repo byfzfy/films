@@ -1,0 +1,114 @@
+{
+ "prefix": "wcl",
+ "style": "tells a tense rescue story to one friend, close to the microphone, breath held, warm only at the very end",
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "menace",
+   "lines": [
+    "You climbed one step.",
+    "So did the water."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "worried",
+   "lines": [
+    "Your little brother is trapped.",
+    "The water holds his gate shut."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "rising",
+   "lines": [
+    "Three steps up, a bell calls the rescue boat."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "urgent",
+   "lines": [
+    "But you slip back down one."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "urgent",
+   "lines": [
+    "\"Come down!\" he shouts. \"Come down!\""
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "worried",
+   "lines": [
+    "He thinks you're leaving him.",
+    "So you climb faster."
+   ]
+  },
+  {
+   "id": "s7",
+   "mood": "urgent",
+   "lines": [
+    "Two steps left.",
+    "The water's at his chest."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "dread",
+   "lines": [
+    "One step left.",
+    "It's at his shoulders."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "mystery",
+   "lines": [
+    "You look back.",
+    "He isn't reaching for you. He's pointing."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "discovery",
+   "lines": [
+    "The water went down when you did."
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "rising",
+   "lines": [
+    "The bell is two steps away.",
+    "But you turn around."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "dread",
+   "lines": [
+    "You walk down, straight at the water."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "payoff",
+   "lines": [
+    "He wasn't calling for help.",
+    "He was telling you how."
+   ]
+  }
+ ],
+ "story_check": {
+  "problem": { "ok": true, "say": "A child stands behind a closed gate and the water around him jumps up the moment you step up." },
+  "goal": { "ok": true, "say": "Get him out from behind the gate; the bell three steps up looks like the way to do it." },
+  "stakes": { "ok": true, "say": "His face is one step above the water when you are one step below the bell." },
+  "grows": { "ok": true, "say": "Waist, chest, shoulders: each step costs more, his shouting gets louder, and then the help you ran to becomes the danger." },
+  "picture": { "ok": true, "say": "Every line has its own action (step and splash, gate slammed shut, slip, shout, climb, pointing, turning, walking down), and the opening of the gate needs no words at all." },
+  "ending": { "ok": true, "say": "The way out was shown when you slipped, it uses the first line backwards, and it costs you the bell you fought for." },
+  "cut": { "ok": true, "say": "Left out: the countdown on the way down, a sentence about the wet line, a sentence about the gate opening and every sentence about how you feel." }
+ }
+}

@@ -1,0 +1,270 @@
+{
+  "seen": {
+    "pictures": "The strip of the whole video, one picture a second (1 sheet, 60 pictures). 29 sheets of twelve larger pictures: the whole film from 0 to 60 s in 15 stretches, then closer looks at 2.8-4.2, 8.1-8.6, 9.8-11.4, 15-17.4, 15.6-16.6, 25.7-27.3, 33.3-34.8, 35.6-36.4, 38-40.2, 38.75-39.1, 43.4-46.4, 48.2-50.3, 50.2-53 and 57-60 s. All 4 sheets of moving arms and legs, 27 rows.",
+    "from": 0,
+    "to": 60,
+    "heard": false
+  },
+  "score": 7,
+  "story": "Gold is pushed out of the game by Red and Blue, but Purple picks him, and after a missed shot Purple trusts him with the ball a second time and Gold wins the final. The golden band on Purple's wrist then shows why: when they were children, Gold was the one who picked the lonely Purple first.",
+  "strong": [
+    "33.3-35.7 s: Purple gives the ball away with 'AGAIN', and the cut lands on Gold holding it while his eyes turn from black to glowing. The turn is clear without sound.",
+    "48.9-50.3 s: the camera dives into the threads of the band and comes out in the warm childhood court. This is the best scene change of the film, and the band was already shown at 7 s.",
+    "0-0.5 s: the ball is knocked straight at the viewer out of Gold's hands, with his worried face behind it. The trouble is there in the first picture."
+  ],
+  "weak": [
+    {
+      "n": 1,
+      "from": 44.5,
+      "to": 46.3,
+      "what": "Straight after the winning basket there is a wide picture with small people: Gold stands with his back to us, lowers one arm and turns around. Red sits, Blue stands. Purple is not in the picture and nobody runs to Gold. The crowd is grey behind the fence and its raised arms are hard to see.",
+      "why": "The whole film works towards this basket, and the reward is the emptiest picture of the last third. The viewer gets the score but no joy, so this is a likely place to leave before the band explains everything.",
+      "fix": "Start this scene closer, on Gold's face from the front as he understands that it went in, and let the crowd behind him jump with clearly brighter light. Then go wide.",
+      "size": "big",
+      "done": {"state": "fixed", "say": "44.4 s starts close on Gold's face: he understands it, his mouth opens to a laugh, then the camera pulls back and both arms go up. Two warm lamps light the crowd behind the fence, it is brighter than before but still grey. Purple is still not in this picture, he comes at 45.8 s."}
+    },
+    {
+      "n": 2,
+      "from": 51.6,
+      "to": 52.7,
+      "what": "The close picture of the band being put on. Gold's two hands are thick shapes with stubby fingers, the lower one bends down like a hook. The band first hangs between the hands without being held, then sits on the wrist, and one forearm covers it while it should be tied.",
+      "why": "This is the answer to the question of the film. For about a second the viewer has to work out which hand belongs to whom instead of feeling that a child gives a present.",
+      "fix": "Show it from a little further away with both children's arms in the picture, let finger and thumb of both of Gold's hands really hold the two ends of the band, and keep his forearm out of the line to the band.",
+      "size": "big",
+      "done": {"state": "fixed", "say": "51.5 to 53 s is now a medium picture with both children, both faces and all of the arms: the band goes over the hand, sits on the wrist, Gold pulls it tight and they look at each other. Second round: the near hand is a fist and stays under the wrist, the far hand on top ties, so the band is visible the whole time and the hook is gone. Still true: the fingers lie at the band and do not really pinch two ends."}
+    },
+    {
+      "n": 3,
+      "from": 57.3,
+      "to": 60,
+      "what": "Back from the memory it is evening again, the score board is dark and both wear no jerseys, although they stood in the lit final a few seconds earlier. Purple bounces the ball on one hand beside Gold, who stands with both hands open at his hips. In the last pictures the ball rises in front of Gold's chin and chest and never reaches his hands.",
+      "why": "The viewer cannot tell whether this is after the final or before it, and the last movement hides part of the hero's face. The loop back to the first picture is a good idea, but the gift of the ball does not read. How much the change of time disturbs is partly a matter of taste.",
+      "fix": "Leave the jerseys on in the scenes from 55.3 s, and let the ball travel at belly height to the middle between Gold's open hands, where it is in the first picture.",
+      "size": "big",
+      "done": {"state": "fixed", "say": "Both keep their jerseys on from 55.1 s to the end, and at 59.3 s Purple pushes the ball low, it travels at belly height and ends between Gold's open hands with his face free. Price: at the loop the jerseys disappear and the ball is a little smaller than in the first picture."}
+    },
+    {
+      "n": 4,
+      "from": 15.75,
+      "to": 16.8,
+      "what": "The violet jersey hangs beside Purple's hip while both his hands are at his belly, then it is suddenly in front of him at the other hand. He throws it to the left. In the next scene he stands with his arms down and faces us while the jersey floats next to his shoulder and grows towards the camera.",
+      "why": "The jersey is the sign that Gold is chosen. Here it seems to move by itself, and violet cloth on a violet person is hard to read on a phone.",
+      "fix": "Put the jersey into one fist from the first picture and keep it there until the throw, and start the next scene with that same arm still stretched out towards the camera.",
+      "size": "big",
+      "done": {"state": "fixed", "say": "From 15.7 s the jersey hangs by its strap from Purple's right fist, away from the body, until he throws it. At 16.5 s the same arm is still out while the cloth flies to us. It is still violet cloth on a violet person, but it no longer lies on the body in the first scene."}
+    },
+    {
+      "n": 5,
+      "from": 48.75,
+      "to": 49.5,
+      "what": "The words 'WHY ME?' stand on Purple's forehead, close to his brow and eye, while only Purple is in the picture. Gold, who asks the question, is not seen.",
+      "why": "Without sound it looks as if Purple asks 'Why me?', which turns the most important question of the film around. The words also cover the face that should react.",
+      "fix": "Keep the cut to Purple until 'me?' has been said, or colour Gold's words in gold and put them above Purple's head or below his chin.",
+      "size": "small",
+      "done": {"state": "fixed", "say": "Gold's words are gold now (WHY ME? and YOU'RE ON MY TEAM) and WHY ME? stands below Purple's chin. Seen in the finished video at 48.9 to 49.4 s. There I also found PICKED ANYBODY on Purple's eyes for a moment after the cut at 48.7 s; these words now end at the cut."}
+    }
+  ],
+  "movement": [
+    {
+      "scene": "open", "who": "R", "at": 0, "code": "JLL",
+      "elbows": "The striking arm lies across Gold's chest with a natural bend and folds back in front of Red; the bend does not change sides.",
+      "hands": "The hand follows the ball as it leaves; after 0.2 s it is mostly hidden behind Gold and Red's own body.",
+      "legs": "Only the thighs are in the row; he turns and steps away while the others move too.",
+      "verdict": "right"
+    },
+    {
+      "scene": "back", "who": "B", "at": 2.1, "code": "XBS",
+      "elbows": "Slightly bent, the bend stays behind the arm while it swings from the shoulder.",
+      "hands": "Closed and calm, they swing past the hip without jumping.",
+      "legs": "The knee bends forward and the lower leg goes back in the step; the feet are outside the row, in the larger pictures the front foot stands.",
+      "verdict": "right"
+    },
+    {
+      "scene": "back", "who": "R", "at": 2.1, "code": "MGV",
+      "elbows": "The far arm bends backwards behind the body, the near one is almost straight; both keep their side.",
+      "hands": "They swing next to the thigh and do not go through the body.",
+      "legs": "A normal walking step, knees bend the right way; he leaves the picture on the right.",
+      "verdict": "right"
+    },
+    {
+      "scene": "away", "who": "R", "at": 3.1, "code": "HTA",
+      "elbows": "The front arm sweeps across the belly and out again with the elbow on the same side.",
+      "hands": "The sweep is readable as 'without him' only with goodwill. When he turns away at about 4.0 s both hands stick out sideways from the hips like flat blades.",
+      "legs": "He stands with feet apart, then turns and steps away; the knees bend correctly.",
+      "verdict": "wrong",
+      "fix": "From 3.9 s the wrists must stay in line with the forearms, with loose closed hands beside the thighs.",
+      "done": {"state": "fixed", "say": "The skin under Red's thick arms was partly tied to the chest and pulled the hands into blades. Now the arm carries it: from 3.8 s both hands are closed and hang beside the hips."}
+    },
+    {
+      "scene": "away", "who": "B", "at": 2.9, "code": "EBA",
+      "elbows": "Both slightly bent outwards and steady, as far as Red's arm leaves them visible.",
+      "hands": "Partly hidden behind Red's hand and forearm.",
+      "legs": "Hidden from the thighs down in most pictures of the row; he hardly gets smaller while he walks away.",
+      "verdict": "cannot tell"
+    },
+    {
+      "scene": "fetch", "who": "G", "at": 4.8, "code": "GTF",
+      "elbows": "The arms stretch down to the ball and bend again when he lifts it, always in the right direction.",
+      "hands": "Both hands close around the ball and stay on it while he gets up.",
+      "legs": "He goes down deep over bent knees and comes up over them; the feet stay where they are.",
+      "verdict": "right"
+    },
+    {
+      "scene": "taps", "who": "G", "at": 5.8, "code": "JPS",
+      "elbows": "The far arm lifts and lowers the hand from a bent elbow that keeps its place.",
+      "hands": "The near hand carries the ball from below all the time, the far hand rises and comes down flat on it.",
+      "legs": "He stands still on both feet, which fits the moment.",
+      "verdict": "right"
+    },
+    {
+      "scene": "pack", "who": "G", "at": 7.9, "code": "ETM",
+      "elbows": "The near elbow goes high behind the back while he lifts the backpack and then comes down; the bend stays on one side.",
+      "hands": "The near hand holds the backpack until it is on his back, then comes to the front. The other hand lets go of the ball. Whether an arm really goes through a strap is not visible.",
+      "legs": "He gets up from a deep bend, the knees work correctly and the feet stay on the ground.",
+      "verdict": "right"
+    },
+    {
+      "scene": "gate", "who": "G", "at": 8.6, "code": "ZRX",
+      "elbows": "Bent and close to the body, unchanged while he walks.",
+      "hands": "They stay at the straps in front of the chest.",
+      "legs": "Alternating steps with the knees bending correctly; the feet are outside the row, but the larger pictures show them stepping.",
+      "verdict": "right"
+    },
+    {
+      "scene": "pick", "who": "R", "at": 10, "code": "ZPB",
+      "elbows": "Almost straight, no wrong bend visible.",
+      "hands": "At the hips the hands are bent sharply outwards and look like dark pointed blades on both sides of the body.",
+      "legs": "He steps forward with a correct knee; the rear foot fades into the mist and seems to be missing.",
+      "verdict": "wrong",
+      "fix": "Turn the wrists back in line with the forearms so the hands hang beside the thighs, and thin out the mist at his feet.",
+      "done": {"state": "fixed", "say": "No blades any more, thinner mist, both feet visible. He also acts now: arms open at 10.5 s, hand on his own chest at 10.9 s, then he holds the hand out to Purple."}
+    },
+    {
+      "scene": "pass", "who": "P", "at": 11.5, "code": "TAT",
+      "elbows": "The near arm swings from the shoulder with a bent elbow that always points backwards.",
+      "hands": "The hand with the band swings forward and back beside the hip and does not touch the body; it passes in front of Red's outstretched arm.",
+      "legs": "Long alternating steps, knees correct, the far leg is in front when the near arm is.",
+      "verdict": "right"
+    },
+    {
+      "scene": "him", "who": "P", "at": 12.4, "code": "MEH",
+      "elbows": "The arm rises from the side over a light bend to a straight arm.",
+      "hands": "It ends as a closed fist towards Gold; a pointing finger cannot be made out.",
+      "legs": "He stands firmly on both feet, a small shift of weight.",
+      "verdict": "right"
+    },
+    {
+      "scene": "him", "who": "G", "at": 13.1, "code": "NRP",
+      "elbows": "The arm comes down from the gate and bends normally.",
+      "hands": "The hand leaves the gate and drops to the hip without a jump.",
+      "legs": "He turns with small steps, the knees bend correctly; he is small and far away.",
+      "verdict": "right"
+    },
+    {
+      "scene": "behind", "who": "G", "at": 14.4, "code": "HCK",
+      "elbows": "The near elbow opens outwards as the hand rises to the chest, a possible movement.",
+      "hands": "The hand goes from the hip to the chest ('me?') and stays there; the other hand lets go of the strap.",
+      "legs": "He turns to the front and stands; only the thighs are in the row.",
+      "verdict": "right"
+    },
+    {
+      "scene": "throw", "who": "P", "at": 15.7, "code": "SHY",
+      "elbows": "The throwing arm stretches out from a bent elbow and stays correct.",
+      "hands": "At first both hands are at the belly and the jersey hangs beside the hip without a visible grip. A tenth of a second later it is on the other side at the other hand.",
+      "legs": "A small step with correct knees, feet on the ground.",
+      "verdict": "wrong",
+      "fix": "Let one fist hold the jersey by the shoulder strap from the first picture, and carry it across the body in a visible arc into the throw.",
+      "done": {"state": "fixed", "say": "The right fist holds the strap from the first picture at 15.7 s, dips for the swing and lets go in the throw at about 16.1 s. The jersey no longer changes sides."}
+    },
+    {
+      "scene": "jersey", "who": "P", "at": 16.6, "code": "NHP",
+      "elbows": "The visible arm hangs slightly bent and does not move.",
+      "hands": "No hand touches or follows the jersey, although he threw it a moment before; the other arm is hidden behind the cloth.",
+      "legs": "He stands still with straight legs while the jersey flies.",
+      "verdict": "wrong",
+      "fix": "Begin the scene with the throwing arm still stretched towards the camera and the weight on the front foot, then let the arm sink.",
+      "done": {"state": "fixed", "say": "At 16.5 s the throwing arm is still stretched out and the weight is on the front foot, then the arm sinks behind the cloth."}
+    },
+    {
+      "scene": "shot", "who": "G", "at": 19.6, "code": "YZC",
+      "elbows": "They bend while he holds the ball and straighten with the shot, always in the right direction.",
+      "hands": "Both hands stay on the ball until it leaves, then the hand stays up after the shot.",
+      "legs": "He goes down in the knees, jumps and lands; correct.",
+      "verdict": "right"
+    },
+    {
+      "scene": "laugh", "who": "R", "at": 22.4, "code": "MYW",
+      "elbows": "One arm stretches out to point, the other is bent over the belly; both directions are possible.",
+      "hands": "The pointing hand is clear. The hand on the belly bends down from the wrist into a long pointed flap instead of lying on the body.",
+      "legs": "He leans back and bends the knees while he laughs, feet on the ground.",
+      "verdict": "wrong",
+      "fix": "Lay the belly hand flat on the body with the wrist straight.",
+      "done": {"state": "fixed", "say": "At 22.4 s the belly hand is a normal hand with a straight wrist and bent fingers on the body, the long flap is gone. The other arm points clearly."}
+    },
+    {
+      "scene": "rebound", "who": "B", "at": 25.1, "code": "KMF",
+      "elbows": "The arms come down from above the head to the chest with naturally bent elbows.",
+      "hands": "Both hands stay on the ball the whole way.",
+      "legs": "He lands in a deep bend, knees forward and hips back, correct.",
+      "verdict": "right"
+    },
+    {
+      "scene": "drive", "who": "P", "at": 27.4, "code": "TZB",
+      "elbows": "The near arm pushes the ball from a bent elbow, the far arm swings; no change of side.",
+      "hands": "The hand meets the ball at the top of the bounce and follows it down.",
+      "legs": "Clear running steps with a high knee and alternating legs.",
+      "verdict": "right"
+    },
+    {
+      "scene": "trail", "who": "G", "at": 28.6, "code": "JKV",
+      "elbows": "Bent in the run, the arms swing alternately from the shoulder.",
+      "hands": "Closed, one in front while the other is behind; one passes close in front of the chest without going into it.",
+      "legs": "Short tired steps that become slower, knees correct.",
+      "verdict": "right"
+    },
+    {
+      "scene": "stop", "who": "P", "at": 30.2, "code": "ZMB",
+      "elbows": "From the dribble into the two-handed hold with bent elbows, always the same side.",
+      "hands": "The near hand takes the ball from the bounce and the second hand joins it.",
+      "legs": "He brakes with a deep knee and stands up again; correct.",
+      "verdict": "right"
+    },
+    {
+      "scene": "taps2", "who": "P", "at": 31.6, "code": "PUN",
+      "elbows": "The tapping arm lies across the body and lifts from the elbow, the bend stays in place.",
+      "hands": "One hand carries the ball from below, the other rises to the shoulder and comes back down to the ball.",
+      "legs": "He stands still on both feet, which fits the held breath.",
+      "verdict": "right"
+    },
+    {
+      "scene": "rush", "who": "R", "at": 35.8, "code": "EGR",
+      "elbows": "Bent, but both arms stay low in front of the belly and hardly swing from the shoulder.",
+      "hands": "Flat and turned sideways like thin blades; one cuts across the knee in the second and third picture.",
+      "legs": "The knees rise and bend correctly and alternate.",
+      "verdict": "wrong",
+      "fix": "Closed fists with straight wrists, and let the arms swing from the shoulder against the legs.",
+      "done": {"state": "fixed", "say": "At 35.8 s he runs with closed fists, straighter wrists and a larger swing, and the body is more upright so that knees and arms have room."}
+    },
+    {
+      "scene": "plant", "who": "R", "at": 38.6, "code": "NAV",
+      "elbows": "The arms go from in front of the body to behind it while he falls; the elbows bend the right way.",
+      "hands": "They reach the floor behind him and support him there; it is fast, but no jump is seen in the closer pictures.",
+      "legs": "Both feet lose the ground, he falls on his seat with bent knees.",
+      "verdict": "right"
+    },
+    {
+      "scene": "walk", "who": "G", "at": 46.3, "code": "DHW",
+      "elbows": "Slightly bent, the arms swing from the shoulder and the bend stays behind.",
+      "hands": "They swing alternately past the hip without going through the body.",
+      "legs": "Even walking steps with correct knees; the feet are only visible in the larger pictures.",
+      "verdict": "right"
+    },
+    {
+      "scene": "taps3", "who": "g", "at": 53, "code": "GVN",
+      "elbows": "The tapping arm lifts from a bent elbow and comes back to the same place.",
+      "hands": "One hand carries the ball from below, the other taps it from above, the same sign as before.",
+      "legs": "He stands still; only the thighs are in the row.",
+      "verdict": "right"
+    }
+  ]
+}

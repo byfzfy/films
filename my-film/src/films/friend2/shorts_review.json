@@ -1,0 +1,40 @@
+{
+ "before": {
+  "frame": { "ok": true, "say": "Yes, when it is drawn as planned: a knife is in a rope, somebody hangs on that rope, somebody calm is cutting it. The risk is Gold's size far below. He must be bright gold against grey-blue fog and stand near the middle; this picture has to be tested at phone size before anything else is built." },
+  "stop": { "ok": true, "say": "First, a rope that carries a person is being cut right now and we can count what is left of it. Second, a best friend is doing it, which everybody can feel. Third, he looks calm, and that does not fit what his hand does." },
+  "question": { "ok": true, "say": "Why does his best friend cut the rope? It opens in the first second. The first half of the answer, the ledge and the lamp, comes at about 0:17, the second half, the rock, at about 0:19.5, and how Blue knew it is only complete when the lamp hangs on his hook again at about 0:26.5." },
+  "leave": {
+   "ok": true,
+   "say": "Three places. From 0:03 to 0:13 nobody speaks after the scream and the same rescue goes on. At 0:13.9 a line could repeat what is already clear. From 0:20.6 on the danger is over and nine seconds are left.",
+   "lines": ["s2", "s3", "s4"],
+   "done": "0:03 to 0:13: every picture shows the edge from another side, with a strand less or a longer crack, and at 0:07 the rescue seems to work before it gets worse. 0:13.9: the line does not call Blue a traitor again but says something new, that he does not look at Gold. 0:20.6: Blue comes down within about two seconds instead of a long look round, and the hook, which was empty since the start, still has to be explained."
+  },
+  "needed": { "ok": true, "say": "Yes. The first line says who does it, which no picture can show. 'Hold on!' makes Red the good one. 'He won't even look at you' turns the viewer against Blue and sends the eye to where he looks. The last two sentences are the person's ending and tell the feeling, not the trick.", "cut": ["The rock was already breaking.", "You fall. This is how it ends.", "They were pulling you towards it.", "He had climbed down alone."] },
+  "scene": { "ok": true, "say": "Knife: the friend is lost. Rescue: there is hope, and we know what the rope hangs on. Pull: the crack grows. Gold rises: he is nearly saved. Blue's knees and hook: something about him is odd. Crack all round: time is up. The look: he seems cold. Snap: everything is lost. Ledge and lamp: he lives. Rock: he would have died. Heads and rope end: all are safe, and the cut was the rescue. Blue climbs down: he knew the way. Hook: it was his lamp. Hand: they are friends." },
+  "payoff": { "ok": true, "say": "The first sentence says the best friend cut the rope, the last one says what he did before that. The rope is really cut and Gold really falls, so nothing is taken back, and the rock comes down big through the exact place. The weak point is that the landing comes a little after the middle, so the rock and the hook must each still add something." },
+  "again": { "ok": true, "say": "The second time one sees the warm light under Gold in the very first picture, the empty hook and the snow on Blue's knees, and understands that he looks past Gold because he is aiming for the ledge. The offered hand of the last picture runs into the knife hand of the first. Whether that makes people watch twice is our hope, not a measurement." }
+ },
+ "after": {
+  "frame": {"ok": true, "say": "0.0 s, seen as one large picture: a calm blue man cuts a rope, a small golden one hangs screaming under it, a light glows below. Who, where and what is wrong can be seen without sound. No stranger has been asked."},
+  "second": {"ok": true, "say": "0.0 to 1.2 s: the blade moves from the first picture on, the words stand there at once, the first word comes at 0.15 s, and a strand bursts at 1.15 s. No flash, no dark start, no rewind."},
+  "pauses": {"ok": true, "say": "3.2 to 13.9 s: every picture shows a new crack, falling stones or a strand less. 15.1 to 23.0 s: snap, fall, ledge, rock and the two above; the person asked for silence there. The sound was not heard, only looked at in pictures."},
+  "confusing": {"ok": true, "say": "18.9 to 20.0 s was the unclear place; now the rock comes down beside the lamp, where he hung, with a thick rope round it. No picture is without Gold, Blue, the rope or the rock. No person and no Gemini has retold the film."},
+  "middle": {"ok": true, "say": "7 to 9 s: he rises and hopes. 10 s: Blue looks at the rock. 13.2 s: the crack is closed. 16.0 s: the snap. The reason is only seen at 18.3 to 19.6 s, and nothing says it before."},
+  "captions": {"ok": true, "say": "Seen in the preview pictures: no caption covers a face or a working hand; at 26.4 to 27.4 s the words lie on Blue's chest. HOLD ON! at 2.7 s stands in the sky over the heads by calculation, because the new pictures and the words have not been seen together yet. LOOK AT YOU ends with the cut at 14.9 s."},
+  "payoff": {"ok": true, "say": "The rope is cut at 16.0 s, just after half time, the rock answers why at 19.5 s, the lamp on the hook answers how at 26.4 s, and at 29.0 s the two hands close."},
+  "loop": {"ok": true, "say": "29.0 to 29.8 s has the same camera as 0.0 s: Blue above, Gold's arm up to him. The place changes from the ledge to the edge, so it is a cut with a meaning, not an invisible join. The program says that the song jumps there. No end card, no question."}
+ },
+ "weak": [
+  {"n": 1, "state": "fixed", "why": "The camera now pushes in from 2.6 to 3.7 s, from all four to the crack and the two who pull."},
+  {"n": 2, "state": "left", "why": "Few words are wanted. The pictures carry it: every one shows new damage. In boots the crack is now in the picture, and in rise bigger stones fall past Gold while he begins to smile."},
+  {"n": 3, "state": "left", "why": "The person asked for silence while he falls. Snap, landing, lamp, rock and the two above follow each other without a gap, and the fall and the rock are clearer now."},
+  {"n": 4, "state": "fixed", "why": "The story went on after the last word but was not finished. Now the hands close at 29.0 s, so the last 2.6 s tell something."}
+ ],
+ "found": [
+  {"at": 4.6, "what": "Close at the boots: no damage could be seen, although every view of the edge should show some.", "state": "fixed", "why": "The camera takes in the side of the rock, its crack grows there and stones fall."},
+  {"at": 8.0, "what": "Gold in the air: the edge itself is not in the picture, only a few crumbs told of the damage.", "state": "fixed", "why": "Bigger stones fall past him. The edge is still not seen here; the closer view of his hope is worth more."},
+  {"at": 21.0, "what": "Two small heads far above, much empty wall, Gold low in the picture.", "state": "left", "why": "It is a breath after the blow and shows that both are safe. It lasts 1.1 s."},
+  {"at": 25.3, "what": "Blue is cut off at the left edge while he takes the lamp.", "state": "left", "why": "His face, his hand and the lamp are free, and Gold needs the right side."}
+ ],
+ "uses": ["idea-with-a-payoff", "picture-tells-the-hook", "one-short-clear-hook", "thrill-before-teaching", "take-the-move-not-the-story", "keep-the-promise-in-full", "let-it-go-wrong"]
+}

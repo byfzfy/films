@@ -1,0 +1,116 @@
+{
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "Channel read today: 1,410 subscribers, 28,365 views in the last 28 days. In 14 of our Shorts 52.5% stayed on average (Studio, read by hand 2026-12-21 and 2026-12-22): the best open on something already happening, the worst (Bridge 34.2%, Flood 43.0%) open on a flash and a rewind card.",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "The search box offers 'motivation discipline obsession stickman animation'. The daily Google Trends list holds nothing that fits this story. One free web search on 2026-12-24 found no stickman film about a lost streak; that is not proof that there is none.",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "880 videos of 24 channels were compared by a program. Starting again and being laughed at are watched in this style: MindFrame 'He Wasn't Better. He Just Started Again.' 11,502,083 views since 2026-12-19, 'They Laughed. He Kept Going.' 9,200,041 since 2026-12-03, Day One 'DISCIPLINE' 7,686,622 since 2026-09-27. Our notes also warn: rows of training scenes with no question were MindFrame's weakest form (middle 0.16M, 4 films).",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "what": "Not used. 4 credits left, a question costs 5. New ones come on 2027-01-15.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "Only our own devices were saved: 62.2% of the views come from phones, 19.23% from TV. It says nothing about this idea.",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "The golden 100 bursts into pieces, and every flying piece carries one of the days: the five memories play inside the shards, until one of them, the broken streetlamp on Day 1, sends him back up the hill.",
+   "total": 9,
+   "why": "WINS. It is the director's story complete, and it solves its one weak spot: the memories need no rewind and no card, because they are inside the thing that just broke. The broken lamp is planted in the first memory, comes back in his hand at the bin, and turns the ending round."
+  },
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "The same story in plain order: the counter breaks, then straight cuts to Day 1, 20, 50, 80 and 100, the lost morning, the comeback.",
+   "total": 8,
+   "why": "True to the text and simple to follow. Loses because the jump from the bedroom to Day 1 feels like a rewind, and a row of training scenes was the weakest form on the channel we studied."
+  },
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "Everything on the hill in one climb: each stretch of the road is another day, and the counter breaks at the top.",
+   "total": 6.5,
+   "why": "One place and one movement, beautiful to track. Loses because the bed, the alarm, the friends and the bin have no place on a hill, and the director asked for all of them."
+  },
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "The picture is split all the way: on the left he runs on Day 1, on the right he runs today, until both halves meet at the lamp.",
+   "total": 6.5,
+   "why": "The proof that he got better is always visible. Loses because it gives the ending away in the first seconds, and two small pictures weaken the comeback on a phone."
+  },
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "Told from the shoes: we stay near the ground and see a hundred days only through a pair of shoes that wears out and nearly lands in the bin.",
+   "total": 7,
+   "why": "Original and full of feeling, and its best part (worn shoes as the clock) goes into the winner. Loses because the golden body, the shadow and the big run would hardly be seen."
+  },
+  {
+   "id": "",
+   "title": "You Lost Your 100-Day Streak. Now What?",
+   "line": "A duel with the violet shadow: it holds the broken 100 and gives it back only if he beats it to the summit.",
+   "total": 6,
+   "why": "Clear stakes from the first picture. Loses because then he wins the number back, and the point of the story is that he does not need it. It is also close to our own shadow films."
+  }
+ ],
+ "choice": {
+  "id": "",
+  "title": "You Lost Your 100-Day Streak. Now What?",
+  "line": "FORMAT, as the person wrote it: an upright YouTube Short, 1080x1920, real 60 fps, 40 to 50 seconds. Not a wide film of several minutes. STORY: a golden runner's 100-day streak bursts, and each golden shard carries one day: he collapses at a broken streetlamp (1), takes his shoes instead of the snooze button (20), puts the controller down (50), trains and rests in worn shoes (80), stands on the summit at sunrise (100). Then one slept-through alarm. At the bin his hand closes round the shoes because the last shard shows the lamp. On the drop his foot hits the wet road, the shadow stays behind, and he runs past the lamp and past his own exhausted Day 1 self.",
+  "type": "motivation",
+  "first_line": "You worked a hundred days for this. And yesterday, you lost it.",
+  "first_frame": "Dark bedroom, upright picture. A huge glowing golden 100, the words DAY STREAK under it, is already breaking apart and its pieces fly toward the camera. Under it a golden stick figure is falling to his knees beside his worn running shoes. Behind him stands a much taller dark violet hooded shadow that slowly begins to smile. As his knees hit the floor, the number slams into a red 0.",
+  "trap": "The number is 0, and the shadow has a fair argument: \"You have to start all over.\" He believes that everything he built was in that number, so the shoes go to the bin.",
+  "twist": "He reaches the same hill, lamp, wet road and camera position as on Day 1, where he once collapsed. His see-through past self still lies there and looks up in disbelief while he runs past with ease. Only then does his counter appear: DAY 1. The number began again, but the legs, the lungs and the habit are still his.",
+  "last_line": "Your streak started over. You didn't.",
+  "why": "It keeps the director's title, opening, five days, failure, comeback, twist and all spoken lines, and adds one idea: the memories live inside the broken pieces, so the opening is never left through a rewind. It is readable without sound (something golden breaks, somebody falls), one question stays open (did he lose everything?), and the last foot landing throws up gold that becomes the bursting 100 of the first picture.",
+  "for_the_next_steps": {
+   "format_conflict": "want.json still says kind long and 240 seconds, while the person's text says upright Short of 40 to 50 seconds. The person's text decides. This step may write only idea.json, so the setting must be changed before the story and the scenes are made, otherwise the film is planned wide and long. Honest price: a Short in the feed adds no qualified watch hours.",
+   "music_suggestion": "Not run or measured yet. The song's quiet part before its second drop (film time 48.06 to 56.07 in MUSIC.md, energy 0.70, then 0.97) fits the shoes and the held breath better than the start of the song. With score.json {\"parts\": [{\"at\": 0, \"play\": 26.07}]} the calm part should lie at about 22 to 30 s and the drop at about 30.0 s, and a length of about 48 s would end on a bar. MUSIC.md lists 16.02 s as the strongest drop, so run studio/tools/music_fit.py afterwards and check which drop bestdrop() returns, the exact times and the loop.",
+   "rough_order": "About 0 to 4 s the break, 4 to 18 s five shards, 18 to 22 s the slept-through alarm, the zero and the bin, 22 to 30 s the shoes and the start position in the rain, 30 s the drop, 30 to 41 s the run without a voice, 41 to 48 s the lamp, DAY 1, the last line and the last landing.",
+   "must_be_built": [
+    "Detailed running shoes, worn on the feet, held in the hand, new and worn out: none were found in the people file of the stick engine.",
+    "The smile and the glowing eyes: the engine has small eyes and brows that a film can switch on. No mouth was found in it.",
+    "The see-through past self: no transparent figure was found.",
+    "The bedroom, the wet street and the mountain exist. The hill with its city below, the broken streetlamp, the bin and the friends' warm room have to be made or added.",
+    "The bursting 100 with days inside its pieces, the pressure wave on the ground and the splash from a shoe."
+   ],
+   "look_notes": [
+    "Shadow: near-black violet body with a hood and violet light from behind, as the person asked, but no glowing outline, so it does not become another channel's black glowing figure.",
+    "Summit at sunrise: Day One Films also has a hill at sunrise. Ours needs its own picture: the city below, the lamp halfway down, the counter.",
+    "The meeting with the past self is not a race. MindFrame has a race against a grey yesterday.",
+    "No white flash at the start and no card that says earlier. The day numbers sit inside the pictures."
+   ],
+   "rights": "CRUSH TEKK (silver seraph) is a released track. YouTube may claim or block the video, and nobody here can confirm the rights. The person asked to be warned about this."
+  }
+ }
+}

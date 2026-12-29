@@ -1,0 +1,56 @@
+{
+  "file": "C:\\Users\\gabri\\OneDrive\\Escritorio\\films\\my-film\\out\\review\\phonk_v2.mp3",
+  "steps": [
+    {
+      "step": "preflight",
+      "ok": true,
+      "size": 961580,
+      "duration_s": 30,
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 2
+      }
+    },
+    {
+      "step": "stage#1",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797197284712/phonk_v2.mp3",
+      "bytes": 721649
+    },
+    {
+      "step": "receipt#1",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 30
+    },
+    {
+      "step": "stage#2",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797197290227/phonk_v2.mp3",
+      "bytes": 721649
+    },
+    {
+      "step": "receipt#2",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 30
+    },
+    {
+      "step": "stage#3",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797197295376/phonk_v2.mp3",
+      "bytes": 721649
+    },
+    {
+      "step": "receipt#3",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 30
+    }
+  ],
+  "received": false
+}

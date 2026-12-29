@@ -1,0 +1,53 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, two feet stood still while the water sank. Now the shoe leaves the upper step at about 28.5 s, lands one step lower at about 28.7 s, and the water drops away right after it in the same picture, so cause and effect are seen together. Still weak: the pointing is a thick arm behind the bars that ends at the gate post, and the pale line on the wall is thin, so a stranger will not see what he points at. New side effect: at about 25.7 to 25.9 s, right after the cut to the gate, the water still falls a little around the brother, although nobody steps down there any more."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, the shoe hung in the air under 'FASTER' until the cut. Now he bends his knees and lifts the foot under 'SO YOU CLIMB', it lands at about 18.3 s on 'FASTER', and the water jumps up around the brother at once. From 18.4 to 19 s only his arm still swings. In the close picture after the cut the next foot leaves the lower step right away. There, at about 19.1 to 19.25 s, the knee cuts into the corner of the upper step and leaves a small jagged edge. At the cut at about 20.3 s the water at the gate stands low again before it rises; that was there before the repair too."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "The wide empty opening beside the boy is gone: a bar now stands in it, and in the front views four bars are spread over the whole gate. Only an arm fits through, so the question why he does not climb out is answered. The hands lie in the gaps in the pictures I saw; the raised hand at 25.7 to 27.2 s is now partly behind the new bar."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "The cross face is gone: he looks frightened or worried from 2.9 to 7.2 s. The second picture, from about 5.1 s, is seen from the other side, with one arm stretched away and a wave with spray at the gate, so it no longer repeats the first. Still weak: one bar covers one of his eyes at about 4.3 to 4.6 s, and after his push at about 4.3 s the gate stays a hand's width away from its post until the cut, under the word 'TRAPPED'. The gap was there before too, but it is a little wider now."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, the brothers shrank into the lower left corner, the little one was cut by the edge, and the film ended on a brick wall. Now both stay whole and clearly larger until the last picture, with the lowest dry steps beside them. The bell is no longer seen, and the upper half of the picture is still plain wall. The little one's hand comes very close to the left edge at about 43.4 s, but it is not a disturbing cut."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "climb",
+   "who": "You",
+   "at": 17.6,
+   "code": "VMX",
+   "elbows": "The near elbow bends with the forearm forward and up while the elbow stays behind the body; the bend is on the same side in every picture. The whole arm swings from the shoulder, forward and then back. The far elbow is mostly hidden behind the body.",
+   "hands": "The near hand rises from the hip to the chest and goes back past the hip without a jump and without a change of shape. The far hand comes forward when the near one goes back. The near arm goes back while the near leg comes up in front, which is right.",
+   "legs": "The near knee bends the right way, the foot lifts and lands flat on the next step at about 18.3 s. In the larger pictures of 17.6 to 18.4 s the other shoe stays on the lower step the whole time while the near one is in the air; he no longer stands on nothing.",
+   "verdict": "right"
+  },
+  {
+   "scene": "climb",
+   "who": "Bro",
+   "at": 18.2,
+   "code": "TYE",
+   "elbows": "Hidden behind the hands and sleeves, because the arms point at the camera. No bend to the wrong side is visible.",
+   "hands": "The hand on the right of the picture sinks when the water jumps up and rises again at the end, step by step and without a jump. The hand on the left tips down, so that mostly the white sleeve is seen above the water, and shows again in the last pictures. Neither goes through the body.",
+   "legs": "Under water.",
+   "verdict": "cannot tell"
+  }
+ ],
+ "say": "All five repairs can be seen by a stranger and none made its moment worse; what remains is the unclear pointing, a small fall of the water at about 25.8 s without a step, and a knee that cuts into the stone for a moment at about 19.2 s."
+}

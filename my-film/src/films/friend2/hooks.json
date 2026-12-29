@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement. Form chosen: one hero, one friend, one place, told straight through without a jump in time. Two other forms were tried and left: Blue's climb shown first (then there is no betrayal and no question) and four lanes for the four friends (the rope would be cut into pieces and there is no contest). Line and picture of h1 are the person's own; the other four are real alternatives to compare it with.",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "Your best friend just cut your rope.",
+   "frame": "Upright, looking down past the edge of a cliff in a snowstorm. Close and big in the upper half: a knife blade halfway through a taut rope, the cut strands standing off, and right behind it Blue's calm face. The rope runs straight down to Gold, far below, mouth wide open, one arm reaching up. Under his feet a small warm light glows in the fog. No title.",
+   "camera": "A slow push down along the rope from the blade to Gold, because the way from the knife to the one who hangs on it is the whole problem.",
+   "sound": "The dry creak of a rope under load and wind. At about 1.2 s the first strand snaps.",
+   "problem": "The rope that holds a person is being cut, by somebody who is calm about it.",
+   "question": "Why does his best friend do that?",
+   "stay": "A friend does the worst thing possible and shows no anger. People want to see whether Gold falls, and what is behind that calm face.",
+   "weakness": "Blade, face, Gold and light are four things in one tall picture. Blade and face must be by far the biggest, and Gold must stand out against the fog, or he is only a dot on a phone.",
+   "scores": { "firstframe": 9, "conflict": 10, "curiosity": 10, "emotion": 9, "movement": 7, "mute": 9, "reason": 9, "payoff": 10 }
+  },
+  {
+   "id": "h2",
+   "line": "Three friends hold your rope. One of them has a knife.",
+   "frame": "Wide from the side: a huge rock on the edge, the rope round it, Red and Purple leaning back and pulling, Blue kneeling at the edge with something shining in his hand, Gold hanging below in the storm.",
+   "camera": "Runs along the rope from the pulling hands to the knife, because the rope joins all four.",
+   "sound": "Boots digging into snow, two people groaning.",
+   "problem": "One of the helpers is not helping.",
+   "question": "Which of them, and what for?",
+   "stay": "Everybody and everything is explained in one picture.",
+   "weakness": "Four small figures and a tiny knife. On a phone it looks like a normal rescue, and the bad thing has not happened yet.",
+   "scores": { "firstframe": 6, "conflict": 6, "curiosity": 8, "emotion": 5, "movement": 7, "mute": 5, "reason": 7, "payoff": 9 }
+  },
+  {
+   "id": "h3",
+   "line": "You're falling. And your best friend is still holding the knife.",
+   "frame": "From above: Gold falls backwards into white fog, both arms up, the loose rope curling above him. At the top edge of the picture a blue hand with a knife.",
+   "camera": "Falls after him, because he is the one we are afraid for.",
+   "sound": "A snap, then only rushing air.",
+   "problem": "He falls and nobody can help any more.",
+   "question": "Does he survive, and why did his friend do it?",
+   "stay": "The strongest movement of the whole film is in picture 0.",
+   "weakness": "It spends the turn at once. The landing comes half a second later, so the film would either be over or have to jump back in time, which our rules forbid.",
+   "scores": { "firstframe": 8, "conflict": 10, "curiosity": 8, "emotion": 8, "movement": 10, "mute": 8, "reason": 6, "payoff": 5 }
+  },
+  {
+   "id": "h4",
+   "line": "Everyone is pulling you up. That's the problem.",
+   "frame": "From low on the edge: the crack in the huge rock is close and big and snow trickles out of it. Behind it Red and Purple pull with their backs to it. The rope lies across the rock.",
+   "camera": "Follows the crack until it reaches the rope, because the rock is the real enemy.",
+   "sound": "Stone grinds, a deep crack.",
+   "problem": "The thing that holds the rope is breaking.",
+   "question": "When will they notice?",
+   "stay": "We know something the people in the picture do not know.",
+   "weakness": "It tells the secret. When the rock is the danger from the start, Blue is never a traitor and the twist is gone. Gold is not in the picture either.",
+   "scores": { "firstframe": 6, "conflict": 7, "curiosity": 6, "emotion": 3, "movement": 6, "mute": 6, "reason": 6, "payoff": 3 }
+  },
+  {
+   "id": "h5",
+   "line": "He looked right past you. Then he took out a knife.",
+   "frame": "Straight up from Gold's place: his own hand on the rope in front, high above three heads over the edge in blowing snow. Two look down at us. The blue one looks at something beside us.",
+   "camera": "Shakes and turns a little with the swinging rope, because we hang there ourselves.",
+   "sound": "Our own fast breath, wind, a far voice.",
+   "problem": "The friend does not look at the one he should save.",
+   "question": "What is he looking at?",
+   "stay": "One is inside Gold at once, and the look is strange.",
+   "weakness": "Three tiny heads against a bright sky, the knife is not there yet, and the danger sits only in the words. It also points straight at the light that nobody should mention.",
+   "scores": { "firstframe": 5, "conflict": 6, "curiosity": 9, "emotion": 8, "movement": 6, "mute": 4, "reason": 7, "payoff": 7 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only one in which the deed, the one who does it and the one who pays for it stand in picture 0 together, and it still keeps the reason secret: the light is there, but nothing points at it. The last picture can run straight into it. h2 is too small and too early, h3 uses up the turn, h4 gives the secret away, h5 needs the words to be understood. It is also the person's own line and picture."
+}

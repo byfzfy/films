@@ -1,0 +1,116 @@
+{
+ "rounds_asked": 6,
+ "rounds_ok": 6,
+ "rank": {
+  "o-basket.png": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   3
+  ],
+  "Cover-n-basket-why.png": [
+   2,
+   3,
+   2,
+   3,
+   3,
+   2
+  ],
+  "Cover-n-basket-notyou.png": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "rounds": [
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "Cover-n-basket-why.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Biggest text at phone size; reads as sharp dialogue that links all three characters and creates instant conflict and curiosity.",
+   "last": "More words to scan and feels explanatory rather than dramatic, with less immediate emotional tension than the other two."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png",
+    "Cover-n-basket-why.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Shortest, largest text at phone size; reads as live dialogue matching the pointing gesture and instantly sells the conflict.",
+   "last": "'WAIT...' wastes the top line as generic filler, and 'WHY HIM?' feels vaguer and less punchy than the other two."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "Cover-n-basket-why.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM.",
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Punchiest, largest text; directly matches pointing past angry red to shy yellow, creating instant conflict and curiosity.",
+   "last": "Top line feels cramped near the edges and reads more like a summary caption than an urgent hook."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png",
+    "Cover-n-basket-why.png"
+   ],
+   "text": {
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM.",
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Direct conflict matches the pointing gesture and all three expressions immediately, with huge, punchy lettering that reads best at phone size.",
+   "last": "Opens with filler word 'WAIT...' and smaller letters, giving less story context and weaker punch than the other two options."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png",
+    "Cover-n-basket-why.png"
+   ],
+   "text": {
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Punchy dialogue links all three characters instantly, with huge yellow text matching the pointed-at underdog and creating immediate tension.",
+   "last": "Starting with filler 'WAIT...' feels more generic and gives less story context than the direct confrontation or first-pick hook."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "Cover-n-basket-why.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-why.png": "WAIT... WHY HIM?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Three huge, punchy words match the pointing gesture and angry red figure, creating instant drama and curiosity at phone size.",
+   "last": "Clipped phrasing feels less dramatic and more literal, with slightly smaller text and a weaker curiosity gap than the other two."
+  }
+ ]
+}

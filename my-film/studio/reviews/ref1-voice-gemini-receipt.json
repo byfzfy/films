@@ -1,0 +1,57 @@
+{
+  "file": "D:\\studio\\tmp\\refs\\ref1.wav",
+  "steps": [
+    {
+      "step": "preflight",
+      "ok": true,
+      "size": 1712764,
+      "duration_s": 53.52,
+      "stream": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "16000",
+        "channels": 1
+      }
+    },
+    {
+      "step": "stage#1",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797640873607/ref1.mp3",
+      "bytes": 1285950
+    },
+    {
+      "step": "receipt#1",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 53.52
+    },
+    {
+      "step": "stage#2",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797640881202/ref1.mp3",
+      "bytes": 1285950
+    },
+    {
+      "step": "receipt#2",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 53.52
+    },
+    {
+      "step": "stage#3",
+      "ok": true,
+      "staged": "D:/studio/review_stage/1797640887929/ref1.mp3",
+      "bytes": 1285950
+    },
+    {
+      "step": "receipt#3",
+      "ok": false,
+      "answer": "CANNOT_HEAR",
+      "est_duration": null,
+      "true_duration": 53.52
+    }
+  ],
+  "model": "default",
+  "received": false
+}

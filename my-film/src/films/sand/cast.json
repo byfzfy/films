@@ -1,0 +1,71 @@
+{
+ "prefix": "snd",
+ "lines": [
+  {
+   "id": "n201",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "Quicksand. And the tide is coming in."
+  },
+  {
+   "id": "b202",
+   "role": "twin",
+   "emotion": "fear",
+   "text": "Help! Help! Help!"
+  },
+  {
+   "id": "b203",
+   "role": "scout",
+   "emotion": "happy",
+   "text": "I never sink."
+  },
+  {
+   "id": "b204",
+   "role": "you",
+   "emotion": "calm",
+   "text": "Stop moving."
+  },
+  {
+   "id": "b205",
+   "role": "doc",
+   "emotion": "calm",
+   "text": "Wake me up later."
+  },
+  {
+   "id": "b206",
+   "role": "twin",
+   "emotion": "fear",
+   "text": "It's pulling me down!"
+  },
+  {
+   "id": "b207",
+   "role": "scout",
+   "emotion": "fear",
+   "text": "This is fine. This is fine."
+  },
+  {
+   "id": "b208",
+   "role": "you",
+   "emotion": "determined",
+   "text": "Lean back. Slowly."
+  },
+  {
+   "id": "b209",
+   "role": "doc",
+   "emotion": "warm",
+   "text": "Huh? What did I miss?"
+  },
+  {
+   "id": "b210",
+   "role": "twin",
+   "emotion": "fear",
+   "text": "Is that a crab?"
+  },
+  {
+   "id": "b211",
+   "role": "scout",
+   "emotion": "fear",
+   "text": "Not my crown!"
+  }
+ ]
+}

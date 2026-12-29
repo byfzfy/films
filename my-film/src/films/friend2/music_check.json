@@ -1,0 +1,158 @@
+{
+ "ok": true,
+ "sync": "auto",
+ "song": "fcb507fd6971",
+ "beat": true,
+ "cuts": {
+  "n": 19,
+  "on": 19,
+  "share": 1.0,
+  "bars": 0.58,
+  "chance": 0.19,
+  "as_good_by_luck": 0.0,
+  "dice": 2e-14,
+  "need": 0.4
+ },
+ "drop": {
+  "want": 16.035,
+  "got": 16.033,
+  "by": "blow",
+  "off_ms": -2
+ },
+ "slow": [
+  [
+   15.48,
+   16.05
+  ]
+ ],
+ "hits": {
+  "n": 8,
+  "on": 8,
+  "chance": 0.2
+ },
+ "end": {
+  "on_bar": true,
+  "loops": false,
+  "off_ms": -13,
+  "want": 29.78
+ },
+ "chance": 0.19,
+ "moments": {
+  "n": 4,
+  "on": 4,
+  "chance": 0.07,
+  "list": [
+   {
+    "t": 1.145,
+    "scene": "open",
+    "kind": "hit",
+    "who": "Gold",
+    "what": "The first strand bursts on the blade, Gold drops a hand's width",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 10.867,
+    "scene": "strand",
+    "kind": "decision",
+    "who": "Blue",
+    "what": "The second strand bursts, one is left",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 13.733,
+    "scene": "he",
+    "kind": "loss",
+    "who": "Blue",
+    "what": "From Gold's place: Blue looks past us",
+    "big": 2,
+    "on": "a bar",
+    "off_ms": -10,
+    "ok": true,
+    "chance": 0.08
+   },
+   {
+    "t": 16.046,
+    "scene": "snap",
+    "kind": "turn",
+    "who": "Blue",
+    "what": "The last strand bursts on the drop, Gold falls",
+    "big": 3,
+    "on": "the drop",
+    "off_ms": 11,
+    "ok": true,
+    "chance": 0.05
+   },
+   {
+    "t": 16.6,
+    "scene": "land",
+    "kind": "reveal",
+    "who": "Gold",
+    "what": "Feet hit the hidden ledge, Blue's lamp stands beside Gold",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 19.473,
+    "scene": "rock",
+    "kind": "hit",
+    "who": "Gold",
+    "what": "The rock strikes the wall exactly where Gold was hanging",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 22.9,
+    "scene": "climb",
+    "kind": "reunion",
+    "who": "Blue",
+    "what": "Blue climbs down out of the fog without a word",
+    "big": 2,
+    "on": "a bar",
+    "off_ms": -8,
+    "ok": true,
+    "chance": 0.08
+   },
+   {
+    "t": 26.906,
+    "scene": "hook",
+    "kind": "calm",
+    "who": "Blue",
+    "what": "Click: the lamp is back on the empty hook",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 27.5,
+    "scene": "hand",
+    "kind": "reunion",
+    "who": "Blue",
+    "what": "The first picture again, now Blue holds out an open hand",
+    "big": 2,
+    "on": "a new phrase",
+    "off_ms": 11,
+    "ok": true,
+    "chance": 0.08
+   }
+  ]
+ },
+ "faults": [],
+ "made_from": "5db11111210f",
+ "note": "Measured on the plan, before drawing. music_verify.py measures the finished video."
+}

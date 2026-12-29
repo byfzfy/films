@@ -1,0 +1,67 @@
+{
+ "title": "Test of the forms",
+ "segments": [
+  {
+   "id": "p1",
+   "who": "Pip",
+   "mood": "happy",
+   "lines": [
+    "Look what I found for you!"
+   ]
+  },
+  {
+   "id": "p2",
+   "role": "narrator",
+   "mood": "calm",
+   "lines": [
+    "He did not know that it would change everything."
+   ]
+  },
+  {
+   "id": "p3",
+   "who": "Bo",
+   "mood": "calm",
+   "lines": [
+    "Wait for me, little one."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "come",
+   "seconds": 4,
+   "lines": [
+    "p1"
+   ],
+   "picture": "picture of come"
+  },
+  {
+   "key": "think",
+   "seconds": 3.5,
+   "lines": [
+    "p2"
+   ],
+   "picture": "picture of think"
+  },
+  {
+   "key": "steps",
+   "seconds": 5,
+   "lines": [
+    "p3"
+   ],
+   "picture": "picture of steps"
+  },
+  {
+   "key": "leap",
+   "seconds": 3.5,
+   "lines": [],
+   "picture": "picture of leap"
+  },
+  {
+   "key": "hug",
+   "seconds": 4,
+   "lines": [],
+   "picture": "picture of hug"
+  }
+ ]
+}

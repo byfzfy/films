@@ -1,0 +1,33 @@
+{
+ "parts": {
+  "0": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w10_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 5.19,
+     "loud": 6.51,
+     "pace": 164
+    },
+    {
+     "file": "w10_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 5.69,
+     "loud": 7.01,
+     "pace": 135
+    },
+    {
+     "file": "w10_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 5.07,
+     "loud": 6.63,
+     "pace": 149
+    }
+   ],
+   "chosen": "w10_t2"
+  }
+ },
+ "heard": false
+}

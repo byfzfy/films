@@ -1,0 +1,703 @@
+{
+ "about": "Which files hold what the studio knows, and one plain sentence for every skill. Used by the website and by `node studio/web/cli.mjs brief|learn`. Lessons themselves live in studio/knowledge/lessons.json.",
+ "categories": [
+  {
+   "id": "shorts",
+   "name": "YouTube Shorts Mastery",
+   "files": [
+    "research/shorts-mastery/NOTES.md",
+    ".claude/skills/shorts-retention-strategy/SKILL.md"
+   ]
+  },
+  {
+   "id": "animation",
+   "name": "Animation mastery",
+   "files": [
+    "studio/knowledge/EDITING_TECHNIQUES.md",
+    ".claude/skills/advanced-character-animation/SKILL.md",
+    ".claude/skills/character-rigging/SKILL.md"
+   ]
+  },
+  {
+   "id": "acting",
+   "name": "Character acting",
+   "files": [
+    ".claude/skills/facial-animation/SKILL.md",
+    ".claude/skills/emotional-voice-direction/SKILL.md",
+    ".claude/skills/lip-sync/SKILL.md"
+   ]
+  },
+  {
+   "id": "characters",
+   "name": "Character design",
+   "files": [
+    "CHARACTER_BIBLE.md",
+    ".claude/skills/character-design/SKILL.md"
+   ]
+  },
+  {
+   "id": "camera",
+   "name": "Cinematography",
+   "files": [
+    ".claude/skills/cinematic-camera/SKILL.md",
+    ".claude/skills/professional-film-director/SKILL.md"
+   ]
+  },
+  {
+   "id": "composition",
+   "name": "Composition",
+   "files": [
+    ".claude/skills/shot-composition/SKILL.md"
+   ]
+  },
+  {
+   "id": "blocky",
+   "name": "Roblox Style",
+   "files": [
+    "studio/blender/blocky/README.md",
+    "research/roblox-style/PROGRESS.md",
+    "research/roblox-style/COMPETITORS.md"
+   ]
+  },
+  {
+   "id": "environments",
+   "name": "3D environments",
+   "files": [
+    ".claude/skills/environment-design/SKILL.md",
+    "research/studio-upgrade/creators/ricks-rooms.md"
+   ]
+  },
+  {
+   "id": "lighting",
+   "name": "Lighting",
+   "files": [
+    ".claude/skills/cinematic-lighting/SKILL.md"
+   ]
+  },
+  {
+   "id": "effects",
+   "name": "Effects",
+   "files": [
+    ".claude/skills/cinematic-vfx/SKILL.md"
+   ]
+  },
+  {
+   "id": "story",
+   "name": "Storytelling",
+   "files": [
+    "studio/knowledge/STORYTELLING_RULES.md",
+    "studio/knowledge/NEXT_VIDEO.md",
+    ".claude/skills/viral-story-formula/SKILL.md",
+    ".claude/skills/cinematic-screenwriting/SKILL.md"
+   ]
+  },
+  {
+   "id": "psychology",
+   "name": "Audience psychology",
+   "files": [
+    ".claude/skills/hook-lab/SKILL.md",
+    ".claude/skills/viral-story-formula/SKILL.md"
+   ]
+  },
+  {
+   "id": "swipe",
+   "name": "Anti-swipe techniques",
+   "files": [
+    "studio/knowledge/SUCCESSFUL_HOOKS.md",
+    "studio/knowledge/FAILED_HOOKS.md",
+    ".claude/skills/hook-lab/SKILL.md"
+   ]
+  },
+  {
+   "id": "retention",
+   "name": "Audience retention",
+   "files": [
+    "studio/knowledge/STUDIO_LEARNING.md",
+    ".claude/skills/yt-retention/SKILL.md"
+   ]
+  },
+  {
+   "id": "editing",
+   "name": "Editing",
+   "files": [
+    "studio/knowledge/EDITING_TECHNIQUES.md",
+    ".claude/skills/shorts-editing/SKILL.md",
+    ".claude/skills/remotion-editing/SKILL.md",
+    ".claude/skills/scene-continuity/SKILL.md"
+   ]
+  },
+  {
+   "id": "sound",
+   "name": "Sound design",
+   "files": [
+    "studio/knowledge/AUDIO_EXPERIMENTS.md",
+    "studio/sound/README.md",
+    ".claude/skills/phonk-beat-sync/SKILL.md",
+    ".claude/skills/professional-sound-design/SKILL.md",
+    "studio/knowledge/SOUND_WINNERS.md"
+   ]
+  },
+  {
+   "id": "voice",
+   "name": "Voice generation",
+   "files": [
+    "studio/voice/README.md",
+    ".claude/skills/voice-generation/SKILL.md",
+    ".claude/skills/emotional-voice-direction/SKILL.md"
+   ]
+  },
+  {
+   "id": "rendering",
+   "name": "Rendering",
+   "files": [
+    "studio/render/BENCHMARK.md",
+    ".claude/skills/resource-management/SKILL.md",
+    ".claude/skills/remotion-threejs/SKILL.md"
+   ]
+  },
+  {
+   "id": "efficiency",
+   "name": "Production speed",
+   "files": [
+    ".claude/skills/resource-management/SKILL.md",
+    ".claude/skills/autonomous-film-production/SKILL.md"
+   ]
+  },
+  {
+   "id": "checking",
+   "name": "Checking the work",
+   "files": [
+    "REVIEW_HISTORY.md",
+    ".claude/skills/visual-quality-control/SKILL.md",
+    ".claude/skills/scene-continuity/SKILL.md"
+   ]
+  },
+  {
+   "id": "strategy",
+   "name": "YouTube strategy",
+   "files": [
+    ".claude/skills/youtube/SKILL.md",
+    ".claude/skills/yt-plan/SKILL.md",
+    "studio/knowledge/NEXT_VIDEO.md"
+   ]
+  },
+  {
+   "id": "research",
+   "name": "Competitor analysis",
+   "files": [
+    "studio/knowledge/COMPETITOR_RESEARCH.md",
+    ".claude/skills/video-research/SKILL.md",
+    "studio/knowledge/studies/2026-12-23-roommate-tiktok.md"
+   ]
+  },
+  {
+   "id": "niche",
+   "name": "Niche research",
+   "files": [
+    "studio/knowledge/niche.json",
+    ".claude/skills/video-research/SKILL.md"
+   ]
+  },
+  {
+   "id": "search",
+   "name": "Search and titles",
+   "files": [
+    ".claude/skills/youtube-packaging/SKILL.md",
+    ".claude/skills/yt-seo/SKILL.md"
+   ]
+  },
+  {
+   "id": "thumbnails",
+   "name": "Thumbnail design",
+   "files": [
+    "studio/knowledge/THUMBNAIL_EXPERIMENTS.md",
+    ".claude/skills/youtube-thumbnail-system/SKILL.md"
+   ]
+  },
+  {
+   "id": "mistakes",
+   "name": "Previous mistakes",
+   "files": [
+    "studio/knowledge/FAILED_HOOKS.md",
+    "studio/knowledge/STUDIO_LEARNING.md"
+   ]
+  },
+  {
+   "id": "experiments",
+   "name": "Successful experiments",
+   "files": [
+    "studio/knowledge/EXPERIMENT_HISTORY.md",
+    "studio/knowledge/EDITING_TECHNIQUES.md"
+   ]
+  },
+  {
+   "id": "preferences",
+   "name": "Personal preferences",
+   "files": [
+    "studio/knowledge/PREFERENCES.md",
+    "CLAUDE.md"
+   ]
+  }
+ ],
+ "groups": [
+  [
+   "story",
+   "Story and openings"
+  ],
+  [
+   "picture",
+   "Camera and pictures"
+  ],
+  [
+   "people",
+   "People and movement"
+  ],
+  [
+   "blocky",
+   "Roblox Style"
+  ],
+  [
+   "stick",
+   "Stickman"
+  ],
+  [
+   "normal",
+   "Normal"
+  ],
+  [
+   "sound",
+   "Sound and voice"
+  ],
+  [
+   "edit",
+   "Editing and captions"
+  ],
+  [
+   "check",
+   "Drawing and checking"
+  ],
+  [
+   "youtube",
+   "YouTube and covers"
+  ],
+  [
+   "tools",
+   "Tools"
+  ]
+ ],
+ "of": {
+  "story": "story",
+  "swipe": "story",
+  "preferences": "story",
+  "camera": "picture",
+  "lighting": "picture",
+  "effects": "picture",
+  "animation": "people",
+  "characters": "people",
+  "sound": "sound",
+  "voice": "sound",
+  "editing": "edit",
+  "experiments": "edit",
+  "rendering": "check",
+  "checking": "check",
+  "mistakes": "check",
+  "thumbnails": "youtube",
+  "research": "youtube",
+  "retention": "youtube",
+  "acting": "people",
+  "environments": "picture",
+  "composition": "picture",
+  "psychology": "story",
+  "strategy": "youtube",
+  "niche": "youtube",
+  "search": "youtube",
+  "efficiency": "check",
+  "blocky": "blocky"
+ },
+ "skills": {
+  "viral-story-formula": {
+   "g": "story",
+   "say": "Builds a story that people understand at once and want to finish."
+  },
+  "cinematic-screenwriting": {
+   "g": "story",
+   "say": "Writes scenes where something always changes, without lines that only explain."
+  },
+  "hook-lab": {
+   "g": "story",
+   "say": "Compares five openings and learns from our real viewer numbers."
+  },
+  "shorts-script": {
+   "g": "story",
+   "say": "Turns an idea into the words for a one-minute video."
+  },
+  "yt-script": {
+   "g": "story",
+   "say": "Writes and scores a script with several openings."
+  },
+  "cinematic-reasoning": {
+   "g": "story",
+   "say": "Makes Claude compare choices and test them before spending time."
+  },
+  "mommy-shorts": {
+   "g": "story",
+   "say": "Makes the bunny comedy show: its people, jokes and rules."
+  },
+  "stickman-rivalry-shorts": {
+   "g": "story",
+   "say": "Old battle videos with glowing stick people. Kept for old films only."
+  },
+  "autonomous-film-production": {
+   "g": "story",
+   "say": "Runs a whole production from idea to finished video."
+  },
+  "cinematic-camera": {
+   "g": "picture",
+   "say": "Decides when the camera moves, how, and when it stands still."
+  },
+  "professional-film-director": {
+   "g": "picture",
+   "say": "Plans the scenes: who stands where, what the viewer sees and why."
+  },
+  "shorts-cinematography": {
+   "g": "picture",
+   "say": "Plans pictures for a tall phone screen."
+  },
+  "cinematic-lighting": {
+   "g": "picture",
+   "say": "Lights a scene so that faces are clear and the mood is right."
+  },
+  "environment-design": {
+   "g": "picture",
+   "say": "Builds places with depth that tell part of the story."
+  },
+  "cinematic-vfx": {
+   "g": "picture",
+   "say": "Adds hits, sparks, dust and glow only where the story needs them."
+  },
+  "storyboard-design": {
+   "g": "picture",
+   "say": "Draws the plan of a film before the real work starts."
+  },
+  "threejs-cinematography": {
+   "g": "picture",
+   "say": "Camera and light for scenes drawn with Three.js."
+  },
+  "threejs-environments": {
+   "g": "picture",
+   "say": "Places drawn with Three.js."
+  },
+  "threejs-shaders": {
+   "g": "picture",
+   "say": "Surfaces and glow for Three.js scenes."
+  },
+  "threejs-physics": {
+   "g": "picture",
+   "say": "Things that fall and collide in Three.js scenes."
+  },
+  "advanced-character-animation": {
+   "g": "people",
+   "say": "Makes people move with weight, and keeps their feet on the ground."
+  },
+  "facial-animation": {
+   "g": "people",
+   "say": "Makes faces think, look and react."
+  },
+  "shorts-animation": {
+   "g": "people",
+   "say": "Movement that reads on a small, tall screen."
+  },
+  "character-design": {
+   "g": "people",
+   "say": "Designs people you recognise at once."
+  },
+  "character-rigging": {
+   "g": "people",
+   "say": "Gives a 3D person a skeleton that bends well."
+  },
+  "lip-sync": {
+   "g": "people",
+   "say": "Moves the mouth to the words."
+  },
+  "minecraft-animation": {
+   "g": "people",
+   "say": "Moves block people. Used for older fan films."
+  },
+  "threejs-animation": {
+   "g": "people",
+   "say": "Movement in Three.js scenes."
+  },
+  "professional-sound-design": {
+   "g": "sound",
+   "say": "Chooses, places and mixes recorded sounds under a clear voice."
+  },
+  "emotional-voice-direction": {
+   "g": "sound",
+   "say": "Directs how a line is spoken."
+  },
+  "voice-generation": {
+   "g": "sound",
+   "say": "Records our own voices on this computer."
+  },
+  "shorts-sound-design": {
+   "g": "sound",
+   "say": "Sound for a Short."
+  },
+  "audio-understanding": {
+   "g": "sound",
+   "say": "Finds words, pauses and beats in a sound file."
+  },
+  "phonk-beat-sync": {
+   "g": "sound",
+   "say": "Puts cuts on the beat. Only for battle Shorts, never for stories."
+  },
+  "original-music-production": {
+   "g": "sound",
+   "say": "Makes music in code. Not used for stories, they have none."
+  },
+  "shorts-editing": {
+   "g": "edit",
+   "say": "Cuts, rhythm, captions and endings of a video."
+  },
+  "remotion-editing": {
+   "g": "edit",
+   "say": "Puts pictures, captions and sound together to the exact frame."
+  },
+  "scene-continuity": {
+   "g": "edit",
+   "say": "Checks that nothing jumps, vanishes or changes between two scenes."
+  },
+  "remotion-captions": {
+   "g": "edit",
+   "say": "Makes captions follow the voice."
+  },
+  "yt-edit": {
+   "g": "edit",
+   "say": "Finds what to cut from a long recording."
+  },
+  "rea-video": {
+   "g": "edit",
+   "say": "Takes a video apart to see how it was made."
+  },
+  "visual-quality-control": {
+   "g": "check",
+   "say": "Looks at a finished film and scores it with proof."
+  },
+  "video-analysis": {
+   "g": "check",
+   "say": "Measures a video: frozen parts, black pictures, sharpness."
+  },
+  "independent-quality-review": {
+   "g": "check",
+   "say": "Asks another AI for a second opinion."
+  },
+  "shorts-quality-control": {
+   "g": "check",
+   "say": "The last checks before a Short is handed over."
+  },
+  "resource-management": {
+   "g": "check",
+   "say": "Keeps the computer fast and safe while it draws."
+  },
+  "production-learning": {
+   "g": "check",
+   "say": "Writes down what worked and what did not, with proof."
+  },
+  "shorts-production": {
+   "g": "check",
+   "say": "The order of work for a Short."
+  },
+  "remotion-render": {
+   "g": "check",
+   "say": "Exports a finished video."
+  },
+  "youtube-thumbnail-system": {
+   "g": "youtube",
+   "say": "Makes and compares covers at phone size."
+  },
+  "shorts-thumbnail": {
+   "g": "youtube",
+   "say": "Covers for Shorts."
+  },
+  "youtube-packaging": {
+   "g": "youtube",
+   "say": "Prepares the title, text and files for an upload."
+  },
+  "shorts-seo": {
+   "g": "youtube",
+   "say": "Titles, tags and texts for a Short."
+  },
+  "video-research": {
+   "g": "youtube",
+   "say": "Finds out what people watch, from free sources."
+  },
+  "shorts-research": {
+   "g": "youtube",
+   "say": "Research before a Short is written."
+  },
+  "youtube": {
+   "g": "youtube",
+   "say": "A large collection of YouTube advice."
+  },
+  "yt-audit": {
+   "g": "youtube",
+   "say": "Looks at a whole channel."
+  },
+  "yt-package": {
+   "g": "youtube",
+   "say": "Tests title and cover ideas."
+  },
+  "yt-plan": {
+   "g": "youtube",
+   "say": "Plans a week or month."
+  },
+  "yt-research": {
+   "g": "youtube",
+   "say": "Takes one video apart from its words."
+  },
+  "yt-retention": {
+   "g": "youtube",
+   "say": "Reads where viewers leave."
+  },
+  "yt-seo": {
+   "g": "youtube",
+   "say": "Descriptions, chapters and tags."
+  },
+  "yt-viral": {
+   "g": "youtube",
+   "say": "Finds what is working in a topic."
+  },
+  "shot-composition": {
+   "g": "picture",
+   "say": "Decides what is in the picture and where, so it reads on a phone."
+  },
+  "blocky-story-production": {
+   "g": "blocky",
+   "say": "Takes a Roblox Style video from the idea to the finished file."
+  },
+  "blocky-character-design": {
+   "g": "blocky",
+   "say": "Designs block people who are easy to tell apart and are our own."
+  },
+  "blocky-rigging": {
+   "g": "blocky",
+   "say": "Keeps elbows, knees and hands of block people right."
+  },
+  "blocky-animation": {
+   "g": "blocky",
+   "say": "Gives block people weight, timing and reactions."
+  },
+  "blocky-environments": {
+   "g": "blocky",
+   "say": "Picks and builds block places with moving parts."
+  },
+  "blocky-cinematography": {
+   "g": "blocky",
+   "say": "Chooses the camera for block scenes, tall and wide."
+  },
+  "blocky-lighting": {
+   "g": "blocky",
+   "say": "Lights block worlds so that faces stand out."
+  },
+  "blocky-storytelling": {
+   "g": "blocky",
+   "say": "Tells one clear story with a turn and a payoff in block worlds."
+  },
+  "blocky-facial-expressions": {
+   "g": "blocky",
+   "say": "Makes block faces show feelings that a phone can show."
+  },
+  "blocky-rendering": {
+   "g": "blocky",
+   "say": "Draws block films in real 60 pictures a second."
+  },
+  "blocky-competitor-research": {
+   "g": "blocky",
+   "say": "Learns from channels with block stories without copying them."
+  },
+  "blocky-quality-control": {
+   "g": "blocky",
+   "say": "Checks a finished Roblox Style video picture by picture."
+  },
+  "blocky-audience-retention": {
+   "g": "blocky",
+   "say": "Keeps people watching block stories."
+  },
+  "shorts-retention-strategy": {
+   "g": "story",
+   "say": "Plans and checks every Short so that people keep watching."
+  },
+  "normal-storytelling": {
+   "g": "normal",
+   "say": "Tells one strange rule as a real story for drawn people."
+  },
+  "normal-character-design": {
+   "g": "normal",
+   "say": "Designs drawn people with simple, clear faces and good clothes."
+  },
+  "normal-cinematic-animation": {
+   "g": "normal",
+   "say": "Gives drawn people weight, breath and hands that really hold."
+  },
+  "normal-environment-design": {
+   "g": "normal",
+   "say": "Builds full 3D places and lights that fit the moment."
+  },
+  "stickman-production": {
+   "g": "stick",
+   "say": "Takes a Stickman video from the idea to the finished file."
+  },
+  "stickman-storytelling": {
+   "g": "stick",
+   "say": "Finds and writes stories that are stronger with stick figures."
+  },
+  "stickman-trait-battles": {
+   "g": "stick",
+   "say": "Lets two or more traits compete, so that character decides."
+  },
+  "stickman-discipline-stories": {
+   "g": "stick",
+   "say": "Tells stories about habits, falling and getting up again."
+  },
+  "stickman-visual-metaphors": {
+   "g": "stick",
+   "say": "Turns an idea into one picture that needs no words."
+  },
+  "stickman-competition-design": {
+   "g": "stick",
+   "say": "Plans contests with a clear rule and an honest score."
+  },
+  "stickman-character-design": {
+   "g": "stick",
+   "say": "Gives every stick figure a colour, a mark and a behaviour."
+  },
+  "stickman-animation": {
+   "g": "stick",
+   "say": "Gives stick figures weight, planted feet and their own rhythm."
+  },
+  "stickman-physics": {
+   "g": "stick",
+   "say": "Makes things fall, break and hit in a believable way."
+  },
+  "stickman-environments": {
+   "g": "stick",
+   "say": "Picks, lights and builds the 3D places for stick figures."
+  },
+  "stickman-cinematography": {
+   "g": "stick",
+   "say": "Chooses the camera for stick figures, tall, wide and in lanes."
+  },
+  "stickman-retention": {
+   "g": "stick",
+   "say": "Keeps people watching stick figure videos."
+  },
+  "stickman-competitor-research": {
+   "g": "stick",
+   "say": "Learns from stick figure channels without copying them."
+  },
+  "stickman-quality-control": {
+   "g": "stick",
+   "say": "Checks a finished Stickman video picture by picture."
+  }
+ }
+}

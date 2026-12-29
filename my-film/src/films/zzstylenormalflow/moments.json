@@ -1,0 +1,26 @@
+[
+ {
+  "scene": "talk",
+  "at": 1,
+  "kind": "loss",
+  "who": "M",
+  "what": "she gives up",
+  "big": 2
+ },
+ {
+  "scene": "walk",
+  "at": 0,
+  "kind": "turn",
+  "who": "D",
+  "what": "they go",
+  "big": 3
+ },
+ {
+  "scene": "sun",
+  "at": 1,
+  "kind": "calm",
+  "who": "M",
+  "what": "she smiles",
+  "big": 1
+ }
+]

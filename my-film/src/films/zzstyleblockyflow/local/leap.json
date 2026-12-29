@@ -1,0 +1,112 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "P",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "feels": "determined",
+     "where": "block left",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.4,
+     "x": 4.5,
+     "y": 0
+    },
+    {
+     "at": 0.8,
+     "do": "leap",
+     "feels": "scared",
+     "where": "block top",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.6,
+     "x": 5.8,
+     "y": 0
+    },
+    {
+     "at": 1.9,
+     "do": "armsup",
+     "feels": "proud",
+     "where": "block top",
+     "shift": 0,
+     "faces": "camera",
+     "takes": 0.4,
+     "x": 5.8,
+     "y": 0
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "P"
+  ],
+  "where": "block top",
+  "size": "full",
+  "side": 10,
+  "height": 0.15,
+  "end_size": "full",
+  "end_side": 10,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": 5.8,
+  "y": 0,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "ball",
+   "size": 1,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "P",
+     "hand": "R",
+     "where": "block left",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": 4.5,
+     "y": 0,
+     "z": 0.17
+    },
+    {
+     "at": 1.6,
+     "held_by": "nobody",
+     "hand": "R",
+     "where": "block right",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0.7,
+     "arc": 0.6,
+     "x": 7.1,
+     "y": -0.3,
+     "z": 0.17
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "dust",
+   "at": 1.4,
+   "where": "block top",
+   "lift": 0,
+   "who": "nobody",
+   "x": 5.8,
+   "y": 0,
+   "z": 0.7
+  }
+ ],
+ "hits": [
+  1.4
+ ]
+}

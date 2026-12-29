@@ -1,0 +1,103 @@
+from storykit import P, PO, sym
+from cinema import *
+"""Shot list of "He Counted Your Falls. He Missed This." (19.80 s, one bar = 1.80 s, one beat = .45 s, drop 12.60 = bar(7)). Plan: src/films/auto1228/PLAN.md.
+People: Y you (orange scarf), M the friend (Motivation). The slope: world.py. All poses on the ice are written in WORLD metres with W(), so a boot really stands on its ledge.
+Everything above the scene list is shared: do not change a pose or a helper here, add your own with the prefix of your scene."""
+import math
+from cinema import hold, push, pull, travel, track, orbit, crane
+from storykit import PO
+from stick_beats import *
+from stick_beats import _lines
+import stick_acts as A
+P, Q, sym, two = A.P, A.Q, A.sym, A.two
+FINISH = "toon"
+CAST = dict(Y=dict(trait="You", name="YOU", col="#4a9bf0"), M=dict(trait="Motivation", name="YOUR FRIEND"))
+VOICE, EVENTS, SIZE = {}, [], {}
+LENGTH = bar(11)
+WANT = dict(s1=.10, s2=3.90, s3=9.70, s4=16.40); HEAD = WANT["s1"]; GAP = {}; _e = None   # set by hand: the silence after the drop belongs to the story
+for _i, _d, _w in _lines(): GAP.update({_i: round(WANT[_i] - _e, 4)} if _e is not None else {}); _e = WANT[_i] + _d
+
+# ------------------------------------------------------------------ the slope in numbers (the same as in world.py)
+RISE, DEEP, TOP = .55, .42, 3.30
+G = lambda x: max(0., min(TOP + .11, x))
+def foot(n, side=1): return (RISE * n + .13, .10 * side, RISE * n + .03) if n < 6 else (TOP + .16, .10 * side, TOP + .11)   # the boot on ledge n; 6 = the plateau
+def on(s, h, y=0.): return (s, y, h)   # s metres up the ice from the root, h metres off the ice. engine.py lays everybody whose hip is lower than .32 along the slope, so these poses are written as on flat ground
+def W(rx, hip, feet, hands, **k):
+    """a pose whose hip, feet and hands are given in the world, for somebody whose root stands at x = rx"""
+    r = lambda q: (q[0] - rx, q[1], q[2] - G(rx)); return P(hip=r(hip), feet=[r(q) for q in feet], hands=[r(q) for q in hands], **k)
+# ------------------------------------------------------------------ poses
+def slide(a, b, c, d, **k): return P(hip=on(0, .15), lean=1.45, feet=two(on(-.80, .05, .13), on(-.74, .05, -.15)), toe=(1.3, 1.3), hands=two(on(a, .05, b), on(c, .05, d)), **k)
+MINE = dict(
+    sl_a=slide(1.02, .22, .92, -.30, nod=-.45), sl_b=slide(.90, .34, 1.04, -.20, nod=-.30, yaw=.3), sl_c=slide(1.00, .26, .84, -.40, nod=.05, yaw=-.3),
+    cl_a=P(hip=on(0, .27), lean=1.36, feet=two(on(-.74, .05, .13), on(-.29, .05, -.17)), toe=(1.2, .9), hands=two(on(1.06, .05, .19), on(.61, .05, -.23)), nod=-.50, tw=.10, side=.03),
+    cl_b=P(hip=on(0, .27), lean=1.36, feet=two(on(-.29, .05, .17), on(-.74, .05, -.13)), toe=(.9, 1.2), hands=two(on(.61, .05, .23), on(1.06, .05, -.19)), nod=-.50, tw=-.10, side=-.03),
+    reach=P(hip=on(.06, .27), lean=1.34, feet=two(on(-.70, .05, .13), on(-.33, .05, -.16)), toe=(1.2, 1.), hands=two(on(.60, .05, .23), on(1.14, .10, -.12)), nod=-.55, tw=-.15),
+    gone=P(hip=on(-.04, .18), lean=1.42, feet=two(on(-.82, .06, .14), on(-.62, .30, -.20)), toe=(1.3, 1.5), hands=two(on(.86, .05, .24), on(1.0, .05, -.16)), nod=.0),
+    snowin=P(hip=(0, 0, .15), lean=1.42, feet=sym(-.80, .13, .05), toe=(1.4, 1.4), hands=two((.66, .30, .10), (.74, -.26, .10)), nod=.10, yaw=.2),
+    lift=P(hip=(0, 0, .15), lean=1.22, curl=-.5, feet=sym(-.80, .13, .04), toe=(1.4, 1.4), hands=two((.46, .28, .06), (.52, -.28, .06)), nod=-.55, el=[(-.5, .8, .1)] * 2),
+    touch=P(hip=(-.06, 0, .46), lean=.42, feet=two((-.44, .12, .03), (-.50, -.12, .03)), toe=(1.2, 1.2), hands=two((.16, .20, .52), (.50, -.10, .62)), nod=-.30),
+    see=P(hip=(-.02, 0, .90), lean=.04, hands=two((.10, .20, .82), (.20, -.20, .92)), nod=-.40, feet=two((.06, .11, 0), (-.10, -.11, 0))),
+    laugh1=P(hip=(0, 0, .56), feet=A.SEAT, hands=two((.36, .13, .70), (.62, -.10, 1.18)), lean=-.20, nod=-.25, curl=-.2), laugh2=P(hip=(0, 0, .56), feet=A.SEAT, hands=two((.32, .13, .70), (.58, -.12, 1.12)), lean=.22, nod=.25, curl=.8),
+    slap1=P(hip=(0, 0, .56), feet=A.SEAT, hands=two((.30, .13, .70), (.24, -.24, 1.24)), lean=-.10, nod=-.20), slap2=P(hip=(0, 0, .56), feet=A.SEAT, hands=two((.30, .13, .70), (.42, -.12, .70)), lean=.34, nod=.30, curl=.8),
+    comfy=P(hip=(.04, 0, .56), feet=two((.62, .10, .02), (.56, -.06, .06)), hands=sym(-.22, .24, .56), lean=-.34, nod=.22, curl=.4), sitwatch=P(hip=(0, 0, .56), feet=A.SEAT, hands=two((.30, .12, .70), (.24, -.02, 1.24)), lean=.30, nod=-.30))
+def up(k, f, low):
+    """going up the ledges: low = one boot on ledge k, the other already on k + 1. Not low = the weight is on k + 1, the other boot comes. f = +1: the left boot is the one in front"""
+    a, b = foot(k, -f) if k else (-.08, -.10 * f, 0), foot(k + 1, f); rx = (a if low else b)[0] - .06
+    if low: hip = (a[0] + .10, 0, a[2] + .78); F = (a, b); q = dict(lean=.34, nod=-.30, toe=(0, 0))
+    else: hip = (b[0] + .02, 0, b[2] + .80); F = ((b[0] - .26, a[1], b[2] + .06), b); q = dict(lean=.20, nod=-.25, toe=(.9, 0) if f < 0 else (0, .9))
+    s = Matrix_(hip, q["lean"]); H = [(s[0] + .26, .22, s[2] - .34), (s[0] - .10, -.24, s[2] - .52)] if f < 0 else [(s[0] - .10, .24, s[2] - .52), (s[0] + .26, -.22, s[2] - .34)]
+    F = [F[1], F[0]] if f > 0 else [F[0], F[1]]; return rx, W(rx, hip, F, H, **q)
+def Matrix_(h, le): return (h[0] + .5 * math.sin(le), 0, h[2] + .5 * math.cos(le))   # the shoulders
+UP = {}
+for _k in range(6):
+    _f = 1 if _k % 2 else -1
+    for _l in (True, False): UP[_k, _l] = up(_k, _f, _l); MINE[f"up{_k}{'a' if _l else 'b'}"] = UP[_k, _l][1]
+PO_ = MINE; A.POSES.update(MINE); A.FREE |= {n for n in MINE if n[:2] in ("cl", "up")} | {"reach", "gone", "touch", "lift"}; A.AIRY |= {"sl_a", "sl_b", "sl_c", "snowin"}; A.LOW |= {"snowin", "lift", "touch"}
+def poses(): PO.update(MINE)
+A.CLIPS.update(laughing=A.swing_(MINE["laugh1"], MINE["laugh2"], .62), slapping=("loop", .9, [(0, MINE["slap1"], "s"), (.30, MINE["slap2"], "i"), (.45, MINE["slap2"], "l"), (.9, MINE["slap1"], "s")]))
+def climb(t, x, n, dt=.42, first="a"):
+    """n pulls up the smooth ice, one every dt seconds; hand and boot that hold stay where they are"""
+    o, c = [], first
+    for i in range(n): c = "b" if c == "a" else "a"; o.append((round(t + i * dt, 3), f"cl_{c}", round(x + (i + 1) * .318, 3), 0, 0, dt * .92))
+    return o
+def stairs(t, dt=.45, k0=0, k1=6):
+    """one ledge every dt seconds"""
+    o = []
+    for k in range(k0, k1):
+        o.append((round(t + (k - k0) * dt + dt * .06, 3), f"up{k}b", UP[k, False][0], 0, 0, dt * .50))
+        if k + 1 < k1: o.append((round(t + (k - k0) * dt + dt * .58, 3), f"up{k + 1}a", UP[k + 1, True][0], 0, 0, dt * .42))
+    return o
+CH4, CH5 = (.30, -2.05, .02, 35), (.55, -2.10, .02, 70)   # where the broken pieces lie, in front of the slope
+LX = -.95   # where he lies after every fall
+SEAT = (-1.75, .72, 0); MX, MY = -1.72, .72   # his crate and he
+CR = dict(seat=[(0, (SEAT[0], SEAT[1], 0, 12))]); SZ = dict(seat=.60); SZ5 = dict(SZ, chunk=.5)
+def ledge(n): return (RISE * n, 0, 0)          # place of the chunk that fills ledge n (heights count from the ice)
+AIR = dict(k="snow", n=150, at=(0, 3.0, 0), box=(9, 3.6, 8)); AIRS = dict(k="snow", n=120, at=(4.4, 3.0, 0), box=(5.6, 3.6, 8))   # behind the people, so that no flake hangs in front of the lens
+ICE = "#cfe6ff"
+
+# ------------------------------------------------------------------ scenes
+SHOTS = [
+    dict(at=0., key="fall", set="ice4", look="iceblue", cam=travel([(0, (-2.5, -4.3, 2.75), (1.05, 0, 2.05), 34), (.25, (-2.7, -4.7, 1.8), (-.45, .1, 1.15), 32), (1, (-2.75, -4.4, 1.35), (-.85, .28, .85), 34)], "we slide down with you and stop hard where your friend sits"),
+         act=dict(Y=[(-.40, "sl_a", 2.55, 0, 0), (-.40, "sl_b", .95, 0, 0, .80), (.40, "sl_c", .15, 0, 0, .30), (.70, "snowin", LX, 0, 0, .20), (2.35, "lift", LX, 0, 0, .55)],
+                  M=[(-.5, "sitwatch", MX, MY, 0), (1.00, "laughing", MX, MY, 0), (2.20, "comfy", MX, MY, 0, .45)]),
+         hold=dict(CR, chunk=[(0, ledge(4)), (.05, CH4, .95, .55, 1.4)]), size=dict(SZ, chunk=[(.1, 1.), (.9, .5)]), hit=[.90], hitk=.8, eyes=dict(M=[(0, "Y")]),
+         fx=[AIR, dict(k="shards", t=.06, at=(2.2, 0, 2.3), n=9, k_=.6, col=ICE, v=(-1.6, -.5, 1.6)), dict(k="dust", t=.88, at=(-.1, 0, .05), n=12, col="#ffffff")]),
+    dict(at=bar(2), key="climb", set="ice4", look="iceblue", cam=travel([(0, (-1.7, -4.9, 1.5), (.95, 0, 1.75), 33), (1, (-1.0, -4.7, 2.9), (1.95, 0, 2.75), 33)], "you go up and the lamp comes nearer, the camera climbs with you"),
+         act=dict(Y=[(-.42, "cl_a", 1.05, 0, 0), *climb(-.10, 1.05, 4, .45)], M=[(-.5, "comfy", MX, MY, 0)]), hold=dict(CR), size=SZ, eyes=dict(Y=[(0, (3.6, .6, 4.7))]), fx=[AIR]),
+    dict(at=bar(3), key="slip", set="ice5", look="iceblue", cam=travel([(0, (.75, -3.1, 3.25), (2.45, 0, 2.72), 40), (.25, (.95, -2.8, 3.15), (2.45, 0, 2.66), 42), (.40, (-1.9, -4.2, 2.2), (.55, 0, 1.25), 35), (.50, (-2.6, -4.6, 1.5), (-.85, .1, 1.0), 33), (1, (-2.7, -4.4, 1.35), (-.80, .15, .92), 34)], "near your boot when it goes, then all the way down with you"),
+         act=dict(Y=[(-.4, "cl_a", 2.33, 0, 0), (-.05, "reach", 2.42, 0, 0, .40), (.86, "gone", 2.30, 0, 0, .14), (1.01, "sl_b", 1.30, 0, 0, .32), (1.33, "sl_c", .15, 0, 0, .27), (1.60, "snowin", LX, 0, 0, .20)],
+                  M=[(-.5, "sitwatch", MX, MY, 0), (1.95, "slapping", MX, MY, 0)]),
+         hold=dict(CR, chunk=[(0, ledge(5)), (.90, CH5, 1.10, .6, 1.6)]), size=dict(SZ, chunk=[(.95, 1.), (1.95, .5)]), hit=[.90, 1.80], hitk=.8, eyes=dict(M=[(0, "Y")], Y=[(0, (3.6, .6, 4.7))]),
+         fx=[AIR, dict(k="shards", t=.90, at=(2.75, 0, 2.85), n=12, col=ICE, v=(-1.6, -.6, 1.4)), dict(k="dust", t=1.78, at=(-.1, 0, .05), n=14, col="#ffffff")]),
+    dict(at=bar(5), key="look", set="ice5", look="iceblue", cam=push((-1.75, -3.0, .95), (.05, .05, .55), 40, "nothing moves but your head: you have seen something", by=.24, t=(.15, 1.)),
+         act=dict(Y=[(-.5, "snowin", LX, 0, 0), (.85, "lift", LX, 0, 0, .60), (2.05, "touch", -.42, 0, 0, .75)], M=[(-.5, "slapping", MX, MY, 0), (1.35, "sitwatch", MX, MY, 0, .5)]),
+         hold=dict(CR, chunk=[(0, CH5)]), size=SZ5, eyes=dict(Y=[(1.0, (.60, 0, .60))]), fx=[AIR]),
+    dict(at=bestdrop(), key="steps", set="ice5", look="iceblue", cam=travel([(0, (-3.6, -2.5, 2.2), (.95, 0, 1.75), 33), (.22, (-4.1, -1.5, 3.1), (1.35, 0, 2.0), 33), (1, (-2.5, -2.3, 4.5), (2.75, .1, 3.35), 34)], "only from the front the broken pieces are a staircase"),
+         act=dict(Y=[(-.5, "see", -.30, 0, 0), (.45, "up0a", UP[0, True][0], 0, 0, .40), *stairs(beat(2) - beat(0), .45), (3.42, "stand", TOP + .55, 0, 0, .30)], M=[(-.5, "sitwatch", MX, MY, 0)]),
+         hold=dict(CR, chunk=[(0, CH5)]), size=SZ5, eyes=dict(Y=[(0, (2.6, 0, 3.0)), (1.6, (3.6, .6, 4.7))], M=[(0, "Y")]), fx=[AIRS]),
+    dict(at=bar(9), key="top", set="ice5", look="iceblue", cam=travel([(0, (1.2, -3.3, 4.75), (3.75, .15, 4.35), 38), (.18, (1.1, -3.3, 4.7), (3.65, .15, 4.30), 38), (.60, (-2.5, -4.1, 1.9), (-.20, 0, 1.15), 35), (1, (-2.2, -3.4, 1.35), (.0, 0, .85), 38)], "from you at the light down over your steps to the one who counted"),
+         act=dict(Y=[(-.5, "stand", TOP + .62, 0, 165), (.5, "calm", TOP + .62, 0, 165)], M=[(-.5, "see", -.34, 0, 0), (2.05, "up0a", UP[0, True][0], 0, 0, .42)]),
+         hold=dict(CR, chunk=[(0, CH5)]), size=SZ5, hit=[2.47], hitk=.25, eyes=dict(Y=[(0, "M")], M=[(0, "Y")]), fx=[AIR]),
+]
+HUD = [dict(k="count", label="FALLS", keys=[(0, 4), (("slip", 1.80), 5)], t0=0, t1=("steps", 0)), dict(k="count", label="STEPS", keys=[(("steps", 0), 5)], t0=("steps", 0), t1=LENGTH)]
+import stick_body; stick_body.on(globals())

@@ -1,0 +1,408 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "fall",
+    0
+   ],
+   "to": [
+    "say",
+    0
+   ],
+   "db": -14,
+   "skip": 20,
+   "in": 0.05,
+   "out": 0.7,
+   "lp": 6000
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "mayor",
+    0
+   ],
+   "to": [
+    "dad",
+    0
+   ],
+   "db": -14,
+   "skip": 20,
+   "in": 0.6,
+   "out": 0.7,
+   "lp": 6000
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "late",
+    0
+   ],
+   "to": [
+    "hammer",
+    0
+   ],
+   "db": -14,
+   "skip": 20,
+   "in": 0.6,
+   "out": 0.7,
+   "lp": 6000
+  },
+  {
+   "file": "youtube/outside-night.mp3",
+   "from": [
+    "hammer",
+    0
+   ],
+   "to": [
+    "born",
+    0
+   ],
+   "db": -18,
+   "skip": 3,
+   "in": 0.6,
+   "out": 0.7,
+   "lp": 2600
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "hammer",
+    0
+   ],
+   "to": [
+    "born",
+    0
+   ],
+   "db": -23,
+   "skip": 7,
+   "lp": 1800,
+   "in": 0.6,
+   "out": 0.7
+  },
+  {
+   "file": "youtube/outside-night.mp3",
+   "from": [
+    "words",
+    0
+   ],
+   "to": [
+    "push",
+    0
+   ],
+   "db": -18,
+   "skip": 3,
+   "in": 0.6,
+   "out": 0.7,
+   "lp": 2600
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "from": [
+    "words",
+    0
+   ],
+   "to": [
+    "push",
+    0
+   ],
+   "db": -23,
+   "skip": 7,
+   "lp": 1800,
+   "in": 0.6,
+   "out": 0.7
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": [
+    "push",
+    0
+   ],
+   "to": [
+    "help",
+    2.633
+   ],
+   "db": -14,
+   "skip": 20,
+   "in": 0.6,
+   "out": 0.7,
+   "lp": 6000
+  }
+ ],
+ "sfx": [
+  {
+   "s": "fall",
+   "t": 0.0,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -19,
+   "len": 0.35
+  },
+  {
+   "s": "fall",
+   "t": 0.329,
+   "file": "kenney-impact/impact-mining-002.ogg",
+   "db": -7,
+   "on": 1
+  },
+  {
+   "s": "fall",
+   "t": 0.353,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -9,
+   "on": 1
+  },
+  {
+   "s": "all",
+   "t": 0.143,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -17,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "all",
+   "t": 0.57,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -17,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "all",
+   "t": 1.021,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -17,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "say",
+   "t": 1.596,
+   "file": "kenney-impact/impact-mining-003.ogg",
+   "db": -8,
+   "on": 1
+  },
+  {
+   "s": "say",
+   "t": 1.607,
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "db": -11,
+   "on": 1
+  },
+  {
+   "s": "mayor",
+   "t": 0.176,
+   "file": "rubberduck/rock-fall-02.ogg",
+   "db": -15,
+   "on": 1
+  },
+  {
+   "s": "mayor",
+   "t": 0.643,
+   "file": "rubberduck/rock-fall-08.ogg",
+   "db": -17,
+   "on": 1
+  },
+  {
+   "s": "break",
+   "t": 0.909,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -18,
+   "len": 0.3
+  },
+  {
+   "s": "break",
+   "t": 1.134,
+   "file": "rubberduck/rock-break-02.ogg",
+   "db": -10,
+   "on": 1,
+   "lp": 5500
+  },
+  {
+   "s": "break",
+   "t": 1.179,
+   "file": "rubberduck/stones-02.ogg",
+   "db": -15,
+   "len": 0.8
+  },
+  {
+   "s": "break",
+   "t": 2.144,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -14,
+   "on": 1
+  },
+  {
+   "s": "monday",
+   "t": 0.024,
+   "file": "rubberduck/rock-break-03.ogg",
+   "db": -13,
+   "on": 1,
+   "lp": 5500
+  },
+  {
+   "s": "monday",
+   "t": 0.326,
+   "file": "rubberduck/stones-01.ogg",
+   "db": -18,
+   "len": 0.8
+  },
+  {
+   "s": "dad",
+   "t": 0.107,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -19,
+   "len": 1.2,
+   "in": 0.2,
+   "out": 0.35
+  },
+  {
+   "s": "stuck",
+   "t": 0.351,
+   "file": "kenney-impact/impact-wood-heavy-001.ogg",
+   "db": -9,
+   "on": 1
+  },
+  {
+   "s": "stuck",
+   "t": 0.722,
+   "file": "kenney-impact/impact-wood-heavy-003.ogg",
+   "db": -12,
+   "on": 1
+  },
+  {
+   "s": "comes",
+   "t": 0.138,
+   "file": "youtube/hand-claps-medium.mp3",
+   "db": -22,
+   "len": 1.1,
+   "lp": 6000,
+   "in": 0.3,
+   "out": 0.45
+  },
+  {
+   "s": "race",
+   "t": 0,
+   "file": "youtube/running-on-concrete.mp3",
+   "db": -15,
+   "len": 1.8
+  },
+  {
+   "s": "grandmas",
+   "t": 0.035,
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "db": -16,
+   "len": 1.0,
+   "skip": 14,
+   "in": 0.3,
+   "out": 0.45
+  },
+  {
+   "s": "grandmas",
+   "t": 0.562,
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "db": -15,
+   "on": 1
+  },
+  {
+   "s": "hammer",
+   "t": 0.394,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -18,
+   "on": 1
+  },
+  {
+   "s": "hammer",
+   "t": 1.131,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -18,
+   "on": 1
+  },
+  {
+   "s": "stops",
+   "t": 0.972,
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "db": -18,
+   "on": 1
+  },
+  {
+   "s": "born",
+   "t": 0.84,
+   "file": "kenney-impact/impact-mining-001.ogg",
+   "db": -9,
+   "on": 1
+  },
+  {
+   "s": "born",
+   "t": 0.86,
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "db": -8,
+   "on": 1
+  },
+  {
+   "s": "carry",
+   "t": 0.051,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -20,
+   "len": 0.8,
+   "in": 0.2,
+   "out": 0.35
+  },
+  {
+   "s": "push",
+   "t": 0.0,
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "db": -18,
+   "len": 0.9,
+   "skip": 1,
+   "in": 0.2,
+   "out": 0.35
+  },
+  {
+   "s": "last",
+   "t": 0.067,
+   "file": "youtube/hand-claps-medium.mp3",
+   "db": -21,
+   "len": 0.95,
+   "lp": 6000,
+   "in": 0.3,
+   "out": 0.45
+  },
+  {
+   "s": "help",
+   "t": 1.28,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -20,
+   "len": 0.25
+  },
+  {
+   "s": "help",
+   "t": 1.54,
+   "file": "kenney-impact/impact-mining-004.ogg",
+   "db": -8,
+   "on": 1
+  },
+  {
+   "s": "last",
+   "t": 0.0,
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "db": -17,
+   "len": 1.2,
+   "skip": 14,
+   "in": 0.3,
+   "out": 0.45
+  },
+  {
+   "s": "comes",
+   "t": 0.1,
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "db": -19,
+   "len": 1.2,
+   "skip": 30,
+   "in": 0.3,
+   "out": 0.45
+  }
+ ],
+ "behind": {}
+}

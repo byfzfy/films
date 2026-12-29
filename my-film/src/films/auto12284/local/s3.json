@@ -1,0 +1,137 @@
+{
+ "idea": "k: s3\npicture: Low side view looking up at the grey wall. Red's lower body rises from the dark wet floor, arm coiling back for a smash. Above, Blue slides back, pressing his hands against the rough top edge, shoulders hunched, head shaking in denial. The camera pushes in slowly as Red's arm reaches full wind-up.\nset: ownempty\nwork: 3\nin: 0.00 s\ncamera: side -60, height 0.25, medium. Push in from 0.00 to 1.40, hold.\nR: middle left (floor) getup -> wall foot stand. 0.00-0.40 getup to standing. 0.4",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "getup",
+     "feels": "fear",
+     "where": "middle left",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.9,
+     "x": -0.8,
+     "y": 0
+    },
+    {
+     "at": 0.4,
+     "do": "stand",
+     "feels": "determined",
+     "where": "wall foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.1,
+     "x": -0.25,
+     "y": 0.15
+    },
+    {
+     "at": 0.5,
+     "do": "pulling",
+     "feels": "tired",
+     "where": "wall foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 1.5,
+     "x": -0.25,
+     "y": 0.15
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "hunch",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.3,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0.1,
+     "do": "backoff",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.4,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0.85,
+     "do": "shaky",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 0.05,
+     "y": 2
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "R"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push in",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall corner",
+  "size": "medium",
+  "side": -60,
+  "height": 0.25,
+  "end_size": "medium",
+  "end_side": -60,
+  "end_height": 0.25,
+  "lens": 40,
+  "why": "Starts at a low, distinct side angle (side -60, height 0.25) and medium size to break the static cut from the previous scene's flat framing. Pushes in on the co",
+  "x": 0.05,
+  "y": 2,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": [],
+ "views": [
+  {
+   "at": 0.8,
+   "who": "R",
+   "size": "close",
+   "shows": "pulling"
+  },
+  {
+   "at": 1.4,
+   "who": "B",
+   "size": "medium",
+   "shows": "shaky"
+  },
+  {
+   "at": 1.8,
+   "who": "R",
+   "size": "medium",
+   "shows": "pulling"
+  }
+ ]
+}

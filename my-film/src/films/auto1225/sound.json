@@ -1,0 +1,80 @@
+{
+ "music": null,
+ "sfx_duck": 6,
+ "amb": [
+  {"file": "youtube/soft-wind.mp3", "from": ["start", 0], "to": ["think", 0], "db": -12, "skip": 7, "in": 0.02, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["think", 0], "to": ["point", 0], "db": -13, "skip": 12, "in": 0.4, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["point", 0], "to": ["choose", 0], "db": -18, "skip": 8, "in": 0.4, "out": 0.4, "lp": 900},
+  {"file": "youtube/soft-wind.mp3", "from": ["choose", 0], "to": ["hang", 0], "db": -13, "skip": 11, "in": 0.4, "out": 0.3},
+  {"file": "youtube/soft-wind.mp3", "from": ["hang", 0], "to": ["down", 0.2], "db": -21, "skip": 15, "in": 0.3, "out": 0.15, "lp": 900},
+  {"file": "youtube/soft-wind.mp3", "from": ["down", 0.2], "to": ["end", 0], "db": -13, "skip": 8, "in": 0.15, "out": 0.5},
+  {"file": "youtube/soft-wind.mp3", "from": ["end", 0], "to": 44.63, "db": -12, "skip": 4.73, "in": 0.5, "out": 0.02},
+
+  {"file": "youtube/light-rain.mp3", "from": ["start", 0], "to": ["goal", 0], "db": -17, "skip": 20, "in": 0.02, "out": 0.3, "lp": 700},
+  {"file": "youtube/light-rain.mp3", "from": ["goal", 0], "to": ["two", 0], "db": -23, "skip": 40, "in": 0.3, "out": 0.2, "lp": 600},
+  {"file": "youtube/light-rain.mp3", "from": ["two", 0], "to": ["point", 0], "db": -18, "skip": 60, "in": 0.2, "out": 0.4, "lp": 700},
+  {"file": "youtube/light-rain.mp3", "from": ["point", 0], "to": ["choose", 0], "db": -23, "skip": 80, "in": 0.4, "out": 0.4, "lp": 600},
+  {"file": "youtube/light-rain.mp3", "from": ["choose", 0], "to": ["hang", 0], "db": -20, "skip": 90, "in": 0.4, "out": 0.3, "lp": 700},
+  {"file": "youtube/light-rain.mp3", "from": ["down", 0], "to": ["open", 0], "db": -18, "skip": 100, "in": 0.2, "out": 0.6, "lp": 700},
+  {"file": "youtube/light-rain.mp3", "from": ["open", 0], "to": 44.63, "db": -24, "skip": 120, "in": 0.6, "out": 0.02, "lp": 500}
+ ],
+ "sfx": [
+  {"s": "start", "t": 0.067, "file": "kenney-impact/step-concrete-000.ogg", "db": -5, "rate": 0.85, "pan": 0.15},
+  {"s": "start", "t": 0.1, "file": "rubberduck/splash-02.ogg", "db": -5, "rate": 0.8, "pan": -0.2, "out": 0.25},
+  {"s": "start", "t": 0.1, "file": "rubberduck/splash-01.ogg", "db": -10, "rate": 0.65, "lp": 2500, "pan": -0.2, "out": 0.3},
+
+  {"s": "trap", "t": 0.5, "file": "kenney-impact/impact-metal-light-001.ogg", "db": -11, "len": 0.4, "rate": 0.8, "lp": 3000},
+  {"s": "trap", "t": 1.333, "file": "kenney-impact/impact-metal-medium-001.ogg", "db": -9, "len": 0.5, "rate": 0.75, "lp": 3000, "out": 0.25},
+
+  {"s": "shut", "t": 1.267, "file": "kenney-impact/impact-metal-heavy-002.ogg", "db": -5, "len": 0.8, "rate": 0.75, "lp": 2800, "rev": 0.2, "out": 0.4},
+  {"s": "shut", "t": 1.3, "file": "rubberduck/splash-02.ogg", "db": -11, "rate": 0.75, "lp": 5000},
+
+  {"s": "bell", "t": 0.22, "file": "rubberduck/door-01.ogg", "db": -16, "len": 0.5, "rate": 0.5, "lp": 1500, "in": 0.05, "out": 0.4, "pan": 0.15},
+
+  {"s": "two", "t": 0.33, "file": "kenney-impact/step-concrete-001.ogg", "db": -7, "rate": 0.85, "pan": 0.15},
+  {"s": "two", "t": 0.37, "file": "rubberduck/splash-02.ogg", "db": -8, "rate": 0.74, "pan": -0.2, "out": 0.25},
+
+  {"s": "slip", "t": 0.54, "file": "youtube/rock-scraping-on-boulder.mp3", "db": -13, "skip": 0.7, "len": 0.32, "on": 0, "hp": 120, "in": 0.03, "out": 0.12},
+  {"s": "slip", "t": 0.933, "file": "kenney-impact/impact-soft-heavy-001.ogg", "db": -6, "len": 0.4, "hp": 80},
+  {"s": "slip", "t": 0.933, "file": "kenney-impact/step-concrete-002.ogg", "db": -9, "rate": 0.8},
+
+  {"s": "drop", "t": 0.06, "file": "youtube/light-rain.mp3", "db": -11, "skip": 30, "len": 0.95, "on": 0, "hp": 250, "lp": 2600, "in": 0.12, "out": 0.6, "pan": -0.1},
+
+  {"s": "climb", "t": 0.84, "file": "kenney-impact/step-concrete-003.ogg", "db": -5, "rate": 0.8, "pan": 0.15},
+  {"s": "climb", "t": 0.84, "file": "kenney-impact/impact-soft-medium-001.ogg", "db": -9, "len": 0.3, "hp": 80, "pan": 0.15},
+  {"s": "climb", "t": 0.88, "file": "rubberduck/splash-02.ogg", "db": -9, "rate": 0.74, "pan": -0.2, "out": 0.25},
+  {"s": "steptwo", "t": 0.33, "file": "kenney-impact/step-concrete-004.ogg", "db": -7, "rate": 0.85},
+
+  {"s": "chest", "t": 0.18, "file": "rubberduck/splash-02.ogg", "db": -7, "rate": 0.7, "out": 0.3},
+
+  {"s": "last", "t": 0.24, "file": "kenney-impact/step-concrete-000.ogg", "db": -7, "rate": 0.8, "pan": 0.15},
+  {"s": "last", "t": 0.3, "file": "rubberduck/splash-02.ogg", "db": -10, "rate": 0.64, "lp": 3500, "rev": 0.15, "pan": -0.2, "out": 0.3},
+
+  {"s": "notreach", "t": 0.0, "file": "youtube/light-rain.mp3", "db": -13, "skip": 50, "len": 0.9, "on": 0, "hp": 250, "lp": 2400, "in": 0.08, "out": 0.6, "pan": -0.1},
+  {"s": "line", "t": 0.32, "file": "kenney-impact/step-concrete-001.ogg", "db": -6, "rate": 0.85},
+  {"s": "line", "t": 0.34, "file": "youtube/light-rain.mp3", "db": -9, "skip": 50, "len": 0.8, "on": 0, "hp": 250, "lp": 2600, "in": 0.05, "out": 0.5},
+
+  {"s": "turnaway", "t": 0.72, "file": "kenney-impact/step-concrete-002.ogg", "db": -12, "rate": 0.85, "pan": 0.1},
+
+  {"s": "down", "t": 0.25, "file": "kenney-impact/step-concrete-003.ogg", "db": -4, "rate": 0.8},
+  {"s": "down", "t": 0.25, "file": "youtube/light-rain.mp3", "db": -9, "skip": 70, "len": 0.95, "on": 0, "hp": 250, "lp": 2800, "in": 0.05, "out": 0.6, "pan": -0.15},
+  {"s": "down", "t": 0.6, "file": "kenney-impact/step-concrete-004.ogg", "db": -12, "rate": 0.9},
+
+  {"s": "water", "t": 0.64, "file": "kenney-impact/step-concrete-000.ogg", "db": -6, "rate": 0.85},
+  {"s": "water", "t": 0.64, "file": "youtube/light-rain.mp3", "db": -9, "skip": 85, "len": 1.0, "on": 0, "hp": 230, "lp": 2500, "in": 0.05, "out": 0.6, "pan": -0.15},
+  {"s": "water", "t": 1.08, "file": "kenney-impact/step-concrete-001.ogg", "db": -12, "rate": 0.9},
+
+  {"s": "drain", "t": 0.18, "file": "kenney-impact/step-concrete-002.ogg", "db": -7, "rate": 0.85, "pan": 0.2},
+  {"s": "drain", "t": 0.18, "file": "youtube/light-rain.mp3", "db": -8, "skip": 110, "len": 1.4, "on": 0, "hp": 200, "lp": 2200, "in": 0.06, "out": 0.9},
+  {"s": "drain", "t": 0.72, "file": "kenney-impact/step-concrete-003.ogg", "db": -8, "rate": 0.85, "pan": 0.15},
+
+  {"s": "open", "t": 0.2, "file": "pixabay/gate-heavy-open-close.mp3", "db": -9, "skip": 0.1, "len": 0.95, "on": 0, "lp": 3200, "hp": 80, "in": 0.03, "out": 0.4, "pan": -0.1},
+  {"s": "open", "t": 0.95, "file": "kenney-impact/step-concrete-004.ogg", "db": -9, "rate": 0.85, "pan": 0.15},
+  {"s": "open", "t": 1.02, "file": "kenney-impact/impact-metal-medium-002.ogg", "db": -10, "len": 0.6, "rate": 0.7, "lp": 2500, "rev": 0.2, "out": 0.35, "pan": -0.3},
+
+  {"s": "out", "t": 0.367, "file": "kenney-impact/step-concrete-000.ogg", "db": -11, "rate": 1.2, "pan": -0.15},
+  {"s": "out", "t": 0.7, "file": "kenney-impact/step-concrete-002.ogg", "db": -12, "rate": 1.25, "pan": -0.12},
+  {"s": "out", "t": 0.967, "file": "kenney-impact/step-concrete-001.ogg", "db": -11, "rate": 1.2, "pan": -0.1},
+  {"s": "out", "t": 1.44, "file": "kenney/cloth-move-03.ogg", "db": -11, "len": 0.35, "rate": 0.9, "lp": 5000}
+ ]
+}

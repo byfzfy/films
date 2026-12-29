@@ -1,0 +1,116 @@
+{
+ "video": "C:/Users/gabri/OneDrive/Escritorio/films/my-film/out/promiserock-deliver/FINAL_SHORT.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1080x1920 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "42.27 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "104.9 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "2536 of 2536",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "5 doubled of 1104 moving pairs; smaller step is 92% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": [
+    "4.13 s",
+    "7.40 s",
+    "8.97 s",
+    "13.40 s",
+    "15.93 s"
+   ]
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.6 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-1.6 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "146 of 148 words",
+   "at": [
+    "'in doors' heard as 'indoors'"
+   ]
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference +0 ms, 98% within 0.2 s",
+   "at": []
+  },
+  {
+   "check": "captions inside the picture",
+   "ok": true,
+   "value": "NOT CHECKED, look yourself: the clean pictures of this film are not there (any more)",
+   "at": [
+    "frame 14 (0.2 s, 'In')",
+    "frame 600 (10.0 s, 'break')",
+    "frame 1210 (20.2 s, 'father')",
+    "frame 1872 (31.2 s, 'It')"
+   ],
+   "hint": true
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS C:\\Users\\gabri\\OneDrive\\Escritorio\\films\\my-film/out/promiserock-deliver/FINAL_SHORT.mp4  motion 0.0408",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

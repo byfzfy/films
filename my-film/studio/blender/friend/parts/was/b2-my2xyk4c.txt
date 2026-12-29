@@ -1,0 +1,285 @@
+from storykit import P, PO, sym
+from cinema import *
+"""Shot list of "Big Enough for Both of Us" (36.0 s, one beat .45 s, drop 21.6). The plan is in src/films/friend/PLAN.md, the fields um= wash= run= street= rain= splash= bead= are explained at the top of world.py.
+P = Patience, blue, ALWAYS picture left, umbrella in his LEFT hand.   M = Motivation, yellow, ALWAYS picture right, later the umbrella in the RIGHT hand.
+Everything above the scene list is shared: do not change it, add your own poses with your own prefix (PO.update and A.CLIPS.update in poses()).  Seconds inside a scene count from its start. Never change an `at`."""
+import math, zlib
+from mathutils import Vector
+from cinema import hold, push, pull, travel, track, orbit, crane, rack, glide, mix, ss, _mv
+from storykit import PO
+from stick_beats import beat, bar, bestdrop, _lines
+import stick_acts as A, stick_motion as SMO
+P, Q, sym, two = A.P, A.Q, A.sym, A.two
+FINISH = "toon"
+CAST = dict(P=dict(trait="Patience", name="Patience", col="#3d9bff", mark="scarf", markc="#eef3fa", size=1.),
+            M=dict(trait="Motivation", name="Motivation", col="#ffcf2e", mark="headband", markc="#d8382e", size=.94))
+VOICE, HUD, EVENTS, SIZE = {}, [], [], {}
+GROUND = dict(rainlane=lambda x, y: sum(.15 * ss((x - a + .05) / .10) for a in (1.15, 1.50, 1.85)) if abs(y) < .92 else 0.)   # the same steps as in world.py
+LENGTH = 36.0; TAIL = .3
+WANT = dict(s1=.10, s2=round(beat(15), 3), s3=12.7, s4=18.2, s5=round(beat(69), 3)); HEAD = WANT["s1"]; GAP = {}; _e = None
+for _i, _d, _w in _lines(): GAP.update({_i: round(WANT[_i] - _e, 4)} if _e is not None else {}); _e = WANT[_i] + _d
+
+# ------------------------------------------------------------------ places in the street
+PX, MX, V = -.34, .36, 1.15                 # their two lines and their walking speed
+DP, DM = (.05, 0.), (2.33, 0.)              # at the door: Patience at the foot of the steps, Motivation on the top step
+HANDLE = (2.79, -.34, 1.45)                 # door handle
+MIDP, MIDM, MIDG = (-.42, 0.), (.42, 0.), (0., -.17, 1.24)   # `middle` to `take`: the two and the point where the umbrella is held
+
+# ------------------------------------------------------------------ helpers
+TIMED = {}
+def walk(x, y, dur, poses="p_walk", v=V):
+    """keys of a walk toward us that already goes on before the cut and does not stop after it. y = where he is at second 0. poses: a name or [(second, name), ...]: the gestures of the upper body change inside ONE walk (two walks one after the other make the feet slide)"""
+    nm = poses
+    if not isinstance(poses, str): nm = f"w{zlib.crc32(repr((dur, poses)).encode()) % 10 ** 6}"; TIMED[nm] = (dur, poses)
+    Y = lambda t: round(y - v * t, 4); return [(-.6, nm, x, Y(-.5), -90), (-.5, nm, x, Y(dur + .5), -90, dur + 1.)]
+def timed(dur, L, fade=.34, step=1 / 15):
+    """a movement that lasts 12 s and has the gestures at the right second of the scene (the engine counts a walk from its end)"""
+    def at(t):
+        p = A.pose(L[0][1], t + 5)
+        for a, n in L[1:]: p = A.mixp(p, A.pose(n, t + 5), ss((t - a) / fade))
+        return p
+    o = 12 - dur - .4; return ("loop", 12., [(0, at(-.5), "l")] + [(round(o + t, 4), at(t), "l") for t in (-.6 + step * i for i in range(int((dur + .9) / step)))] + [(12., at(-.5), "l")])
+def along(why, pos, at, lens, to=None, t=(0., 1.), ease=(.4, .5), hand=.25, who="P", _n="track"):
+    """camera that walks with them. pos, at: x and z are real, y is counted from Patience (minus = in front of him). to=(pos, at[, lens]): where it ends"""
+    q = to or (pos, at)
+    def f(c, tr):
+        y = c["where"](who, tr)[1]; e = glide((tr / c["dur"] - t[0]) / max(t[1] - t[0], 1e-3), *ease); o = Vector((0, y, 0)); return Vector(pos).lerp(Vector(q[0]), e) + o, Vector(at).lerp(Vector(q[1]), e) + o, mix(lens, q[2] if len(q) > 2 else lens, e), 0.
+    return _mv(_n, why, f, hand=hand)
+def umP(k, **o): return dict(by="P", hands={"P": ("L", 0.)}, k=k, **o)      # Patience carries it
+def umM(k, **o): return dict(by="M", hands={"M": ("R", 0.)}, k=k, **o)      # Motivation carries it
+UP = (.31, -.13, 1.25, .30, .03)            # normal: over Motivation
+UM = (-.31, -.13, 1.25, -.32, .03)          # the last morning: over Patience
+def st(blue=0., gut=0., **k): return dict(blue=blue, gut=gut, front="P", **k)
+def sh(at, key, look, cam, act, **k): return dict(at=round(at, 4), key=key, set="rainlane", look=look, cam=cam, act=act, **k)
+
+# ------------------------------------------------------------------ poses. The hand on the umbrella is placed by um=, only the other one counts
+MINE = {}
+_pose = A.pose
+def _moving(nm, t=0.):
+    """the engine counts a walk from its end and holds a loop still until then; our own loops go on during the walk"""
+    b = A.base(nm); return _pose(nm, t + 40 * A.CLIPS[b][1] if t < 0 and b in MINE else t)
+A.pose = _moving
+def poses():
+    HANG = (.05, -.20, .79)
+    PO.update(
+        p_stand=P(lean=.05, curl=.25, hands=two((.24, .20, 1.22), HANG)), p_reach=P(hip=(.02, .05, .90), lean=.10, side=.20, tilt=.10, hands=two((.20, .62, 1.40), (.02, -.42, .98)), feet=two((.06, .16, 0), (-.08, -.12, 0))),
+        p_tip=P(lean=.10, curl=.2, side=.05, hands=two((.24, .22, 1.30), HANG)), p_give=P(hip=(.03, 0, .915), lean=.16, hands=two((.52, .14, 1.44), HANG), feet=two((.16, .10, 0), (-.18, -.10, 0)), toe=(0, .25)),
+        p_low=P(lean=.10, curl=.7, nod=.50, hands=two((.24, .20, 1.22), HANG)), p_open=P(lean=.04, curl=.25, hands=two((.16, .26, .98), HANG)), p_free=P(lean=.03, curl=.15, hands=two((.05, .20, .79), HANG)), p_up=P(lean=.0, curl=.0, nod=-.42, yaw=.35, hands=two((.05, .20, .79), HANG)),
+        m_wide=P(lean=-.04, curl=-.3, hands=two((.22, .56, 1.42), (.34, -.08, 1.06))), m_high=P(lean=-.08, curl=-.4, nod=-.12, hands=two((.16, .46, 1.72), (.36, -.04, 1.22))),   # his inner hand stays in front of his own chest: beside him is the handle
+        m_in=P(lean=.0, hands=two((.20, .22, .98), HANG)), m_door=P(hip=(.02, 0, .915), lean=.10, hands=two((.08, .20, .80), (.42, -.30, 1.02)), feet=two((.10, .10, 0), (-.10, -.10, 0))), m_sink=P(hip=(0, 0, .90), lean=.10, curl=.9, nod=.30, hands=two((.10, .18, .78), (.36, -.28, .98)), feet=two((.10, .10, 0), (-.10, -.10, 0))),
+        m_see=P(lean=.03, curl=.55, nod=.16, hands=sym(.05, .19, .78)), m_take=P(lean=.08, curl=.2, hands=two((.05, .19, .79), (.22, -.24, 1.30))), m_hold=P(lean=.02, hands=two((.05, .20, .79), (.24, -.20, 1.25))), m_nod=P(lean=.05, nod=.42, hands=two((.05, .20, .79), (.24, -.20, 1.25))),
+        m_reach=P(hip=(.02, -.05, .90), lean=.10, side=-.20, tilt=-.10, hands=two((.02, .42, .98), (.20, -.62, 1.40)), feet=two((-.08, .12, 0), (.06, -.16, 0))))
+    MINE.update(
+        p_walk=A.swing_(P(lean=.06, curl=.3, hands=two((.24, .20, 1.22), (.13, -.19, .80))), P(lean=.06, curl=.3, hands=two((.24, .20, 1.22), (-.05, -.20, .80))), .96),
+        p_off=A.swing_(P(lean=.03, curl=.15, hands=two((-.05, .20, .80), (.14, -.19, .80))), P(lean=.03, curl=.15, hands=two((.14, .19, .80), (-.05, -.20, .80))), .96),
+        m_tell=("loop", 1.35, [(0, PO["m_wide"], "s"), (.40, PO["m_high"], "s"), (.62, PO["m_high"], "s"), (1.0, P(lean=.06, hands=two((.40, .20, 1.16), (.38, -.10, 1.12))), "s"), (1.35, PO["m_wide"], "s")]),
+        m_laugh=A.swing_(P(hip=(-.02, 0, .925), lean=-.17, curl=-.25, nod=-.46, hands=two((.24, .26, 1.08), (.22, -.12, 1.10))), P(hip=(-.02, 0, .900), lean=-.09, curl=.25, nod=-.34, hands=two((.25, .22, 1.03), (.22, -.10, 1.05))), .30),
+        m_carry=A.swing_(P(lean=.02, hands=two((.15, .19, .80), (.24, -.20, 1.25))), P(lean=.02, hands=two((-.07, .20, .80), (.24, -.20, 1.25))), .86))
+    A.POSES.update(PO); A.CLIPS.update(MINE); MINE.update({n: timed(*q) for n, q in TIMED.items()}); A.CLIPS.update(MINE); SMO.BUSY.update(set(MINE) | {k for k in PO if k.startswith(("p_", "m_"))})
+    for s in SHOTS: s["clips"] = {k[1]: MINE[k[1]] for K in s["act"].values() for k in K if k[1] in MINE}   # so a changed loop is drawn again
+
+# ------------------------------------------------------------------ framings that are used twice: never change only one of a pair
+FRONT = ((.06, -3.35, 1.20), (.06, 0., 1.28), 38)           # gust, again
+WIDE_ = lambda why: hold((.03, 6.1, 1.35), (.03, 12.4, 1.16), 50, why)   # lean, nextday
+def SIDE(why, m): return along(why, (m * 1.02, -1.50, 1.50), (m * .40, 0., 1.30), 40, to=((m * 1.02, -1.45, 1.28), (m * .42, 0., 1.12)), who="P" if m < 0 else "M")   # shoulder, myshoulder
+# ---- b3
+b3_SLOW, b3_QUICK = (-.75, 3.20), (-.50, 2.75)
+def b3_way(nm, x, y, w, v=V): return [(w[0] - .1, nm, x, round(y - v * w[0], 4), -90), (w[0], nm, x, round(y - v * (w[0] + w[1]), 4), -90, w[1])]
+def b3_path(nm, x, ys, D, w): return [(w[0] - .1, nm, x, ys, -90), (w[0], nm, x, round(ys - D, 4), -90, w[1])]
+def b3_play(nm, w, f, dur=1.8):
+    """f(second of the scene) -> pose, laid under the walk w so that second 0 is the first picture"""
+    o = 12 - w[0] - w[1] + .1
+    MINE[nm] = ("loop", 12., [(0, f(-.6), "l")] + [(round(o + i / 30, 4), f(i / 30), "l") for i in range(-18, int(dur * 30) + 8)] + [(12., f(-.6), "l")])
+def b3_keys(K, t):
+    if t <= K[0][0]: return dict(K[0][1])
+    for a, b in zip(K, K[1:]):
+        if t < b[0]: return A.mixp(a[1], b[1], A.EASE[b[2]]((t - a[0]) / (b[0] - a[0])))
+    return dict(K[-1][1])
+def b3_plus(p, hz=0., L=(0, 0, 0), R=(0, 0, 0), **k):
+    q = dict(p, **{n: p[n] + v for n, v in k.items()}); q["hip"] = (p["hip"][0], p["hip"][1], p["hip"][2] + hz); q["hands"] = [tuple(a + b for a, b in zip(h, d)) for h, d in zip(p["hands"], (L, R))]; return q
+def b3_arm(t): return math.cos(2 * math.pi * (t - .115) / .993)
+b3_G, b3_H = (.24, .20, 1.22), (.05, -.20, .79)
+b3_tired = A.P(lean=.08, curl=.45, side=.03, hands=two(b3_G, (.04, -.21, .76)))
+b3_listen = A.P(lean=.07, curl=.25, side=.07, tilt=.10, nod=-.06, hands=two(b3_G, (.04, -.21, .77)))
+def b3_f_drip(t): return b3_plus(b3_keys([(.3, b3_tired, "s"), (.9, b3_listen, "s"), (1.7, b3_tired, "s")], t), R=(.10 * b3_arm(t), 0, .03 * abs(b3_arm(t))))
+b3_up = A.P(hip=(0, 0, .930), lean=-.10, curl=-.4, nod=-.18, hands=two((.22, .36, 1.62), (.36, -.14, 1.32)))
+b3_big = A.P(lean=-.04, curl=-.3, tilt=.08, side=.04, hands=two((.26, .46, 1.24), (.36, -.16, 1.10)))
+b3_and = A.P(hip=(-.02, 0, .895), lean=.15, curl=.35, hands=two((.48, .22, 1.10), (.40, -.14, 1.04)))
+def b3_f_tell(t):
+    b = abs(math.sin(math.pi * (t - .25) / .45)); return b3_plus(b3_keys([(0, b3_and, "s"), (.40, b3_up, "b"), (.62, b3_up, "l"), (.95, b3_big, "s"), (1.08, b3_big, "l"), (1.38, b3_and, "i"), (1.50, b3_and, "l"), (1.85, b3_up, "s")], t), L=(0, 0, .03 * b), R=(0, 0, .025 * b), curl=-.15 * b)
+b3_OVER, b3_IN = (-.33, 1.934), (-.55, 1.967)
+b3_tale = A.P(lean=-.04, curl=-.25, nod=-.08, hands=two((.04, .40, 1.68), b3_H))
+b3_tale2 = A.P(lean=.06, curl=.1, nod=.04, hands=two((.06, .44, 1.40), b3_H))
+b3_stop = A.P(hip=(-.02, 0, .905), lean=.03, curl=.15, nod=.12, hands=two((.03, .42, 1.50), b3_H))
+b3_ask = A.P(hip=(-.02, -.04, .905), lean=.12, side=-.14, tilt=-.18, tw=-.50, curl=.25, nod=.02, hands=two((.12, .21, .82), (.0, -.22, .80)))
+def b3_f_ask(t): return b3_keys([(0, b3_tale, "s"), (.30, b3_tale2, "i"), (.52, b3_stop, "o"), (.72, b3_stop, "l"), (1.60, b3_ask, "s")], t)
+def b3_f_guard(t): return b3_plus(b3_keys([(.45, b3_listen, "s"), (.80, b3_listen, "l"), (1.10, b3_tired, "o")], t), R=(.10 * b3_arm(t), 0, .03 * abs(b3_arm(t))))
+def b3_look(x, y, K, dur=1.8):
+    """where the eyes go while he walks. K = [(second, degrees away from straight ahead, + = to the picture left), ...]"""
+    O = []
+    for i in range(int(dur * 15) + 1): t = i / 15; a = math.radians(b3_num(K, t)); O.append((t, (round(x - 3 * math.sin(a), 3), round(y - V * t - 3 * math.cos(a), 3), 1.5)))
+    return O
+def b3_num(K, t):
+    if t <= K[0][0]: return K[0][1]
+    for a, b in zip(K, K[1:]):
+        if t < b[0]: return mix(a[1], b[1], ss((t - a[0]) / (b[0] - a[0])))
+    return K[-1][1]
+b3_ready = [b3_play(*b3_q) for b3_q in (("b3_drip", b3_SLOW, b3_f_drip), ("b3_tell", b3_QUICK, b3_f_tell), ("b3_over", b3_OVER, b3_f_tell), ("b3_ask", b3_QUICK, b3_f_ask), ("b3_guard", b3_SLOW, b3_f_guard))]
+# ---- b1
+b1_SLOW, b1_QUICK = (-.75, 3.20), (-.50, 2.75)
+def b1_way(nm, x, y, w): return [(w[0] - .1, nm, x, round(y - V * w[0], 4), -90), (w[0], nm, x, round(y - V * (w[0] + w[1]), 4), -90, w[1])]
+def b1_play(nm, w, f, dur=1.8):
+    """f(second of the scene) -> pose, laid under the walk w so that second 0 is the first picture"""
+    o = 12 - w[0] - w[1] + .1
+    MINE[nm] = ("loop", 12., [(0, f(-.6), "l")] + [(round(o + i / 30, 4), f(i / 30), "l") for i in range(-18, int(dur * 30) + 8)] + [(12., f(-.6), "l")])
+def b1_keys(K, t):
+    """K = [(second, pose, ease), ...]"""
+    if t <= K[0][0]: return dict(K[0][1])
+    for a, b in zip(K, K[1:]):
+        if t < b[0]: return A.mixp(a[1], b[1], A.EASE[b[2]]((t - a[0]) / (b[0] - a[0])))
+    return dict(K[-1][1])
+def b1_plus(p, hz=0., L=(0, 0, 0), R=(0, 0, 0), **k):
+    """small movement on top of a pose"""
+    q = dict(p, **{n: p[n] + v for n, v in k.items()}); q["hip"] = (p["hip"][0], p["hip"][1], p["hip"][2] + hz); q["hands"] = [tuple(a + b for a, b in zip(h, d)) for h, d in zip(p["hands"], (L, R))]; return q
+def b1_arm(t): return math.cos(2 * math.pi * (t - .115) / .993)
+b1_G = (.24, .20, 1.22)
+b1_torn = A.P(hip=(.02, -.02, .895), lean=.12, side=.05, tilt=.14, nod=-.10, hands=two(b1_G, (-.06, -.25, .94)))
+b1_far = A.P(hip=(.04, .02, .885), lean=.16, side=.19, tilt=.20, nod=-.14, hands=two(b1_G, (-.10, -.36, 1.14)))
+b1_sink = A.P(hip=(-.03, -.03, .850), lean=.12, side=.02, curl=.4, hands=two(b1_G, (.06, -.27, .94)))
+b1_haul = A.P(hip=(-.06, -.04, .865), lean=.02, side=-.13, tilt=-.10, curl=.2, hands=two(b1_G, (.28, -.23, 1.00)))
+b1_there = A.P(hip=(.0, -.01, .880), lean=.14, side=-.03, curl=.6, hands=two(b1_G, (.16, -.22, .84)))
+b1_going = A.P(lean=.07, curl=.3, hands=two(b1_G, (.04, -.20, .77)))
+def b1_f_gust(t):
+    p = b1_keys([(0, b1_torn, "s"), (.42, b1_far, "o"), (.62, b1_sink, "s"), (1.08, b1_haul, "s"), (1.36, b1_there, "i"), (1.75, b1_going, "s")], t); w = ss((t - 1.36) / .4); q = 1 - ss((t - .55) / .3)
+    return b1_plus(p, R=(.10 * b1_arm(t) * w, 0, .03 * math.sin(t * 19) * q), side=.02 * math.sin(t * 17) * q)
+b1_ho = A.P(hip=(-.04, .01, .905), lean=-.20, curl=-.35, nod=-.46, tilt=.10, side=.05, hands=two((.14, .40, 1.16), (.25, -.05, 1.03)))
+b1_hee = A.P(hip=(-.06, 0, .875), lean=.26, curl=.9, nod=.12, hands=two((.24, .22, .92), (.26, -.04, .99)))
+def b1_f_laugh(t):
+    h = abs(math.sin(math.pi * t / .225)); return b1_plus(b1_keys([(0, b1_ho, "s"), (.62, b1_ho, "l"), (.98, b1_hee, "s"), (1.28, b1_hee, "l"), (1.70, b1_ho, "s")], t), hz=-.018 * h, L=(0, .02 * h, .06 * h), R=(0, 0, .04 * h), curl=.34 * h, lean=.05 * h, nod=.08 * h)
+b1_down = A.P(lean=.06, curl=.3, side=.0, hands=two(b1_G, (.04, -.21, .75)))
+b1_cold = A.P(hip=(0, .02, .900), lean=.12, curl=1.0, side=.07, tilt=.10, nod=.14, hands=two(b1_G, (.10, -.23, .82)))
+b1_more = A.P(hip=(0, .02, .920), lean=.05, curl=.05, side=.09, tilt=.12, nod=-.08, hands=two(b1_G, (.03, -.22, .75)))
+def b1_f_cold(t): return b1_plus(b1_keys([(.20, b1_down, "s"), (.45, b1_cold, "o"), (.72, b1_cold, "l"), (1.25, b1_more, "s")], t), R=(.07 * b1_arm(t), 0, .02 * abs(b1_arm(t))), side=.012 * math.sin(t * 40) * ss((t - .40) / .1) * (1 - ss((t - .70) / .15)))
+b1_after = A.P(lean=.06, curl=.25, side=.07, tilt=.10, nod=-.10, hands=two(b1_G, (.03, -.20, .77)))
+def b1_f_after(t): return b1_plus(b1_keys([(.35, b1_going, "s"), (.90, b1_after, "s"), (1.30, b1_after, "l"), (1.75, b1_going, "s")], t), R=(.11 * b1_arm(t), 0, .03 * abs(b1_arm(t))))
+def b1_two(l, r): return dict(hands=two(l, r), el=[A.elbow(l), (-.30, .05, -.95)])
+b1_wide = A.P(lean=-.05, curl=-.3, side=.05, tilt=.06, **b1_two((.24, .42, 1.34), (.36, -.12, 1.14)))
+b1_huge = A.P(hip=(0, 0, .930), lean=-.13, curl=-.5, nod=-.22, side=.02, **b1_two((.30, .40, 1.60), (.36, -.06, 1.44)))
+b1_then = A.P(hip=(-.02, 0, .890), lean=.17, curl=.4, nod=.05, tw=.15, **b1_two((.50, .22, 1.16), (.40, -.12, 1.02)))
+b1_this = A.P(lean=.02, side=-.05, tilt=-.10, **b1_two((.32, .38, 1.06), (.40, -.10, 1.26)))
+def b1_f_tell(t):
+    b = abs(math.sin(math.pi * (t - .25) / .4216)); return b1_plus(b1_keys([(0, b1_wide, "s"), (.36, b1_huge, "b"), (.56, b1_huge, "l"), (.88, b1_then, "i"), (1.02, b1_then, "l"), (1.34, b1_this, "s"), (1.44, b1_this, "l"), (1.80, b1_wide, "s")], t), L=(0, 0, .03 * b), R=(0, 0, .025 * b), curl=-.15 * b)
+b1_ready = [b1_play(*b1_q) for b1_q in (("b1_gust", b1_SLOW, b1_f_gust), ("b1_laugh", b1_QUICK, b1_f_laugh), ("b1_cold", b1_SLOW, b1_f_cold), ("b1_after", b1_SLOW, b1_f_after), ("b1_tell", b1_QUICK, b1_f_tell))]
+# ---- b4
+def b4_path(K, end, step=1 / 30):
+    """umbrella keys [(second, five numbers)] as one flowing movement: no stop at the keys in the middle (the plain keys stop at every one)"""
+    K = [(k[0], k[1:]) for k in K]; n = len(K) - 1; T = [tuple((K[min(i + 1, n)][1][c] - K[max(i - 1, 0)][1][c]) / (K[min(i + 1, n)][0] - K[max(i - 1, 0)][0]) if 0 < i < n else 0. for c in range(5)) for i in range(n + 1)]
+    def at(t):
+        t = clamp(t, K[0][0], K[-1][0]); i = max(j for j in range(n) if K[j][0] <= t + 1e-9); (a, p), (b, q) = K[i], K[i + 1]; h = b - a; u = (t - a) / h
+        return tuple((2 * u ** 3 - 3 * u * u + 1) * p[c] + (u ** 3 - 2 * u * u + u) * h * T[i][c] + (3 * u * u - 2 * u ** 3) * q[c] + (u ** 3 - u * u) * h * T[i + 1][c] for c in range(5))
+    return [(round(i * step, 4), *(round(x, 4) for x in at(i * step))) for i in range(int(end / step) + 2)]
+def b4_still(p): return ("loop", 1., [(0, p, "s"), (1., p, "s")])
+def b4_slide(a, b, t0, t1, n=9):
+    """a hand on a point that slides softly from a to b"""
+    return [(-1., 9., "R", a)] + [(round(mix(t0, t1, i / n), 3), 9., "R", tuple(round(mix(p, q, ss(i / n)), 4) for p, q in zip(a, b))) for i in range(1, n + 1)]
+b4_moves = MINE.update(dict(
+    # hide: head and shoulders still go round to his friend, then the cloth comes down before him and he goes back a little
+    b4_peek=b4_still(P(lean=.03, side=-.10, tilt=-.14, tw=-.34, curl=.1, hands=two((.16, .20, .92), (.16, -.20, .92)))),
+    b4_back=b4_still(P(lean=-.07, side=.09, tilt=.10, tw=-.10, nod=-.10, curl=-.2, hands=two((.24, .24, 1.06), (.26, -.12, 1.14)))),
+    b4_on=("loop", .90, [(0, P(lean=.03, curl=-.1, hands=two((.30, .08, .94), (.34, -.08, 1.34))), "s"), (.45, P(lean=-.05, curl=-.3, nod=-.10, tilt=.06, hands=two((.32, .12, .98), (.40, -.06, 1.12))), "s"), (.90, P(lean=.03, curl=-.1, hands=two((.30, .08, .94), (.34, -.08, 1.34))), "s")]),   # tells on, with the inner hand
+    # door: out of breath and still telling, both arms up, then down to the handle
+    b4_tell=("once", .60, [(0, P(lean=.05, hands=two((.20, .24, 1.04), (.24, -.24, 1.04))), "s"), (.20, P(lean=-.10, curl=-.4, nod=-.16, hands=two((.20, .46, 1.62), (.30, -.34, 1.56))), "s"), (.34, P(lean=-.09, curl=-.4, nod=-.12, hands=two((.16, .50, 1.66), (.28, -.38, 1.60))), "s"), (.60, P(lean=.04, curl=.1, hands=two((.28, .28, 1.12), (.38, -.28, 1.22))), "s")])))
+# ---- b7
+def b7_keys(K, t):
+    """K = [(second, pose, ease), ...]"""
+    if t <= K[0][0]: return dict(K[0][1])
+    for a, b in zip(K, K[1:]):
+        if t < b[0]: return A.mixp(a[1], b[1], A.EASE[b[2]]((t - a[0]) / (b[0] - a[0])))
+    return dict(K[-1][1])
+def b7_plus(p, hz=0., L=(0, 0, 0), R=(0, 0, 0), **k):
+    q = dict(p, **{n: p[n] + v for n, v in k.items()}); q["hip"] = (p["hip"][0], p["hip"][1], p["hip"][2] + hz); q["hands"] = [tuple(a + b for a, b in zip(h, d)) for h, d in zip(p["hands"], (L, R))]; return q
+def b7_still(nm, f, dur):
+    """f(second) -> pose of somebody who stands: key (0, nm, x, y, degrees)"""
+    MINE[nm] = ("loop", 12., [(i / 30, f(i / 30), "l") for i in range(int(dur * 30) + 8)] + [(11.4, f(-.6), "l"), (12., f(0.), "l")])
+b7_SLOW, b7_QUICK = (-.75, 3.20), (-.50, 2.75)
+def b7_way(nm, x, y, w): return [(w[0] - .1, nm, x, round(y - V * w[0], 4), -90), (w[0], nm, x, round(y - V * (w[0] + w[1]), 4), -90, w[1])]
+def b7_play(nm, w, f, dur=1.8):
+    """f(second of the scene) -> pose, laid under the walk w"""
+    o = 12 - w[0] - w[1] + .1
+    MINE[nm] = ("loop", 12., [(0, f(-.6), "l")] + [(round(o + i / 30, 4), f(i / 30), "l") for i in range(-18, int(dur * 30) + 8)] + [(12., f(-.6), "l")])
+def b7_arm(t): return math.cos(2 * math.pi * (t - .115) / .993)
+b7_G, b7_HANG = (.24, .20, 1.22), (.05, -.20, .77)
+b7_E = [(-.95, .25, -.3), (0., -4., -3.)]
+b7_AT = (.012, -.192, 1.325)
+def b7_grip(dx=0., dz=0.): return (b7_AT[0] + dx, b7_AT[1], b7_AT[2] + dz)
+b7_m = A.P(lean=.08, curl=.2, hands=two((.05, .19, .78), (.27, -.33, 1.44)), el=b7_E)
+b7_m_sorry = A.P(hip=(0, -.02, .915), lean=.13, curl=.55, side=-.05, tilt=-.08, hands=two((.07, .18, .77), (.27, -.33, 1.44)), el=b7_E)
+b7_m_firm = A.P(hip=(-.02, .0, .905), lean=.05, curl=.05, hands=two((.06, .20, .80), (.27, -.33, 1.44)), el=b7_E)
+b7_m_push = A.P(hip=(.01, -.05, .905), lean=.10, side=-.10, tilt=-.08, curl=.15, hands=two((.02, .22, .80), (.27, -.33, 1.44)), el=b7_E)
+b7_p_up = A.P(lean=.03, curl=.1, hands=two(b7_G, b7_HANG))
+b7_p_in = A.P(hip=(0, 0, .930), lean=.0, curl=-.2, nod=-.08, hands=two(b7_G, (.04, -.21, .78)))
+b7_p_low = A.P(hip=(-.05, 0, .895), lean=.34, curl=1.15, nod=.55, hands=two(b7_G, (.12, -.18, .74)))
+def b7_f_low(t): return b7_plus(b7_keys([(0, b7_p_up, "s"), (.16, b7_p_in, "s"), (.62, b7_p_low, "s"), (.95, b7_plus(b7_p_low, hz=-.008, curl=.12), "s")], t))
+def b7_f_sorry(t): return b7_keys([(.25, b7_m, "s"), (.85, b7_m_sorry, "s")], t)
+b7_p_hold = A.P(hip=(-.02, 0, .910), lean=.14, curl=.6, nod=.10, hands=two(b7_G, b7_HANG))
+b7_p_bowed = A.P(hip=(-.04, 0, .900), lean=.27, curl=1., nod=.40, hands=two(b7_G, b7_HANG))
+b7_p_open = A.P(hip=(-.01, 0, .915), lean=.10, curl=.35, hands=two((.27, .17, 1.17), b7_HANG), el=[(-.5, -.15, -1.), (-.95, .25, -.3)])
+b7_p_sink = A.P(hip=(0, .01, .920), lean=.04, curl=.10, hands=two((.14, .22, .88), b7_HANG), el=[(-1., .1, -1.), (-.95, .25, -.3)])
+def b7_f_letgo(t): return b7_plus(b7_keys([(0, b7_p_bowed, "s"), (.44, b7_p_hold, "s"), (.55, b7_plus(b7_p_hold, hz=-.006, curl=.15), "o"), (1.05, b7_p_open, "s"), (1.25, b7_p_open, "l"), (1.85, b7_p_sink, "s")], t), curl=-.06 * math.sin(t * 2.7))
+def b7_f_take(t): return b7_keys([(.18, b7_m, "s"), (.46, b7_m_firm, "o"), (.95, b7_m_firm, "l"), (1.10, b7_plus(b7_m_firm, side=.03), "s"), (1.85, b7_m_push, "s")], t)
+b7_CL = [(-1., 3., "R", b7_grip(0., .050)), (.36, 3., "R", b7_grip())] + [(1.15 + .07 * i, 3., "R", b7_grip(-.045 * ss((i + 1) / 11), -.005 * i / 11)) for i in range(11)]
+b7_bent = A.P(hip=(-.01, 0, .915), lean=.13, curl=.75, nod=.12, hands=two((.05, .19, .78), (.06, -.19, .78)))
+b7_dry = A.P(hip=(0, 0, .925), lean=.02, curl=.05, nod=-.06, tilt=.08, hands=two((.05, .20, .79), (.24, -.45, 1.08)), el=[(-.95, .25, -.3), (-.3, .2, -1.)])
+b7_free = A.P(lean=.02, curl=.1, hands=two((.05, .20, .79), (.06, -.20, .79)))
+def b7_f_dry(t): w = 1 - ss((t - .55) / .3) * (1 - ss((t - 1.35) / .35)); return b7_plus(b7_keys([(.45, b7_bent, "s"), (.95, b7_dry, "s"), (1.22, b7_dry, "l"), (1.70, b7_free, "s")], t), L=(-.09 * b7_arm(t), 0, .02 * abs(b7_arm(t))), R=(.09 * b7_arm(t) * w, 0, .02 * abs(b7_arm(t)) * w))
+b7_c_give = A.P(hip=(0, -.03, .910), lean=.05, side=-.10, tilt=-.08, curl=.1, hands=two((.05, .22, .80), (.24, -.20, 1.25)))
+b7_c_ok = A.P(hip=(0, 0, .925), lean=.0, side=.0, curl=-.1, hands=two((.04, .20, .79), (.24, -.20, 1.25)))
+b7_c_nod = A.P(hip=(0, 0, .915), lean=.05, curl=.15, nod=.24, hands=two((.05, .20, .79), (.24, -.20, 1.25)))
+def b7_f_carry(t): a = math.cos(2 * math.pi * t / .8432); return b7_plus(b7_keys([(0, b7_c_give, "s"), (.50, b7_c_give, "l"), (.95, b7_c_ok, "s"), (1.20, b7_c_nod, "s"), (1.50, b7_c_ok, "s")], t), L=(.11 * a, 0, .03 * abs(a)))
+b7_ready = [b7_still(*b7_q) for b7_q in (("b7_low", b7_f_low, .9), ("b7_sorry", b7_f_sorry, .9), ("b7_letgo", b7_f_letgo, 1.8), ("b7_take", b7_f_take, 1.8))] + [b7_play(*b7_q) for b7_q in (("b7_dry", b7_SLOW, b7_f_dry), ("b7_carry", b7_QUICK, b7_f_carry))]
+SHOTS = [
+    sh(0., "gust", "eve1", along("the first look is the fight for the umbrella, we walk with them", *FRONT, hand=.4), dict(P=b1_way("b1_gust", PX - .02, 17., b1_SLOW), M=b1_way("b1_laugh", MX - .02, 17.15, b1_QUICK)),
+       um=umP([(0, .38, -.27, 1.54, .64, .12), (.36, .52, -.30, 1.62, .88, .15), (.62, .45, -.27, 1.52, .82, .13), (1.12, .26, -.16, 1.28, .14, .03), (1.35, .33, -.13, 1.23, .37, .03), (1.70, *UP)], gust=[(0, 1.), (.62, 1.), (1.12, .20), (1.38, 0.)]),
+       wash=dict(P=.05), run=dict(P=1.6), street=st(.5), rain=dict(n=560, slant=[(0, .55), (.62, .55), (1.4, .16)]), eyes=dict(P=[(0, (.8, 15.6, 2.2)), (1.15, "M")]), hit=[1.35], hitk=.4),
+    sh(bar(1), "shoulder", "eve1", SIDE("down his bare arm, there runs the price of this umbrella", -1), dict(P=b1_way("b1_cold", PX, 14.93, b1_SLOW), M=b1_way("b1_tell", MX, 14.95, b1_QUICK)),
+       um=umP([(.75, .31, -.15, 1.20, .24, .0), (1.30, .37, -.15, 1.22, .40, .0)]), wash=dict(P=.05), run=dict(P=1.5), street=st(.5), eyes=dict(P=[(0, "M")])),
+    sh(bar(2), "lean", "eve1", WIDE_("a still picture lets the viewer find the lean alone"), dict(P=b1_way("b1_after", PX, 12.86, b1_SLOW), M=b1_way("b1_tell", MX, 12.80, b1_QUICK)),
+       um=umP([(.35, *UP), (1.0, .37, -.13, 1.26, .40, .03)]), wash=dict(P=.05), run=dict(P=1.), street=st(.6), eyes=dict(P=[(0, "M"), (.35, (.3, 9., 2.3)), (1.1, "M")])),
+    sh(bar(3), "story", "eve2", along("his grey forearm is near us while the other one tells and tells", (-1.35, -2.35, 1.22), (-.02, 0., 1.18), 36), dict(P=walk(PX, 15., 1.8), M=walk(MX, 14.95, 1.8, "m_tell")), um=umP(UP), wash=dict(P=.30), run=dict(P=.6), street=st(.7, .25), eyes=dict(P=[(0, "M")])),
+    sh(bar(4), "laugh", "eve2", along("we are at the side of the one who has fun and see behind him what he misses", (1.45, -2.05, 1.42), (.08, 0., 1.42), 40, to=((1.35, -1.85, 1.44), (.08, 0., 1.44))), dict(P=walk(PX, 13.0, 1.8), M=walk(MX, 12.75, 1.8, "m_laugh")), um=umP([(.5, *UP), (1.4, .36, -.13, 1.27, .42, .03)]), wash=dict(P=.30), run=dict(P=.4), street=st(.7, .3), eyes=dict(P=[(0, "M"), (.5, (.3, 9., 2.3)), (1.3, "M")])),
+    sh(bar(5), "greyup", "eve2", along("we follow the grey up his arm and the blue down to his hand", (-1.18, -1.25, 1.30), (-.52, 0., 1.16), 40, to=((-1.18, -1.20, 1.02), (-.52, 0., .98))), dict(P=walk(PX, 10.86, 1.8), M=walk(MX, 10.8, 1.8, "m_tell")), um=umP(UP), wash=dict(P=[(.1, .30), (1.5, .47)]), run=dict(P=1.), street=st(.8, .4), eyes=dict(P=[(0, "M")])),
+    sh(bar(6), "stream", "eve2", push((-1.42, 2.95, .34), (-.52, 7.95, .08), 30, "low over the kerb: the water takes his colour and carries it away behind them", by=.06), dict(P=b3_way("b3_drip", PX, 9.7, b3_SLOW), M=b3_way("b3_tell", .34, 9.65, b3_QUICK)),
+       um=umP(UP), wash=dict(P=.47), run=dict(P=1.2), street=dict(blue=.9, gut=[(0, .08), (1.5, .60)], pud=.6, front="P"), eyes=dict(P=[(0, "M")])),
+    sh(bar(7), "step", "eve2", hold((.04, 4.75, .32), (.04, 6.05, .16), 34, "a still look from the ground: he steps over it and does not even slow down"), dict(P=b3_way("b3_drip", PX, 7.70, b3_SLOW), M=b3_path("b3_over", .09, 7.356, 2.4, b3_OVER)), gait=dict(M="march"),
+       um=umP(UP), wash=dict(P=.47), run=dict(P=.6), street=dict(blue=.9, gut=.7, pud=.62, front="P"), noblob=True),
+    sh(beat(30), "splash", "eve2", push((.12, 4.72, .36), (.0, 6.02, .22), 34, "nearer: his own colour jumps up under his foot", by=.08), dict(P=b3_path("b3_drip", -.20, 7.252, 2.184, b3_IN), M=b3_way("b3_tell", .62, 5.72, b3_QUICK)),
+       um=umP(UP), wash=dict(P=.47), run=dict(P=.6), street=dict(blue=.9, gut=.7, pud=.62, front="P"), splash=[(.225, (-.11, 6.00), "blue", 1.1), (.26, (-.05, 5.94), "blue", .6), (.67, (-.28, 5.46), "water", .35)], noblob=True),
+    sh(bar(8), "heavy", "eve3", along("his head comes round and for a moment we hope", (1.40, -1.32, 1.50), (.10, 0., 1.42), 38, to=((1.42, -1.12, 1.50), (.11, 0., 1.45))), dict(P=b3_way("b3_guard", PX, 6.05, b3_SLOW), M=b3_way("b3_ask", MX, 5.95, b3_QUICK)),
+       um=umP(UP), wash=dict(P=.47), run=dict(P=.6), street=st(1., 1.), rain=dict(n=720, slant=.22),
+       eyes=dict(M=b3_look(MX, 5.95, [(0, -8), (.40, -8), (.60, 6), (.76, 12), (1.45, 54), (1.80, 66)]), P=[(0, "M"), (.85, (0., -9., 1.6))])),
+    sh(bar(9), "hide", "eve3", along("the cloth comes down between them and us: he hides it on purpose", (1.72, -1.20, 1.52), (.30, -.10, 1.36), 36), dict(P=walk(-.45, 3.95, 1.8, [(0, "p_walk"), (.12, "p_tip")]), M=walk(.57, 3.85, 1.8, [(0, "b4_peek"), (.55, "b4_back"), (.88, "m_in"), (1.15, "b4_on")])),   # they walk a little farther apart here: the cloth needs the room
+       um=dict(by="P", hands={"P": ("L", .28)}, k=b4_path([(0, .34, -.14, 1.25, .20, .03), (.14, .29, -.17, 1.26, .15, .02), (.46, -.22, -.25, 1.26, .62, 0.), (.76, -.36, -.32, 1.25, 1.40, 0.), (.95, -.36, -.35, 1.30, 1.29, 0.), (1.8, -.36, -.36, 1.31, 1.32, 0.)], 1.9)),   # first up and over to himself, then the cloth falls like a wall and is closed on the second beat
+       wash=dict(P=.47), run=dict(P=1.), street=st(1., 1.), rain=dict(n=720, slant=.22), eyes=dict(M=[(0, (-1.6, 2.6, 1.6)), (.25, (-1.6, 2.9, 1.6)), (.92, (.36, -9., 1.6))], P=[(0, (.0, -9., 1.6)), (.04, "M"), (.50, (.0, -9., 1.4))])),
+    sh(bar(10), "door", "porch", hold((1.55, -4.3, 1.45), (1.62, 0., 1.46), 35, "we stay outside with the umbrella while he runs into the dry"), dict(M=[(-.6, "stand", -.50, -.20, 0), (-.6, "stand", *DM, 0, 1.22), (.76, "b4_tell", *DM, 0, .22), (1.30, "m_door", *DM, 0, .42)], P=[(0, "p_give", *DP, 0)]),
+       um=umP(b4_path([(0, .47, .02, 1.45, .06, 0.), (.22, .50, .02, 1.46, .10, 0.), (.72, .61, .02, 1.48, .46, 0.), (1.02, .60, .02, 1.46, .39, 0.), (1.8, .60, .02, 1.47, .42, 0.)], 1.9)), wash=dict(P=1.1), street=dict(blue=1., gut=1., pool=.6, front=0.), rain=dict(n=720, slant=.15),
+       eyes=dict(M=[(0, (3.6, 0., 2.0)), (1.22, (2.75, -.20, 1.45))]), cling=dict(M=[(1.70, 9., "R", (2.665, -.24, 1.475))])),
+    sh(bar(11), "handle", "porch", hold((2.54, -1.72, 1.57), (2.655, -.30, 1.455), 76, "everything stands still, only his hand decides"), dict(M=[(0, "m_door", *DM, 0), (.36, "m_sink", *DM, 0, .55)]), wash=dict(P=1.1), cling=dict(M=b4_slide((2.665, -.24, 1.475), (2.640, -.25, 1.452), .36, .82)), street=dict(blue=1., gut=1., pool=.8, front=0.), rain=dict(n=1500, slant=.10), fstop=8.),
+    sh(beat(46), "around", "porch", push((.62, -.75, 1.22), (2.25, 0., 1.78), 34, "from the place of the one who waits: at last he turns around", by=.08), dict(M=[(0, "m_sink", *DM, 0), (.12, "m_see", *DM, -178, .95)]), wash=dict(P=1.1), street=dict(blue=1., gut=1., pool=.8, front=0.), rain=dict(n=560, slant=.10), eyes=dict(M=[(0, (2.9, -.3, 1.3)), (.10, (1.6, -2.4, 1.5)), (.45, (.05, 0., 1.5))])),
+    sh(bestdrop(), "grey", "porch", without=("rail",), cam=orbit((.05, 0., 1.05), "round him, from the friend he knew to the half he never looked at", 146, 48, r=1.95, h=1.05, z=(.28, .12), lens=26, ease=(.25, .5), hand=.1), act=dict(P=[(0, "p_give", *DP, 0)]), um=umP([(0, .56, .06, 1.44, .34, 0.)]), wash=dict(P=1.1), run=dict(P=.5), street=dict(blue=1., gut=1., pool=1., front=0.), rain=dict(n=520, slant=.10), eyes=dict(P=[(0, (2.33, 0., 1.9))])),
+    sh(bar(13), "flood", "porch", crane((1.45, -2.9, 2.5), (.95, 3., .95), ((.75, -3.3, 4.9), (.15, 6.5, 0.)), 24, "up over the street: this is how long it has been going on"), dict(P=[(0, "p_give", *DP, 0)], M=[(0, "m_see", *DM, 180), (.6, "stand", .95, 0., 180, 1.5)]), um=umP([(0, .56, .06, 1.44, .34, 0.)]), wash=dict(P=1.1), run=dict(P=.5), street=dict(blue=1., gut=1., pool=1., pud=1., wide=1.5, front=0.), rain=dict(n=460, slant=.10)),
+    sh(bar(14), "middle", "porch", hold((0., -3.1, 1.28), (0., 0., 1.22), 38, "still like a scale: in the middle it covers neither of them"), dict(P=[(0, "p_stand", *MIDP, -72)], M=[(-.6, "stand", 1.02, .05, 180), (-.5, "m_take", *MIDM, -108, 1.05)]),
+       um=dict(by=None, hands={"P": ("L", -.02), "M": ("R", .13, [(.5, 0.), (.85, 1.)])}, k=[(.85, MIDG[0] - .05, *MIDG[1:], .28, 0.), (1.4, *MIDG, 0., 0.)]), wash=dict(P=1.1, M=.03), run=dict(P=.6, M=[(1.2, 0.), (1.8, .5)]), street=dict(blue=1., gut=1., pud=1., front=.4), rain=dict(n=620, slant=.0), eyes=dict(P=[(0, "M")], M=[(0, "P")])),
+    sh(bar(15), "drops", "porch", hold((0., -1.45, .42), (0., -.10, .10), 40, "two drops side by side say it without a word"), dict(P=[(0, "p_stand", *MIDP, -72)], M=[(0, "m_take", *MIDM, -108)]), um=dict(by=None, hands={"P": ("L", -.02), "M": ("R", .13)}, k=(*MIDG, 0., 0.)), wash=dict(P=1.1, M=.03), street=dict(blue=.5, gut=1., front=.4), rain=dict(n=460, slant=.0), bead=[(.20, (-.11, -.28), "blue"), (.45, (.12, -.24), "yel")]),
+    sh(beat(62), "knew", "porch", push((-.02, -2.05, 1.54), (-.12, 0., 1.42), 40, "a little closer: he knew it on every single walk", by=.08), dict(P=[(0, "b7_low", *MIDP, -72)], M=[(0, "b7_sorry", *MIDM, -108)]),
+       um=dict(by=None, hands={"P": ("L", -.02), "M": ("R", .13, .51)}, k=(*MIDG, 0., 0.)), cling=dict(M=[(-1., 3., "R", b7_grip(0., .050))]), wash=dict(P=1.1, M=.03), run=dict(P=.5, M=.5), street=dict(blue=1., gut=1., front=.4), rain=dict(n=460, slant=.0),
+       eyes=dict(P=[(0, (.15, -.42, 1.62)), (.18, (-.22, -.75, .0))], M=[(0, "P")])),
+    sh(bar(16), "take", "porch", push((0., -1.66, 1.36), (0., -.10, 1.31), 40, "close on two hands: one closes, one may let go at last", by=.10), dict(P=[(0, "b7_letgo", *MIDP, -72)], M=[(0, "b7_take", *MIDM, -108)]),
+       um=dict(by=None, hands={"P": ("L", -.02, [(.80, 1.), (1.10, 0.)]), "M": ("R", .13, .51)}, k=[(.34, *MIDG, 0., 0.), (.46, *MIDG, .035, 0.), (.66, *MIDG, 0., 0.), (1.10, *MIDG, 0., 0.), (2.50, MIDG[0] - .06, *MIDG[1:], -.34, 0.)]), cling=dict(M=b7_CL), wash=dict(P=1.1, M=.03), run=dict(P=.4, M=.5), street=dict(blue=1., gut=1., front=.4), rain=dict(n=460, slant=.0),
+       eyes=dict(P=[(0, (-.05, -.30, 1.05)), (1.20, "M")], M=[(0, (0., -.17, 1.30)), (.50, "P")])),
+    sh(bar(17), "nextday", "morning", WIDE_("the same still picture as before, only the lean is different"), dict(P=b7_way("b7_dry", PX, 12.86, b7_SLOW), M=b7_way("b7_carry", MX, 12.80, b7_QUICK)),
+       um=umM([(-.70, -.31, -.13, 1.25, 0., .03), (.70, -.33, -.13, 1.26, -.37, .03), (1.15, *UM)]), wash=dict(P=1.1, M=.05), run=dict(M=.7), street=st(.12, .15, yel=.5), rain=dict(n=360, slant=-.10), eyes=dict(M=[(0, "P"), (.9, (.36, 0., 1.6))])),
+    sh(bar(18), "look", "morning", along("closer: he cannot believe that it covers him", (.02, -2.65, 1.44), (.03, 0., 1.44), 37, to=((.02, -2.35, 1.46), (.03, 0., 1.46)), _n="push"), dict(P=walk(PX, 10.79, 1.35, [(0, "p_off"), (.05, "p_up"), (.75, "p_free")]), M=walk(MX, 10.7, 1.35, [(0, "m_carry"), (.75, "m_nod"), (1.1, "m_hold")])), um=umM(UM), wash=dict(P=1.1, M=.05), run=dict(M=.5), street=st(.12, .15, yel=.5), rain=dict(n=360, slant=-.10), eyes=dict(P=[(0, (-.2, 9.6, 2.6)), (.75, "M")])),
+    sh(beat(75), "myshoulder", "morning", SIDE("the mirror of his picture: now the other shoulder pays", 1), dict(P=walk(PX, 9.24, 1.35, "p_off"), M=walk(MX, 9.15, 1.35, "m_carry")), um=umM([(.9, *UM), (1.35, -.33, -.13, 1.27, -.26, .03)], gust=[(.9, 0.), (1.35, .3)]), wash=dict(P=1.1, M=.05), run=dict(M=.9), street=st(.12, .15, yel=.6), rain=dict(n=400, slant=[(.9, -.12), (1.35, -.3)]), eyes=dict(P=[(0, "M")])),
+    sh(beat(78), "again", "morning", along("the first picture of the film again with exchanged roles", *FRONT, hand=.4), dict(P=walk(PX, 18.035, .9, "p_off"), M=walk(MX, 17.94, .9, [(0, "m_carry"), (.18, "m_reach")])), um=umM([(.12, -.33, -.16, 1.27, -.24, .0), (.45, -.36, -.34, 1.34, -.70, -.10), (.9, -.35, -.34, 1.34, -.72, -.10)], gust=[(.1, .3), (.45, 1.)]), wash=dict(P=1.1, M=.05), run=dict(M=.7), street=st(.12, .15, yel=.5), rain=dict(n=520, slant=[(0, -.3), (.25, -.55)]), eyes=dict(P=[(0, "M")], M=[(0, (.3, 10., 1.6)), (.15, (-.9, 16., 2.2))]), hit=[.45], hitk=.4),
+]
+import stick_body; stick_body.on(globals())

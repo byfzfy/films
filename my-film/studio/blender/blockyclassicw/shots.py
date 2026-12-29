@@ -1,0 +1,12 @@
+"""Wide test (16:9): Bo carries a present to the sofa and sits down with it next to Gus, Pip comes in and says what is under the bed, both turn pale, Bo jumps up."""
+from cinema import *
+SIZE = dict(Bo=1.0, Gus=1.0, Pip=.78); HEAD, TAIL = 3.5, 3.4; VOICE = dict(Pip="pip"); G, B, P = (.80, 2.68), (-.80, 2.68), (2.30, 1.75)
+UP = (-.72, 2.22)   # who sits down stands .46 m in front of the seat first: under .5 m it is no walk, only a small step
+def sh(at, key, cam, act, **k): return dict(at=at, key=key, set="room", look="room_evening", cam=cam, act=act, **k)
+BOTH = dict(gift=[(0, ("Bo", "both"))]); SIT = dict(Bo=[(0, "sithold", *B, -80)], Gus=[(0, "situp", *G, -100)])
+SHOTS = [
+    sh(0, "sofa", push((.20, -3.0, 1.50), (-.15, 2.3, .98), 56, "we see the room and that Bo is on his way to sit down", by=.08), dict(Bo=[(0, "carry", -1.55, .55, 60), (.08, "carry", *UP, 0, 1.15), (1.62, "carry", *UP, -80, .34), (2.02, "sithold", *B, -80, .44)], Gus=[(0, "situp", *G, -110)]), hold=BOTH, eyes=dict(Bo=[(0, (-.7, 2.6, 1.0)), (1.6, "Gus")], Gus=[(0, "Bo")]), gest=dict(Gus=[(1.0, "nod")]), face=dict(Bo=[(0, "happy"), (2.3, "grin")], Gus=[(0, "happy"), (2.3, "laugh")]), focus="Bo", fstop=5.6),
+    sh(("p1", None, -.12), "say", push((1.75, -1.35, 1.25), (2.02, 1.75, 1.06), 66, "we come close to the child and its question", by=.12), dict(SIT, Pip=[(0, "idle", *P, -150), (1.15, "finger", *P, -112, .24), (2.3, "idle", *P, -112, .28)]), hold=BOTH, eyes=dict(Pip=[(0, "Gus"), (1.15, "camera")], Gus=[(0, "Pip")], Bo=[(0, "Pip")]), face=dict(Pip=[(0, "hopeful"), (("p1", "something", 0), "scared"), (("p1", "bed", 0), "shocked")], Bo="happy", Gus=[(0, "happy"), (("p1", "something", .15), "confused")]), focus="Pip", fstop=2.8),
+    sh(("p1", ">", .10), "pale", hold((.02, -.35, 1.45), (0, 2.6, 1.20), 52, "both faces fall one after the other, nothing else moves"), SIT, hold=BOTH, eyes=dict(Bo=[(0, "camera")], Gus=[(0, "camera"), (1.05, "Bo")]), face=dict(Bo=[(0, "grin"), (.45, "worried")], Gus=[(0, "confused"), (.80, "shocked")]), focus="Bo", fstop=4),
+    sh(("p1", ">", 1.75), "up", hold((.45, -3.3, 1.45), (.60, 1.9, .98), 58, "a still picture, so the jump up is the only thing that moves"), dict(SIT, Bo=[(0, "sithold", *B, -80), (.40, "carry", *UP, -70, .28)], Pip=[(0, "idle", *P, -150)]), hold=BOTH, eyes=dict(Bo=[(0, "Pip")], Gus=[(0, "Bo"), (.9, "Pip")], Pip=[(0, "Bo")]), face=dict(Bo=[(0, "worried"), (.40, "panic")], Gus=[(0, "shocked"), (.95, "worried")], Pip=[(0, "scared"), (.7, "hopeful")]), focus="Bo", fstop=5.6),
+]

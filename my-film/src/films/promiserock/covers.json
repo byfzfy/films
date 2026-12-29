@@ -1,0 +1,368 @@
+{
+ "about": "Five cover ideas, tall only (a Short). python -X utf8 studio/covers/make.py promiserock out/promiserock-covers [id]. Bases: studio/blender/zzcoverpromise.",
+ "best": "1-never",
+ "why": "Claude's judgement at phone size, no viewer numbers: one big face, one odd thing above it, and the rock says the rule by itself. It does not give the ending away.",
+ "items": [
+  {
+   "id": "1-never",
+   "idea": "A boy grins at us while his own promise falls on his head",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/falls.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "NEVER",
+      250,
+      540,
+      1310,
+      -3,
+      "yellow"
+     ],
+     [
+      "PROMISE",
+      205,
+      540,
+      1530,
+      -3,
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-what",
+   "idea": "Dad under a giant rock, his daughter shocked beside him",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/what.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "WHAT DID HE",
+      165,
+      540,
+      1420,
+      -2,
+      "white"
+     ],
+     [
+      "PROMISE?",
+      220,
+      540,
+      1610,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-break",
+   "idea": "The girl, the hammer and the giant rock",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/hammer.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "DON'T",
+      240,
+      540,
+      250,
+      -3,
+      "white"
+     ],
+     [
+      "BREAK IT",
+      220,
+      540,
+      470,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-heavy",
+   "idea": "Dad alone under the rock, eyes wide open",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/under.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "HE CAN'T",
+      205,
+      540,
+      230,
+      -2,
+      "white"
+     ],
+     [
+      "LET GO",
+      230,
+      540,
+      440,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-last",
+   "idea": "A laughing grandma beats dad and his rock",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/race.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "LAST",
+      250,
+      540,
+      1390,
+      -3,
+      "yellow"
+     ],
+     [
+      "AGAIN",
+      230,
+      540,
+      1610,
+      -3,
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rbx1-never",
+   "idea": "He grins at us while his own promise lands on his head",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/rbx1-never.jpg",
+    "crop": [
+     1.12,
+     0,
+     -60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "NEVER",
+      260,
+      540,
+      1290,
+      -3,
+      "yellow"
+     ],
+     [
+      "PROMISE",
+      215,
+      540,
+      1520,
+      -3,
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rbx2-what",
+   "idea": "Dad, sad, under a giant rock",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/rbx2-what.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "WHAT DID HE",
+      170,
+      540,
+      1400,
+      -2,
+      "white"
+     ],
+     [
+      "PROMISE?",
+      230,
+      540,
+      1600,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rbx3-break",
+   "idea": "The girl stops with the big hammer, shocked by what is written on the rock",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/rbx3-break.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "DON'T",
+      240,
+      540,
+      250,
+      -3,
+      "white"
+     ],
+     [
+      "BREAK IT",
+      220,
+      540,
+      470,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rbx4-weird",
+   "idea": "A small rock lands in front of the shocked girl",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/rbx4-weird.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "THIS TOWN",
+      200,
+      540,
+      190,
+      -2,
+      "white"
+     ],
+     [
+      "IS WEIRD",
+      210,
+      540,
+      385,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rbx5-last",
+   "idea": "Two grandmas beat dad",
+   "tall": {
+    "base": "D:/studio/covers/promiserock-bases/rbx5-last.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.55
+     ]
+    ],
+    "text": [
+     [
+      "HE CAME",
+      215,
+      540,
+      1440,
+      -2,
+      "white"
+     ],
+     [
+      "LAST",
+      280,
+      540,
+      1670,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ],
+ "best_roblox": "rbx1-never"
+}

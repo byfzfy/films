@@ -1,0 +1,47 @@
+{
+ "before": {
+  "frame": { "ok": true, "say": "Yes: a golden figure hangs over a deep canyon, a blue hand holds his wrist, the fingers slip. The words are not needed for that. It depends on the grip being drawn clearly at phone size, so this picture has to be tested first." },
+  "stop": { "ok": true, "say": "First, somebody is about to fall right now. Second, the one who holds him has a reason to let go, and that reason glows in the same picture. Third, the sentence speaks about your own best friend, and everybody has one in mind." },
+  "question": { "ok": true, "say": "Who will hold him? It opens at 0:00, gets worse at about 0:06 when Blue lets go, and is answered at about 0:21 by the catch. A second question, why he did it, stays open until the last line at about 0:31." },
+  "leave": {
+   "ok": true,
+   "say": "Three places. At about 0:09 we leave Gold and follow Purple. From 0:11 to 0:14 almost nothing moves. After the catch at 0:21 the danger is answered and 15 seconds are left.",
+   "lines": ["s1", "s2", "s3"],
+   "done": "0:09: Purple is planted in the first picture, the memory is about him AND Gold and lasts just over a second, and the cracking metal goes on under it. 0:11 to 0:14: the slipping fingers are cut between the foot and the look, so the stillness has a clock. After 0:21: Purple first slides towards the edge himself, so the danger goes on until about 0:25; then Blue wins far away, and the two short lines answer the question that is still open. Four bars of the song were taken out so that nothing here is stretched."
+  },
+  "needed": { "ok": true, "say": "All three lines are the person's own. Without the first nobody knows that Blue is his best friend. Without the other two nobody hears that Purple knew the price. The pictures carry the rest.", "cut": [] },
+  "scene": { "ok": true, "say": "Yes. Opening: the choice. Look: trust. Grip: the friend is lost. Strut: only one hand left. Red: no help. Purple and the memory: the last one who could help never did. Foot: he hears it. Look at the line: the price. Drop: he comes. Passing: he gives up the win. Tear and fall: too late? Catch and pull: saved. Blue wins: what it cost. Lines and hand: what it meant." },
+  "payoff": { "ok": true, "say": "The first sentence says that somebody has to choose between you and first place. In the end somebody does choose you, only it is not the friend. The catch is shown big, with weight, and the refused hand from the memory is answered by an offered one." },
+  "again": { "ok": true, "say": "The second time you see Purple standing small near the line in the first picture and know that he will come back. The locked hands at the end stand where Blue's grip stands at the start, so the rescue turns into the betrayal again. That this makes people watch twice is our hope, not a measurement." }
+ },
+ "after": {
+  "frame": { "ok": true, "say": "0.0 s: Gold's worried face, his arm and a blue hand round his wrist over the canyon. It is clear without words. Looked at as pictures; the sound was not heard." },
+  "second": { "ok": true, "say": "0-1 s: he is already hanging and the hand slips at about 0.45 s. No fade and no flash before it." },
+  "pauses": { "ok": true, "say": "Three quiet places, all on purpose: the stop before the line (11.7-14.4 s), the breath after the rescue (25.2-27 s) and the look back (28.8-30.6 s). The last one now has one look, sinking shoulders and a camera that comes closer. Whether it still feels long can only be told in the running video." },
+  "confusing": { "ok": true, "say": "The two unclear places are repaired: from 6.0 s Blue's hand no longer grips again, and at 33.2-33.7 s the offered hand is an open hand (both seen in pictures of the finished video). The memory at 9.9-11.25 s is short; who ran past whom is still the hardest thing to catch." },
+  "middle": { "ok": true, "say": "9-21 s: nearly every scene changes place, size or direction, and the danger grows from the slipping hand (13.05 s) to the breaking pipe (18.9 s) and a real fall (19.9 s)." },
+  "captions": { "ok": true, "say": "Looked at in the preview from before the repairs: readable, on chest height, never over a face. One small fault: the program measures that 'or' in the first sentence (about 2.2 s) comes 0.42 s before the voice." },
+  "payoff": { "ok": true, "say": "20.9 s: the fingers close inside the picture. 33.2-34 s: the open hand is taken. The first sentence is answered in pictures. Nobody here heard the sound: the finished video measures -11.4 LUFS and is too loud, see REVIEW_LEDGER.md." },
+  "loop": { "ok": true, "say": "36.0 s ends on a gripped wrist and Gold's face, like 0.0 s, only the hand is purple now. The program says the song can start again there. No end card and no question." }
+ },
+ "weak": [
+  { "n": 1, "state": "left", "why": "3-27.5 s without a word is the idea of this film: the choice, the drop, the rescue and the turn are told in pictures on the song. The pictures in this part were made clearer instead (6.3, 18.9, 19.9, 20.5 and 23.5 s). The words had to stay where they are." },
+  { "n": 2, "state": "left", "why": "25.7-26.5 s: a short breath after the rescue. Gold and Purple get up while Blue reaches the gate small in the background, so something does happen, but it is small for the measuring program. The first breath after 12 fast seconds is wanted." },
+  { "n": 3, "state": "fixed", "why": "27.9-30.6 s: the words stay where they are, but the time between them now tells something: one look at the lost win, shoulders and lids sink, he lets it go and looks back. Blue cheers once and stands alone." },
+  { "n": 4, "state": "fixed", "why": "29.3-30.1 s: in this time the shoulders sink, the fists go down, the lids close and open, and the camera comes slowly closer. It was not measured again, because there is no new moving preview." },
+  { "n": 5, "state": "fixed", "why": "31.5-36 s: the last word is followed by the answer in pictures: the open hand (33.2 s), Gold lays his in (33.75 s), he is pulled up (34.1 s), then the grip and his face (34.5-36 s). The length stays, because the song loops there." }
+ ],
+ "found": [
+  { "at": 33.3, "what": "While Purple offers his hand, his other hand hung in front of the hip and looked like a lump on the body.", "state": "fixed", "why": "The hand now stays beside the hip. Looked at on 12 new pictures of the scene and in the comparison; the scenes before and after still fit. The scene has to be drawn again." },
+  { "at": 35.2, "what": "The listener heard clanks, scrapes and a strained grunt under the closed hands.", "state": "fixed", "why": "Belt and leather sounds at 33.8 and 34.9 s are now soft cloth, the breath at 35.2 s is gone. Mixed again, not heard." },
+  { "at": 19.1, "what": "The song covers the tearing pipe and the catch at 21.4 s.", "state": "fixed", "why": "These four effects are 3 to 4 dB louder. Mixed again, not heard. With the song at +6 dB on the timeline they may still be hard to hear." },
+  { "at": 0.0, "what": "The finished video is 2.6 dB too loud (-11.4 LUFS).", "state": "left", "why": "The timeline has the song at +6 dB, and the render measures the mix without that change. The person's volume may not be changed, and the render program does not belong to this film." },
+  { "at": 18.9, "what": "Gold's only holding hand flipped open while the pipe broke. A first repair looked right on the strip but was still wrong in two pictures.", "state": "fixed", "why": "The hand followed the pipe too late. Looked at one by one from 18.9 to 19.1 s, it stays closed." },
+  { "at": 20.6, "what": "The sound of the grip came after the hands had closed.", "state": "fixed", "why": "Moved to the moment they close. Set by numbers, not heard; the sound must be mixed again." },
+  { "at": 23.5, "what": "The new slip in the pull shook the picture without a sound of its own.", "state": "fixed", "why": "A soft cloth sound that the film already uses was added. Not heard." },
+  { "at": 20.5, "what": "While the hands close, fingers pass through each other for about two pictures.", "state": "left", "why": "It is over in less than a tenth of a second and the grip after it is clean." },
+  { "at": 34.2, "what": "Purple's fingertips have flat cut ends in the last close-up.", "state": "left", "why": "The fingers are made in the file that draws every scene; changing it means drawing the whole film again." },
+  { "at": 27.0, "what": "Song at full strength under the last two lines, and the same calm voice for both people (from the Gemini review).", "state": "left", "why": "Belongs to the sound and voice steps. The song itself may not be changed." }
+ ],
+ "uses": ["idea-with-a-payoff", "picture-tells-the-hook", "one-short-clear-hook", "hook-makes-a-promise", "keep-the-promise-in-full", "thrill-before-teaching"]
+}

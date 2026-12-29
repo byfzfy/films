@@ -1,0 +1,96 @@
+{
+ "rounds_asked": 6,
+ "rounds_ok": 6,
+ "rank": {
+  "Cover-n-basket-notyou.png": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "o-basket.png": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "rounds": [
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM.",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Bigger, punchier text matches the pointing pose directly, creating immediate dramatic tension between the angry red rival and nervous yellow underdog.",
+   "last": "Smaller text feels more crowded and sounds like outside commentary rather than the tense, direct confrontation shown by the characters."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM.",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Punchy three-word dialogue matches the pointing gesture and rejection drama instantly, with a huge yellow focal word and cleaner margins.",
+   "last": "Explains the premise clearly, but reads more like commentary than confrontation, with smaller focal text and tighter top margins."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Bigger, punchier text matches the pointing gesture and red character's anger, creating instant conflict and curiosity at phone size.",
+   "last": "Slightly smaller text feels more like a caption than dialogue, carrying less immediate tension than the sharper rejection."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Bigger text and punchier dialogue that matches the pointing gesture past the angry red figure, creating instant drama and curiosity.",
+   "last": "Still clear and adds team-picking context, but the question feels slightly more explanatory and less punchy than direct confrontation."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "o-basket.png": "PICKED HIM FIRST?",
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM."
+   },
+   "first": "Bigger, punchier dialogue instantly links the purple pointer, angry red rival, and shy yellow kid, creating sharper curiosity.",
+   "last": "Feels more like commentary than in-scene conflict, and the smaller lettering has less immediate impact at phone size."
+  },
+  {
+   "order": [
+    "Cover-n-basket-notyou.png",
+    "o-basket.png"
+   ],
+   "text": {
+    "Cover-n-basket-notyou.png": "NOT YOU. HIM.",
+    "o-basket.png": "PICKED HIM FIRST?"
+   },
+   "first": "Punchier dialogue matches the pointing gesture and angry red rival, while larger yellow 'HIM.' ties straight to the nervous yellow underdog.",
+   "last": "More crowded top line and summary-style question feel less dramatic than direct dialogue, even though they clarify the team-picking premise."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "M",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "slump",
+     "feels": "sad",
+     "where": "middle",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 0.4,
+     "x": 0,
+     "y": 0.1
+    },
+    {
+     "at": 1.6,
+     "do": "shrug",
+     "feels": "worried",
+     "where": "middle",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 0.4,
+     "x": 0,
+     "y": 0.1
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 1,
+     "what": "D"
+    }
+   ]
+  },
+  {
+   "who": "D",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "feels": "neutral",
+     "where": "at the sink",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 0.4,
+     "x": 0.55,
+     "y": 0.95
+    },
+    {
+     "at": 0.4,
+     "do": "stand",
+     "feels": "worried",
+     "where": "middle",
+     "shift": 0,
+     "faces": "right",
+     "takes": 1.2,
+     "x": 0.74,
+     "y": 0.1
+    },
+    {
+     "at": 2,
+     "do": "shoulder",
+     "feels": "hopeful",
+     "where": "middle",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.4,
+     "x": 0.56,
+     "y": 0.1,
+     "at_person": true
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "M"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push in",
+  "on": [
+   "M",
+   "D"
+  ],
+  "where": "middle",
+  "size": "full",
+  "side": 10,
+  "height": 0.15,
+  "end_size": "medium",
+  "end_side": 10,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": 0,
+  "y": 0.1,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "mug",
+   "size": 1,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "D",
+     "hand": "L",
+     "where": "middle",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": 0,
+     "y": 0.1,
+     "z": 0
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": []
+}

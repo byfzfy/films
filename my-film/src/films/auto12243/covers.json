@@ -1,0 +1,171 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py auto12243 out/auto12243-covers [id]. The bases are full 1080x1920 pictures from studio/blender/zzcover12243 (same figures, poses and canyon as the film, own camera). If a base is gone (pictures in look/ are kept 14 days): node studio/web/cli.mjs look zzcover12243 rival 0 | turned 40 | open 62 | reach 172 | tear 206",
+ "best": "1-rival",
+ "why": "Claude's judgement on the finished base pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the picture the person asked for: Gold falls, Purple reaches for him, the golden finish line glows behind them. Both faces can be seen, violet stands against gold, the gap between the hands is the open question and the ending is not shown. The words finish the title: everyone left him behind, except HIS RIVAL?",
+ "items": [
+  {
+   "id": "1-rival",
+   "idea": "The moment before the catch: Gold falls, Purple reaches, the finish line glows behind them, the hands do not touch yet",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12243/look/now-rival-0-my2c64e8.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.4
+     ]
+    ],
+    "text": [
+     [
+      "HIS RIVAL?",
+      215,
+      540,
+      145,
+      -2,
+      "white"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-choose",
+   "idea": "The choice of the first sentence: Gold's frightened face, Blue still holds him",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12243/look/now-open-62-my2c7cas.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "YOU OR",
+      190,
+      540,
+      1595,
+      -2,
+      "white"
+     ],
+     [
+      "1ST PLACE?",
+      215,
+      540,
+      1785,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-too-late",
+   "idea": "Two hands, a hand's breadth apart, and his eyes",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12243/look/now-reach-172-my2c7yzj.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "TOO LATE?",
+      235,
+      540,
+      1750,
+      -2,
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-turn-back",
+   "idea": "The impossible thing: the finish is right behind him and he runs away from it, eyes burning violet",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12243/look/now-turned-40-my2c6p2x.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "WHY TURN",
+      215,
+      540,
+      130,
+      -2,
+      "white"
+     ],
+     [
+      "BACK?",
+      240,
+      540,
+      325,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-left-behind",
+   "idea": "Gold alone on the metal that tears, nobody else in the picture",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12243/look/now-tear-206-my2c8prf.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "LEFT",
+      230,
+      540,
+      140,
+      -2,
+      "white"
+     ],
+     [
+      "BEHIND",
+      250,
+      540,
+      345,
+      -2,
+      "red"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-23",
+   "what": "1,410 subscribers and 19,334 views from 2026-11-24 to 2026-12-21. In the saved Studio readings of 2026-12-21/22, Shorts with the action or rivals visible at once held best (10 Shots 74.6% stayed to watch), grey rewinds and small figures held badly (Bridge 34.2%, Trap 44.5%), and our one long What If story, No Shadow, held 36.6%.",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-23",
+   "what": "The search box offers many 'what if you' and 'animated story' phrases; the day's Google Trends list is sport and film news and gives nothing for a story. Three extra web searches showed several small stories about strange rain (it turns people to stone, washes away what is fake, falls upwards), but none with our umbrella twist. Only search results were read, those videos were not opened, so this is no proof that nobody made it.",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-23",
+   "what": "563 videos of 16 channels were compared. Among Shorts, one visible rule that threatens somebody you love stands out: 'If I Let Go Of Her Hand, Her Heart Stops' has 2,588,938 views, 117 times that channel's usual, on 9,640 subscribers.",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "date": "2026-12-23",
+   "what": "Not used. 4 credits left, a question costs 5. New ones come on 2027-01-15.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "today",
+   "date": "2026-12-23",
+   "what": "Our channel next to similar ones, read in your Chrome or typed in by hand. sources.json holds no separate TubeBuddy figures, so it did not decide anything here.",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "",
+   "title": "The Rain Is Erasing Your Dad. You Have One Umbrella.",
+   "line": "Rain erases whatever it touches, and Dad keeps fading under the umbrella you share.",
+   "total": 8.4,
+   "why": "Won. New idea. The first picture works without sound, his missing arm is a clock everybody can see, and the question 'why him and not you?' stays open until the last line. The end is something many people have lived: a parent tilting the umbrella. Two people and one street are drawable. Weak: other stories about strange rain exist, and the fading must look like washed-out paint, never like an injury."
+  },
+  {
+   "id": "day:2026-12-23:every-step-moves-your-brother",
+   "title": "Every Step To Safety Pushes Your Brother Back",
+   "line": "You step toward the exit, and your brother slides toward the edge.",
+   "total": 7.6,
+   "why": "Close second. Very clear danger and a good reversal, but the opposite movement needs a moment to understand, many viewers will guess 'run to him' early, and a breaking bridge is near our own Bridge Short."
+  },
+  {
+   "id": "day:2026-12-23:hold-your-breath-stop-time",
+   "title": "You Can Stop Time, But Only While You Hold Your Breath",
+   "line": "One breath is all the time you have to save your mom.",
+   "total": 7.0,
+   "why": "A clock you can feel and a warm twist, but 12 of 20 search titles already use 'stop time', and a frozen world gives fewer changes to look at."
+  },
+  {
+   "id": "day:2026-12-23:your-dog-grows-with-fear",
+   "title": "Your Dog Doubles In Size When You're Scared",
+   "line": "Your giant puppy is breaking the house, and staying calm does not help.",
+   "total": 6.9,
+   "why": "Lovely first picture and progress you can see. Lost because the twist hangs on a small early whine, and a huge furry dog inside a breaking house is hard to draw well."
+  },
+  {
+   "id": "",
+   "title": "Every Word You Say Makes Your Brother's Room Smaller",
+   "line": "Your voice moves the wall between you, and he cannot tell you to stop.",
+   "total": 6.4,
+   "why": "New idea. A strong clock, but the rule has to be explained, the narrator talking against the rule confuses, and two grey rooms change too little."
+  },
+  {
+   "id": "skipped-stop",
+   "title": "What If The School Bus Never Stopped For You?",
+   "line": "You are the last child on the bus, and it drives past your stop.",
+   "total": 6.3,
+   "why": "Everybody knows a school bus, but a passing bus stop is not a clear danger without sound. 4 of 20 titles already use the exact words, and a silent driver with a child can put parents off."
+  },
+  {
+   "id": "day:2026-12-23:your-paper-best-friend",
+   "title": "What If Your Best Friend Was Made Of Paper?",
+   "line": "Your paper friend fears the wind, until you are the one falling.",
+   "total": 6.2,
+   "why": "Good payoff, but the planes he folds give the end away early, and a child falling from a school roof is a hard subject for a family channel."
+  },
+  {
+   "id": "secret-weight",
+   "title": "What If Every Secret Weighed Ten Pounds?",
+   "line": "Each secret is a stone in your backpack, and the bridge is cracking.",
+   "total": 5.6,
+   "why": "Too close to our lies story and our Bridge Short, and it easily turns into a lesson."
+  },
+  {
+   "id": "extra-step",
+   "title": "What If Your Front Door Climbed One Step Every Night?",
+   "line": "Your house rises one stair a night until nobody visits any more.",
+   "total": 5.2,
+   "why": "The change is small each night and nobody is in danger at the first picture, so it is too slow for a Short."
+  }
+ ],
+ "choice": {
+  "id": "",
+  "title": "The Rain Is Erasing Your Dad. You Have One Umbrella.",
+  "line": "Rain erases whatever it touches, and Dad keeps fading under the umbrella you share.",
+  "recipe": "whatif",
+  "first_line": "The rain is erasing your dad. You're completely dry.",
+  "first_frame": "Evening street, close and large: you and Dad hurry toward us under one red umbrella. His outer arm and shoulder are already washed away into soft streaks of colour that run down to the puddles, with a clean see-through edge like wet paint and nothing that looks like a wound. He smiles at you. You are dry and whole. The umbrella leans clearly toward you, but nobody says so. Behind you a parked car is half gone. No title on the picture.",
+  "trap": "Home is at the end of the street, and every few steps the rain takes another piece of Dad. You cannot wait under a shop awning, because the rain is erasing that too. What gets dry in time comes back, as your own fingertip shows early on, but whatever is washed away completely is gone for good. Dad says the umbrella is just too small for two. So you squeeze closer and run faster, and he only fades quicker.",
+  "twist": "The umbrella was always big enough. Dad was tilting it over you the whole time and taking the rain himself. It is planted in the first picture by the lean of the umbrella, by your dry shoulders and by his line that it is too small. About half way you look up and see his hand pushing it toward you. You push it back over him and your own sleeve starts to fade, so taking turns does not work either. Then you climb on his back: one shape, one umbrella, nobody in the rain. At home by the heater his arm comes back as he dries.",
+  "last_line": "The umbrella was never too small. He was just holding it over you.",
+  "why": "It has the clearest first picture of all nine, one question from the first second to the last, and visible progress: how much of Dad is left and how far the door is. The event to wait for is reaching home before he is gone. The solution comes out of the failure and needs no new rule at the end. The last line changes the meaning of the first and runs straight back into it, which also fits our open loop test. It carries our lane, one strange rule in an ordinary life, and an everyday act of love, without teaching. Aim for about 45 seconds, with no music: only the voice, the rain on the umbrella and a chosen silence when you look up. The scores are Claude's judgement, not measurements, and our own What If stories have not yet held viewers well, so this is a test and not a safe bet."
+ }
+}

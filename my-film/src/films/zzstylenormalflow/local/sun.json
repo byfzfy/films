@@ -1,0 +1,55 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "M",
+   "pace": "run",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "feels": "happy",
+     "where": "at the stairs",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.4,
+     "x": 1.2,
+     "y": 1.45
+    },
+    {
+     "at": 0.6,
+     "do": "joy",
+     "feels": "laugh",
+     "where": "at the book shop",
+     "shift": 0,
+     "faces": "camera",
+     "takes": 1.2,
+     "x": -1.7,
+     "y": 1.45
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "follow",
+  "on": [
+   "M"
+  ],
+  "where": "middle",
+  "size": "full",
+  "side": 10,
+  "height": 0.15,
+  "end_size": "full",
+  "end_side": 10,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": 0,
+  "y": 1.2,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": []
+}

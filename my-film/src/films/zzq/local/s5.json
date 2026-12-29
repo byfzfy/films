@@ -1,0 +1,184 @@
+{
+ "idea": "I will fix Red's climbing sequence so he moves hand-over-hand across multiple holds instead of repeating a pull-up at one spot. Each hold takes roughly 0.6–0.8 s, matching the .5–1 s rule. The timing is redistributed across the 4.005 s scene to show clear upward progression while keeping Blue's reactions and the spoken line intact.",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "lookup",
+     "feels": "fear",
+     "where": "wall foot",
+     "shift": 0.1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -0.15,
+     "y": 0.15
+    },
+    {
+     "at": 0,
+     "do": "pulling",
+     "feels": "fear",
+     "where": "wall side",
+     "shift": 0.2,
+     "faces": "right",
+     "takes": 0.89,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0.89,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 1",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 0.57,
+     "y": 0.85
+    },
+    {
+     "at": 1.47,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 2",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.02,
+     "y": 0.85
+    },
+    {
+     "at": 2.05,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 3",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.47,
+     "y": 0.85
+    },
+    {
+     "at": 2.63,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 4",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.92,
+     "y": 0.85
+    },
+    {
+     "at": 3.21,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 5",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 2.37,
+     "y": 0.85
+    },
+    {
+     "at": 3.79,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 6",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.6,
+     "x": 2.82,
+     "y": 0.85
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "lookdown",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.1,
+     "faces": "left",
+     "takes": 0.16,
+     "x": 0.15,
+     "y": 2
+    },
+    {
+     "at": 0.16,
+     "do": "scared",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.2,
+     "faces": "left",
+     "takes": 0.18,
+     "x": 0.25,
+     "y": 2
+    },
+    {
+     "at": 0.34,
+     "do": "lookdown",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.28,
+     "x": 0.35,
+     "y": 2
+    },
+    {
+     "at": 0.62,
+     "do": "stand",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.18,
+     "x": 0.35,
+     "y": 2
+    },
+    {
+     "at": 1.4,
+     "do": "breathe",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 0.35,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "left",
+  "size": "full",
+  "side": -20,
+  "height": 0.35,
+  "end_size": "full",
+  "end_side": -20,
+  "end_height": 0.35,
+  "lens": 35,
+  "why": "Changed size to full to frame both characters completely and prevent heads or feet from being cut off at the edges while Red climbs and Blue watches from above.",
+  "x": -1.7,
+  "y": 0,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": []
+}

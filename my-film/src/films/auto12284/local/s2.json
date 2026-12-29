@@ -1,0 +1,199 @@
+{
+ "idea": "Red tries to smash the wall again, but it holds firm. The impact throws him back to the floor. Blue, watching from the edge, reacts with growing despair, hiding his face as the failure repeats.",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "crouched",
+     "feels": "fear",
+     "where": "wall side",
+     "shift": 0.1,
+     "faces": "right",
+     "takes": 0,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0.8,
+     "do": "pushhard",
+     "feels": "fear",
+     "where": "wall side",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.6,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.383,
+     "do": "recoil",
+     "feels": "fear",
+     "where": "wall side",
+     "shift": -0.9,
+     "faces": "right",
+     "takes": 0.917,
+     "x": -2.12,
+     "y": 2
+    },
+    {
+     "at": 2.2,
+     "do": "ko",
+     "feels": "fear",
+     "where": "wall side",
+     "shift": 0,
+     "faces": "right",
+     "takes": 1,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 3.2,
+     "do": "lieback",
+     "feels": "fear",
+     "where": "middle left",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.8,
+     "x": -0.8,
+     "y": 0
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "shaky",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 1.2,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 1.2,
+     "do": "crouch",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.3,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 1.5,
+     "do": "headhold",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 2.6,
+     "x": 0.05,
+     "y": 2
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "R"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "middle",
+  "size": "full",
+  "side": -20,
+  "height": 0.3,
+  "end_size": "full",
+  "end_side": -20,
+  "end_height": 0.3,
+  "lens": 50,
+  "why": "Holds on the impact and fall to let the failure sink in. Views show Red's effort and Blue's despair up close at the key moments.",
+  "x": 0,
+  "y": 0,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "bag",
+   "size": 0.5,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall foot",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": -0.25,
+     "y": 0.15,
+     "z": 0
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "dust",
+   "at": 1.5,
+   "where": "wall foot",
+   "lift": 0.25,
+   "who": "R",
+   "colour": "grey",
+   "x": -0.25,
+   "y": 0.15,
+   "z": 0.25
+  }
+ ],
+ "hits": [
+  1.5
+ ],
+ "views": [
+  {
+   "at": 0.8,
+   "who": "R",
+   "size": "close",
+   "shows": "pushhard"
+  },
+  {
+   "at": 1.5,
+   "who": "R",
+   "size": "medium",
+   "shows": "recoil"
+  },
+  {
+   "at": 2.2,
+   "who": "B",
+   "size": "close",
+   "shows": "headhold"
+  },
+  {
+   "at": 3.2,
+   "who": "R",
+   "size": "medium",
+   "shows": "lieback"
+  }
+ ]
+}

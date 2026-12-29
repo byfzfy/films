@@ -1,0 +1,305 @@
+{
+ "about": "Five cover ideas. python -X utf8 studio/covers/make.py strength out/strength-final/covers [id]",
+ "items": [
+  {
+   "id": "1-problem",
+   "idea": "He lifts a car, and it goes wrong in his face",
+   "tall": {
+    "base": "D:/studio/covers/strength/pictures/hold.jpg",
+    "crop": [
+     1.7,
+     180,
+     190
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "ONE",
+      250,
+      540,
+      1470,
+      -3,
+      "white"
+     ],
+     [
+      "PROBLEM",
+      270,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/strength/pictures/hold.jpg",
+    "crop": [
+     1.35,
+     60,
+     190
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "ONE PROBLEM",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-elbow",
+   "idea": "The arm from inside: the elbow takes it",
+   "tall": {
+    "base": "D:/studio/covers/strength/pictures/elbow.jpg",
+    "crop": [
+     1.55,
+     130,
+     60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "POOR",
+      240,
+      540,
+      1470,
+      -3,
+      "white"
+     ],
+     [
+      "ELBOW",
+      300,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/strength/pictures/elbow.jpg",
+    "crop": [
+     1.0,
+     60,
+     60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "POOR ELBOW",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-shoes",
+   "idea": "He pushes, and the shoes lose",
+   "tall": {
+    "base": "D:/studio/covers/strength/pictures/slip.jpg",
+    "crop": [
+     1.45,
+     -60,
+     -60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "SHOES",
+      260,
+      540,
+      1470,
+      -3,
+      "white"
+     ],
+     [
+      "LOSE",
+      320,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/strength/pictures/slip.jpg",
+    "crop": [
+     1.1,
+     0,
+     80
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "SHOES LOSE",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-spine",
+   "idea": "Super strength, normal bones: his face says it",
+   "tall": {
+    "base": "D:/studio/covers/strength/pictures/spine.jpg",
+    "crop": [
+     1.5,
+     -20,
+     40
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "NORMAL",
+      250,
+      540,
+      1470,
+      -3,
+      "white"
+     ],
+     [
+      "BONES",
+      330,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/strength/pictures/spine.jpg",
+    "crop": [
+     1.1,
+     0,
+     330
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "NORMAL BONES",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-jack",
+   "idea": "A small girl with a tool beats super strength",
+   "tall": {
+    "base": "D:/studio/covers/strength/pictures/jack.jpg",
+    "crop": [
+     1.45,
+     40,
+     -60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "SHE HAS",
+      230,
+      540,
+      1470,
+      -3,
+      "white"
+     ],
+     [
+      "A JACK",
+      290,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/strength/pictures/jack.jpg",
+    "crop": [
+     1.1,
+     0,
+     150
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "SHE HAS A JACK",
+      165,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

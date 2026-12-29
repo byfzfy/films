@@ -1,0 +1,11 @@
+[
+  {"scene": "open", "at": 1.145, "kind": "hit", "who": "Gold", "what": "The first strand bursts on the blade, Gold drops a hand's width", "big": 1},
+  {"scene": "strand", "at": 0.0, "kind": "decision", "who": "Blue", "what": "The second strand bursts, one is left", "big": 1},
+  {"scene": "he", "at": 0.0, "kind": "loss", "who": "Blue", "what": "From Gold's place: Blue looks past us", "big": 2},
+  {"scene": "snap", "at": 1.146, "kind": "turn", "who": "Blue", "what": "The last strand bursts on the drop, Gold falls", "big": 3},
+  {"scene": "land", "at": 0.0, "kind": "reveal", "who": "Gold", "what": "Feet hit the hidden ledge, Blue's lamp stands beside Gold", "big": 1},
+  {"scene": "rock", "at": 0.573, "kind": "hit", "who": "Gold", "what": "The rock strikes the wall exactly where Gold was hanging", "big": 1},
+  {"scene": "climb", "at": 0.0, "kind": "reunion", "who": "Blue", "what": "Blue climbs down out of the fog without a word", "big": 2},
+  {"scene": "hook", "at": 0.573, "kind": "calm", "who": "Blue", "what": "Click: the lamp is back on the empty hook", "big": 1},
+  {"scene": "hand", "at": 0.0, "kind": "reunion", "who": "Blue", "what": "The first picture again, now Blue holds out an open hand", "big": 2}
+]

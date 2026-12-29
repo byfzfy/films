@@ -1,0 +1,53 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, the friend's arm hung in front of the lifted leg, so hand, knee and boot were one lump under the hips, and the words lay on the back. Now the near arm reaches forward and bent, the knee and the boot on the first step stand free against the ice, and YOU CLIMBED THEM stands in the sky. It reads at once as a first step up, although the pose with the boot on the step is still held for about half a second."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, the first picture showed four open holes with bright treads like a finished staircase. Now the camera is close on the sliding body from beside the ice and only two or three small bright notches are seen, and the whole row appears for the first time at 12.6 s. The near hand only touches the right edge in the very first picture and is fully in the picture right after it. Two costs remain: the lamp is not in the opening, and until about 0.35 s the loose block lies over the hip and thigh as if it grew out of the body."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "The camera is a little nearer, the forearm no longer covers the friend's head at 9.2 to 9.5 s, and from about 8.5 s the friend stretches out one arm over the blue figure, which reads as pointing. The head of the blue figure is now whole until the cut at 9.0 s, only its hand touches the right edge. Still weak: the hit on the knee does not read, because the hand only sinks to the lap at about 8.0 s, the blue figure lies in the same flat pose, more than two seconds pass without a word, and the pointing is held almost still until 9.6 s."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "Before, the blue figure crept out of the crouch and stood with bent knees and a hanging arm. Now it springs up to straight legs by about 12.9 s, leans back, and holds the near arm out to the lowest hole until about 13.2 s, so one sees that it has noticed something. The 5 comes a moment after the word, large and yellow. The word STEPS itself is still white and small in the corner, and a look up along the holes to the lamp is not visible, because the head has no face and only tips back."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, the blue figure stood at the upper edge in a half step with a bent knee and running arms and did not move. Now it stands upright on straight legs beside the lamp with one arm raised, and the forearm swings from side to side until the last picture, so it greets the friend who climbs up. The figure is small, but the raised arm is clear against the sky."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "look",
+   "who": "M",
+   "at": 9.6,
+   "code": "KUB",
+   "elbows": "In the first picture the near arm points forward and is nearly straight. In the second the elbow sinks beside the ribs with the forearm level, in the third it goes back behind the body, and in the last two the upper arm runs down behind the back. The bend stays on the same side in all five pictures.",
+   "hands": "The near hand comes back from pointing, passes in front of the belly and the hip and goes behind the body towards the crate. It keeps its round shape and does not cross the head. In the last two pictures it is at the left edge or outside the row, so whether it rests on the crate is not seen. The far fist lies above the thigh and then disappears behind the body.",
+   "legs": "The friend stays seated with the knees bent forward over the edge of the crate. While the upper body leans back the lower legs move forward a little, without a jump. The feet are hidden behind the blue figure.",
+   "verdict": "right"
+  },
+  {
+   "scene": "steps",
+   "who": "Y",
+   "at": 14.1,
+   "code": "MKW",
+   "elbows": "The near elbow is bent in the first picture, opens while the hand reaches up to the ice in pictures two to four, hangs lightly bent beside the body in five and six, and is bent again with the hand in front from the seventh on. It always points down or back and never flips to the other side.",
+   "hands": "In pictures two to four the near hand reaches forward to the ice while the near leg lifts, so arm and leg of the same side go forward together. As a reach for the next hold on a steep slope this is believable, but it is not the opposite swing of a normal walk. After that the hand drops to the hip within about a tenth of a second and is up again at the seventh picture, which looks hurried, but it goes the way in between and does not pass through the body. From the seventh picture on the near hand is in front while the far leg lifts, as it should be.",
+   "legs": "In pictures two to four the lifted near leg is now readable: the knee is in front of the body and the lower leg with the boot hangs free beside the hip. In the fifth picture the boot stands in the hole and stays there while the far leg comes up. The knees bend only like real knees and nobody is frozen. The far leg is partly hidden behind the near one in the last four pictures.",
+   "verdict": "right"
+  }
+ ],
+ "say": "All five moments are now better than in the first version and the turn at 12.6 s finally has a visible reaction, but in the very first step, at about 13.4 to 13.55 s and outside the row shown here, the lifted near leg still disappears behind the hip, and the wait from 7.2 to 9.6 s is still the weakest stretch."
+}

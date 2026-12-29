@@ -1,0 +1,1903 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "StudioCraft",
+  "version": "2.0.0",
+  "description": "Look at and direct the videos of one animation studio. Nothing here can publish, delete or pay."
+ },
+ "servers": [
+  {
+   "url": "http://localhost:4861"
+  }
+ ],
+ "components": {
+  "schemas": {},
+  "securitySchemes": {
+   "studio": {
+    "type": "oauth2",
+    "flows": {
+     "authorizationCode": {
+      "authorizationUrl": "http://localhost:4861/authorize",
+      "tokenUrl": "http://localhost:4861/token",
+      "refreshUrl": "http://localhost:4861/token",
+      "scopes": {
+       "studio.read": "Look at projects, previews and channel numbers",
+       "studio.make": "Start videos, ask for changes, write to Claude"
+      }
+     }
+    }
+   }
+  }
+ },
+ "paths": {
+  "/api/get_studio_status": {
+   "post": {
+    "operationId": "get_studio_status",
+    "summary": "What the studio is doing right now: running work, projects with their finished and next step, open tasks, latest changes.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_channel_analytics": {
+   "post": {
+    "operationId": "get_channel_analytics",
+    "summary": "The channel's real numbers from YouTube: subscribers, views, watch time, new subscribers. Reads YouTube again when the last reading is over ten minutes old.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_subscriber_count": {
+   "post": {
+    "operationId": "get_subscriber_count",
+    "summary": "The current number of subscribers.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_video_analytics": {
+   "post": {
+    "operationId": "get_video_analytics",
+    "summary": "How one video performed: views, likes, comments, average viewed, traffic, swipe-away. Use \"latest\" for the newest Short.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "video": {
+          "type": "string",
+          "description": "A YouTube id, a title, a folder name from list_videos, or \"latest\" for the newest Short"
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_video_retention": {
+   "post": {
+    "operationId": "get_video_retention",
+    "summary": "Who keeps watching, second by second, with the biggest drops and what was said there.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "video": {
+          "type": "string",
+          "description": "A YouTube id, a title, a folder name from list_videos, or \"latest\" for the newest Short"
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_swipe_away_rate": {
+   "post": {
+    "operationId": "get_swipe_away_rate",
+    "summary": "Stayed-to-watch and swipe-away. Without a video: all measured videos, best, worst and average.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "video": {
+          "type": "string",
+          "description": "A YouTube id, a title, a folder name from list_videos, or \"latest\" for the newest Short"
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_monetization_progress": {
+   "post": {
+    "operationId": "get_monetization_progress",
+    "summary": "How close the channel is to YouTube's partner program.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/refresh_analytics": {
+   "post": {
+    "operationId": "refresh_analytics",
+    "summary": "Reads YouTube again now and returns the channel's numbers.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_vidiq_insights": {
+   "post": {
+    "operationId": "get_vidiq_insights",
+    "summary": "Saved vidIQ results. Costs no credits.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_tubebuddy_insights": {
+   "post": {
+    "operationId": "get_tubebuddy_insights",
+    "summary": "Saved TubeBuddy results.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/list_youtube_videos": {
+   "post": {
+    "operationId": "list_youtube_videos",
+    "summary": "The newest public videos of the channel with views, likes and comments.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/list_videos": {
+   "post": {
+    "operationId": "list_videos",
+    "summary": "Finished videos on this PC and whether they are on YouTube.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "which": {
+          "type": "string",
+          "description": "Leave out for all current videos",
+          "enum": [
+           "all",
+           "not_on_youtube",
+           "old"
+          ]
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/list_projects": {
+   "post": {
+    "operationId": "list_projects",
+    "summary": "The video projects, newest first, with finished steps and the next step.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_render_status": {
+   "post": {
+    "operationId": "get_render_status",
+    "summary": "Real progress of renders: pictures drawn, percent, time left.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_final_video": {
+   "post": {
+    "operationId": "get_final_video",
+    "summary": "Everything about one finished video: file, narration with times, upload texts, covers and what is missing before an upload.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "description": "The folder name from list_videos"
+         }
+        },
+        "required": [
+         "id"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/see_video": {
+   "post": {
+    "operationId": "see_video",
+    "summary": "Look at real pictures of a finished video at given seconds.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "description": "The folder name from list_videos"
+         },
+         "seconds": {
+          "type": "array",
+          "items": {
+           "type": "number",
+           "minimum": 0
+          },
+          "minItems": 1,
+          "maxItems": 6
+         }
+        },
+        "required": [
+         "id",
+         "seconds"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/save_upload_text": {
+   "post": {
+    "operationId": "save_upload_text",
+    "summary": "Save a better title, description, tags or pinned comment for a finished video. Saved in StudioCraft only: the person checks it and presses upload.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string",
+          "description": "The folder name from list_videos"
+         },
+         "title": {
+          "type": "string",
+          "description": "",
+          "maxLength": 100
+         },
+         "description": {
+          "type": "string",
+          "description": "",
+          "maxLength": 5000
+         },
+         "tags": {
+          "type": "string",
+          "description": "Separated by commas, at most 500 characters"
+         },
+         "pinned": {
+          "type": "string",
+          "description": "Text for the pinned comment"
+         }
+        },
+        "required": [
+         "id"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/add_task": {
+   "post": {
+    "operationId": "add_task",
+    "summary": "Put something on the studio's to do list.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "title": {
+          "type": "string",
+          "description": "",
+          "maxLength": 500
+         }
+        },
+        "required": [
+         "title"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/finish_task": {
+   "post": {
+    "operationId": "finish_task",
+    "summary": "Mark a task as done.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "number": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "number"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_studio_notes": {
+   "post": {
+    "operationId": "get_studio_notes",
+    "summary": "What the studio has learned. Without a topic it lists the topics.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "topic": {
+          "type": "string",
+          "description": ""
+         }
+        },
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_available_skills": {
+   "post": {
+    "operationId": "get_available_skills",
+    "summary": "The skills Claude has for making videos.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/see_website": {
+   "post": {
+    "operationId": "see_website",
+    "summary": "Look at real pictures of StudioCraft's own pages, to review the design and how easy it is to use. The settings and the private chat are never shown.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "pages": {
+          "type": "array",
+          "items": {
+           "type": "string",
+           "enum": [
+            "home",
+            "create",
+            "live",
+            "videos",
+            "numbers",
+            "help"
+           ]
+          },
+          "minItems": 1,
+          "maxItems": 3
+         },
+         "screen": {
+          "type": "string",
+          "description": "phone is an iPhone, computer is 1440 x 900",
+          "enum": [
+           "phone",
+           "computer"
+          ]
+         }
+        },
+        "required": [
+         "pages"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_project": {
+   "post": {
+    "operationId": "get_project",
+    "summary": "One video project: its story line by line, its scenes with times, the steps that are finished, what runs now and the latest changes.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "project": {
+          "type": "string",
+          "description": "The project name from list_projects, for example strength"
+         }
+        },
+        "required": [
+         "project"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_video_preview": {
+   "post": {
+    "operationId": "get_video_preview",
+    "summary": "Look at real pictures of the newest preview of a project. Give seconds, or scene numbers from get_project. Without either you get six pictures spread over the video.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "project": {
+          "type": "string",
+          "description": "The project name from list_projects, for example strength"
+         },
+         "seconds": {
+          "type": "array",
+          "items": {
+           "type": "number",
+           "minimum": 0
+          },
+          "minItems": 1,
+          "maxItems": 8
+         },
+         "scenes": {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": 1
+          },
+          "minItems": 1,
+          "maxItems": 8
+         }
+        },
+        "required": [
+         "project"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_production_queue": {
+   "post": {
+    "operationId": "get_production_queue",
+    "summary": "Which videos are being made or wait for their turn, and which requested changes are open.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/request_edit": {
+   "post": {
+    "operationId": "request_edit",
+    "summary": "Ask for a change in a video in plain words: a scene, a character, the camera, light, sound, words or timing. Claude makes the change for real and the changed scenes are drawn again. The person can undo it.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "project": {
+          "type": "string",
+          "description": "The project name from list_projects, for example strength"
+         },
+         "what": {
+          "type": "string",
+          "description": "What should change, as clearly as possible",
+          "maxLength": 100000
+         },
+         "scenes": {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": 1
+          },
+          "maxItems": 60,
+          "description": "Scene numbers from get_project. Leave out when it is about the whole video."
+         }
+        },
+        "required": [
+         "project",
+         "what"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/update_script": {
+   "post": {
+    "operationId": "update_script",
+    "summary": "Change what is said in one line of a video. The line is recorded again and the scenes are fitted to it.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "project": {
+          "type": "string",
+          "description": "The project name from list_projects, for example strength"
+         },
+         "line": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The line number from get_project"
+         },
+         "text": {
+          "type": "string",
+          "description": "The new words, exactly as they should be spoken",
+          "maxLength": 400
+         }
+        },
+        "required": [
+         "project",
+         "line",
+         "text"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/create_video": {
+   "post": {
+    "operationId": "create_video",
+    "summary": "Start a new video from an idea. It goes into the queue; the studio writes, records, animates and checks it. It stops at a preview unless the person asked for the finished file. Nothing is published.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "idea": {
+          "type": "string",
+          "description": "What the video is about: the situation, the problem, the twist. When the person wrote a long text, pass all of it word for word, never a summary",
+          "maxLength": 100000
+         },
+         "title": {
+          "type": "string",
+          "description": "",
+          "maxLength": 90
+         },
+         "kind": {
+          "type": "string",
+          "description": "short is upright and at most three minutes, long is widescreen. Only long videos count toward watch hours.",
+          "enum": [
+           "short",
+           "long"
+          ]
+         },
+         "seconds": {
+          "type": "integer",
+          "minimum": 10,
+          "description": "Wanted length",
+          "maximum": 600
+         },
+         "animation": {
+          "type": "string",
+          "description": "The animation style. normal = Normal: Animated storytelling: drawn people in detailed 3D places. stick = Stickman: Cinematic 3D stick figures: discipline, mindset and competitions. blocky = Roblox Style: Blocky 3D animation: block people in block worlds. Without it: normal. Never pick another one than the person said; when a style is not ready yet, the answer says so.",
+          "enum": [
+           "normal",
+           "stick",
+           "blocky"
+          ]
+         },
+         "finish": {
+          "type": "boolean",
+          "description": "true only when the person asked for the finished file"
+         }
+        },
+        "required": [
+         "idea"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/submit_idea": {
+   "post": {
+    "operationId": "submit_idea",
+    "summary": "Put a video idea on the studio's list. It is compared with every older idea first and refused when it is too similar. Nothing is made yet.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "title": {
+          "type": "string",
+          "description": "",
+          "maxLength": 100
+         },
+         "story": {
+          "type": "string",
+          "description": "The idea in one or two sentences",
+          "maxLength": 600
+         },
+         "first_line": {
+          "type": "string",
+          "description": "The first spoken sentence, about the viewer",
+          "maxLength": 200
+         },
+         "first_picture": {
+          "type": "string",
+          "description": "What the first picture shows",
+          "maxLength": 300
+         },
+         "trap": {
+          "type": "string",
+          "description": "What goes wrong and gets worse",
+          "maxLength": 400
+         },
+         "twist": {
+          "type": "string",
+          "description": "The turn at the end",
+          "maxLength": 600
+         },
+         "last_line": {
+          "type": "string",
+          "description": "",
+          "maxLength": 200
+         },
+         "kind": {
+          "type": "string",
+          "description": "",
+          "enum": [
+           "short",
+           "long"
+          ]
+         },
+         "animation": {
+          "type": "string",
+          "description": "The animation style. normal = Normal: Animated storytelling: drawn people in detailed 3D places. stick = Stickman: Cinematic 3D stick figures: discipline, mindset and competitions. blocky = Roblox Style: Blocky 3D animation: block people in block worlds. Without it: normal. Never pick another one than the person said; when a style is not ready yet, the answer says so.",
+          "enum": [
+           "normal",
+           "stick",
+           "blocky"
+          ]
+         }
+        },
+        "required": [
+         "title",
+         "story",
+         "first_line",
+         "first_picture",
+         "trap",
+         "twist",
+         "last_line"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/send_claude_message": {
+   "post": {
+    "operationId": "send_claude_message",
+    "summary": "Write to Claude in the studio's own chat, the same conversation the person sees on the website. Use request_edit for a change in a video. Read the answer with get_claude_response.",
+    "x-openai-isConsequential": true,
+    "security": [
+     {
+      "studio": [
+       "studio.make"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "text": {
+          "type": "string",
+          "description": "",
+          "maxLength": 100000
+         },
+         "project": {
+          "type": "string",
+          "description": "Only when the message is about one project"
+         }
+        },
+        "required": [
+         "text"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  },
+  "/api/get_claude_response": {
+   "post": {
+    "operationId": "get_claude_response",
+    "summary": "What became of a request: the state, and Claude's answer when it is there. Takes the request from request_edit, update_script or send_claude_message.",
+    "x-openai-isConsequential": false,
+    "security": [
+     {
+      "studio": [
+       "studio.read"
+      ]
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "request": {
+          "type": "string",
+          "description": "For example edit-12 or talk-3"
+         }
+        },
+        "required": [
+         "request"
+        ],
+        "additionalProperties": false
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "The answer",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {},
+         "additionalProperties": true
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "The input was wrong"
+     },
+     "401": {
+      "description": "Sign in first"
+     },
+     "403": {
+      "description": "This connection may only look"
+     }
+    }
+   }
+  }
+ }
+}

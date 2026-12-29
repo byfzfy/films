@@ -1,0 +1,31 @@
+{
+ "chosen": 1,
+ "hooks": [
+  {
+   "id": 1,
+   "line": "It is nine o'clock, and you are falling into the sky.",
+   "picture": "you above the roofs, red rope tight",
+   "why": "the danger is happening, one object to look at"
+  },
+  {
+   "id": 2,
+   "line": "There is one rope between you and the sky, and it is slipping.",
+   "picture": "close on the rope at your waist"
+  },
+  {
+   "id": 3,
+   "line": "Every night at nine, gravity lets go of you.",
+   "picture": "you leave the floor, the cat stays"
+  },
+  {
+   "id": 4,
+   "line": "Tonight you will fall up for sixty seconds.",
+   "picture": "clock at 8:59, cracked ceiling"
+  },
+  {
+   "id": 5,
+   "line": "Your sister told you the rope was tied to the boiler.",
+   "picture": "rope going into a hole"
+  }
+ ]
+}

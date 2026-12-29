@@ -1,0 +1,19 @@
+"""Part r1e: the scenes shut, pass, tie, lampb, lampc. Everything in ../shots.py can be used here as it is. New names begin with r1e_ . See studio/tools/parts.py."""
+from storykit import P, PO, sym
+from cinema import *
+POSES = dict(
+    # pass: the same run as b9_run1 and b9_drop with shorter steps (1.0 and .8 m), so that he starts where frost ends and stops where tie begins
+    r1e_run1=P_(hip=(-.04, 0, .85), lean=.38, curl=1.2, nod=.26, feet=two((0, .055, 0), (-1.0, -.055, 0))),
+    r1e_drop=P_(hip=(-.10, 0, .84), lean=.55, curl=1., nod=.20, hands=sym(.16, .18, .64), feet=two((-.80, .055, 0), (0, -.055, 0))),
+    r1e_go=P_(lean=.04, curl=-.35, nod=-.05, feet=two((0, .055, 0), (-1.324, -.055, 0))))      # b8_proud with the feet where her last two long steps land: from there on, outside the picture, she runs slower so that tie finds her where she is
+SHOTS = [
+    sh(sec(126.3), "shut", "stairs", push((5.5, -.95, 1.35), (2.6, 0, 1.18), 38, "he passes us, and we go to the door until nothing is left of the talk but wood", to=((3.68, -.28, 1.28), (2.93, -.255, 1.25), 48), t=(.42, .93)), dict(Y=[(-1, "stand", 2.40, -.25, 0), (.05, "e_scarfup", 2.40, -.25, 0, .32), (.65, "hunch", 6.25, .85, 12, 2.1)], S=[(-1, "b8_offer2", 1.25, -.42, 0), (.35, "b8_offer", 1.25, -.42, 0, .45), (.95, "e_blanketarm", 1.25, -.42, 6, .70)]), leaf=[(0, 1), (1.45, 1), (2.0, 0)], hit=[2.0], hitk=.4, blur=.3, feet=NEW, belt=dict(Y=1), smile=dict(S=[(0, .7), (.8, .6), (1.5, .1)]), hold=dict(blanket=[(0, ("S", "hangR", TR((-.10, 0, .02))))]), eyes=dict(S=[(0, "Y")]), fx=[breath(every=1.)]),
+    sh(word("s15", "And", -.1), "pass", "canal", b9_beside("R", 4.5, [(0, (3.9, -2.9, .98), (1.7, 0, 1.02), 35), (1.5, (3.1, -3.0, .92), (.70, 0, 1.02), 35), (3.0, (2.5, -2.9, .82), (-.45, .1, .98), 35), (4.5, (2.6, -2.9, .85), (-.45, .1, .98), 35), (6.3, (2.6, -2.9, 1.0), (-.38, -.89, .95), 36)], (3.9, 1.6), "the camera leaves him for the one who is faster; from the front we see him get small behind her"),
+       dict(Y=[(-.85, "hunch", -14.25, .35, 0), (-.8, "b9_try", -9.0, .35, 0, 2.1), (1.3, "r1e_run1", -3.0, .35, 0, 2.0), (3.3, "r1e_drop", 1.0, .35, 0, 1.9), (5.2, "tired", 1.8, .30, 25, .75), (6.0, "b9_spent", 1.8, .30, 25, .35), (6.40, "b9_spent2", 1.8, .30, 25, .26), (6.69, "b9_spent", 1.8, .30, 25, .26), (6.97, "b9_spent2", 1.8, .30, 25, .26), (7.25, "b9_spent", 1.8, .30, 25, .30), (7.57, "b9_spent2", 1.8, .30, 25, .26)],
+            R=[(-.85, "b8_proud", -19.33, -.40, 0), (-.8, "r1e_go", 8.35, -.40, 0, 6.15), (5.35, "b8_proud", 15.0, .10, 0, 3.6)]), feet=NEW, eyes=dict(Y=[(0, "R"), (4.2, None), (6.3, "R")]), fx=[breath(every=.5, size=.85), *b9_ICE], fstop=4., blur=.3),
+    sh(word("s16", None, -.1), "tie", "canal", hold((-.6, -3.0, 1.15), (3.73, -.50, .98), 38, "one look down the path: he is at the end, she has only begun"), dict(Y=[(-1, "pant", 2.0, .1, 0), (.95, "e_hipslook2", 2.0, .1, 0, .42)], R=go(5., 13.3, 4.5, .10, "b8_proud")), feet=NEW, eyes=dict(Y=[(0, None), (.25, "R"), (.95, (-8, -3, 1.6)), (1.55, (3, -9, 1.3))]), fx=[*[breath(every=.62, size=q) for q in (.8, 1.05, 1.3)], *b9_ICE], focus="Y", fstop=5.6),
+    sh(sec(150.2), "lampb", "hill", hold(*LAMPCAM, "always the same picture, this time he kneels"),
+       dict(Y=[(-1, "b10_blow", -.45, 0, 0), (.08, "b10_sink", -.45, 0, 0, .36), (.72, "b10_gasp", -.45, 0, 0, .48), (1.36, "b10_blow", -.45, 0, 0, .50)]), look="hillfog", later="another morning", feet=NEW, noblob=1, noant=1, fx=[breath(every=9., size=1.5) | dict(t=1.38), breath(every=9., size=.9) | dict(t=.30)]),
+    sh(sec(152.3), "lampc", "hill", hold(*LAMPCAM, "always the same picture, this time he stands"),
+       dict(Y=[(-1, "pant", -.45, 0, 0), (.66, "b10_gust", -.55, 0, 0, .24), (1.32, "pant", -.55, 0, 0, .40)]), look="hillwind", later="another morning", feet=NEW, wind=(-1.2, .2), fx=[dict(k="leaves", n=90, at=(0, 0, 1), box=(6, 2, 3)), breath(every=.62)]),
+]

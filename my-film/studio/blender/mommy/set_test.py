@@ -1,0 +1,14 @@
+"""stills of the sets.  blender -b --factory-startup -P studio/blender/mommy/set_test.py -- <out.png> [which]"""
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bpy, time; from cast import *; import sets
+out, which = sys.argv[sys.argv.index("--") + 1:][:2]; bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; sc.render.engine = "BLENDER_EEVEE"; w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; w.node_tree.nodes["Background"].inputs[0].default_value = (.012, .016, .035, 1)
+t0 = time.time(); R = sets.bedroom(); C = sets.socks(); sets.hang(C, 0, 1. if which == "bistro" else 0.); cam = bpy.data.cameras.new("c"); co = bpy.data.objects.new("c", cam); sc.collection.objects.link(co); sc.camera = co; sc.eevee.taa_render_samples = 24; sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.render.resolution_x, sc.render.resolution_y = 540, 960
+def look(p, t, lens): co.location = p; co.rotation_euler = (Vector(t) - Vector(p)).to_track_quat("-Z", "Y").to_euler(); cam.lens = lens; cam.clip_start = .01
+if which == "bistro":
+    B = sets.bistro(); K = [build(k) for k in ("crumb", "mouse", "mole")]; S_ = .165
+    for f, p in B.flames: f.matrix_world = TR(p)
+    K[0].pose(dict(hR=(-.20, -.30, .42), cR=.6, hL=(.33, -.18, .52), cL=.1, m=dict(smile=1), cheek=.6, hd=(.0, .08, -.1), look=(.84, -.6, .25)), TR((.86, .62, .008)) @ RZ(-.15) @ Matrix.Scale(S_, 4)); K[1].pose(dict(hL=(.2, -.25, .45), hR=(-.2, -.25, .45), m=dict(smile=1), fL=(0, -.10, .06), fR=(0, -.10, .06), off=(0, 0, -.10)), TR((*B.seats[0], .046)) @ RZ(1.2) @ Matrix.Scale(S_ * .85, 4)); K[2].pose(dict(m=dict(AI=.6), hR=(-.1, -.3, .6), fL=(0, -.10, .06), fR=(0, -.10, .06), off=(0, 0, -.10)), TR((*B.seats[1], .046)) @ RZ(-1.2) @ Matrix.Scale(S_ * .9, 4)); look((.82, -.42, .17), (.85, .8, .125), 40); [setattr(l.data, "energy", l.data.energy * .12) for k, l in R.L.items()]
+elif which == "room": look((.25, -3.3, 1.25), (.35, 1.0, .85), 34)
+elif which == "bed":
+    T, M = build("tater"), build("mommy"); T.pose(dict(sp=(-.05, 0, 0), hL=(.16, -.28, .48), hR=(-.16, -.28, .48), cL=.8, cR=.8, br=(.7, .7, .8), m=dict(wobble=1), lid=(1, .85), pup=.85, look=(-.3, .5, 1.2), earL=(0, .25, 1.35), earR=(.2, .1, .1), off=(0, 0, -.13), fL=(0, -.3, .1), fR=(0, -.3, .1)), TR((1.12, .88, TOP_ := .40)) @ RZ(-.55)); M.pose(dict(hd=(.15, .06, .5), look=(1.0, .6, .9), hL=(.12, -.24, .72), hR=(-.10, -.25, .70), cL=.6, cR=.6, m=dict(smile=.7), cheek=.4, lid=(.62, .6)), TR((-.42, .42, 0)) @ RZ(.55)); sets.quilt_(R, (1.05, .88, .17, .21), 1.); look((.10, -2.7, 1.05), (.42, .9, .92), 40)
+f = out; sc.render.filepath = f; print("built", round(time.time() - t0, 1)); t = time.time(); bpy.ops.render.render(write_still=True); print("drawn", round(time.time() - t, 1), len(bpy.data.objects), "objects")

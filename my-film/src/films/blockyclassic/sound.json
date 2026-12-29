@@ -1,0 +1,100 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "from": 0,
+   "to": 999,
+   "db": -28,
+   "skip": 14
+  }
+ ],
+ "sfx": [
+  {
+   "s": "walk",
+   "t": 0.367,
+   "file": "kenney/footstep-00.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "walk",
+   "t": 0.733,
+   "file": "kenney/footstep-01.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "walk",
+   "t": 1.067,
+   "file": "kenney/footstep-02.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "walk",
+   "t": 1.4,
+   "file": "kenney/footstep-03.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "walk",
+   "t": 1.7,
+   "file": "kenney/footstep-00.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "lift",
+   "t": 0.2,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -17,
+   "len": 0.5
+  },
+  {
+   "s": "lift",
+   "t": 0.62,
+   "file": "kenney/book-place-02.ogg",
+   "db": -13,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "lift",
+   "t": 1.0,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -19,
+   "len": 0.4
+  },
+  {
+   "s": "joy",
+   "t": 0.34,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -17,
+   "len": 0.5
+  },
+  {
+   "s": "joy",
+   "t": 0.52,
+   "file": "kenney/cloth-belt.ogg",
+   "db": -13,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "joy",
+   "t": 1.02,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -11,
+   "len": 0.4,
+   "on": 1
+  }
+ ],
+ "behind": {}
+}

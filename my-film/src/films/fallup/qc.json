@@ -1,0 +1,120 @@
+{
+ "video": "C:/Users/gabri/OneDrive/Escritorio/films/my-film/out/fallup-final/FINAL_VIDEO.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1920x1080 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "218.23 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "611.5 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "13094 of 13094",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "0 doubled of 5763 moving pairs; smaller step is 97% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": []
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.2 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-2.8 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "581 of 590 words",
+   "at": [
+    "'o'clock' heard as 'o 'clock'",
+    "'o'clock' heard as 'o 'clock'",
+    "'' heard as 'hundred'",
+    "'' heard as 'hundred'",
+    "'you are' heard as 'you're'",
+    "'has' heard as 'is'"
+   ]
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference +3 ms, 99% within 0.2 s",
+   "at": [
+    "43.0 s 'sixty' -0.44",
+    "55.1 s 'twelve' -1.26",
+    "57.3 s 'and' +0.33",
+    "132.1 s 'is' -0.37"
+   ]
+  },
+  {
+   "check": "captions inside the picture",
+   "ok": true,
+   "value": "NOT CHECKED, look yourself: the clean pictures of this film are not there (any more)",
+   "at": [
+    "frame 10 (0.2 s, 'It')",
+    "frame 3076 (51.3 s, 'you')",
+    "frame 6064 (101.1 s, 'Night')",
+    "frame 9232 (153.9 s, 'don't.')"
+   ],
+   "hint": true
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS C:\\Users\\gabri\\OneDrive\\Escritorio\\films\\my-film/out/fallup-final/FINAL_VIDEO.mp4  motion 0.0168",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

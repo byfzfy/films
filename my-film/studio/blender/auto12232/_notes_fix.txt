@@ -1,0 +1,3 @@
+Corrections 2026-12-23
+world.py _build: a washed arm and a washed coat share one outer line (no figure 8 where they cross).
+shots.py: see the comments SR, SB, SK, SOP, HK.

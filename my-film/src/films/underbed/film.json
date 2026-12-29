@@ -1,0 +1,638 @@
+{
+ "total": 1406,
+ "shots": [
+  {
+   "k": "glow",
+   "f": 0,
+   "d": 24,
+   "set": "bed",
+   "look": "night",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "wake",
+   "f": 24,
+   "d": 53,
+   "set": "bed",
+   "look": "night",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "socks",
+   "f": 77,
+   "d": 67,
+   "set": "bed",
+   "look": "night",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "ask",
+   "f": 144,
+   "d": 55,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "old",
+   "f": 199,
+   "d": 86,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "beat",
+   "f": 285,
+   "d": 40,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "look",
+   "f": 325,
+   "d": 94,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "night",
+   "f": 419,
+   "d": 61,
+   "set": "bed",
+   "look": "['day', 'hall', 1.72]",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "fry",
+   "f": 480,
+   "d": 52,
+   "set": "bed",
+   "look": "night",
+   "hit": [],
+   "who": []
+  },
+  {
+   "k": "fork",
+   "f": 532,
+   "d": 97,
+   "set": "bed",
+   "look": "night",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "monsters",
+   "f": 629,
+   "d": 105,
+   "set": "bed",
+   "look": "['night', 'day', 0.22]",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "thisone",
+   "f": 734,
+   "d": 65,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "bell",
+   "f": 799,
+   "d": 66,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater",
+    "mommy"
+   ]
+  },
+  {
+   "k": "scream",
+   "f": 865,
+   "d": 40,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "names",
+   "f": 905,
+   "d": 100,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "shrink",
+   "f": 1005,
+   "d": 40,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater"
+   ]
+  },
+  {
+   "k": "six",
+   "f": 1045,
+   "d": 61,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy"
+   ]
+  },
+  {
+   "k": "open",
+   "f": 1106,
+   "d": 66,
+   "set": "bed",
+   "look": "under",
+   "hit": [],
+   "who": [
+    "crumb",
+    "mouse",
+    "mole"
+   ]
+  },
+  {
+   "k": "table",
+   "f": 1172,
+   "d": 39,
+   "set": "bed",
+   "look": "under",
+   "hit": [],
+   "who": [
+    "crumb",
+    "mouse",
+    "mole"
+   ]
+  },
+  {
+   "k": "heads",
+   "f": 1211,
+   "d": 47,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy",
+    "tater"
+   ]
+  },
+  {
+   "k": "pancakes",
+   "f": 1258,
+   "d": 54,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "tater",
+    "mommy"
+   ]
+  },
+  {
+   "k": "coffee",
+   "f": 1312,
+   "d": 94,
+   "set": "bed",
+   "look": "day",
+   "hit": [],
+   "who": [
+    "mommy",
+    "tater"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "t1",
+   "who": "tater",
+   "f": 28,
+   "n": 101,
+   "t": "Mommy? There's something under my bed.",
+   "words": [
+    [
+     "Mommy?",
+     0
+    ],
+    [
+     "There's",
+     1.18
+    ],
+    [
+     "something",
+     1.7
+    ],
+    [
+     "under",
+     2.04
+    ],
+    [
+     "my",
+     2.46
+    ],
+    [
+     "bed.",
+     2.7
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "who": "mommy",
+   "f": 160,
+   "n": 35,
+   "t": "Did you check underneath it?",
+   "words": [
+    [
+     "Did",
+     0
+    ],
+    [
+     "you",
+     0.13
+    ],
+    [
+     "check",
+     0.27
+    ],
+    [
+     "underneath",
+     0.47
+    ],
+    [
+     "it?",
+     0.75
+    ]
+   ]
+  },
+  {
+   "id": "t2",
+   "who": "tater",
+   "f": 204,
+   "n": 78,
+   "t": "You check. You already had a long life.",
+   "words": [
+    [
+     "You",
+     0
+    ],
+    [
+     "check.",
+     0.14
+    ],
+    [
+     "You",
+     0.98
+    ],
+    [
+     "already",
+     1.1
+    ],
+    [
+     "had",
+     1.4
+    ],
+    [
+     "a",
+     1.76
+    ],
+    [
+     "long",
+     1.92
+    ],
+    [
+     "life.",
+     2.1
+    ]
+   ]
+  },
+  {
+   "id": "m2",
+   "who": "mommy",
+   "f": 338,
+   "n": 75,
+   "t": "Nothing here, baby. Just socks.",
+   "words": [
+    [
+     "Nothing",
+     0
+    ],
+    [
+     "here,",
+     0.28
+    ],
+    [
+     "baby.",
+     0.68
+    ],
+    [
+     "Just",
+     1.52
+    ],
+    [
+     "socks.",
+     1.74
+    ]
+   ]
+  },
+  {
+   "id": "m3",
+   "who": "mommy",
+   "f": 435,
+   "n": 36,
+   "t": "Goodnight, Tater.",
+   "words": [
+    [
+     "Goodnight,",
+     0
+    ],
+    [
+     "Tater.",
+     0.82
+    ]
+   ]
+  },
+  {
+   "id": "t3",
+   "who": "tater",
+   "f": 545,
+   "n": 71,
+   "t": "Mommy. It has a fork.",
+   "words": [
+    [
+     "Mommy.",
+     0
+    ],
+    [
+     "It",
+     0.94
+    ],
+    [
+     "has",
+     1.28
+    ],
+    [
+     "a",
+     1.58
+    ],
+    [
+     "fork.",
+     1.76
+    ]
+   ]
+  },
+  {
+   "id": "m4",
+   "who": "mommy",
+   "f": 651,
+   "n": 79,
+   "t": "Monsters don't use forks.",
+   "words": [
+    [
+     "Monsters",
+     0
+    ],
+    [
+     "don't",
+     0.54
+    ],
+    [
+     "use",
+     1.26
+    ],
+    [
+     "forks.",
+     1.52
+    ]
+   ]
+  },
+  {
+   "id": "t4",
+   "who": "tater",
+   "f": 746,
+   "n": 32,
+   "t": "This one does.",
+   "words": [
+    [
+     "This",
+     0
+    ],
+    [
+     "one",
+     0.28
+    ],
+    [
+     "does.",
+     0.48
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "who": "crumb",
+   "f": 818,
+   "n": 22,
+   "t": "Order up!",
+   "words": [
+    [
+     "Order",
+     0
+    ],
+    [
+     "up!",
+     0.28
+    ]
+   ]
+  },
+  {
+   "id": "t5",
+   "who": "tater",
+   "f": 868,
+   "n": 31,
+   "t": "Mommy!",
+   "words": [
+    [
+     "Mommy!",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m5",
+   "who": "mommy",
+   "f": 916,
+   "n": 180,
+   "t": "Tater. Theodore. Thistle. I have to be up at six.",
+   "words": [
+    [
+     "Tater.",
+     0
+    ],
+    [
+     "Theodore.",
+     1.37
+    ],
+    [
+     "Thistle.",
+     3.11
+    ],
+    [
+     "I",
+     4.55
+    ],
+    [
+     "have",
+     4.69
+    ],
+    [
+     "to",
+     4.83
+    ],
+    [
+     "be",
+     4.95
+    ],
+    [
+     "up",
+     5.09
+    ],
+    [
+     "at",
+     5.21
+    ],
+    [
+     "six.",
+     5.37
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "who": "crumb",
+   "f": 1176,
+   "n": 28,
+   "t": "Table for two?",
+   "words": [
+    [
+     "Table",
+     0
+    ],
+    [
+     "for",
+     0.24
+    ],
+    [
+     "two?",
+     0.46
+    ]
+   ]
+  },
+  {
+   "id": "t6",
+   "who": "tater",
+   "f": 1265,
+   "n": 42,
+   "t": "Can I have pancakes?",
+   "words": [
+    [
+     "Can",
+     0
+    ],
+    [
+     "I",
+     0.14
+    ],
+    [
+     "have",
+     0.32
+    ],
+    [
+     "pancakes?",
+     0.52
+    ]
+   ]
+  },
+  {
+   "id": "m6",
+   "who": "mommy",
+   "f": 1343,
+   "n": 33,
+   "t": "Is that coffee fresh?",
+   "words": [
+    [
+     "Is",
+     0
+    ],
+    [
+     "that",
+     0.13
+    ],
+    [
+     "coffee",
+     0.27
+    ],
+    [
+     "fresh?",
+     0.53
+    ]
+   ]
+  }
+ ],
+ "steps": [],
+ "fx": [
+  {
+   "s": "bell",
+   "t": 0.1,
+   "k": "bell",
+   "f": 802
+  }
+ ]
+}

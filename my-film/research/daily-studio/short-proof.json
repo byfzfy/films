@@ -1,0 +1,160 @@
+{
+  "moments": [
+    {
+      "at": "4.0-8.0 s",
+      "before": "Only a small DAY 1. The caption 'YOU LOST IT' stood over the runner for about 0.45 s of the new scene. No label at all after about 5.3 s.",
+      "after": "'100 DAYS AGO' stands at the top from about 4.2 s to 6.9 s, over the climb, the fall and the start of the wide shot. The old caption is gone about 0.2 s after the cut.",
+      "verdict": "better",
+      "why": "The jump back in time can now be read without sound. Not fully clean: 'YOU LOST IT' still runs about 0.2 s into the new scene, DAY 1 does not return over the wide shot, and 7 to 8 s is still a tiny, almost still figure without a label."
+    },
+    {
+      "at": "13.0-14.6 s",
+      "before": "Rain, fog and leaves all said DAY 80.",
+      "after": "Rain says DAY 60, fog DAY 70, leaves and the stretch DAY 80.",
+      "verdict": "better",
+      "why": "The label now counts with the weather, so the streak grows, and the order 1, 20, 50, 60, 70, 80, 99, 100 is right. One small side effect with the shoes, see faults at 12.9 s."
+    },
+    {
+      "at": "25.0-25.5 s",
+      "before": "The shard on the floor showed only a black lamp on a slope.",
+      "after": "The shard shows the lamp and a pale yellow figure lying on the slope, in the same pose as on day 1.",
+      "verdict": "better",
+      "why": "The picture now says 'that was me on day 1', and it prepares the pale figure at 40 s. It is still on screen for only about half a second, as before, and his look at it is still not seen because he is cut off at the chest."
+    },
+    {
+      "at": "32.0-38.0 s",
+      "before": "Six seconds of the same run in the rain, nothing happens.",
+      "after": "From about 34.6 s to 35.3 s the shadow stands at the kerb without its grin. He runs past it without looking and it stays behind.",
+      "verdict": "better",
+      "why": "There is now one event in the stretch and the shadow gets an ending. He passes in front of it, they do not go through each other. It is short, and the shadow is dark violet on a dark blue wall, so on a phone mainly the white eyes will be seen. 32 to 34 s and 36 to 38 s are still only running. Small jump in place: at 32 s the shadow is left far behind him, at 34.6 s it stands full size ahead of him. For a shadow that can appear anywhere this is acceptable."
+    },
+    {
+      "at": "36.0-38.0 s",
+      "before": "Camera low behind him, his brightly lit bare bottom in the front of the picture.",
+      "after": "The lower edge cuts him at about the waist: head, scarf and shoulders in front, the hill with its lamps above.",
+      "verdict": "better",
+      "why": "The eye now goes to the hill. Repaired in this shot. The same view from behind still comes for about half a second at 39.5 to 40.0 s."
+    }
+  ],
+  "faults": [
+    {
+      "at": "41.0-41.7 s",
+      "what": "The pale day-1 figure is see-through, so his red scarf shines through his head as a red patch over the lower face. It is clearest at 41.0 to 41.3 s, in the most important picture of the film.",
+      "serious": false
+    },
+    {
+      "at": "39.5-40.0 s",
+      "what": "Seen from behind again with his lit bare bottom in the middle of the picture, and the black shoe sole looks like a loose black block. About half a second. It is the same weakness that was repaired at 36 to 38 s, only shorter. In the same shot a thin orange line runs down from the lamp.",
+      "serious": false
+    },
+    {
+      "at": "40.8-41.0 s",
+      "what": "The runner's lower legs and shoes show through the legs of the see-through pale figure; it looks as if he steps through its legs instead of past it. Because the figure is a ghost it can be accepted, but passing clearly behind or in front would be cleaner.",
+      "serious": false
+    },
+    {
+      "at": "5.2 s",
+      "what": "As the camera moves, DAY 1 slides up against '100 DAYS AGO' and touches it for a moment. Just after that, '100 DAYS AGO' lies over the bright lamp (5.2 to 5.4 s). Still readable.",
+      "serious": false
+    },
+    {
+      "at": "4.0-4.2 s",
+      "what": "The caption 'YOU LOST IT' runs on for about 0.2 s over the legs of the runner in the new scene.",
+      "serious": false
+    },
+    {
+      "at": "3.4-3.8 s",
+      "what": "He bends down and the caption ('AND YESTERDAY', then 'YOU LOST IT') covers his mouth. Eyes and brows stay free.",
+      "serious": false
+    },
+    {
+      "at": "12.6-12.8 s",
+      "what": "Walking out of the door, his legs lose their outline and look half see-through, and the front foot hangs above the floor without a clear shadow.",
+      "serious": false
+    },
+    {
+      "at": "19.1-20.0 s",
+      "what": "The small line DAY STREAK on the phone is smeared together and hard to read. The 100 and the 0 are clear, so the meaning is not lost.",
+      "serious": false
+    },
+    {
+      "at": "8.0-9.5 s and 17.5-19.0 s",
+      "what": "The alarm clock shows nine o'clock on the dark morning of day 20 and again when he oversleeps in bright daylight, so the clock does not show that he is late. The daylight does.",
+      "serious": false
+    },
+    {
+      "at": "12.9 s",
+      "what": "He leaves on day 50 with clean white shoes and in the next picture, now day 60, they are badly worn. With the old label it was 30 days, now it is only 10.",
+      "serious": false
+    },
+    {
+      "at": "38.0 s",
+      "what": "It rains until the cut and is dry with a clear starry sky in the next picture on the hill.",
+      "serious": false
+    },
+    {
+      "at": "3.4-4.0 s and 25.0-25.5 s",
+      "what": "The first shard shows an empty lamp, the later one shows the lamp with the lying figure.",
+      "serious": false
+    }
+  ],
+  "score": 7.5,
+  "stop_upload": false,
+  "checked_ok": "Captions end above the bottom 22 % and stay out of the right 12 % in the pictures opened. Day order is right. The last picture (gold pieces) leads back into the first (gold 100 breaking).",
+  "stop_upload_why": "All five weak moments are better, none is worse, and no serious fault was seen. The remaining faults are small and short. Repair first, if anything: the scarf shining through the pale figure's face at 41 s, then the view from behind at 39.5 to 40.0 s.",
+  "looked_at_folder": "C:/Users/gabri/studio-cache/auto12242/look/proof/",
+  "looked_at_how": "Still pictures only; the video was not watched running and nothing was heard. Foot sliding can only be judged roughly this way. Old version is a 540x960 preview, new version 1080x1920, so sharpness was not compared.",
+  "looked_at": [
+    "m1-old.jpg",
+    "m1-new.jpg",
+    "m2-old.jpg",
+    "m2-new.jpg",
+    "m3-old.jpg",
+    "m3-new.jpg",
+    "m4-old.jpg",
+    "m4-new.jpg",
+    "m5-old.jpg",
+    "m5-new.jpg",
+    "q-cut-old.jpg",
+    "q-cut-new.jpg",
+    "whole-0.jpg",
+    "whole-6.jpg",
+    "whole-12.jpg",
+    "whole-18.jpg",
+    "whole-24.jpg",
+    "whole-30.jpg",
+    "whole-36.jpg",
+    "whole-42.jpg",
+    "z-a-open.jpg",
+    "z-b-lostit.jpg",
+    "z-c-label.jpg",
+    "z-d-door.jpg",
+    "z-e-d50.jpg",
+    "z-f-whisper.jpg",
+    "z-g-pass.jpg",
+    "z-h-sole.jpg",
+    "z-i-tie.jpg",
+    "z-j-crouch.jpg",
+    "z-k-ghost.jpg",
+    "z-l-end.jpg",
+    "z-m-phone.jpg",
+    "z-n-rest.jpg",
+    "z-o-shard.jpg",
+    "q-overlap.jpg",
+    "q-door.jpg",
+    "q-ghost.jpg",
+    "q-shadow.jpg",
+    "q-hill.jpg",
+    "q-phone.jpg",
+    "q-clock20.jpg",
+    "q-clocksleep.jpg",
+    "q-step.jpg",
+    "q-run.jpg",
+    "r-streak.jpg",
+    "r-legs.jpg",
+    "r-rain.jpg",
+    "r-shoes.jpg",
+    "r-oldcap.jpg",
+    "r-shadowback.jpg"
+  ]
+}

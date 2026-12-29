@@ -1,0 +1,14 @@
+{
+ "pack": {
+  "description": "Ironhold prison: banner keys, redstone doors, vault, trap, alarm, cameras",
+  "min_format": [
+   94,
+   0
+  ],
+  "max_format": [
+   94,
+   1
+  ],
+  "pack_format": 94
+ }
+}

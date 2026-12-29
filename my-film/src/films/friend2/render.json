@@ -1,0 +1,13 @@
+{
+ "blender": "studio/blender/friend2/film.py",
+ "composition": "Friend2-Short",
+ "plate": "life/friend2.mp4",
+ "public": [],
+ "audio": "public/audio/friend2-mix.wav",
+ "overlay": [
+  "src/films/friend2/Friend2Short.tsx",
+  "src/stick/StickFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/friend2-final"
+}

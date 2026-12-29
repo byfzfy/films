@@ -1,0 +1,17 @@
+"""Part r2b: the scenes count, polish, bench. Everything in ../shots.py can be used here as it is. New names begin with r2b_ . See studio/tools/parts.py."""
+from storykit import P, PO, sym
+from cinema import *
+r2b_R = r1k_R + .97      # measured: "again" ends with her at 9.97 m, "count" began at 9.00 m (she runs in whole steps, so the sum in r1k_R is not where she is drawn)
+POSES = dict(
+    # bench: the first second. He takes a breath over the phone and the free hand comes up a little; the phone itself stays where it is sharp
+    r2b_breath=P_(hip=(.0, .03, .925), lean=-.03, curl=.55, side=.03, nod=.30, tilt=-.07, brow=1., wide=1.2, hands=two((.37, .15, 1.12), (.15, -.21, .92)), feet=A.APART))
+SHOTS = [
+    sh(word("s28", None, -.2), "count", "hill", dict(move="orbit", why="we begin with his face and end behind his shoulder: the number is big, she is a dot", fn=b17_round, hand=.25),
+       dict(Y=[(-.9, "b16_sunk", 1.0 + r1k_Y, .25, 0), (-.9, "b17_slow", 2.86 + r1k_Y, .25, 0, 1.4), (.5, "e_phonewalk", 5.86 + r1k_Y, .25, 0, 2.3), (2.85, "b17_tally1", 5.86 + r1k_Y, .25, 0, .45), (3.9, "b17_tally2", 5.86 + r1k_Y, .25, 0, .55)], R=go(6., r2b_R, 4.3, -.40, "b8_proud")),
+       blur=.3, look="hillclear", gait=dict(R="run"), feet=WORN, hold=dict(sphone=[(0, ("Y", "hangL", PHL)), (2.6, ("Y", "hangL", TR((-.02, 0, .10)) @ RZ(.22) @ RY(.12)), .6)]), size=dict(sphone=[(0, 1.3), (2.0, 1.3), (3.4, 2.1)]), phone=[(0, "71")], fstop=11., fx=[breath(every=1.0)]),
+    sh(word("s31", None, -.2), "polish", "room", dict(move="orbit", why="we walk round the shadow and see how gently it does this", fn=b18_walk, hand=.2),
+       dict(S=[(-1, "b18_rubup", *b18_S), (.05, "b18_rubside", *b18_S, .80), (.95, "b18_rubdown", *b18_S, .85), (1.95, "b18_rubup", *b18_S, .95), (3.05, "b18_adore", *b18_S, .60), (4.35, "b18_dab", *b18_S, .60)],
+            Y=[(-1, "e_phoneL", *BESIDE), (.05, "r1k_tap0", *BESIDE, .32), (.42, "r1k_tap1", *BESIDE, .22), (.74, "r1k_tap0", *BESIDE, .24), (1.10, "r1k_tap1", *BESIDE, .24), (1.6, "b4_phonesink", *BESIDE, .8), (3.2, "e_phoneL", *BESIDE, .8), (4.15, "r1k_tap0", *BESIDE, .35), (4.60, "r1k_tap1", *BESIDE, .28), (4.95, "r1k_tap0", *BESIDE, .28), (5.28, "r1k_tap1", *BESIDE, .28)]),
+       look="roomgold", without=("bin",), scale=dict(S=1.30), hold=dict(rag=[(0, ("S", "R"))], **INL), phone=[(0, "99")], num=dict(t="99", at=(-1.15, .92, 0), size=1.55, turn=0, lum=1.35), gold=.6, smile=dict(S=[(0, .2), (1.3, .2), (3.2, .9)]), eyes=dict(S=[(0, (-1.6, .8, 1.3)), (2.9, None)]), vio=dict(S=1.6)),
+    sh(word("s36", None, -.2), "bench", "summit", rack((.60, 4.20, 1.40), (-.555, 1.11, 1.225), 70, "the focus finds the friend that he does not see", (-.17, 1.34, 1.19), "R", .55, .55), dict(Y=[(-1, "b20_near", *EDGE), (.08, "r2b_breath", *EDGE, .70), (1.0, "b20_top", *EDGE, .9), (1.90, "r1l_shift", *EDGE, .60), (2.75, "r1l_shift2", *EDGE, .60), (3.6, "b20_near", *EDGE, .8)], R=[(-1, "e_bench", -2.07, -.78, 90), (.65, "e_benchlook", -2.07, -.78, 90, .40), (1.35, "b20_shift", -2.28, -.78, 90, .28), (1.63, "e_benchlook", *BL, .40), (2.25, "b20_pat", *BL, .28), (2.55, "b20_patup", *BL, .20), (2.77, "b20_pat", *BL, .18), (3.2, "b20_ask", *BL, .45), (3.80, "r1l_bend", *BL, .45), (4.45, "b20_ask", *BL, .45)]), look=b20_COLD, sun=.96, feet=dict(Y=("worn", "worn"), R=(None, None)), hold=dict(upair=[(0, (-1.62, -.20, 0, 80))], **b20_hand(-.45)), phone=[(0, "100")], blueface=1, shine=dict(Y=.1, R=.05), eyes=dict(R=[(0, None), (.65, "Y"), (2.25, (-1.70, -.70, .60)), (3.1, "Y")]), fstop=.8, fx=[dict(k="motes", n=40)]),
+]

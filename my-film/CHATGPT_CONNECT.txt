@@ -1,0 +1,21 @@
+CHATGPT AND STUDIOCRAFT, BOTH ON THIS COMPUTER
+This file is C:\Users\gabri\OneDrive\Escritorio\films\my-film\CHATGPT_CONNECT.txt
+
+Everything stays on your PC. No address, no code and no sign-in are needed. It is connected already.
+
+1. Open the ChatGPT app and start a new chat in Codex.
+2. Above the message box it must say "This computer" and "my-film". If it says something else (a cloud chat), click it and choose those two. A cloud chat cannot reach your PC.
+3. Paste this:
+
+----------------------------------------------------------------
+Use the StudioCraft tools for this. StudioCraft is my video studio and runs on this computer (website: http://localhost:4860). It belongs to my YouTube channel Brickmind. Never guess a number, always look it up with the tools.
+
+1. Call get_studio_status, list_projects and get_production_queue, and tell me in short what is going on.
+2. Review the website: call see_website with pages home, create, live and screen computer, then with videos, numbers, help. Then the same with screen phone. Tell me what is hard to read, confusing or ugly, most important first, and what exactly you would change.
+3. Look at my newest Short with get_video_preview, project strength. Tell me the three weakest moments and why.
+4. When I say yes to a change in a video, send it with request_edit. For a change of the website, send it with send_claude_message. Then read the answer with get_claude_response.
+
+Do not change files yourself: Claude does the changes. You cannot publish, upload, delete, pay or change settings. I do those myself.
+----------------------------------------------------------------
+
+Good to know: StudioCraft must be running. If ChatGPT says it cannot find the tools, it is a cloud chat: start a new one on "This computer", in my-film.

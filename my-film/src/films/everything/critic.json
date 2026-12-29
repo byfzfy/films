@@ -1,0 +1,1165 @@
+{
+ "seen": {
+  "pictures": "All 10 strip sheets of the whole video at one picture a second, all 13 sheets of moving limbs (104 rows, a tenth of a second apart), and sheets of twelve larger pictures for: 0-5, 5-16, 19-31, 36-47, 47-54, 67-71, 68.8-69.6, 72-90, 83.5-85.5, 109-121, 147-171, 156-164, 188-200, 195-199, 225-241, 225-228, 253-273, 260-267, 267-271, 271-273, 272-273, 273-288, 290-298, 296-316, 319-334, 334-350, 340-346, 360-378, 380-402, 408-417, 417-437, 437-451, 452-464, 465-478, 478-494, 499-513, 524-536, 531-534, 536-550. Still pictures only, nothing was heard. An older critic.json lay here. Its first 40 lines (score, story, strong moments and the first three weak places: horizon, bed, umbrella) were read after all strip and limb sheets and most of the larger ones; those three were then looked at again in this preview and are still there.",
+  "from": 0,
+  "to": 550,
+  "heard": false
+ },
+ "score": 7,
+ "story": "Somebody who never finishes anything starts running up a hill every morning, and the number in the app slowly becomes more important than friends, sleep and the sunrise at the top. One missed alarm sets it to zero and the shoes almost land in the trash, but the tape on the shoe recalls the runner who helped, and on a new day 1 the hero runs past their own old self and sits down beside her.",
+ "strong": [
+  "0-2 s: the golden 100 bursts above a small figure holding worn shoes over a bin while a tall shadow watches. The loss is clear without a word.",
+  "314-327 s: the runner makes room on the bench, waits and leaves while the hero looks only at the phone. It works without sound and is paid off at 519-524 s.",
+  "500-509 s: the hero runs past their own pale old self lying at the lamp, who sits up and then is gone. The best idea of the film, and easy to read."
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 291.5,
+   "to": 296,
+   "what": "Behind the hero on the road the backdrop ends: the sea is a violet wedge that stops in the air, and the pink sky glow is cut off by a straight upright edge with plain blue-grey beside it. A softer form of the same broken edge stands behind the runner at 409-413 and behind the hero at 419-422, and a piece of it is seen at 499.",
+   "why": "It looks like a mistake in the set and not like a horizon, and it stands behind the day-100 run and the turning point, two of the most important places of the film.",
+   "fix": "Carry the sea and the sky glow round the whole view in these front and three-quarter shots, or turn the camera until the edge is outside, or cover it with a hill or haze.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The sea and the sky glow now go all the way round as one curved horizon, and the far city plate that made a second wedge is hidden there. Used in passlamp, herface, withhim, away and breath, and also in split, umbrella, stops, gives, wind and press, where the same edge or an empty sky was found. Seen in new strips of all eleven scenes."
+   }
+  },
+  {
+   "n": 2,
+   "from": 6.5,
+   "to": 13,
+   "what": "After 'couldn't' the camera rests on the window with a very small phone, then the red 0 with 'DAY STREAK' hangs over the same wide room for about four seconds. Hero and shadow only bend a little, and there is no caption.",
+   "why": "After the burst this is the first place where a stranger can leave: six seconds that say the number is zero, which the small phone has already shown, in a wide shot where the hero's face cannot be read.",
+   "fix": "Shorten the 0 shot to about one and a half seconds and move 'One hundred mornings' forward, or cut on the falling 0 to the hero's face.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The window rests for a shorter time, the red 0 lands earlier and stands about 1.3 seconds, and the shadow walks up behind the hero. Then a new close picture (zeroface) shows the hero's face looking up and down at the shoes. The words keep their times, so this place still has no speech. Later also: the shadow stops before the light at the window, so its legs stay solid and it covers less of the words."
+   }
+  },
+  {
+   "n": 3,
+   "from": 268.5,
+   "to": 270,
+   "what": "In bed at three in the morning a yellow lump with a black rim breaks through the blanket, apart from the body, grows long and is gone again, while the other arm sticks up stiffly. Before that the picture has been almost still since about 265, and the phone is only seen as a thin edge.",
+   "why": "It looks like a cut-off limb on the bed. The viewer looks at the error instead of understanding that the number keeps the hero awake.",
+   "fix": "Keep the second arm fully under the blanket, turn the phone so that its light and number can be seen, and end the shot before 268.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The second arm stays under the blanket, the phone is bigger and turned so that the 79 can be read, the camera is closer to the face, and the phone falls on the nose at the end. The shot keeps its length because the words keep their times, and the number lies on its side because the hero is lying down. Later also: the hand comes down, takes the phone from the face and lifts it."
+   }
+  },
+  {
+   "n": 4,
+   "from": 225.8,
+   "to": 230,
+   "what": "The shadow lowers its umbrella until it hangs like a blue ball in front of its own chest. It hides the hand that should hold it and for about a second the face too, and it shelters nobody. The picture then stays like that until the cut.",
+   "why": "The joke is that the shadow kindly offers a reason to stop. With no hand to be seen and the umbrella over nobody, a stranger does not understand the offer.",
+   "fix": "Hold the umbrella high over the kneeling hero with hand and handle visible, and show the grin from the first word.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The shadow now holds the umbrella over the kneeling hero. Hand, handle and face are free, and the grin grows in the first second."
+   }
+  },
+  {
+   "n": 5,
+   "from": 544,
+   "to": 550,
+   "what": "After 'You didn't' the camera flies over the two heads and leaves them. For the last five seconds or so there is only the hazy brown city with a few black birds.",
+   "why": "The feeling sits with the two on the bench, and the last picture has nobody in it. A quiet last look is partly a matter of taste, but this long it invites people to click away.",
+   "fix": "Stop on the bench with both backs and the small shadow, or end about one second after they leave the picture.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "The camera stays behind the bench with a very slow push, so the two backs and the small shadow are in the picture until the end. The length is the same, so it is still a quiet seven seconds."
+   }
+  }
+ ],
+ "movement": [
+  {
+   "scene": "open",
+   "who": "Y",
+   "at": 1.6,
+   "code": "KPT",
+   "elbows": "near elbow bends to one side only while the arm comes down from the head",
+   "hands": "far hand keeps the shoes, near hand goes from the head to the hip without a jump",
+   "legs": "only the thighs are in the picture, standing",
+   "verdict": "right"
+  },
+  {
+   "scene": "zero",
+   "who": "Y",
+   "at": 10.5,
+   "code": "WLB",
+   "elbows": "near elbow points back and opens slowly",
+   "hands": "far hand keeps the shoes, near hand sinks from the chest to the hip",
+   "legs": "mostly outside the picture, standing",
+   "verdict": "right"
+  },
+  {
+   "scene": "tall",
+   "who": "Y",
+   "at": 17.2,
+   "code": "TXP",
+   "elbows": "near elbow stays behind the body and bends one way",
+   "hands": "shoes stay in the far hand, near hand moves between hip and chest",
+   "legs": "slightly bent knees, standing",
+   "verdict": "right"
+  },
+  {
+   "scene": "box",
+   "who": "S",
+   "at": 33.1,
+   "code": "FFB",
+   "elbows": "the waving arm bends at the elbow in the right direction",
+   "hands": "one hand rises into a wave, the other stays on the hip side",
+   "legs": "sitting, knees over the edge of the bed, still",
+   "verdict": "right"
+  },
+  {
+   "scene": "guitar",
+   "who": "Y",
+   "at": 37.1,
+   "code": "LPW",
+   "elbows": "near elbow bent backwards as it should",
+   "hands": "far hand stays at the top of the white cloth while it is hung up",
+   "legs": "a step stand, upper legs only in the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "book",
+   "who": "Y",
+   "at": 39.6,
+   "code": "WFV",
+   "elbows": "elbow stays low on the table side and folds one way",
+   "hands": "the hand keeps the white thing it holds and moves over the page",
+   "legs": "hidden under the table",
+   "verdict": "right"
+  },
+  {
+   "scene": "bus1",
+   "who": "Y",
+   "at": 48,
+   "code": "XNY",
+   "elbows": "near arm is held up almost straight to stop the bus, far arm is hidden behind the body",
+   "hands": "the raised hand hardly moves for a second, which reads as calling the bus",
+   "legs": "knees bend backwards and the legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "eleven",
+   "who": "Y",
+   "at": 49.7,
+   "code": "HRC",
+   "elbows": "the stretched arm folds back in the right direction",
+   "hands": "the hand goes from reaching for the door down to the knee",
+   "legs": "knees bend as the hero stops and leans down",
+   "verdict": "right"
+  },
+  {
+   "scene": "child",
+   "who": "Y",
+   "at": 53.1,
+   "code": "LCC",
+   "elbows": "raised arm lightly bent, the other hangs straight",
+   "hands": "the raised hand waves a little",
+   "legs": "standing, seen from the front, getting smaller as the bus drives off",
+   "verdict": "right"
+  },
+  {
+   "scene": "pat",
+   "who": "Y",
+   "at": 55.9,
+   "code": "BFN",
+   "elbows": "near elbow bends backwards only",
+   "hands": "the arms swing past the body in turn",
+   "legs": "steps change, feet are outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "standup",
+   "who": "S",
+   "at": 64.2,
+   "code": "JGH",
+   "elbows": "far arm stretches and folds on the same side",
+   "hands": "the hand reaches out to the hero twice and comes back to the lap",
+   "legs": "sitting still on the bench",
+   "verdict": "right"
+  },
+  {
+   "scene": "standup",
+   "who": "Y",
+   "at": 65.1,
+   "code": "XDK",
+   "elbows": "both elbows bend one way",
+   "hands": "arms swing against each other in the walk",
+   "legs": "long steps to the left, knees bend the right way",
+   "verdict": "right"
+  },
+  {
+   "scene": "wetrun",
+   "who": "Y",
+   "at": 68.2,
+   "code": "BTN",
+   "elbows": "the bend itself is possible, but the upper arm goes straight back and from there up behind the head",
+   "hands": "the near hand comes from far behind, over the head, like a windmill, about once every half second",
+   "legs": "knees bend backwards, legs change, the foot splashes where it lands",
+   "verdict": "wrong",
+   "fix": "Let the panic show in big fast swings from the shoulder with bent elbows in front of and beside the body; the arm must not travel from behind up over the head.",
+   "done": {
+    "state": "fixed",
+    "say": "The windmill arms are gone. Both arms swing from the shoulder with bent elbows against the legs, a little wider than normal. Seen in a new strip."
+   }
+  },
+  {
+   "scene": "slope",
+   "who": "Y",
+   "at": 72.4,
+   "code": "KYB",
+   "elbows": "bent about a right angle, always to the same side",
+   "hands": "arms swing in turn from the shoulder",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "fall",
+   "who": "Y",
+   "at": 76.8,
+   "code": "VJH",
+   "elbows": "near elbow is pushed back and up, as when leaning on the knees",
+   "hands": "near hand stays at the thigh, far hand hangs",
+   "legs": "small heavy steps, knees bend the right way",
+   "verdict": "right"
+  },
+  {
+   "scene": "lamp1",
+   "who": "Y",
+   "at": 84.4,
+   "code": "MHP",
+   "elbows": "both arms look straight, pointing towards the feet; very small and blurred",
+   "hands": "it cannot be seen whether they push on the road or hang in the air",
+   "legs": "lying stretched on the road",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "phone1",
+   "who": "Y",
+   "at": 104.9,
+   "code": "KHT",
+   "elbows": "near arm folded in front of the chest, the far one is hidden by the head",
+   "hands": "near hand holds the phone; of the far hand only a round piece shows under the chin",
+   "legs": "outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "puddle",
+   "who": "Y",
+   "at": 115.4,
+   "code": "GLP",
+   "elbows": "bent, always to the same side",
+   "hands": "arms swing in turn",
+   "legs": "knees bend backwards, the splash comes with the foot",
+   "verdict": "right"
+  },
+  {
+   "scene": "door",
+   "who": "S",
+   "at": 124.1,
+   "code": "HTB",
+   "elbows": "near arm bent forward holding, no change of side",
+   "hands": "the hand stays under the blue blanket",
+   "legs": "standing still",
+   "verdict": "right"
+  },
+  {
+   "scene": "shut",
+   "who": "Y",
+   "at": 126.8,
+   "code": "ZXE",
+   "elbows": "bend backwards only",
+   "hands": "arms swing lightly in the walk through the door",
+   "legs": "steps change, knees bend the right way",
+   "verdict": "right"
+  },
+  {
+   "scene": "frost",
+   "who": "Y",
+   "at": 129.3,
+   "code": "XGJ",
+   "elbows": "bent, same side in every picture",
+   "hands": "arms swing in turn against the legs",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "frost",
+   "who": "R",
+   "at": 129.7,
+   "code": "SRU",
+   "elbows": "bent, same side",
+   "hands": "arms change front and back",
+   "legs": "knees bend backwards, long even steps",
+   "verdict": "right"
+  },
+  {
+   "scene": "pass",
+   "who": "Y",
+   "at": 134.9,
+   "code": "TDW",
+   "elbows": "bent across the body, same side",
+   "hands": "hands change in front of the belly",
+   "legs": "legs change, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "pass",
+   "who": "R",
+   "at": 135.1,
+   "code": "JZB",
+   "elbows": "bent, same side",
+   "hands": "arms swing against the legs",
+   "legs": "whole figure to be seen, knees and steps are fine until the runner leaves the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "tie",
+   "who": "R",
+   "at": 139.5,
+   "code": "MMN",
+   "elbows": "tiny figure far away in the haze; one elbow stands out a little to the side, the direction of the bend cannot be judged",
+   "hands": "small swings close to the body, from about the sixth picture on partly hidden by the lamp post",
+   "legs": "seen from behind and only a few pixels big: first both legs side by side, then the lower leg seems to lift in turn while running away; knees and feet melt into the haze, and from about the seventh picture on the lamp post covers most of the legs",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "goon",
+   "who": "Y",
+   "at": 144.9,
+   "code": "TYT",
+   "elbows": "near elbow points back and stays on that side, also when the forearm comes forward",
+   "hands": "arms change past the hip",
+   "legs": "knees bend backwards, the shoe lifts behind",
+   "verdict": "right"
+  },
+  {
+   "scene": "nobird",
+   "who": "Y",
+   "at": 163.9,
+   "code": "HXF",
+   "elbows": "bent, same side",
+   "hands": "near hand hangs beside the hip in the first three pictures, then swings forward to belly height while the far hand goes back; no jump, and nothing goes through the body",
+   "legs": "knees bend the right way, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "lampknow",
+   "who": "Y",
+   "at": 171,
+   "code": "EHZ",
+   "elbows": "seen from behind and blurred, slightly bent",
+   "hands": "small swings beside the hips",
+   "legs": "the lower legs are outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "toast",
+   "who": "Y",
+   "at": 174.4,
+   "code": "GHC",
+   "elbows": "near elbow stays below, then the arm stretches forward",
+   "hands": "the toast stays in the hand and is held out at the end",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "sofa",
+   "who": "F1",
+   "at": 184,
+   "code": "ZAU",
+   "elbows": "the waving arm folds down in the right direction",
+   "hands": "the hand comes down past the face to the lap",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "sofa",
+   "who": "F2",
+   "at": 183.3,
+   "code": "SYM",
+   "elbows": "the far arm goes up with a normal bend",
+   "hands": "one hand waves, the other keeps the controller",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "sofa",
+   "who": "F3",
+   "at": 184.5,
+   "code": "EXC",
+   "elbows": "the arm comes down and stretches to the free seat, normal bend",
+   "hands": "the hand points at the seat",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "sofa",
+   "who": "Y",
+   "at": 185.5,
+   "code": "YTA",
+   "elbows": "bend lightly to the outside",
+   "hands": "arms swing a little beside the body",
+   "legs": "small steps to the front",
+   "verdict": "right"
+  },
+  {
+   "scene": "padoffer",
+   "who": "S",
+   "at": 194.1,
+   "code": "CLS",
+   "elbows": "near arm bent below, then sinks",
+   "hands": "the controller goes over to the hero's hand and the shadow's hand lets go",
+   "legs": "standing in a step",
+   "verdict": "right"
+  },
+  {
+   "scene": "laugh",
+   "who": "Y",
+   "at": 196.4,
+   "code": "JHH",
+   "elbows": "arms thrown up with a normal bend, later hidden by crumbs and table",
+   "hands": "the hands let go and the controller flies up close in front of the face",
+   "legs": "both feet shoot up beside the bowl while the body slides behind the table; knees and thighs are hidden",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "leave",
+   "who": "Y",
+   "at": 200.7,
+   "code": "WRN",
+   "elbows": "the waving arm bends the right way",
+   "hands": "one hand waves, the other hangs",
+   "legs": "walks to the door, feet partly behind the sofa",
+   "verdict": "right"
+  },
+  {
+   "scene": "leave",
+   "who": "F1",
+   "at": 199,
+   "code": "DSG",
+   "elbows": "the arm goes up with a normal bend",
+   "hands": "one hand waves, the other keeps the controller",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "leave",
+   "who": "F2",
+   "at": 199.7,
+   "code": "VNU",
+   "elbows": "the arm goes up with a normal bend",
+   "hands": "one hand waves, the other keeps the controller",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "leave",
+   "who": "F3",
+   "at": 199.2,
+   "code": "ZXE",
+   "elbows": "what is seen between the passing hero bends normally",
+   "hands": "one hand waves, the other keeps the controller",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "mwork",
+   "who": "Y",
+   "at": 205.2,
+   "code": "BDL",
+   "elbows": "near arm almost straight, slightly bent downwards",
+   "hands": "the hand stays at the box while pushing",
+   "legs": "outside the picture except the hips",
+   "verdict": "right"
+  },
+  {
+   "scene": "mfriends",
+   "who": "F1",
+   "at": 206.1,
+   "code": "WZL",
+   "elbows": "the arm lifts the cup with a normal bend",
+   "hands": "the cup stays in the hand",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "mrun",
+   "who": "Y",
+   "at": 207.2,
+   "code": "GCA",
+   "elbows": "bent, same side",
+   "hands": "near hand is back at the hip, swings forward to chest height in the middle pictures and goes back again; the far hand is in front when the near one is behind",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "oneday",
+   "who": "Y",
+   "at": 209.7,
+   "code": "UDG",
+   "elbows": "bent, same side",
+   "hands": "arms swing against the legs",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "walk",
+   "who": "Y",
+   "at": 213.3,
+   "code": "FCZ",
+   "elbows": "light bend, same side",
+   "hands": "calm swing beside the hip",
+   "legs": "walking steps, knees fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "split",
+   "who": "Y",
+   "at": 221.6,
+   "code": "HAZ",
+   "elbows": "only the forearms are in the picture, bent forward",
+   "hands": "the near and the far hand come into the top of the picture in turn at hip height, one in front while the other is behind",
+   "legs": "knees bend backwards, feet land on the road with a splash",
+   "verdict": "right"
+  },
+  {
+   "scene": "umbrella",
+   "who": "S",
+   "at": 225.7,
+   "code": "ZYE",
+   "elbows": "the holding arm lies across the face, then it is hidden",
+   "hands": "the hand lies in front of the eyes with no handle in it, then the umbrella hangs in front of the chest with no hand to be seen",
+   "legs": "standing, partly behind the hero",
+   "verdict": "wrong",
+   "fix": "Put the hand on the visible handle, keep the arm beside the face and hold the umbrella over the kneeling hero.",
+   "done": {
+    "state": "fixed",
+    "say": "The hand is on the visible handle beside the chest, the face is free and the umbrella is over the hero."
+   }
+  },
+  {
+   "scene": "stops",
+   "who": "R",
+   "at": 230.5,
+   "code": "BFA",
+   "elbows": "bend in front of the body, normal",
+   "hands": "arms change while running to the camera",
+   "legs": "knees lift in turn, splash with each step",
+   "verdict": "right"
+  },
+  {
+   "scene": "gives",
+   "who": "Y",
+   "at": 234.2,
+   "code": "SVU",
+   "elbows": "far arm folds in to the chest, normal",
+   "hands": "the hand comes to the tape and closes on it",
+   "legs": "kneeling still",
+   "verdict": "right"
+  },
+  {
+   "scene": "gives",
+   "who": "R",
+   "at": 234.9,
+   "code": "AGK",
+   "elbows": "the stretched arm folds back normally, the other rests bent behind",
+   "hands": "lets go of the tape and draws back",
+   "legs": "straightens up, feet stay",
+   "verdict": "right"
+  },
+  {
+   "scene": "wind",
+   "who": "Y",
+   "at": 239.4,
+   "code": "UGT",
+   "elbows": "near elbow points out to the side and stays there",
+   "hands": "the far hand goes round the shoe with the tape and back",
+   "legs": "one knee up, foot stays on the road",
+   "verdict": "right"
+  },
+  {
+   "scene": "after",
+   "who": "Y",
+   "at": 241.9,
+   "code": "GZC",
+   "elbows": "bent, same side",
+   "hands": "seen from behind: the right hand hangs beside the hip, comes forward to belly height, sinks again and comes forward once more while the left arm goes back",
+   "legs": "seen from behind, knees bend and soles show in turn",
+   "verdict": "right"
+  },
+  {
+   "scene": "after",
+   "who": "R",
+   "at": 242,
+   "code": "KWP",
+   "elbows": "small and blurred, light bend",
+   "hands": "small swings beside the body",
+   "legs": "too dark to follow the feet",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "alone1",
+   "who": "Y",
+   "at": 242.9,
+   "code": "XKP",
+   "elbows": "bent, same side",
+   "hands": "arms swing in turn",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "alone2",
+   "who": "Y",
+   "at": 245.1,
+   "code": "ETX",
+   "elbows": "bent, same side",
+   "hands": "arms swing in turn",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "alone3",
+   "who": "Y",
+   "at": 246.9,
+   "code": "CVH",
+   "elbows": "bent, same side",
+   "hands": "arms swing in turn",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "again",
+   "who": "Y",
+   "at": 249.8,
+   "code": "DGZ",
+   "elbows": "hidden behind the runner",
+   "hands": "one hand shows now and then",
+   "legs": "hidden behind the runner",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "again",
+   "who": "R",
+   "at": 250.7,
+   "code": "TTT",
+   "elbows": "bent, same side, then one arm goes up normally",
+   "hands": "arms change, then the far hand reaches up at the lamp",
+   "legs": "knees bend backwards, long steps",
+   "verdict": "right"
+  },
+  {
+   "scene": "count",
+   "who": "Y",
+   "at": 253.9,
+   "code": "XCN",
+   "elbows": "near elbow goes far back and up, but bends the right way",
+   "hands": "far hand brings the phone up and keeps it",
+   "legs": "slow steps, knees fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "chair71",
+   "who": "Y",
+   "at": 260.2,
+   "code": "BZM",
+   "elbows": "near arm folded in front, no change of side",
+   "hands": "phone stays in the hand, the far arm hangs",
+   "legs": "small steps, knees fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "window",
+   "who": "F1",
+   "at": 271.5,
+   "code": "YZA",
+   "elbows": "the arm lifts out to the side with a normal bend",
+   "hands": "one hand leaves the controller, the other keeps it",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "window",
+   "who": "F3",
+   "at": 272.3,
+   "code": "WPP",
+   "elbows": "the raised arm comes down with a normal bend",
+   "hands": "while one arm is up the controller hangs in front of the mouth and no hand touches it; then it slides down to the lap by itself",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "wrong",
+   "fix": "Leave the controller in the other hand at the lap while one hand waves, as in the scene leave.",
+   "done": {
+    "state": "fixed",
+    "say": "The controller stays in the other hand at the lap while one arm is up. The same was done for F1."
+   }
+  },
+  {
+   "scene": "polish",
+   "who": "Y",
+   "at": 276.9,
+   "code": "MTJ",
+   "elbows": "near arm folded, no change of side",
+   "hands": "near hand holds the phone, far hand moves to and fro beside it",
+   "legs": "sitting still on the bed",
+   "verdict": "right"
+  },
+  {
+   "scene": "ninenine",
+   "who": "Y",
+   "at": 285.2,
+   "code": "SFG",
+   "elbows": "near arm bent below, far arm folds in normally",
+   "hands": "the far hand comes back to the phone in the near hand",
+   "legs": "sitting still, knees bent over the edge of the seat, the legs do not slide",
+   "verdict": "right"
+  },
+  {
+   "scene": "blue",
+   "who": "Y",
+   "at": 288.8,
+   "code": "ABP",
+   "elbows": "near elbow is stuck high behind the back in all ten pictures",
+   "hands": "far hand holds the phone, near hand stays at the hip and never swings with the run",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "wrong",
+   "fix": "Let the free near arm swing from the shoulder against the legs; only the phone arm stays still.",
+   "done": {
+    "state": "fixed",
+    "say": "The free arm now swings from the shoulder against the legs, only the phone arm stays still."
+   }
+  },
+  {
+   "scene": "passlamp",
+   "who": "Y",
+   "at": 293.7,
+   "code": "PKN",
+   "elbows": "the free elbow stays pushed out to the side in nearly every picture",
+   "hands": "the phone hand is right, the free hand stays behind the hip while the legs run",
+   "legs": "knees lift in turn",
+   "verdict": "wrong",
+   "fix": "Same as in blue: swing the free arm in time with the legs.",
+   "done": {
+    "state": "fixed",
+    "say": "Second repair: the hand with the phone now goes down and forward together with the chest, so the head no longer dips into the phone at a step. Looked at in 20 new pictures a tenth of a second apart."
+   },
+   "earlier": [
+    {
+     "state": "fixed",
+     "say": "Same repair as in blue: the free arm swings with the run and the phone stays in the other hand.",
+     "after": {
+      "verdict": "wrong",
+      "hands": "the free hand swings well against the legs, but the phone hand does not stay still: in the fifth picture (294.8) the fist is at the cheek with the phone almost gone behind the head, and in the eighth (295.1) the forearm goes up into the chin and hand and phone are not to be seen; in the next picture both are back in front of the chest",
+      "fix": "Keep the phone hand at chest height a hand's width in front of the body, also when the head and body dip in the step, so that hand and phone never enter the face."
+     }
+    }
+   ]
+  },
+  {
+   "scene": "edge",
+   "who": "Y",
+   "at": 296.9,
+   "code": "CZK",
+   "elbows": "left arm folded in front, right arm hangs with a light bend",
+   "hands": "from behind it cannot be seen what the left hand does; the right one hardly moves",
+   "legs": "one lifted knee is seen, feet are outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "sun",
+   "who": "Y",
+   "at": 301.1,
+   "code": "MLE",
+   "elbows": "left elbow bends outwards normally",
+   "hands": "the left hand comes up from the side to the front of the body",
+   "legs": "standing still",
+   "verdict": "right"
+  },
+  {
+   "scene": "wait",
+   "who": "Y",
+   "at": 319.8,
+   "code": "VRL",
+   "elbows": "the right arm goes from bent to nearly straight, normal side",
+   "hands": "the arm is quick from the hip to the phone but does not jump",
+   "legs": "standing still",
+   "verdict": "right"
+  },
+  {
+   "scene": "full",
+   "who": "Y",
+   "at": 334.5,
+   "code": "GRT",
+   "elbows": "bent, same side",
+   "hands": "far hand is in front in the first three pictures, then the near hand for three, then the far hand again; the other hand is at the hip each time",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "w97",
+   "who": "Y",
+   "at": 342.1,
+   "code": "XAW",
+   "elbows": "the arms come from under the blanket and are mostly covered",
+   "hands": "one hand takes the pillow and pulls it over the face",
+   "legs": "under the blanket",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "w98",
+   "who": "Y",
+   "at": 344.3,
+   "code": "WCD",
+   "elbows": "the arm lies stretched and then folds down normally",
+   "hands": "at the end the blanket cuts the arm, and only a pointed yellow scrap sticks out on top of it",
+   "legs": "under the blanket",
+   "verdict": "wrong",
+   "fix": "Lay the whole forearm on top of the blanket or keep it fully under it.",
+   "done": {
+    "state": "fixed",
+    "say": "After the throw the whole arm lies on top of the bed and is no longer cut by the blanket."
+   }
+  },
+  {
+   "scene": "greyday",
+   "who": "S",
+   "at": 374.3,
+   "code": "HBJ",
+   "elbows": "near elbow rests out to the side, far arm bends normally",
+   "hands": "the far hand lifts and sinks to the knee",
+   "legs": "sitting with crossed legs, still",
+   "verdict": "right"
+  },
+  {
+   "scene": "pick",
+   "who": "Y",
+   "at": 378.8,
+   "code": "EZN",
+   "elbows": "near elbow stays behind, normal",
+   "hands": "the far hand holds the shoes from the floor up",
+   "legs": "knees straighten as the hero stands up",
+   "verdict": "right"
+  },
+  {
+   "scene": "carry",
+   "who": "Y",
+   "at": 380.2,
+   "code": "NME",
+   "elbows": "near elbow bent back, same side",
+   "hands": "the shoes stay in the far hand",
+   "legs": "slow steps, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "ran",
+   "who": "Y",
+   "at": 403.9,
+   "code": "CXM",
+   "elbows": "bent, same side",
+   "hands": "far hand is in front at first, then the near hand swings forward to belly height before the hero leaves the picture",
+   "legs": "whole figure to be seen for six pictures, knees and feet fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "her2",
+   "who": "R",
+   "at": 407.4,
+   "code": "AJU",
+   "elbows": "the raised arm bends normally",
+   "hands": "one hand is held up towards the lamp, the other swings",
+   "legs": "seen from behind, soles show in turn",
+   "verdict": "right"
+  },
+  {
+   "scene": "herface",
+   "who": "R",
+   "at": 412.1,
+   "code": "AXC",
+   "elbows": "bent, same side",
+   "hands": "arms change in front of the body",
+   "legs": "only the thighs are in the picture, they change",
+   "verdict": "right"
+  },
+  {
+   "scene": "mem2",
+   "who": "Y",
+   "at": 414.3,
+   "code": "SBN",
+   "elbows": "bent, same side",
+   "hands": "far fist in front, then the near fist crosses in front of the belly, then the far fist again; both stay round and do not enter the body",
+   "legs": "legs change, feet mostly outside",
+   "verdict": "right"
+  },
+  {
+   "scene": "mem3",
+   "who": "Y",
+   "at": 415.8,
+   "code": "ZMY",
+   "elbows": "bent, same side",
+   "hands": "near hand is held in front at chest height for the first pictures, then sinks to the hip while the far hand comes forward",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "withhim",
+   "who": "Y",
+   "at": 418.2,
+   "code": "RND",
+   "elbows": "bent, same side",
+   "hands": "far fist in front, then the near hand comes across at belly height, then the far fist again; even swings without a jump",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "away",
+   "who": "Y",
+   "at": 421.5,
+   "code": "JDE",
+   "elbows": "bend in front of the body, normal",
+   "hands": "fists come forward in turn",
+   "legs": "legs change, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "close",
+   "who": "Y",
+   "at": 423.5,
+   "code": "LYX",
+   "elbows": "both arms bend normally",
+   "hands": "the far hand keeps the shoes and draws them to the chest",
+   "legs": "standing up straight",
+   "verdict": "right"
+  },
+  {
+   "scene": "offer",
+   "who": "Y",
+   "at": 432.2,
+   "code": "UCF",
+   "elbows": "near elbow behind, far arm stretches forward normally",
+   "hands": "near hand keeps the shoes, far hand reaches for the phone",
+   "legs": "standing still",
+   "verdict": "right"
+  },
+  {
+   "scene": "over",
+   "who": "Y",
+   "at": 434.8,
+   "code": "SLE",
+   "elbows": "near elbow behind, same side",
+   "hands": "near hand keeps the shoes, far hand comes back from the table",
+   "legs": "knees straighten while standing up",
+   "verdict": "right"
+  },
+  {
+   "scene": "pocket",
+   "who": "Y",
+   "at": 451.3,
+   "code": "VVL",
+   "elbows": "bend normally, then the arm stretches to the door",
+   "hands": "the hand reaches the door and stays on it",
+   "legs": "one step forward",
+   "verdict": "right"
+  },
+  {
+   "scene": "burst",
+   "who": "Y",
+   "at": 459.8,
+   "code": "MLY",
+   "elbows": "bent, same side",
+   "hands": "near hand is stretched forward in the jump, goes back to the hip at the landing while the far hand comes forward, then swings forward again",
+   "legs": "knees bend backwards, the splash comes with the landing",
+   "verdict": "right"
+  },
+  {
+   "scene": "lamps",
+   "who": "Y",
+   "at": 461.3,
+   "code": "TWT",
+   "elbows": "bent, same side",
+   "hands": "arms swing against the legs",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "chase",
+   "who": "Y",
+   "at": 470.2,
+   "code": "MHS",
+   "elbows": "bent, same side",
+   "hands": "near fist rises to the chest and sinks to the hip, the far fist comes forward in between; this repeats evenly",
+   "legs": "knees bend backwards, legs change",
+   "verdict": "right"
+  },
+  {
+   "scene": "chase",
+   "who": "S",
+   "at": 468.9,
+   "code": "DXA",
+   "elbows": "bent in front of the body",
+   "hands": "both fists stay up in front; dark on dark, a real swing cannot be made out",
+   "legs": "knees lift in turn, feet hard to see",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "orbit",
+   "who": "Y",
+   "at": 471.5,
+   "code": "VVS",
+   "elbows": "bent, same side",
+   "hands": "near and far hand come forward to chest height in turn while the other one is back at the hip",
+   "legs": "knees bend backwards, splash with the steps",
+   "verdict": "right"
+  },
+  {
+   "scene": "glass",
+   "who": "F2",
+   "at": 480.1,
+   "code": "XWZ",
+   "elbows": "bend normally in front of the window",
+   "hands": "the hands move up to the glass",
+   "legs": "standing at the window",
+   "verdict": "right"
+  },
+  {
+   "scene": "tunnel",
+   "who": "Y",
+   "at": 487,
+   "code": "JSH",
+   "elbows": "light bend, same side, seen from behind",
+   "hands": "short swings beside the hips",
+   "legs": "soles lift in turn, knees fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "lean",
+   "who": "Y",
+   "at": 488.9,
+   "code": "FUN",
+   "elbows": "bent, same side",
+   "hands": "one hand is in front at chest height, then sinks beside the hip while the other arm goes back; the hero leaves the picture after six pictures",
+   "legs": "whole figure to be seen, knees fine, splash with the steps",
+   "verdict": "right"
+  },
+  {
+   "scene": "old",
+   "who": "Y",
+   "at": 492.5,
+   "code": "JGD",
+   "elbows": "light bend, seen from behind",
+   "hands": "very small swings beside the body",
+   "legs": "lower legs are outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "stride",
+   "who": "Y",
+   "at": 495.7,
+   "code": "DKK",
+   "elbows": "only pieces of the forearms are in the picture",
+   "hands": "a hand passes the hip now and then",
+   "legs": "knees bend backwards, the feet land on the slope with a splash",
+   "verdict": "right"
+  },
+  {
+   "scene": "breath",
+   "who": "Y",
+   "at": 497.1,
+   "code": "MBS",
+   "elbows": "bent, same side",
+   "hands": "arms change in front of the body",
+   "legs": "thighs change, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "both",
+   "who": "Y",
+   "at": 503.2,
+   "code": "CKC",
+   "elbows": "bent, same side, in the five pictures where the hero is seen",
+   "hands": "far hand is in front and near hand at the hip; the run is slowed down here, and the larger pictures up to 506.6 show the near hand then coming forward and the far one going back",
+   "legs": "front knee is lifted and the back leg pushes off the slope; in the larger pictures the legs then change slowly, knees bend backwards",
+   "verdict": "right"
+  },
+  {
+   "scene": "swing",
+   "who": "P",
+   "at": 508.1,
+   "code": "FVB",
+   "elbows": "bend normally while sitting up",
+   "hands": "one arm supports, the other comes round to the front",
+   "legs": "knees draw up, the feet stay on the road",
+   "verdict": "right"
+  },
+  {
+   "scene": "ridge",
+   "who": "Y",
+   "at": 512,
+   "code": "CYA",
+   "elbows": "bend in front, normal",
+   "hands": "fists come forward in turn",
+   "legs": "knees lift in turn, splash with the steps",
+   "verdict": "right"
+  },
+  {
+   "scene": "rise",
+   "who": "Y",
+   "at": 514.4,
+   "code": "FKS",
+   "elbows": "light bend, seen from behind and blurred",
+   "hands": "small swings beside the body",
+   "legs": "feet are mostly outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "slide",
+   "who": "Y",
+   "at": 520.9,
+   "code": "KVF",
+   "elbows": "light bend to the outside",
+   "hands": "arms swing a little beside the body",
+   "legs": "last steps, partly behind the bench",
+   "verdict": "right"
+  },
+  {
+   "scene": "sitdown",
+   "who": "Y",
+   "at": 521.6,
+   "code": "GXF",
+   "elbows": "near elbow bends backwards",
+   "hands": "arms swing in turn",
+   "legs": "walking steps to the bench, knees fine",
+   "verdict": "right"
+  },
+  {
+   "scene": "day1",
+   "who": "Y",
+   "at": 526,
+   "code": "XHR",
+   "elbows": "near elbow stays below while the forearm lifts",
+   "hands": "the phone stays in the hand",
+   "legs": "sitting, mostly outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "small",
+   "who": "S",
+   "at": 531.9,
+   "code": "DXG",
+   "elbows": "near elbow bent back, same side",
+   "hands": "the arms hang and swing a little in the bent walk",
+   "legs": "bent knees; the larger pictures show steps that change",
+   "verdict": "right"
+  }
+ ]
+}

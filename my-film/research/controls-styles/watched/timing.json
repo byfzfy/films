@@ -1,0 +1,1259 @@
+{
+ "about": "Timing for our stick figures. pictures = pictures at 60 per second, for ONE phase. kind 'seen' = counted in a real video, 'guess' = our own number, not seen. Rounded: do not treat it as exact. 'phases' follow each other in this order and can be added up. 'side_tracks' run AT THE SAME TIME (the other figure, the ball, an effect) and begin at 'starts_at'. 'also_seen' is a second source for the same number. Walk, run and sprint: phases cover ONE step, mirror them for the other leg; cycle = two steps. Pull: phases cover one whole cycle. 'at' can be the start of the burst, not of the exact phase. Values may be fractions (2.5 = one picture at 24 a second).",
+ "date": "2026-12-23",
+ "pictures_per_second": 60,
+ "error": "error = plus or minus pictures for each border of a phase. Becker's films run at 24 pictures a second and many drawings stay for two of them (5 of ours).",
+ "not_found": "No hard overhand throw and no sad walk were counted; those are guesses. Stairs could not be read.",
+ "sources": {
+  "B1": {
+   "video": "uDqjIdI4bF4",
+   "what": "Alan Becker, 12 Principles of Animation",
+   "fps": 24,
+   "error": 2.5,
+   "link": "https://youtu.be/uDqjIdI4bF4"
+  },
+  "BW": {
+   "video": "2y6aVz0Acx0",
+   "what": "Alan Becker, Walk Cycles",
+   "fps": 24,
+   "error": 2.5,
+   "link": "https://youtu.be/2y6aVz0Acx0"
+  },
+  "BR": {
+   "video": "jggdbxTJPG4",
+   "what": "Alan Becker, Run Cycles",
+   "fps": 24,
+   "error": 2.5,
+   "link": "https://youtu.be/jggdbxTJPG4"
+  },
+  "BM": {
+   "video": "B1J6Ou4q8vE",
+   "what": "Alan Becker, Animation vs. Math (a film, not a lesson)",
+   "fps": 24,
+   "error": 2.5,
+   "link": "https://youtu.be/B1J6Ou4q8vE"
+  },
+  "BF": {
+   "video": "dzJvuswZ5ys",
+   "what": "Alan Becker, Wanted (fight film)",
+   "fps": 24,
+   "error": 2.5,
+   "link": "https://youtu.be/dzJvuswZ5ys"
+  },
+  "VB": {
+   "video": "5-CYiHu6ibU",
+   "what": "Varkyn, Bridge",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/5-CYiHu6ibU"
+  },
+  "VF": {
+   "video": "pA3OAR7Aee8",
+   "what": "Varkyn, Fire",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/pA3OAR7Aee8"
+  },
+  "VP": {
+   "video": "oKhoUx_J-KQ",
+   "what": "Varkyn, Prison",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/oKhoUx_J-KQ"
+  },
+  "DL": {
+   "video": "WVBLVdNaJvo",
+   "what": "Day One Films, Lust Is Killing You",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/WVBLVdNaJvo"
+  },
+  "DD": {
+   "video": "TLBR9uUSXXc",
+   "what": "Day One Films, Discipline (Short)",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/TLBR9uUSXXc"
+  },
+  "DO": {
+   "video": "f74QXnN2as4",
+   "what": "Day One Films, One Last Time",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/f74QXnN2as4"
+  },
+  "DM": {
+   "video": "Mp8H3Gcs8Ro",
+   "what": "Day One Films, Motivation vs Discipline vs Obsession (Short)",
+   "fps": 30,
+   "error": 2,
+   "link": "https://youtu.be/Mp8H3Gcs8Ro"
+  }
+ },
+ "actions": {
+  "walk": [
+   {
+    "name": "normal",
+    "cycle": 60,
+    "step": 30,
+    "phases": [
+     {
+      "phase": "contact to down (lowest)",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BW",
+      "at": "0:15"
+     },
+     {
+      "phase": "down to passing",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "BW",
+      "at": "0:15"
+     },
+     {
+      "phase": "passing to up (highest)",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BW",
+      "at": "0:15"
+     },
+     {
+      "phase": "up to next contact",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "BW",
+      "at": "0:15"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "quick, tense",
+    "cycle": 34,
+    "step": 17,
+    "phases": [
+     {
+      "phase": "one step, contact to contact",
+      "pictures": 17,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:41.0",
+      "note": "contacts at about 7, 23, 40, 57, 73, 91; hardly any up and down"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "sad, tired",
+    "cycle": 84,
+    "step": 42,
+    "phases": [
+     {
+      "phase": "contact to down",
+      "pictures": 12,
+      "kind": "guess",
+      "note": "the lesson says contact and down last much longer, it gives no number"
+     },
+     {
+      "phase": "down to passing",
+      "pictures": 12,
+      "kind": "guess"
+     },
+     {
+      "phase": "passing to up",
+      "pictures": 6,
+      "kind": "guess"
+     },
+     {
+      "phase": "up to contact",
+      "pictures": 12,
+      "kind": "guess"
+     }
+    ],
+    "kind": "guess"
+   }
+  ],
+  "run": [
+   {
+    "name": "cartoon run",
+    "cycle": 50,
+    "step": 25,
+    "phases": [
+     {
+      "phase": "passing to kick-off",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BR",
+      "at": "1:43"
+     },
+     {
+      "phase": "kick-off to up (in the air)",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BR",
+      "at": "1:43"
+     },
+     {
+      "phase": "up to contact",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "BR",
+      "at": "1:43",
+      "note": "the only extra in-between is here"
+     },
+     {
+      "phase": "contact to passing",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BR",
+      "at": "1:43"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "race run",
+    "cycle": 34,
+    "step": 17,
+    "phases": [
+     {
+      "phase": "push-off to push-off",
+      "pictures": 17,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:00.2",
+      "note": "push-offs at 8, 26, 42, 59"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "rival, top lane",
+    "cycle": 26,
+    "step": 13,
+    "phases": [
+     {
+      "phase": "one step",
+      "pictures": 13,
+      "kind": "seen",
+      "source": "DM",
+      "at": "0:03.0"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "rival, middle lane",
+    "cycle": 34,
+    "step": 17,
+    "phases": [
+     {
+      "phase": "one step",
+      "pictures": 17,
+      "kind": "seen",
+      "source": "DM",
+      "at": "0:03.0",
+      "note": "17 to 18"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "rival, bottom lane",
+    "cycle": 32,
+    "step": 16,
+    "phases": [
+     {
+      "phase": "one step",
+      "pictures": 16,
+      "kind": "seen",
+      "source": "DM",
+      "at": "0:03.0"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "sprint": [
+   {
+    "name": "sprint",
+    "cycle": 24,
+    "step": 12,
+    "phases": [
+     {
+      "phase": "push-off to push-off",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:16.6",
+      "note": "push-offs at 0, 11, 23, 34, 46, 58, 70"
+     }
+    ],
+    "kind": "seen",
+    "also_seen": [
+     {
+      "phase": "same thing in the lesson (ninja run)",
+      "pictures": 12.5,
+      "kind": "seen",
+      "source": "BR",
+      "note": "half of the 25 of the normal run"
+     }
+    ]
+   },
+   {
+    "name": "start of a sprint",
+    "phases": [
+     {
+      "phase": "crouch, wait",
+      "pictures": 15,
+      "kind": "guess"
+     },
+     {
+      "phase": "each new running pose",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "B1",
+      "at": "12:38.6",
+      "note": "one drawing"
+     },
+     {
+      "phase": "start to out of the picture",
+      "pictures": 28,
+      "kind": "seen",
+      "source": "B1",
+      "at": "12:38.6",
+      "note": "25 to 30"
+     }
+    ],
+    "kind": "mixed"
+   }
+  ],
+  "jump": [
+   {
+    "name": "long leap while running",
+    "phases": [
+     {
+      "phase": "crouch",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2"
+     },
+     {
+      "phase": "stretch, feet still down",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2"
+     },
+     {
+      "phase": "in the air",
+      "pictures": 50,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2",
+      "note": "looks slowed down near the top"
+     },
+     {
+      "phase": "landing crouch",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2"
+     },
+     {
+      "phase": "upright again",
+      "pictures": 9,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2"
+     },
+     {
+      "phase": "runs on",
+      "pictures": 4,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:06.2"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "fight jump kick",
+    "phases": [
+     {
+      "phase": "dip",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75"
+     },
+     {
+      "phase": "stretch up",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75"
+     },
+     {
+      "phase": "legs pulled in, in the air",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75"
+     },
+     {
+      "phase": "leg shoots out",
+      "pictures": 2.5,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75",
+      "note": "one film picture"
+     },
+     {
+      "phase": "leg stays out",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75"
+     },
+     {
+      "phase": "comes down",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75"
+     },
+     {
+      "phase": "deep crouch",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:10.75",
+      "note": "at least"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "standing jump, wind-up only",
+    "phases": [
+     {
+      "phase": "stand to crouch",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:22.7"
+     },
+     {
+      "phase": "hold crouch",
+      "pictures": 6,
+      "kind": "guess",
+      "note": "the lesson holds it far longer to explain it"
+     }
+    ],
+    "kind": "mixed"
+   }
+  ],
+  "landing": [
+   {
+    "name": "from a height",
+    "phases": [
+     {
+      "phase": "feet touch to lowest point",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:04.9"
+     },
+     {
+      "phase": "settle",
+      "pictures": 17,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:02",
+      "note": "2 to 3 extra poses, 15 to 20 pictures"
+     },
+     {
+      "phase": "rise to standing",
+      "pictures": 20,
+      "kind": "guess"
+     }
+    ],
+    "kind": "mixed"
+   }
+  ],
+  "fall": [
+   {
+    "name": "trips while running",
+    "phases": [
+     {
+      "phase": "trip to ground",
+      "pictures": 26,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:06.0"
+     },
+     {
+      "phase": "slide with small bounce of the head",
+      "pictures": 14,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:06.0"
+     },
+     {
+      "phase": "lies still, only breathing",
+      "pictures": 100,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:06.0"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "leg gives out",
+    "phases": [
+     {
+      "phase": "face changes, knee glows",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:23.1"
+     },
+     {
+      "phase": "sinks forward",
+      "pictures": 20,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:23.2"
+     },
+     {
+      "phase": "hangs in the lean, slowed down",
+      "pictures": 14,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:23.6"
+     },
+     {
+      "phase": "drops to the ground",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:23.8"
+     },
+     {
+      "phase": "lies still",
+      "pictures": 26,
+      "kind": "seen",
+      "source": "DO",
+      "at": "0:24.0",
+      "note": "at least, the strip ends"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "exhausted collapse",
+    "phases": [
+     {
+      "phase": "stumbles",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "BM",
+      "at": "1:51.0"
+     },
+     {
+      "phase": "down to hands and knees",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "BM",
+      "at": "1:51.0"
+     },
+     {
+      "phase": "stays there breathing",
+      "pictures": 70,
+      "kind": "seen",
+      "source": "BM",
+      "at": "1:51.0"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "pushed down to sitting",
+    "phases": [
+     {
+      "phase": "sinks to the floor",
+      "pictures": 28,
+      "kind": "seen",
+      "source": "DM",
+      "at": "0:07.2"
+     },
+     {
+      "phase": "settles",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "DM",
+      "at": "0:07.2"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "getting_up": [
+   {
+    "name": "after a fall",
+    "phases": [
+     {
+      "phase": "pushes up from the ground",
+      "pictures": 30,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:08.4"
+     },
+     {
+      "phase": "stands bent",
+      "pictures": 16,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:08.9"
+     },
+     {
+      "phase": "runs again",
+      "pictures": 2,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:09.2"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "kneeling to standing, helped",
+    "phases": [
+     {
+      "phase": "rise",
+      "pictures": 30,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:29.05"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "punch": [
+   {
+    "name": "clear, strong punch",
+    "phases": [
+     {
+      "phase": "wind-up",
+      "pictures": 20,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:35.5",
+      "note": "about 10 to get there, about 10 waiting"
+     },
+     {
+      "phase": "strike",
+      "pictures": 3,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:35.5",
+      "note": "one film picture"
+     },
+     {
+      "phase": "body follows through",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:35.5"
+     },
+     {
+      "phase": "back upright",
+      "pictures": 11,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:35.5"
+     }
+    ],
+    "kind": "seen",
+    "side_tracks": [
+     {
+      "phase": "the man who was hit leaves the picture",
+      "pictures": 32,
+      "kind": "seen",
+      "source": "B1",
+      "at": "2:35.5",
+      "starts_at": "start of 'strike' (contact)",
+      "track": "other figure"
+     }
+    ]
+   },
+   {
+    "name": "big punch with two wind-ups",
+    "phases": [
+     {
+      "phase": "lean forward first",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "3:59.5"
+     },
+     {
+      "phase": "wind back",
+      "pictures": 15,
+      "kind": "seen",
+      "source": "B1",
+      "at": "3:59.5"
+     },
+     {
+      "phase": "other arm forward",
+      "pictures": 15,
+      "kind": "seen",
+      "source": "B1",
+      "at": "3:59.5"
+     },
+     {
+      "phase": "strike",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "B1",
+      "at": "3:59.5"
+     },
+     {
+      "phase": "hold",
+      "pictures": 45,
+      "kind": "seen",
+      "source": "B1",
+      "at": "3:59.5"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "fast fight punch",
+    "phases": [
+     {
+      "phase": "wind-up",
+      "pictures": 7,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:06.33"
+     },
+     {
+      "phase": "strike",
+      "pictures": 2.5,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:06.33"
+     },
+     {
+      "phase": "arm stays out",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:06.33",
+      "note": "up to 12 when it is a push"
+     },
+     {
+      "phase": "back to guard",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:06.33"
+     }
+    ],
+    "kind": "seen",
+    "side_tracks": [
+     {
+      "phase": "pushing hit: contact held, other one hardly moves",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:23.6",
+      "track": "other figure",
+      "starts_at": "end of 'strike'"
+     },
+     {
+      "phase": "then the other one folds",
+      "pictures": 9,
+      "kind": "seen",
+      "source": "BF",
+      "at": "4:23.6",
+      "track": "other figure",
+      "starts_at": "after the 12 of contact"
+     }
+    ]
+   },
+   {
+    "name": "picture stop on a very big hit",
+    "phases": [
+     {
+      "phase": "nearly frozen",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:26.6"
+     },
+     {
+      "phase": "grey flash fades",
+      "pictures": 24,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:26.8",
+      "note": "film runs slowly again meanwhile"
+     }
+    ],
+    "kind": "seen",
+    "side_tracks": [
+     {
+      "phase": "ring grows",
+      "pictures": 25,
+      "kind": "seen",
+      "source": "VB",
+      "at": "0:26.1",
+      "starts_at": "contact",
+      "track": "effect"
+     }
+    ]
+   }
+  ],
+  "kick": [
+   {
+    "name": "kick",
+    "phases": [
+     {
+      "phase": "lift the leg",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:19",
+      "note": "20 to 25 in the better version"
+     },
+     {
+      "phase": "hold",
+      "pictures": 30,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:19"
+     },
+     {
+      "phase": "back",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:19"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "kick against a heavy block",
+    "phases": [
+     {
+      "phase": "lift the leg slowly",
+      "pictures": 22,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:04.9"
+     },
+     {
+      "phase": "wait, leg up",
+      "pictures": 14,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:05.2"
+     },
+     {
+      "phase": "kick",
+      "pictures": 4,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:05.4"
+     },
+     {
+      "phase": "black figure picture",
+      "pictures": 3,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:05.5"
+     },
+     {
+      "phase": "thrown back",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:05.5"
+     },
+     {
+      "phase": "upright again",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:05.7"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "push": [
+   {
+    "name": "heavy block",
+    "phases": [
+     {
+      "phase": "lean in",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:03.5"
+     },
+     {
+      "phase": "push, arms bent, body low",
+      "pictures": 22,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:03.7"
+     },
+     {
+      "phase": "give way into a crouch",
+      "pictures": 16,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:04.0"
+     },
+     {
+      "phase": "gather strength",
+      "pictures": 20,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:04.2"
+     },
+     {
+      "phase": "stand up",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "VF",
+      "at": "0:04.6"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "pull": [
+   {
+    "name": "chain, repeats",
+    "cycle": 49,
+    "phases": [
+     {
+      "phase": "lean back",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "VP",
+      "at": "0:02.1"
+     },
+     {
+      "phase": "hold, body leaning away",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "VP",
+      "at": "0:02.3"
+     },
+     {
+      "phase": "come forward",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "VP",
+      "at": "0:02.5"
+     },
+     {
+      "phase": "rest upright",
+      "pictures": 13,
+      "kind": "seen",
+      "source": "VP",
+      "at": "0:02.7"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "one hard yank",
+    "phases": [
+     {
+      "phase": "wide stance, lean in",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "BM",
+      "at": "2:11"
+     },
+     {
+      "phase": "grab and yank",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "BM",
+      "at": "2:11"
+     },
+     {
+      "phase": "straighten",
+      "pictures": 12,
+      "kind": "seen",
+      "source": "BM",
+      "at": "2:11"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "throw": [
+   {
+    "name": "basketball shot",
+    "phases": [
+     {
+      "phase": "lift the ball",
+      "pictures": 14,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:02.8"
+     },
+     {
+      "phase": "gather and leave the ground",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:03.0"
+     },
+     {
+      "phase": "ball leaves the hand",
+      "pictures": 2,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:03.2"
+     },
+     {
+      "phase": "arm stays up",
+      "pictures": 34,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:03.2"
+     },
+     {
+      "phase": "arm sinks",
+      "pictures": 14,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:03.8"
+     }
+    ],
+    "kind": "seen",
+    "side_tracks": [
+     {
+      "phase": "ball in the air to the net",
+      "pictures": 44,
+      "kind": "seen",
+      "source": "DL",
+      "at": "0:03.2",
+      "starts_at": "end of 'ball leaves the hand'",
+      "track": "ball"
+     }
+    ]
+   },
+   {
+    "name": "hard overhand throw",
+    "phases": [
+     {
+      "phase": "arm and weight back",
+      "pictures": 18,
+      "kind": "guess",
+      "note": "from the punch wind-up"
+     },
+     {
+      "phase": "throw",
+      "pictures": 4,
+      "kind": "guess"
+     },
+     {
+      "phase": "arm swings through",
+      "pictures": 10,
+      "kind": "guess"
+     },
+     {
+      "phase": "hold",
+      "pictures": 15,
+      "kind": "guess"
+     }
+    ],
+    "kind": "guess"
+   },
+   {
+    "name": "bat swing (nearest thing seen to a hard throw)",
+    "phases": [
+     {
+      "phase": "wind-up, front leg lifts",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "19:41.9"
+     },
+     {
+      "phase": "swing",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "B1",
+      "at": "19:41.9",
+      "note": "the hit is after 7"
+     },
+     {
+      "phase": "follow-through",
+      "pictures": 4,
+      "kind": "seen",
+      "source": "B1",
+      "at": "19:41.9"
+     },
+     {
+      "phase": "hold",
+      "pictures": 26,
+      "kind": "seen",
+      "source": "B1",
+      "at": "19:41.9"
+     }
+    ],
+    "kind": "seen"
+   }
+  ],
+  "look": [
+   {
+    "name": "turn the head",
+    "phases": [
+     {
+      "phase": "eyes go first",
+      "pictures": 5,
+      "kind": "guess"
+     },
+     {
+      "phase": "head turns left to right",
+      "pictures": 25,
+      "kind": "seen",
+      "source": "B1",
+      "at": "11:39",
+      "note": "slow at both ends, on an arc"
+     },
+     {
+      "phase": "hold so the viewer looks too",
+      "pictures": 30,
+      "kind": "guess"
+     }
+    ],
+    "kind": "mixed"
+   }
+  ],
+  "startle": [
+   {
+    "name": "face only",
+    "phases": [
+     {
+      "phase": "closed eyes to wide eyes, brows up, small mouth",
+      "pictures": 2,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:13.0",
+      "note": "one picture of the video, no in-between"
+     },
+     {
+      "phase": "head settles",
+      "pictures": 18,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:13.0"
+     },
+     {
+      "phase": "hold",
+      "pictures": 30,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:13.3",
+      "note": "at least"
+     }
+    ],
+    "kind": "seen"
+   },
+   {
+    "name": "whole body",
+    "phases": [
+     {
+      "phase": "snap back",
+      "pictures": 5,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:07.6",
+      "note": "one in-between"
+     },
+     {
+      "phase": "hold",
+      "pictures": 30,
+      "kind": "seen",
+      "source": "B1",
+      "at": "14:07.8"
+     },
+     {
+      "phase": "return",
+      "pictures": 15,
+      "kind": "guess"
+     }
+    ],
+    "kind": "mixed"
+   }
+  ],
+  "hit_a_button": [
+   {
+    "name": "slap the alarm clock",
+    "phases": [
+     {
+      "phase": "arm lifts a little",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.1"
+     },
+     {
+      "phase": "arm waits",
+      "pictures": 6,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.2"
+     },
+     {
+      "phase": "down",
+      "pictures": 8,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.3"
+     },
+     {
+      "phase": "small lines around the hit",
+      "pictures": 16,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.4"
+     },
+     {
+      "phase": "hand rests",
+      "pictures": 10,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.7"
+     },
+     {
+      "phase": "pulls back",
+      "pictures": 17,
+      "kind": "seen",
+      "source": "DD",
+      "at": "0:07.9"
+     }
+    ],
+    "kind": "seen"
+   }
+  ]
+ }
+}

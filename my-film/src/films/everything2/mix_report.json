@@ -1,0 +1,1446 @@
+{
+ "film": "everything2",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "hand",
+   "at_s": 0.52,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-001.ogg",
+   "shot": "hand",
+   "at_s": 0.52,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "hand",
+   "at_s": 0.6,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "hand",
+   "at_s": 1.34,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "hand",
+   "at_s": 2.04,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "hand",
+   "at_s": 2.12,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "wrong",
+   "at_s": 3.38,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "mirror",
+   "at_s": 7.2,
+   "db": -18
+  },
+  {
+   "file": "pixabay/crackling-fire.mp3",
+   "shot": "mirror",
+   "at_s": 7.5,
+   "db": -18
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "slab",
+   "at_s": 14.1,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "pullback",
+   "at_s": 16.45,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "pullback",
+   "at_s": 17.67,
+   "db": -13
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "notcold",
+   "at_s": 26.65,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "shot": "stove",
+   "at_s": 28.6,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "stove",
+   "at_s": 28.9,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-floorboard-002.ogg",
+   "shot": "stove",
+   "at_s": 29.74,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "bucket",
+   "at_s": 31.5,
+   "db": -15
+  },
+  {
+   "file": "kenney/chop.ogg",
+   "shot": "leans",
+   "at_s": 37.23,
+   "db": -18
+  },
+  {
+   "file": "kenney/chop.ogg",
+   "shot": "leans",
+   "at_s": 37.93,
+   "db": -19
+  },
+  {
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "shot": "smoke",
+   "at_s": 40.47,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "shot": "smoke",
+   "at_s": 40.73,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-floorboard-003.ogg",
+   "shot": "smoke",
+   "at_s": 41.07,
+   "db": -14
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "smoke",
+   "at_s": 41.18,
+   "db": -11
+  },
+  {
+   "file": "kenney/book-open.ogg",
+   "shot": "juno",
+   "at_s": 44.3,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "shot": "page1",
+   "at_s": 48.05,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "shot": "page1",
+   "at_s": 48.39,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "shot": "dance",
+   "at_s": 50.64,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-floorboard-004.ogg",
+   "shot": "dance",
+   "at_s": 51.52,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "shot": "dance",
+   "at_s": 51.58,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-001.ogg",
+   "shot": "spoon",
+   "at_s": 53.42,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-002.ogg",
+   "shot": "spoon",
+   "at_s": 54.45,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-wood-medium-001.ogg",
+   "shot": "toe",
+   "at_s": 59.57,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/wood-fall-01.ogg",
+   "shot": "toe",
+   "at_s": 59.97,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-002.ogg",
+   "shot": "toe",
+   "at_s": 59.99,
+   "db": -9
+  },
+  {
+   "file": "tinyworlds/step-leaves-02.ogg",
+   "shot": "bike",
+   "at_s": 61.87,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "shot": "bike",
+   "at_s": 61.89,
+   "db": -11
+  },
+  {
+   "file": "tinyworlds/step-leaves-01.ogg",
+   "shot": "bike",
+   "at_s": 63.11,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "shot": "ball",
+   "at_s": 66.2,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "shot": "ball",
+   "at_s": 66.98,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-floorboard-002.ogg",
+   "shot": "roll",
+   "at_s": 68.17,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-floorboard-003.ogg",
+   "shot": "roll",
+   "at_s": 68.5,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-floorboard-000.ogg",
+   "shot": "roll",
+   "at_s": 68.87,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-floorboard-001.ogg",
+   "shot": "roll",
+   "at_s": 69.2,
+   "db": -18
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "nerves",
+   "at_s": 73.35,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-003.ogg",
+   "shot": "fridge",
+   "at_s": 77.47,
+   "db": -13
+  },
+  {
+   "file": "kenney/page-flip-02.ogg",
+   "shot": "late",
+   "at_s": 80.74,
+   "db": -16
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "hides",
+   "at_s": 86.81,
+   "db": -15
+  },
+  {
+   "file": "kenney/page-flip-03.ogg",
+   "shot": "hides",
+   "at_s": 87.77,
+   "db": -17
+  },
+  {
+   "file": "rubberduck/dishes-01.ogg",
+   "shot": "cocoa",
+   "at_s": 92.7,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/dishes-03.ogg",
+   "shot": "cocoa",
+   "at_s": 96.05,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "shot": "cup",
+   "at_s": 98.02,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "burn",
+   "at_s": 105.4,
+   "db": -17
+  },
+  {
+   "file": "kenney/page-flip-01.ogg",
+   "shot": "turnbook",
+   "at_s": 111.95,
+   "db": -14
+  },
+  {
+   "file": "kenney/book-open.ogg",
+   "shot": "turnbook",
+   "at_s": 112.49,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "snow",
+   "at_s": 116.4,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "snow",
+   "at_s": 116.8,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "snow",
+   "at_s": 117.17,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "snow",
+   "at_s": 117.57,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "snow",
+   "at_s": 117.93,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "white",
+   "at_s": 118.55,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "white",
+   "at_s": 118.77,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "white",
+   "at_s": 118.99,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "white",
+   "at_s": 119.21,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "throw",
+   "at_s": 121.0,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "throw",
+   "at_s": 121.46,
+   "db": -10
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "throw",
+   "at_s": 121.7,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "throw",
+   "at_s": 121.88,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "shot": "throw",
+   "at_s": 122.35,
+   "db": -9
+  },
+  {
+   "file": "kenney/creak-03.ogg",
+   "shot": "swing",
+   "at_s": 123.4,
+   "db": -14
+  },
+  {
+   "file": "kenney/creak-03.ogg",
+   "shot": "swing",
+   "at_s": 124.7,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "swing",
+   "at_s": 126.78,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "fire",
+   "at_s": 128.13,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "fire",
+   "at_s": 128.53,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "fire",
+   "at_s": 128.9,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "fire",
+   "at_s": 129.3,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "fourout",
+   "at_s": 129.97,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "fourout",
+   "at_s": 130.47,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "fourout",
+   "at_s": 130.97,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "fourout",
+   "at_s": 131.43,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "fourout",
+   "at_s": 131.93,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "fourout",
+   "at_s": 132.4,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "fourout",
+   "at_s": 132.9,
+   "db": -13
+  },
+  {
+   "file": "youtube/crash-impact-sweetener.mp3",
+   "shot": "fourout",
+   "at_s": 132.95,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/breaking-01.ogg",
+   "shot": "fourout",
+   "at_s": 132.99,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "fourout",
+   "at_s": 133.3,
+   "db": -13
+  },
+  {
+   "file": "kenney/creak-02.ogg",
+   "shot": "roof",
+   "at_s": 135.7,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/breaking-01.ogg",
+   "shot": "roof",
+   "at_s": 136.35,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "roof",
+   "at_s": 137.23,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "roof",
+   "at_s": 137.53,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "roof",
+   "at_s": 137.8,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/impact-wood-heavy-001.ogg",
+   "shot": "putback",
+   "at_s": 138.81,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-wood-heavy-003.ogg",
+   "shot": "putback",
+   "at_s": 139.01,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "putback",
+   "at_s": 139.92,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "putback",
+   "at_s": 140.16,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/impact-plate-light-001.ogg",
+   "shot": "putback",
+   "at_s": 140.75,
+   "db": -12
+  },
+  {
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "shot": "crane",
+   "at_s": 143.45,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-metal-heavy-001.ogg",
+   "shot": "crane",
+   "at_s": 143.85,
+   "db": -5
+  },
+  {
+   "file": "youtube/reverberating-slam.mp3",
+   "shot": "crane",
+   "at_s": 143.85,
+   "db": -8
+  },
+  {
+   "file": "kenney/creak-03.ogg",
+   "shot": "sandwich",
+   "at_s": 147.57,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "screens",
+   "at_s": 149.93,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "screens",
+   "at_s": 150.4,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "screens",
+   "at_s": 150.9,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "screens",
+   "at_s": 151.37,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "screens",
+   "at_s": 151.83,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "screens",
+   "at_s": 152.33,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "screens",
+   "at_s": 152.8,
+   "db": -14
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "oneglove",
+   "at_s": 154.83,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "xray",
+   "at_s": 157.4,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-carpet-001.ogg",
+   "shot": "xray",
+   "at_s": 157.87,
+   "db": -17
+  },
+  {
+   "file": "rubberduck/paper-02.ogg",
+   "shot": "paper",
+   "at_s": 161.83,
+   "db": -13
+  },
+  {
+   "file": "youtube/phone-ringing.mp3",
+   "shot": "medals",
+   "at_s": 165.22,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-004.ogg",
+   "shot": "later",
+   "at_s": 167.62,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/dishes-04.ogg",
+   "shot": "twocups",
+   "at_s": 169.71,
+   "db": -16
+  },
+  {
+   "file": "youtube/clock-ticking.mp3",
+   "shot": "onecup",
+   "at_s": 171.0,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "beg",
+   "at_s": 179.4,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/dishes-02.ogg",
+   "shot": "eggs",
+   "at_s": 181.51,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/dishes-04.ogg",
+   "shot": "eggs",
+   "at_s": 182.61,
+   "db": -14
+  },
+  {
+   "file": "pixabay/creepy-church-bell.mp3",
+   "shot": "church",
+   "at_s": 184.7,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "church",
+   "at_s": 184.83,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "church",
+   "at_s": 185.33,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "church",
+   "at_s": 185.83,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "church",
+   "at_s": 186.33,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "church",
+   "at_s": 186.83,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "church",
+   "at_s": 187.23,
+   "db": -16
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "watch",
+   "at_s": 188.12,
+   "db": -15
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "ache",
+   "at_s": 193.98,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "pocket",
+   "at_s": 195.27,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "shot": "porch",
+   "at_s": 200.32,
+   "db": -14
+  },
+  {
+   "file": "kenney/page-flip-01.ogg",
+   "shot": "longer",
+   "at_s": 210.93,
+   "db": -12
+  },
+  {
+   "file": "kenney/page-flip-02.ogg",
+   "shot": "longer",
+   "at_s": 212.13,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "shot": "fine",
+   "at_s": 220.2,
+   "db": -14
+  },
+  {
+   "file": "kenney/book-close.ogg",
+   "shot": "mean",
+   "at_s": 222.3,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "leaves",
+   "at_s": 223.7,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "leaves",
+   "at_s": 224.03,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "leaves",
+   "at_s": 224.37,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "leaves",
+   "at_s": 224.73,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "leaves",
+   "at_s": 225.83,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "leaves",
+   "at_s": 226.3,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "leaves",
+   "at_s": 226.8,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "shot": "begs",
+   "at_s": 228.23,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "gone",
+   "at_s": 232.96,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "gone",
+   "at_s": 233.84,
+   "db": -16
+  },
+  {
+   "file": "youtube/phone-ringing.mp3",
+   "shot": "call",
+   "at_s": 234.67,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "birch",
+   "at_s": 237.57,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "birch",
+   "at_s": 238.03,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "birch",
+   "at_s": 238.53,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "birch",
+   "at_s": 239.03,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "birch",
+   "at_s": 239.53,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "birch",
+   "at_s": 240.03,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "birch",
+   "at_s": 240.53,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "far",
+   "at_s": 241.37,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "far",
+   "at_s": 241.77,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "far",
+   "at_s": 242.2,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "far",
+   "at_s": 242.6,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "far",
+   "at_s": 242.97,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-000.ogg",
+   "shot": "crack",
+   "at_s": 246.3,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-004.ogg",
+   "shot": "crack",
+   "at_s": 246.55,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-001.ogg",
+   "shot": "crack",
+   "at_s": 246.82,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "drops",
+   "at_s": 247.47,
+   "db": -4.5
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "shot": "drops",
+   "at_s": 247.47,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "drops",
+   "at_s": 247.67,
+   "db": -5
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "runs",
+   "at_s": 248.22,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "runs",
+   "at_s": 248.2,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "runs",
+   "at_s": 248.49,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "runs",
+   "at_s": 248.8,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "runs",
+   "at_s": 249.11,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "runs",
+   "at_s": 249.43,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "runs",
+   "at_s": 249.74,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "here1",
+   "at_s": 250.03,
+   "db": -4
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "here1",
+   "at_s": 250.08,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "here2",
+   "at_s": 250.73,
+   "db": -4
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "here2",
+   "at_s": 250.78,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "here3",
+   "at_s": 251.81,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "black",
+   "at_s": 253.07,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "black",
+   "at_s": 253.82,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "silence",
+   "at_s": 267.73,
+   "db": -17
+  },
+  {
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "shot": "twitch",
+   "at_s": 270.16,
+   "db": -10
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "twitch",
+   "at_s": 270.18,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "six",
+   "at_s": 272.83,
+   "db": -10
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "six",
+   "at_s": 273.1,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "six",
+   "at_s": 273.3,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "six",
+   "at_s": 273.57,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-glass-heavy-004.ogg",
+   "shot": "six",
+   "at_s": 274.52,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "six",
+   "at_s": 276.02,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "flat",
+   "at_s": 277.19,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "flat",
+   "at_s": 277.65,
+   "db": -14
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "flat",
+   "at_s": 278.18,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "shot": "flat",
+   "at_s": 278.75,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "shot": "edge",
+   "at_s": 280.51,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "edge",
+   "at_s": 280.53,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "pullout",
+   "at_s": 282.23,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "pullout",
+   "at_s": 282.98,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "shot": "pullout",
+   "at_s": 284.65,
+   "db": -9
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "gloveoff",
+   "at_s": 286.2,
+   "db": -15
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "gloveoff",
+   "at_s": 286.63,
+   "db": -15
+  },
+  {
+   "file": "kenney/leather-handle-02.ogg",
+   "shot": "gloveoff",
+   "at_s": 287.1,
+   "db": -11
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "gloveoff",
+   "at_s": 287.98,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "feel",
+   "at_s": 288.81,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "feel",
+   "at_s": 289.79,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "feel",
+   "at_s": 289.98,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "dive",
+   "at_s": 291.0,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "dive",
+   "at_s": 292.0,
+   "db": -1
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "dive",
+   "at_s": 292.3,
+   "db": -3
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "shot": "dive",
+   "at_s": 292.0,
+   "db": -6
+  },
+  {
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "shot": "dive",
+   "at_s": 292.2,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "columns",
+   "at_s": 293.93,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "columns",
+   "at_s": 295.38,
+   "db": -8
+  },
+  {
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "shot": "shaking",
+   "at_s": 299.92,
+   "db": -4
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "gap",
+   "at_s": 302.07,
+   "db": -7
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "closed",
+   "at_s": 306.12,
+   "db": -3
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "shot": "closed",
+   "at_s": 307.25,
+   "db": -0.5
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "pain",
+   "at_s": 311.55,
+   "db": -2
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "pain",
+   "at_s": 311.58,
+   "db": -6
+  },
+  {
+   "file": "pixabay/thudding-heartbeat.mp3",
+   "shot": "sleeve",
+   "at_s": 314.6,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "shot": "grip",
+   "at_s": 316.52,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "letgo",
+   "at_s": 321.25,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "letgo",
+   "at_s": 322.75,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "shot": "cold",
+   "at_s": 326.0,
+   "db": -14
+  },
+  {
+   "file": "pixabay/sub-drop.mp3",
+   "shot": "cold",
+   "at_s": 326.34,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "shot": "f1",
+   "at_s": 327.02,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "f2",
+   "at_s": 327.55,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "knock",
+   "at_s": 333.04,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "shot": "knock",
+   "at_s": 333.85,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "pushup",
+   "at_s": 337.83,
+   "db": -6
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "pushup",
+   "at_s": 339.02,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "shot": "pushup",
+   "at_s": 339.95,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "pushup",
+   "at_s": 340.25,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "slip",
+   "at_s": 341.39,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "slip",
+   "at_s": 342.33,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "turn",
+   "at_s": 343.05,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-004.ogg",
+   "shot": "again",
+   "at_s": 346.35,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "again",
+   "at_s": 346.7,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "again",
+   "at_s": 347.48,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "again",
+   "at_s": 347.55,
+   "db": -6
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "shakes",
+   "at_s": 354.03,
+   "db": -15
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "winter",
+   "at_s": 357.4,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "sip",
+   "at_s": 366.88,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "shot": "good",
+   "at_s": 370.32,
+   "db": -15
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "d32db212b9b4",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -5.8,
+ "rms_while_talking_db": {
+  "dialogue": -15.4,
+  "music": -49.4,
+  "ambience": -38.8,
+  "sfx": -41.7
+ },
+ "voice_over_everything_db": 21.4
+}

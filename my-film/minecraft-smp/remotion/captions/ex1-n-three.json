@@ -1,0 +1,38 @@
+[
+ {
+  "text": "Every",
+  "from": 0,
+  "to": 7,
+  "key": false
+ },
+ {
+  "text": "night,",
+  "from": 7,
+  "to": 17,
+  "key": false
+ },
+ {
+  "text": "I",
+  "from": 29,
+  "to": 31,
+  "key": false
+ },
+ {
+  "text": "had",
+  "from": 31,
+  "to": 37,
+  "key": false
+ },
+ {
+  "text": "three",
+  "from": 37,
+  "to": 46,
+  "key": true
+ },
+ {
+  "text": "seconds.",
+  "from": 46,
+  "to": 58,
+  "key": false
+ }
+]

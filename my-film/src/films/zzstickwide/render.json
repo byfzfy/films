@@ -1,0 +1,16 @@
+{
+ "title": "Stickman proof: The Small Light",
+ "series": "stick",
+ "wide": true,
+ "blender": "studio/blender/zzstickwide/film.py",
+ "composition": "Zzstickwide-Long",
+ "plate": "life/zzstickwide.mp4",
+ "public": [],
+ "overlay": [
+  "src/films/zzstickwide/Overlay.tsx",
+  "src/stick/StickFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/zzstickwide",
+ "audio": "public/audio/zzstickwide-mix.wav"
+}

@@ -1,0 +1,222 @@
+{
+ "parts": {
+  "0": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w70_t0-tight.wav",
+     "wrong": 0.02,
+     "melody": 3.26,
+     "loud": 5.64,
+     "pace": 192,
+     "like": 0.992
+    },
+    {
+     "file": "w70_t1-tight.wav",
+     "wrong": 0.02,
+     "melody": 3.48,
+     "loud": 5.62,
+     "pace": 192,
+     "like": 0.993
+    },
+    {
+     "file": "w70_t2-tight.wav",
+     "wrong": 0.02,
+     "melody": 3.6,
+     "loud": 5.5,
+     "pace": 201,
+     "like": 0.992
+    }
+   ],
+   "chosen": "w70_t1"
+  },
+  "1": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w71_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.75,
+     "loud": 5.6,
+     "pace": 179,
+     "like": 0.992
+    },
+    {
+     "file": "w71_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.46,
+     "loud": 5.33,
+     "pace": 185,
+     "like": 0.991
+    },
+    {
+     "file": "w71_t2-tight.wav",
+     "wrong": 0.012,
+     "melody": 3.0,
+     "loud": 5.59,
+     "pace": 174,
+     "like": 0.991
+    }
+   ],
+   "chosen": "w71_t0"
+  },
+  "2": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w72_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.38,
+     "loud": 5.98,
+     "pace": 173,
+     "like": 0.992
+    },
+    {
+     "file": "w72_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.1,
+     "loud": 5.84,
+     "pace": 188,
+     "like": 0.994
+    },
+    {
+     "file": "w72_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.47,
+     "loud": 5.56,
+     "pace": 190,
+     "like": 0.993
+    }
+   ],
+   "chosen": "w72_t2"
+  },
+  "3": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w73_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.86,
+     "loud": 5.68,
+     "pace": 196,
+     "like": 0.991
+    },
+    {
+     "file": "w73_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.76,
+     "loud": 5.87,
+     "pace": 197,
+     "like": 0.99
+    },
+    {
+     "file": "w73_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.36,
+     "loud": 5.82,
+     "pace": 188,
+     "like": 0.99
+    }
+   ],
+   "chosen": "w73_t0"
+  },
+  "4": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w74_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.17,
+     "loud": 5.43,
+     "pace": 169,
+     "like": 0.991
+    },
+    {
+     "file": "w74_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.81,
+     "loud": 5.46,
+     "pace": 175,
+     "like": 0.992
+    },
+    {
+     "file": "w74_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.74,
+     "loud": 5.62,
+     "pace": 175,
+     "like": 0.994
+    }
+   ],
+   "chosen": "w74_t1"
+  },
+  "5": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w75_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 2.88,
+     "loud": 6.0,
+     "pace": 184,
+     "like": 0.99
+    },
+    {
+     "file": "w75_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 2.96,
+     "loud": 5.4,
+     "pace": 189,
+     "like": 0.992
+    },
+    {
+     "file": "w75_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.63,
+     "loud": 5.68,
+     "pace": 179,
+     "like": 0.993
+    }
+   ],
+   "chosen": "w75_t2"
+  },
+  "6": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w76_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.63,
+     "loud": 5.79,
+     "pace": 194,
+     "like": 0.993
+    },
+    {
+     "file": "w76_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.94,
+     "loud": 5.77,
+     "pace": 180,
+     "like": 0.994
+    },
+    {
+     "file": "w76_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.45,
+     "loud": 5.61,
+     "pace": 204,
+     "like": 0.993
+    }
+   ],
+   "chosen": "w76_t0"
+  }
+ },
+ "heard": false
+}

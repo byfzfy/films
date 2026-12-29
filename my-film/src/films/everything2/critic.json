@@ -1,0 +1,1116 @@
+{
+ "seen": {
+  "pictures": "All 7 strip sheets (one picture a second, whole film), all 13 sheets of moving limbs (97 rows), and 49 closer looks of 12 pictures each: 0-5, 6-13, 13-18, 28-31, 36-43, 44.4-45.4, 50-54, 57-65, 74-82, 83-92, 86.6-87.3, 97-108, 110-118, 120-128, 128-142, 130-135, 142-149, 157-165, 175-185, 187-199, 192.5-195.5, 204-218, 218-230, 243-252, 246-249, 252-264, 255.5-258.5, 259-263, 266-273, 272-286, 272.6-274, 286-293, 293-301, 300-312, 312-326, 319-326, 322-323.2, 325.5-329.5, 326-338, 337-345, 338-341, 339.1-340.2, 341.5-346, 345-356, 346-351, 356-366, 365-373.5, 369-371.5, 370-371.1. Stills only, no sound. script.json was read for the words; it also holds a short note of the makers about what the story means (story_check).",
+  "from": 0,
+  "to": 373,
+  "heard": false
+ },
+ "score": 7,
+ "story": "A boy's body becomes immune to everything that hurts him once, and with every pain he also loses the feeling, until not even his grandfather's death or his best friend Juno reaches him. When Juno falls under the ice, only the old scar in his hand, from the day she saved him, still hurts; it leads him to her, the cold and the grief come back, and she pulls him out a second time.",
+ "strong": [
+  "0-2 s: the green hand drifts under the ice in front while he smashes the wrong hole far behind with his back to it. The danger is clear without sound.",
+  "171-184 s: Grandpa's empty chair and lone cup, the crying on the floor, then the bright breakfast with two eggs and the cap on the wall. The cut itself tells what is wrong with him.",
+  "276-284 s and 345-349 s: Juno flat on the ice holding one hand, and the same picture again when she pulls him out. The return is understood without words."
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 256,
+   "to": 262.5,
+   "what": "Under the hole his body is half transparent and milky, with hard-edged solid yellow patches on the forearm, the leg and later the head. In the close picture at 256 s only a wedge of the arm and the glove are solid; from 260 s his head and legs fade out against the white hole.",
+   "why": "It looks like a drawing fault, not like water or light, and it fills the screen in the first close picture of the search. The viewer looks at the patches instead of the pencil that shows the current.",
+   "fix": "Keep his body solid in both shots: put the light shaft and the haze behind him, or take him out of their effect. Then look at 256, 260 and 262 s again.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "He and the camera now stand 0.6 m nearer than the light shaft, so its glow lies behind him. Body, arm and glove are solid in all 12 pictures of both scenes. The first swimming scene had the same veil and was moved in front of the light too."
+   }
+  },
+  {
+   "n": 2,
+   "from": 294,
+   "to": 311,
+   "what": "About 17 seconds without a word in which he mostly swims to the right, stretched out, glowing hand in front, against the same dark blue with white dots. Only the light shafts, one closing hole and the drifting hat change something.",
+   "why": "This is where I would leave: the pose repeats, the distance to Juno is never shown and nothing gets harder in a way that is seen. The hat, the best clue, comes only at about 309 s.",
+   "fix": "Cut about 5 seconds out of 296-307 and put one short picture of Juno drifting away between the swimming shots, so that every shot changes the distance.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "About 4 seconds of swimming were taken out and replaced, the film keeps its length. New: adrift (Juno near us, drifting away, he is small behind her) and gap (both in one picture, the water between them is less). The turn round him in dark is now a short arc that keeps his direction. It is still a stretch without words, because the song carries it."
+   }
+  },
+  {
+   "n": 3,
+   "from": 322,
+   "to": 323.2,
+   "what": "While the caption says LET GO OF, their clasped hands part: his hand opens and moves to her back, her hand drops down empty.",
+   "why": "The line says he would not let go, and the picture shows him letting go at that very word. It works against the most important sentence of the film.",
+   "fix": "Keep the two hands closed until the line is over (about 1 second longer) and pull her close with his other arm; the glowing hand never leaves hers.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The two hands stay closed through the whole scene and the next one (cold). They end between the two chests, still glowing, and his other arm goes round her back."
+   }
+  },
+  {
+   "n": 4,
+   "from": 338,
+   "to": 346,
+   "what": "Juno is pushed out with her feet towards the hole; her near arm folds under her with the hand towards the hip, then the elbow sticks up over her back. After about two seconds of empty hole the next picture has her lying the other way round, head and arm at the hole. At 345-346 s grey patches of breath with a straight cut edge hang over the water.",
+   "why": "The arms look broken, and the turn that makes her the rescuer is missing: she was limp and facing away, then she is simply there. The decision to come back would be the feeling of this moment.",
+   "fix": "Hands on the ice beside the head and elbows low; before the empty hole one short picture in which she lifts her head and turns round to it. Take the breath away in the close shot.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "Her hands go ahead of her head one after the other, then she sinks on them. New scene turn (1.3 s): she gets on hands and knees, turns round and looks into the empty hole. The empty hole is about 1 s instead of 2 s. No breath in the close shot any more."
+   }
+  },
+  {
+   "n": 5,
+   "from": 246,
+   "to": 248.7,
+   "what": "The fall through the ice is one wide picture with both people small and far apart. Juno is gone about half a second after the hole opens, and the next shot shows him standing for a moment before he runs.",
+   "why": "The event the whole film waits for passes as a small splash at the right edge; on a phone it is easily missed.",
+   "fix": "One closer picture of about a second on Juno: the crack reaches her feet, she drops, the notebook stays on the edge. Then cut to him already running.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "New near scene drops (about 1 s): the crack is at her feet, the ice opens, she falls, the notebook flies to the edge. The next scene starts with him already in full run."
+   }
+  }
+ ],
+ "movement": [
+  {
+   "scene": "hand",
+   "who": "Y",
+   "at": 1,
+   "code": "JDZ",
+   "elbows": "bend outwards evenly while both arms go up",
+   "hands": "rise together over the head, glove stays on the same hand",
+   "legs": "under water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "where",
+   "who": "Y",
+   "at": 13.1,
+   "code": "HED",
+   "elbows": "seen from above, bend stays on the same side",
+   "hands": "gloved hand sweeps in under the head, no jump",
+   "legs": "hidden by the water",
+   "verdict": "right"
+  },
+  {
+   "scene": "notcold",
+   "who": "Y",
+   "at": 26.5,
+   "code": "BDL",
+   "elbows": "raised arm comes down in one arc, slight natural bend",
+   "hands": "glove swings down, other hand stays on the ice",
+   "legs": "in the water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "stove",
+   "who": "YK",
+   "at": 28.8,
+   "code": "MJL",
+   "elbows": "stretch in the recoil, then fold to the chest",
+   "hands": "leave the plate and close together at the chest",
+   "legs": "knees bend forwards when he shrinks back",
+   "verdict": "right"
+  },
+  {
+   "scene": "smoke",
+   "who": "G",
+   "at": 38.9,
+   "code": "LMT",
+   "elbows": "bend stays behind the body",
+   "hands": "swing past the hip, partly hidden by the boy",
+   "legs": "outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "juno",
+   "who": "JK",
+   "at": 44.3,
+   "code": "MFV",
+   "elbows": "near elbow folds correctly up to the hat and back",
+   "hands": "near hand fetches the pencil; meanwhile the far hand is stretched out past the notebook and does not grip it, the book seems to hover",
+   "legs": "sitting, still, right",
+   "verdict": "wrong",
+   "fix": "put the far hand on the lower edge of the notebook while the near hand is at the hat",
+   "done": {
+    "state": "fixed",
+    "say": "The notebook no longer follows the near hand up to the hat, it stays in the far hand at its edge."
+   }
+  },
+  {
+   "scene": "dance",
+   "who": "YK",
+   "at": 50.7,
+   "code": "WSF",
+   "elbows": "fold and open on one side",
+   "hands": "swing in front of chest and face, no jump",
+   "legs": "knees bend forwards in the hop",
+   "verdict": "right"
+  },
+  {
+   "scene": "dance",
+   "who": "JK",
+   "at": 50.6,
+   "code": "LFK",
+   "elbows": "bend naturally in every picture",
+   "hands": "swing to the side and up to the head",
+   "legs": "knees bend forwards, she hops",
+   "verdict": "right"
+  },
+  {
+   "scene": "spoon",
+   "who": "JK",
+   "at": 53.2,
+   "code": "ABB",
+   "elbows": "near elbow points back, hand near the hip",
+   "hands": "far hand keeps the spoon",
+   "legs": "stand, upper part seen only",
+   "verdict": "right"
+  },
+  {
+   "scene": "bees",
+   "who": "YK",
+   "at": 58.2,
+   "code": "USH",
+   "elbows": "near arm opens from a right angle to nearly straight",
+   "hands": "apple stays in the hand, other hand goes to the head",
+   "legs": "standing, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "bike",
+   "who": "YK",
+   "at": 62.9,
+   "code": "BPJ",
+   "elbows": "mostly behind the hedge",
+   "hands": "appear over the hedge for moments",
+   "legs": "behind the hedge in every picture, neither knees nor feet can be seen",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "roll",
+   "who": "A",
+   "at": 68.2,
+   "code": "FGJ",
+   "elbows": "slight bend, always backwards",
+   "hands": "swing in turn from the shoulder",
+   "legs": "thighs change in turn, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "nerves",
+   "who": "YK",
+   "at": 73.4,
+   "code": "GBX",
+   "elbows": "bend outwards, then stretch upwards",
+   "hands": "go under the fridge and stay there",
+   "legs": "behind the table",
+   "verdict": "right"
+  },
+  {
+   "scene": "fridge",
+   "who": "G",
+   "at": 78.5,
+   "code": "ZUP",
+   "elbows": "both bent, unchanged side",
+   "hands": "stay on the broom",
+   "legs": "stand still, he leans",
+   "verdict": "right"
+  },
+  {
+   "scene": "late",
+   "who": "JK",
+   "at": 80.4,
+   "code": "NUK",
+   "elbows": "stretched to his arm, then folds to the notebook",
+   "hands": "leave his arm and take the notebook",
+   "legs": "standing, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "mark",
+   "who": "YK",
+   "at": 85.3,
+   "code": "BYA",
+   "elbows": "his bend stays the same",
+   "hands": "open hand is still, her fingers move beside the mark",
+   "legs": "outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "hides",
+   "who": "YK",
+   "at": 86.6,
+   "code": "UHH",
+   "elbows": "in picture 3 the elbow is outside the body on the left; in pictures 4 and 5 it is gone inside the belly and the forearm sticks out sideways from the middle of the body; in picture 6 the elbow is outside again. The bend changes its side twice",
+   "hands": "the hand now goes round the outside of the hip and no longer through it, but it flips from the belly to the far side within one picture",
+   "legs": "straight and apart, stay in place",
+   "verdict": "wrong",
+   "fix": "keep the elbow outside the body, beside and a little behind the ribs, in all pictures; let the upper arm go back and the hand follow close past the hip, instead of turning the forearm outwards from the belly",
+   "done": {
+    "state": "fixed",
+    "say": "Cause: in the two poses in between the elbow direction had the wrong sign and pointed into the belly. Now the elbow stays outside, beside and a little behind the ribs, on the way there and back, and the hand passes close to the hip before it goes behind the back."
+   },
+   "earlier": [
+    {
+     "round": 1,
+     "verdict": "wrong",
+     "at": 86.6,
+     "fix": "lead the hand round the outside of the hip in three or four pictures",
+     "done": {
+      "state": "fixed",
+      "say": "Two poses in between: the hand goes out beside the hip, past it and then behind the back, and comes back the same way."
+     }
+    }
+   ]
+  },
+  {
+   "scene": "hides",
+   "who": "JK",
+   "at": 87.6,
+   "code": "NBD",
+   "elbows": "bent backwards beside the body",
+   "hands": "hidden by the body while she turns, then on book and pencil",
+   "legs": "turn with the body, feet not seen",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "cocoa",
+   "who": "G",
+   "at": 96.2,
+   "code": "RKK",
+   "elbows": "near arm nearly straight, far one folds upwards",
+   "hands": "near hand stays on the spoon, far hand lifts the cup",
+   "legs": "outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "turnbook",
+   "who": "JK",
+   "at": 112.3,
+   "code": "BXB",
+   "elbows": "hidden by book and table",
+   "hands": "behind the book after it swings round",
+   "legs": "sitting, still",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "white",
+   "who": "JK",
+   "at": 120,
+   "code": "UTR",
+   "elbows": "near elbow bent backwards, right",
+   "hands": "stay on the notebook",
+   "legs": "standing, almost no movement in the whole row",
+   "verdict": "right"
+  },
+  {
+   "scene": "throw",
+   "who": "YK",
+   "at": 121.2,
+   "code": "VUB",
+   "elbows": "elbow leads up, then the arm goes forward",
+   "hands": "snowball up to the head and away",
+   "legs": "weight goes to the front leg",
+   "verdict": "right"
+  },
+  {
+   "scene": "throw",
+   "who": "JK",
+   "at": 120.9,
+   "code": "BPK",
+   "elbows": "bend naturally at shoulder height",
+   "hands": "one throws, one balances",
+   "legs": "behind the fence",
+   "verdict": "right"
+  },
+  {
+   "scene": "swing",
+   "who": "YK",
+   "at": 125.9,
+   "code": "SUY",
+   "elbows": "far elbow opens as the arm sinks",
+   "hands": "snowball sinks with the hand",
+   "legs": "standing still, fits the moment",
+   "verdict": "right"
+  },
+  {
+   "scene": "fire",
+   "who": "Y",
+   "at": 127.9,
+   "code": "RBL",
+   "elbows": "bent outwards and back, same side",
+   "hands": "swing in turn",
+   "legs": "steps change, partly lost in the glow",
+   "verdict": "right"
+  },
+  {
+   "scene": "fourout",
+   "who": "Y",
+   "at": 132,
+   "code": "DNW",
+   "elbows": "carrying arm bent upwards, steady",
+   "hands": "hold the fish bowl and the child all the time",
+   "legs": "walk in turn",
+   "verdict": "right"
+  },
+  {
+   "scene": "fourout",
+   "who": "B",
+   "at": 129.6,
+   "code": "TYX",
+   "elbows": "bent outwards, same side",
+   "hands": "swing past the hip",
+   "legs": "step in turn, feet cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "fourout",
+   "who": "b9_D",
+   "at": 129.6,
+   "code": "NYY",
+   "elbows": "hidden behind the carried child",
+   "hands": "covered by the carried child and the bright glow, no hand can be made out for certain",
+   "legs": "only pieces seen in the glow",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "roof",
+   "who": "Y",
+   "at": 137,
+   "code": "ARV",
+   "elbows": "bent, whole arm swings from the shoulder",
+   "hands": "change in turn with the legs",
+   "legs": "knees lift forwards and fold back",
+   "verdict": "right"
+  },
+  {
+   "scene": "putback",
+   "who": "Y",
+   "at": 139.4,
+   "code": "VYT",
+   "elbows": "stretched upwards, then folds",
+   "hands": "leave the roof and brush each other",
+   "legs": "nearly straight, a little apart on the ledge in front of the school, the body turns above them; feet outside this row",
+   "verdict": "right"
+  },
+  {
+   "scene": "crane",
+   "who": "Y",
+   "at": 143.2,
+   "code": "JHT",
+   "elbows": "sandwich arm at a right angle, far arm goes up",
+   "hands": "sandwich stays in the glove, other hand goes up to the crane",
+   "legs": "standing firmly",
+   "verdict": "right"
+  },
+  {
+   "scene": "crane",
+   "who": "A",
+   "at": 141.9,
+   "code": "WMC",
+   "elbows": "bent backwards in the run",
+   "hands": "swing in turn from the shoulder",
+   "legs": "stride in turn, knees fold back",
+   "verdict": "right"
+  },
+  {
+   "scene": "screens",
+   "who": "Y",
+   "at": 152.2,
+   "code": "TDN",
+   "elbows": "slight bend backwards",
+   "hands": "swing in turn past the hip",
+   "legs": "thighs change in turn, feet cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "screens",
+   "who": "b10_C",
+   "at": 152.3,
+   "code": "DGA",
+   "elbows": "near one bent back, far one raised",
+   "hands": "gloved hand is held up",
+   "legs": "standing with small sway",
+   "verdict": "right"
+  },
+  {
+   "scene": "oneglove",
+   "who": "B",
+   "at": 155.2,
+   "code": "LPC",
+   "elbows": "far elbow folds and lowers",
+   "hands": "glove comes down in front of the chest",
+   "legs": "thighs close together and slightly bent, no step; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "oneglove",
+   "who": "b10_C",
+   "at": 155,
+   "code": "JZC",
+   "elbows": "far elbow folds and lowers",
+   "hands": "glove comes down, no jump",
+   "legs": "thighs keep their place with a slight bend while the body sways; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "oneglove",
+   "who": "D",
+   "at": 155.7,
+   "code": "GBC",
+   "elbows": "far elbow folds and lowers",
+   "hands": "glove passes the chest and hangs",
+   "legs": "thighs slightly bent and in the same place in all five pictures; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "xray",
+   "who": "B",
+   "at": 157.6,
+   "code": "NRT",
+   "elbows": "pointing arm bends slightly",
+   "hands": "points at the picture, other hand near the hip",
+   "legs": "straight and apart, they carry the weight without a step while the arm moves",
+   "verdict": "right"
+  },
+  {
+   "scene": "xray",
+   "who": "b11_C",
+   "at": 157.1,
+   "code": "ZWT",
+   "elbows": "bend backwards, hand goes to the hip",
+   "hands": "come to rest near the hip",
+   "legs": "last step, then stands",
+   "verdict": "right"
+  },
+  {
+   "scene": "paper",
+   "who": "A",
+   "at": 162.3,
+   "code": "HHN",
+   "elbows": "bent, opens as he steps back",
+   "hands": "press the paper on, then let go",
+   "legs": "turn away, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "medals",
+   "who": "Y",
+   "at": 165.8,
+   "code": "SLY",
+   "elbows": "bent, far one opens to the phone",
+   "hands": "far hand reaches out, glove stays in the lap",
+   "legs": "sitting still",
+   "verdict": "right"
+  },
+  {
+   "scene": "later",
+   "who": "Y",
+   "at": 167,
+   "code": "AGT",
+   "elbows": "far arm stretches over the table",
+   "hands": "hand turns the phone face down",
+   "legs": "sitting still",
+   "verdict": "right"
+  },
+  {
+   "scene": "twocups",
+   "who": "G",
+   "at": 169.9,
+   "code": "HBJ",
+   "elbows": "fold as he pulls back",
+   "hands": "stay at the cups",
+   "legs": "sitting still",
+   "verdict": "right"
+  },
+  {
+   "scene": "eggs",
+   "who": "Y",
+   "at": 183,
+   "code": "AZN",
+   "elbows": "bent, stay below the hand",
+   "hands": "fork stays in the glove from mouth to plate",
+   "legs": "under the table",
+   "verdict": "right"
+  },
+  {
+   "scene": "church",
+   "who": "Y",
+   "at": 186.1,
+   "code": "HZH",
+   "elbows": "near elbow points back while the glove is at the hip, then opens as this arm comes forward",
+   "hands": "bare far hand is in front in the first five pictures, the glove in the last five, one calm change",
+   "legs": "one long step, closed in the middle of the row and open again at the end; feet are outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "church",
+   "who": "B",
+   "at": 186.9,
+   "code": "BHF",
+   "elbows": "covered by Juno",
+   "hands": "only one is seen, at the umbrella",
+   "legs": "Juno stands in front, only a piece of hip and thigh shows on the left; knees and feet are not seen",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "watch",
+   "who": "Y",
+   "at": 187.9,
+   "code": "WTZ",
+   "elbows": "far elbow folds upwards",
+   "hands": "watch comes up to the face, glove hangs",
+   "legs": "thighs nearly straight side by side, no step while the arm comes up; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "watch",
+   "who": "A",
+   "at": 188.8,
+   "code": "CML",
+   "elbows": "near arm bent at the umbrella, far one opens",
+   "hands": "one keeps the umbrella, one sinks from the face",
+   "legs": "only the hips and the top of the thighs are in the picture, they straighten a little as the body rises, no step",
+   "verdict": "right"
+  },
+  {
+   "scene": "sees",
+   "who": "B",
+   "at": 191.3,
+   "code": "CHT",
+   "elbows": "near arm bent at the umbrella, far one opens",
+   "hands": "one keeps the umbrella, one sinks from the face",
+   "legs": "only the hips and the top of the thighs are in the picture, they stay in place while the body straightens",
+   "verdict": "right"
+  },
+  {
+   "scene": "ache",
+   "who": "Y",
+   "at": 193.2,
+   "code": "UHX",
+   "elbows": "right and clearly seen up to picture 7; in pictures 8 to 10 the elbow sinks into the body and the forearm comes out of the belly as a short stub, with no line between arm and body. This is the same fault as before the repair",
+   "hands": "better than before: the bare hand lies behind the glove and no longer in it, the glove is closed blue. In the next scene (pocket, about 194.8 s) a yellow wedge shows through the cuff of the glove",
+   "legs": "near thigh stays in place, knees and feet outside the picture",
+   "verdict": "wrong",
+   "fix": "keep the elbow of the gloved arm behind the back line as in pictures 3 to 7 and raise only the forearm, bring the bare hand to the glove instead of pulling the glove to the middle; use the same pose at the start of pocket so that no yellow shows through the cuff",
+   "done": {
+    "state": "fixed",
+    "say": "Same cause: the elbow direction pointed into the body. The elbow now stays behind the back line to the end, only the forearm rises, he bends forward less, and the bare hand comes to the glove from behind. Pocket starts with the same pose, no yellow in the cuff. The arm that goes behind his back in pocket had the same wrong sign and is corrected too."
+   },
+   "earlier": [
+    {
+     "round": 1,
+     "verdict": "wrong",
+     "at": 193.2,
+     "fix": "keep the gloved arm in front of the body with the elbow visible and lay the other hand on the glove instead of into it",
+     "done": {
+      "state": "fixed",
+      "say": "The gloved arm is in front with its elbow in the picture, the bare hand lies on the glove from behind. No yellow shows through the blue."
+     }
+    }
+   ]
+  },
+  {
+   "scene": "pocket",
+   "who": "A",
+   "at": 195.8,
+   "code": "TWA",
+   "elbows": "near arm bent at the umbrella",
+   "hands": "umbrella is held, other hand sinks",
+   "legs": "only the hips and the top of the thighs are in the picture, no step while the body straightens",
+   "verdict": "right"
+  },
+  {
+   "scene": "pocket",
+   "who": "B",
+   "at": 197.8,
+   "code": "BEL",
+   "elbows": "Juno stands in front, this person is hidden",
+   "hands": "a small piece of one hand shows at the umbrella pole behind Juno, the other is not seen",
+   "legs": "behind Juno and below the edge of the picture, nothing of them is seen",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "porch",
+   "who": "Y",
+   "at": 199.9,
+   "code": "PFD",
+   "elbows": "open as he reaches out",
+   "hands": "both reach the notebook",
+   "legs": "thighs stay in place while the upper body leans to the notebook; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "porch",
+   "who": "J",
+   "at": 200.5,
+   "code": "VTW",
+   "elbows": "fold back to the body",
+   "hands": "let go of the notebook and close at the belly",
+   "legs": "thighs straighten as she comes back from leaning forward; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "longer",
+   "who": "Y",
+   "at": 212,
+   "code": "LMN",
+   "elbows": "bent downwards, same side",
+   "hands": "far hand holds the book, glove turns the page",
+   "legs": "only the top of the thighs is in the picture, no step while he turns the page",
+   "verdict": "right"
+  },
+  {
+   "scene": "fine",
+   "who": "Y",
+   "at": 218.7,
+   "code": "HBS",
+   "elbows": "bend stays outside",
+   "hands": "far hand keeps the book, glove moves away from it",
+   "legs": "standing, turns with the body",
+   "verdict": "right"
+  },
+  {
+   "scene": "fine",
+   "who": "J",
+   "at": 219.8,
+   "code": "RJF",
+   "elbows": "open towards the notebook",
+   "hands": "take the notebook",
+   "legs": "thighs stay in place while she leans forward to take it; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "leaves",
+   "who": "J",
+   "at": 226.1,
+   "code": "ERU",
+   "elbows": "bent outwards, hardly change",
+   "hands": "in front of the body, hidden from behind",
+   "legs": "thighs move a little, feet outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "begs",
+   "who": "Y",
+   "at": 227.7,
+   "code": "XKB",
+   "elbows": "folded to the chest",
+   "hands": "stay together, then under the head",
+   "legs": "knees fold as he sits down",
+   "verdict": "right"
+  },
+  {
+   "scene": "gone",
+   "who": "Y",
+   "at": 233.4,
+   "code": "DJR",
+   "elbows": "bent outwards over the head",
+   "hands": "wipe the snow off, then stretch",
+   "legs": "nearly straight, they stay in place while the body stretches upwards; feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "call",
+   "who": "Y",
+   "at": 235.7,
+   "code": "XTX",
+   "elbows": "folds from the table to the ear",
+   "hands": "phone stays in the glove",
+   "legs": "he straightens up",
+   "verdict": "right"
+  },
+  {
+   "scene": "birch",
+   "who": "Y",
+   "at": 240,
+   "code": "CSW",
+   "elbows": "near elbow is bent behind the body when he comes out from behind the birch, opens as the arm goes forward and bends again on the way back, always to the same side",
+   "hands": "bare far hand is in front first, then the glove swings forward past the hip for about half a second, and in the last picture the bare hand is in front again",
+   "legs": "thighs open into a long step and close again while the trunks pass behind him; knees bend the right way, feet are outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "far",
+   "who": "Y",
+   "at": 240.9,
+   "code": "CYX",
+   "elbows": "far elbow is clearly bent behind the back while the gloved arm is in front, then both hang nearly straight",
+   "hands": "glove swings forward as the bare hand goes back, then sinks to the hip",
+   "legs": "he walks into the picture from the left; the legs cross and open in clear steps, knees bend the right way",
+   "verdict": "right"
+  },
+  {
+   "scene": "runs",
+   "who": "Y",
+   "at": 249,
+   "code": "JLC",
+   "elbows": "bent, whole arm swings from the shoulder",
+   "hands": "change in turn",
+   "legs": "knees lift forwards and fold back",
+   "verdict": "right"
+  },
+  {
+   "scene": "pull",
+   "who": "Y",
+   "at": 260.3,
+   "code": "NXD",
+   "elbows": "the arm that is seen bends plausibly",
+   "hands": "one hand is seen, the other is lost in the transparent body",
+   "legs": "one leg fades out",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "six",
+   "who": "YK",
+   "at": 274.5,
+   "code": "SYE",
+   "elbows": "nearly straight on the ice",
+   "hands": "slip and slap on the ice, no jump",
+   "legs": "in the water",
+   "verdict": "right"
+  },
+  {
+   "scene": "six",
+   "who": "JK",
+   "at": 272.9,
+   "code": "PUX",
+   "elbows": "bent on the right side, but the bend stays frozen",
+   "hands": "both arms stay stretched in front during the whole run, no swing against the legs",
+   "legs": "stride in turn, then she brakes with bent knees",
+   "verdict": "wrong",
+   "fix": "let the bent arms swing from the shoulder in turn for the running steps and bring both forward only when she brakes",
+   "done": {
+    "state": "fixed",
+    "say": "She runs with the normal run, the bent arms swing in turn against the legs. The braking pose starts only at 0.8 s."
+   }
+  },
+  {
+   "scene": "flat",
+   "who": "YK",
+   "at": 278.9,
+   "code": "VJM",
+   "elbows": "near arm nearly straight on the edge",
+   "hands": "near hand stays in her grip, the other comes up",
+   "legs": "in the water",
+   "verdict": "right"
+  },
+  {
+   "scene": "flat",
+   "who": "JK",
+   "at": 278.1,
+   "code": "PVN",
+   "elbows": "bend on the ice, right for lying flat",
+   "hands": "creep forward and take his hand",
+   "legs": "lie stretched, one lower leg up",
+   "verdict": "right"
+  },
+  {
+   "scene": "pullout",
+   "who": "YK",
+   "at": 282.8,
+   "code": "NAG",
+   "elbows": "bent, then pulled straight",
+   "hands": "stays in her hand",
+   "legs": "come out behind him, partly hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "pullout",
+   "who": "JK",
+   "at": 282.2,
+   "code": "MSM",
+   "elbows": "straight in the pull, bend when she reaches again",
+   "hands": "keep hold of his hand",
+   "legs": "she kneels and pushes, right",
+   "verdict": "right"
+  },
+  {
+   "scene": "gloveoff",
+   "who": "Y",
+   "at": 287.1,
+   "code": "XZB",
+   "elbows": "right angle, then opens forward",
+   "hands": "other hand pulls the glove off and throws it away",
+   "legs": "in the water, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "feel",
+   "who": "Y",
+   "at": 289.3,
+   "code": "MHD",
+   "elbows": "bend stays plausible while he turns",
+   "hands": "feel over the water one after the other",
+   "legs": "in the water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "dive",
+   "who": "Y",
+   "at": 291.5,
+   "code": "NVX",
+   "elbows": "bent outwards, then under water",
+   "hands": "glowing hand goes in first",
+   "legs": "follow over the head, knees bend right",
+   "verdict": "right"
+  },
+  {
+   "scene": "columns",
+   "who": "Y",
+   "at": 295,
+   "code": "FBL",
+   "elbows": "front arm nearly straight, far one paddles",
+   "hands": "glowing hand stays in front",
+   "legs": "trail behind, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "shaking",
+   "who": "Y",
+   "at": 299.7,
+   "code": "LZT",
+   "elbows": "front elbow bends downwards, right",
+   "hands": "stays in front, trembles a little",
+   "legs": "trail behind, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "dark",
+   "who": "Y",
+   "at": 301.4,
+   "code": "KCU",
+   "elbows": "bend right while he turns towards us",
+   "hands": "glowing hand changes side with the turn, no jump",
+   "legs": "behind the body",
+   "verdict": "right"
+  },
+  {
+   "scene": "closed",
+   "who": "Y",
+   "at": 307.7,
+   "code": "HJE",
+   "elbows": "open slowly forward",
+   "hands": "glowing hand rises to the new direction",
+   "legs": "hang and drift",
+   "verdict": "right"
+  },
+  {
+   "scene": "hatby",
+   "who": "Y",
+   "at": 310.2,
+   "code": "BHT",
+   "elbows": "front arm nearly straight",
+   "hands": "stays in front",
+   "legs": "knee bends back in the kick, right",
+   "verdict": "right"
+  },
+  {
+   "scene": "pain",
+   "who": "Y",
+   "at": 311.2,
+   "code": "ZYD",
+   "elbows": "fold quickly to the chest",
+   "hands": "glowing hand is pulled to the body",
+   "legs": "knees are drawn up",
+   "verdict": "right"
+  },
+  {
+   "scene": "grip",
+   "who": "J",
+   "at": 316.5,
+   "code": "UJG",
+   "elbows": "both slightly bent, right",
+   "hands": "his hand closes round hers and holds",
+   "legs": "outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "letgo",
+   "who": "Y",
+   "at": 322.2,
+   "code": "PWP",
+   "elbows": "opens evenly round her back",
+   "hands": "moves from her hand to her back without a jump; the timing against the words is wrong, see weak place 3",
+   "legs": "hang, knees right",
+   "verdict": "right"
+  },
+  {
+   "scene": "letgo",
+   "who": "J",
+   "at": 322.3,
+   "code": "USY",
+   "elbows": "bent backwards, sinks",
+   "hands": "opens and drops, no jump; timing see weak place 3",
+   "legs": "hang, partly cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "f1",
+   "who": "YK",
+   "at": 326.9,
+   "code": "FMD",
+   "elbows": "stretch in the recoil, then fold",
+   "hands": "leave the plate and close at the chest",
+   "legs": "knees bend forwards",
+   "verdict": "right"
+  },
+  {
+   "scene": "f4",
+   "who": "J",
+   "at": 328.4,
+   "code": "MPX",
+   "elbows": "bent outwards, no change in three pictures",
+   "hands": "hidden in front of the body",
+   "legs": "cropped, the last pictures show only footprints",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "farlight",
+   "who": "Y",
+   "at": 335.5,
+   "code": "UMN",
+   "elbows": "bend right through the whole stroke",
+   "hands": "paddles down and forward again",
+   "legs": "trail behind, cropped",
+   "verdict": "right"
+  },
+  {
+   "scene": "pushup",
+   "who": "Y",
+   "at": 339.7,
+   "code": "LLZ",
+   "elbows": "in the first three pictures the near elbow hangs below the line from shoulder to hand, from the fourth picture on it stands above it: the bend changes its side within about a tenth of a second while the shoulder hardly moves. It was the same before the repair",
+   "hands": "near hand leaves her foot and stays on the ice at the edge, no jump",
+   "legs": "in the water, hidden",
+   "verdict": "wrong",
+   "earlier": [
+    {
+     "round": 2,
+     "verdict": "right",
+     "at": 339.7
+    }
+   ],
+   "fix": "keep the elbow low while he pushes and let it rise over three or four tenths of a second, outwards and together with the sinking of the shoulder",
+   "done": {
+    "state": "fixed",
+    "say": "Cause: the pushing pose had no elbow direction of its own, so the elbow turned from straight down to straight up in one short change, while straightening his back cancelled the sinking of the shoulder. Now the elbow stays low and outwards while he pushes (to about 339.9 s), is level with the arm at about 340.0 s and up at about 340.2 s, and the shoulder and head sink evenly during that time. The hands stay where they were."
+   }
+  },
+  {
+   "scene": "pushup",
+   "who": "J",
+   "at": 339,
+   "code": "VUW",
+   "elbows": "near arm folds under her with the forearm towards the hip, then the elbow turns up over the back: the bend changes its side",
+   "hands": "slide back to the belly instead of staying on the ice beside the head",
+   "legs": "are pushed out and lie down, right",
+   "verdict": "wrong",
+   "fix": "hands flat on the ice beside the head, elbows low and pointing towards the feet, then let her sink on them",
+   "done": {
+    "state": "fixed",
+    "say": "New poses: hands flat beside or ahead of the head, elbows low, never over the back. In the last pictures she lies on her forearms."
+   }
+  },
+  {
+   "scene": "slip",
+   "who": "Y",
+   "at": 342.1,
+   "code": "GVU",
+   "elbows": "covered by head and edge",
+   "hands": "fingers slide off the edge",
+   "legs": "in the water",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "again",
+   "who": "J",
+   "at": 346.1,
+   "code": "RAH",
+   "elbows": "bent over the edge, then stretches",
+   "hands": "goes into the water and comes up with his",
+   "legs": "outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "again",
+   "who": "Y",
+   "at": 348.2,
+   "code": "RUX",
+   "elbows": "nearly straight, bends a little at the end",
+   "hands": "stays in her grip",
+   "legs": "in the water, outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "backs",
+   "who": "Y",
+   "at": 350.5,
+   "code": "WDG",
+   "elbows": "slightly bent, lie on the ice",
+   "hands": "holds her hand all the time",
+   "legs": "lie still, small shiver",
+   "verdict": "right"
+  },
+  {
+   "scene": "backs",
+   "who": "J",
+   "at": 350.5,
+   "code": "AAL",
+   "elbows": "slightly bent, lie on the ice",
+   "hands": "holds his hand all the time",
+   "legs": "lie still, small shiver",
+   "verdict": "right"
+  },
+  {
+   "scene": "shakes",
+   "who": "Y",
+   "at": 351.6,
+   "code": "ZTP",
+   "elbows": "folds over the chest, then points up",
+   "hands": "from the ice over the chest up into the air, quick but connected",
+   "legs": "lie, one knee drawn up",
+   "verdict": "right"
+  },
+  {
+   "scene": "shakes",
+   "who": "J",
+   "at": 353.7,
+   "code": "LNJ",
+   "elbows": "covered by him",
+   "hands": "covered by him",
+   "legs": "covered by him",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "sip",
+   "who": "Y",
+   "at": 367.1,
+   "code": "ZYY",
+   "elbows": "folds in front of the face, right",
+   "hands": "one touches the mouth, the other keeps the cup",
+   "legs": "sitting, still",
+   "verdict": "right"
+  },
+  {
+   "scene": "good",
+   "who": "J",
+   "at": 369.9,
+   "code": "YRC",
+   "elbows": "both fold upwards, the far arm covers the near one",
+   "hands": "the cup is hidden behind her arm for about two tenths of a second while it changes hands, the grip is not seen",
+   "legs": "sitting, still",
+   "verdict": "cannot tell"
+  }
+ ],
+ "round": 3
+}

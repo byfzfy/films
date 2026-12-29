@@ -1,0 +1,12 @@
+# Progress: own music for Stickman
+- 02:15 Contract written. Helper A: analysis, fit, mixer, checks. Helper B: library, upload, Create page. Main: production (song.mjs, make, crew, checks, stages, autopilot, timeline, projects, cli music), stick_beats helpers, skill stickman-music.
+- 02:19 Golden: 716 instructions of Normal and Roblox identical to live. Styles 415 good.
+- Proof film without voice: studio/blender/zzstickmusic (copy of zzsticktall), registered in Root.tsx. Test signal: scratchpad/signal (132 bpm, drops at 15.045 and 51.409 s of the signal).
+- Next: test/song.mjs, proof film on the signal, measure the finished file, then one real small production with Claude on a private data copy.
+- 02:38 Helper A finished (programs + mixer, Normal/Roblox mixes bit-identical). test/song.mjs 35 good.
+- 02:41 Proof films on the signal: zzstickmusic (tall, no voice; the check found the fall .45 s after the drop, corrected) drawing as preview; zzstickvoice (wide, narrator zztiny, turn=("s3", ">"), score.json) checked, not drawn yet. STUDIO_MUSIC=scratchpad/library for both.
+- New in stick_beats.fit: turn=("s6", ">") = the line ends .3 s before the drop, 1 s silence after it.
+- 02:42 Helper B finished (154 good). Approval page shows the song. REAL production zzsongreal runs from studio/web-t-songreal (real.mjs, data D:/studio/web-data-songreal, log studio-cache/songreal.txt, stop: file "end" in the data folder).
+- 02:46 MEASURED in finished files (music_verify): zzstickmusic tall 25.5 s: song 3 ms late, 6 of 6 cuts on beats (chance 24 %), at the drop the slow motion ends and he goes over the edge (looked at picture by picture). zzstickvoice wide 20 s with narrator: song 3 ms late, 6 of 6 cuts (chance 23 %), drop 3 ms from its cut, song 9.8 dB under the voice, 7 dB louder between sentences. Previews 540x960 / 960x540, 30 pictures a second.
+- 02:55 INSTALLED LIVE (backup studio-cache/backup-web-2026-12-24-music). Before: all suites green on the combined version (run 85, remote 51, runs 24, limit 41, make, crew, match 41, mastery 26, refs 36, improve 50, research 42, projects 61, styles 415, golden 716 same, music 154, song 35, press 82). edit.mjs not run: its film "strength" is in the Trash.
+- Open: real production zzsongreal to the preview, then music_verify on it; 4:00 run; REPORT.md; cleanup; phone notification.

@@ -1,0 +1,4 @@
+{
+ "qwen36-35b": { "name": "Qwen 3.6 35B-A3B (IQ4_XS)", "use": true, "file": "qwen36-35b/Qwen3.6-35B-A3B-UD-IQ4_XS.gguf", "eyes": "qwen36-35b/mmproj-F16.gguf", "eyesOnCpu": true, "licence": "Apache-2.0", "from": "huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF",
+  "args": ["-ngl", "99", "--n-cpu-moe", "32", "-c", "65536", "-fa", "on", "-ctk", "q8_0", "-ctv", "q8_0", "-t", "8", "-b", "2048", "-ub", "1024", "--reasoning-budget-message", "\n\nI have thought enough. I decide now and give the complete answer.\n"], "sampling": { "temperature": 0.6, "top_p": 0.95, "top_k": 20 } }
+}

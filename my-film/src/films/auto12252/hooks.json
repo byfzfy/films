@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement. Form chosen: one hero and one relationship on one court, told in the order the person wrote. Two other forms were tried and left: lanes for four players (ball and hands get too small) and only the last possession with memories inside it (it jumps back in time). The words of h1 are the person's own; the other four are real alternatives to compare it with.",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "You know what's worse than getting picked last?",
+   "frame": "Upright, close and low. Red's arm is at full stretch, the ball has just left Gold's open hands and comes turning, big, straight at the camera. Gold's wide eyes are right behind it. Blue stands beside Red and already turns his back to Gold. In the gap between them, small and sharp, stands Purple, facing away, a golden band on his left wrist. Wet court, fence, evening city. No title.",
+   "camera": "Stays low while the ball passes very close to the lens, then pushes into Gold's eyes, because the hurt matters more than the ball.",
+   "sound": "A hard slap on leather in picture 0, the ball rushes past, the voice begins at once.",
+   "problem": "Somebody takes the ball from him by force and his friend walks off with the one who did it.",
+   "question": "What is worse than being picked last, and will anybody stand by him?",
+   "stay": "The question is about something nearly everybody has lived through, and Red answers it three seconds later: not being picked at all.",
+   "weakness": "Four people, a ball and a wristband in one picture are a lot for a phone. Ball and eyes must be by far the biggest and brightest; Purple may only be noticed the second time.",
+   "scores": { "firstframe": 9, "conflict": 10, "curiosity": 8, "emotion": 9, "movement": 10, "mute": 9, "reason": 8, "payoff": 10 }
+  },
+  {
+   "id": "h2",
+   "line": "He could pick anyone. He picked the one who was leaving.",
+   "frame": "From behind Gold at the open gate, backpack on one shoulder. Far down the court Purple's stretched arm points straight at us, past a row of stronger players who all turn their heads.",
+   "camera": "Runs along the pointing arm to Gold, because the arm is the event.",
+   "sound": "The whole court goes quiet, one gate hinge creaks.",
+   "problem": "Everybody stares at the one who wanted to disappear.",
+   "question": "Why him?",
+   "stay": "It opens the main question of the film in the first second.",
+   "weakness": "The kindness comes before the hurt, so it costs nothing yet. The biggest surprise of the first third is spent in picture 0.",
+   "scores": { "firstframe": 7, "conflict": 6, "curiosity": 9, "emotion": 6, "movement": 5, "mute": 6, "reason": 8, "payoff": 9 }
+  },
+  {
+   "id": "h3",
+   "line": "Eighteen all. And you just missed the open shot.",
+   "frame": "From under the rim: the ball jumps off the iron towards us, far below stand Gold with his hand still in the air and Red with his arms thrown up, laughing. The scoreboard says 18-18.",
+   "camera": "Falls with the ball towards Gold, because the miss lands on him.",
+   "sound": "Iron rings, the crowd groans.",
+   "problem": "He has failed in front of everybody with seconds left.",
+   "question": "Does he get another chance?",
+   "stay": "Score, clock and shame are readable at once.",
+   "weakness": "A stranger does not know who he is or who left him. The story would then have to jump back, which our rules forbid.",
+   "scores": { "firstframe": 8, "conflict": 9, "curiosity": 7, "emotion": 6, "movement": 9, "mute": 8, "reason": 8, "payoff": 7 }
+  },
+  {
+   "id": "h4",
+   "line": "Two taps. That's how he knew it was you.",
+   "frame": "Extreme close-up: golden fingertips on a worn basketball, drops of rain jump off the leather. Behind it, out of focus, a tall violet figure turns his head.",
+   "camera": "The focus moves from the fingers to the head that turns.",
+   "sound": "Two hollow taps in near silence.",
+   "problem": "None that can be seen.",
+   "question": "Who knows whom, and from where?",
+   "stay": "A strange, exact detail that wants an explanation.",
+   "weakness": "Nobody is hurt and nothing is at stake, a hand on a ball could be anything, and the sentence tells half of the ending.",
+   "scores": { "firstframe": 5, "conflict": 2, "curiosity": 8, "emotion": 4, "movement": 3, "mute": 3, "reason": 5, "payoff": 5 }
+  },
+  {
+   "id": "h5",
+   "line": "Your best friend just left with the guy who shoved you.",
+   "frame": "Low from the wet ground: the ball rolls past, behind it Gold on one knee reaching after it. Two backs walk away side by side, blue and red, in step.",
+   "camera": "Slides back with the two who leave, so that Gold gets smaller.",
+   "sound": "Two pairs of shoes in the same rhythm, a ball rolling out.",
+   "problem": "The friend has chosen the other side.",
+   "question": "Will Blue turn round?",
+   "stay": "Betrayal by a friend hurts more than an insult by a stranger.",
+   "weakness": "It makes Blue the main thread, but the film ends with Purple. The blow is already over, so the picture has less force, and the words 'picked last', which carry the title, are missing.",
+   "scores": { "firstframe": 7, "conflict": 8, "curiosity": 6, "emotion": 9, "movement": 6, "mute": 7, "reason": 7, "payoff": 6 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only one in which the blow, the hurt and the leaving friend stand in picture 0 together, and in which the last movement of the film can run into the first one. The question 'picked last' is turned round by the last line 'You picked me first', so opening and ending answer each other. It is also the person's own text, word for word. h2 and h4 spend the secret too early, h3 needs a jump back in time, h5 follows the wrong relationship."
+}

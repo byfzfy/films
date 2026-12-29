@@ -1,0 +1,158 @@
+{
+ "idea": "null",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "feels": "tired",
+     "where": "wall foot",
+     "shift": 0.05,
+     "faces": "right",
+     "takes": 0.01,
+     "x": -0.2,
+     "y": 0.15
+    },
+    {
+     "at": 0.15,
+     "do": "lookdown",
+     "feels": "relief",
+     "where": "wall foot",
+     "shift": 0.02,
+     "faces": "right",
+     "takes": 0.01,
+     "x": -0.23,
+     "y": 0.15
+    },
+    {
+     "at": 0.38,
+     "do": "stand",
+     "feels": "relief",
+     "where": "wall foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.01,
+     "x": -0.25,
+     "y": 0.15
+    },
+    {
+     "at": 0.99,
+     "do": "calm",
+     "feels": "relief",
+     "where": "wall foot",
+     "shift": 0,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -0.25,
+     "y": 0.15
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    },
+    {
+     "at": 0.16,
+     "what": "B"
+    },
+    {
+     "at": 0.38,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "fidget",
+     "feels": "relief",
+     "where": "wall corner",
+     "shift": 0.02,
+     "faces": "left",
+     "takes": 0.01,
+     "x": 0.07,
+     "y": 2
+    },
+    {
+     "at": 0.2,
+     "do": "cower",
+     "feels": "relief",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.1,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0.3,
+     "do": "stand",
+     "feels": "relief",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "left",
+     "takes": 1.5,
+     "x": 0.05,
+     "y": 2
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "R"
+    },
+    {
+     "at": 0.5,
+     "what": "R"
+    },
+    {
+     "at": 1.1,
+     "what": "R"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall foot",
+  "size": "wide",
+  "side": 40,
+  "height": 0.45,
+  "end_size": "medium",
+  "end_side": 40,
+  "end_height": 0.45,
+  "lens": 35,
+  "why": "Starts wide from the opposite side to break the static cut from s3, establishing the full wall and positions before settling on the decision.",
+  "x": -0.25,
+  "y": 0.15,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": [],
+ "views": [
+  {
+   "at": 0.12,
+   "who": "R",
+   "size": "close",
+   "shows": "lookdown"
+  },
+  {
+   "at": 0.85,
+   "who": "R",
+   "size": "medium",
+   "shows": "calm"
+  }
+ ]
+}

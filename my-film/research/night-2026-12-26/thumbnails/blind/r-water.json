@@ -1,0 +1,116 @@
+{
+ "rounds_asked": 6,
+ "rounds_ok": 6,
+ "rank": {
+  "o-water.png": [
+   3,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "Cover-n-water-face.png": [
+   2,
+   3,
+   2,
+   2,
+   2,
+   3
+  ],
+  "Cover-n-water-same.png": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "rounds": [
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "Cover-n-water-face.png",
+    "o-water.png"
+   ],
+   "text": {
+    "o-water.png": "ONE MORE STEP",
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "Cover-n-water-same.png": "ONE MORE STEP"
+   },
+   "first": "Shows the full stakes—stairs, rising water, trapped friend—with bold text cleanly in the top-left safe zone.",
+   "last": "Places text at the very bottom where phone Shorts UI covers it, while leaving the top-left brick wall bare."
+  },
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "o-water.png",
+    "Cover-n-water-face.png"
+   ],
+   "text": {
+    "o-water.png": "ONE MORE STEP",
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "Cover-n-water-same.png": "ONE MORE STEP"
+   },
+   "first": "Shows both the climber and trapped friend clearly, with top-left text filling empty space without covering the stairs or bottom UI.",
+   "last": "No stairs or climber explain the text, the bottom half is empty water, and the floating blocky arm looks confusing."
+  },
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "Cover-n-water-face.png",
+    "o-water.png"
+   ],
+   "text": {
+    "Cover-n-water-same.png": "ONE MORE STEP",
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "o-water.png": "ONE MORE STEP"
+   },
+   "first": "Shows the full escape-versus-trapped dilemma clearly at phone size, with readable text placed cleanly in the top-left safe area.",
+   "last": "Places the headline at the bottom where YouTube Shorts UI overlays sit, while leaving the upper-left wall awkwardly empty."
+  },
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "Cover-n-water-face.png",
+    "o-water.png"
+   ],
+   "text": {
+    "Cover-n-water-same.png": "ONE MORE STEP",
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "o-water.png": "ONE MORE STEP"
+   },
+   "first": "Shows both characters, rising water, and stairs clearly while placing readable suspenseful text in the open top-left space.",
+   "last": "Same scene as A, but bottom-edge text risks being covered by phone Shorts UI and leaves awkward empty wall space."
+  },
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "Cover-n-water-face.png",
+    "o-water.png"
+   ],
+   "text": {
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "o-water.png": "ONE MORE STEP",
+    "Cover-n-water-same.png": "ONE MORE STEP"
+   },
+   "first": "Shows both characters, stairs, and rising water clearly; top-left text matches the action and stays clear of bottom phone UI.",
+   "last": "Bottom text gets covered by Shorts UI on phones, pulls focus downward, and leaves the upper-left wall empty."
+  },
+  {
+   "order": [
+    "Cover-n-water-same.png",
+    "o-water.png",
+    "Cover-n-water-face.png"
+   ],
+   "text": {
+    "o-water.png": "ONE MORE STEP",
+    "Cover-n-water-face.png": "DON'T CLIMB!",
+    "Cover-n-water-same.png": "ONE MORE STEP"
+   },
+   "first": "Shows both characters, stairs, and flood danger clearly, with bold top-left text filling empty space safely above phone UI overlays.",
+   "last": "Tight crop hides the stairs and context for 'DON'T CLIMB!', leaves empty water below, and makes the reaching arm confusing."
+  }
+ ]
+}

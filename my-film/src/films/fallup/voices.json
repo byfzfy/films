@@ -1,0 +1,38 @@
+{
+ "about": "Voices of the long video fallup. Original voices, designed from a written description on this PC; no real person is imitated. The narrator is the channel voice (studio/voice/director.json).",
+ "cast": {
+  "mara": {
+   "voice": "MARA_VOICE",
+   "name": "Mara, 17, the big sister",
+   "audition": "What did you break? I am so sick of your drama. It's tied to the boiler. Don't touch it. Don't ask. My hands are cold. I have laundry. Fifty-one. Fifty-two. Because you finally stopped being scared.",
+   "act": "Dry, tired, short sentences, a teenager who refuses to sound like she cares. The numbers are strained, through her teeth, holding something very heavy. The last sentence is quiet and honest, almost a whisper.",
+   "candidates": {
+    "a": "A seventeen-year-old American girl. Low, slightly husky young voice, dry and deadpan, tired eyes you can hear. Natural American English, speaks close to the microphone, real and unpolished, not an announcer.",
+    "b": "A teenage girl, about seventeen, clear mid-range voice with a little rasp, sarcastic older sister, natural American English, clipped short sentences, warm underneath.",
+    "c": "A young woman of eighteen, calm alto voice, flat humour, sounds like she has not slept much, natural American English, intimate and believable."
+   },
+   "chosen": "a",
+   "reference": "src/films/fallup/voices/mara.wav",
+   "reference_text": "What did you break? I am so sick of your drama. It's tied to the boiler. Don't touch it. Don't ask. My hands are cold. I have laundry. Fifty-one. Fifty-two. Because you finally stopped being scared.",
+   "why": "Best in a blind Gemini listening test (2 rounds), 2026-12-23"
+  },
+  "you": {
+   "voice": "YOU_VOICE",
+   "name": "You, 12",
+   "audition": "Nothing. I fell up. You could check on me. Just once. Why didn't you tell me?",
+   "act": "Embarrassed and quick at first. Then hurt, trying not to show it. The last question is very quiet and shaken.",
+   "candidates": {
+    "a": "A twelve-year-old American boy. Light, natural child's voice just before it changes, a little breathy, honest, sounds like a real kid talking, not an adult pretending.",
+    "b": "A kid of about twelve, bright but slightly raspy voice, natural American English, quick and self-conscious, real and unpolished."
+   },
+   "chosen": "a",
+   "reference": "src/films/fallup/voices/you-b.wav",
+   "reference_text": "You could check on me. Just once.",
+   "why": "The line g2a sounded most like a real boy (9/9/9, blind); the longer audition was called a bit girlish"
+  }
+ },
+ "narrator": {
+  "reference": "src/films/fallup/voices/narrator.wav",
+  "how": "studio/voice/gen_same.py: every part from this one recording. Won a blind test against the older channel reference and two others, 2026-12-23"
+ }
+}

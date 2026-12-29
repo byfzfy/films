@@ -1,0 +1,25 @@
+{
+ "sources": [
+  {"k": "ours", "state": "today", "date": "2026-12-28", "what": "Channel: 1,470 subscribers, 55,821 views in the 28 reported days to 2026-12-25. Our best Short for not being swiped away (10 Shots, 20 s, 74.6 % stayed, read 2026-12-21) shows named rivals already in action in the first picture; the two weakest (Bridge 34.2 %, Flood 43.0 %) began with a pale flash and a jump back in time.", "urls": []},
+  {"k": "trends", "state": "today", "date": "2026-12-28", "what": "YouTube's search box offers 'motivation discipline obsession stickman animation' and 'stickman motivational video'. Google's daily list was only news, nothing for this film. One free web search found no film in which falls cut the steps; it returned no YouTube posts, so that is no proof that there is none. Only the result list was read.", "urls": ["https://trends.google.com/trending?geo=US", "https://www.youtube.com/"]},
+  {"k": "competitors", "state": "today", "date": "2026-12-28", "what": "1009 videos of 24 channels compared by a program. Going on after failing is watched in this style: MindFrame's 'He Wasn't Better. He Just Started Again.' 12,378,895 views since 2026-12-19 and 'They Laughed. He Kept Going.' 9,456,991 since 2026-12-03. Only the subject is shared; task, place, turn and ending here are our own.", "urls": []},
+  {"k": "vidiq", "state": "none", "date": "", "what": "Not used. Costs 5 of 24 credits, so it waits for the person's OK.", "urls": []},
+  {"k": "tubebuddy", "state": "saved", "date": "2026-12-24", "what": "Our channel next to similar ones, saved earlier. Not read again today.", "urls": []}
+ ],
+ "candidates": [
+  {"id": "", "title": "Every Fall Cut a Step", "line": "One keeps sliding down an icy hill while the other laughs, until we see that every slide has scraped a step into the ice.", "total": 8.5, "why": "Won. One place, two figures, one action that reads without sound. The falls themselves become the way up, so not giving up is shown and never preached. The viewer can spot the steps before the figures do."},
+  {"id": "", "title": "One More Knock", "line": "Two figures chisel at a stone door; one leaves, and the light behind it was one blow away.", "total": 6.5, "why": "Clear picture, but stopping just before the goal is an old parable and most people guess the end."},
+  {"id": "", "title": "He Only Moved One Stone", "line": "One waits for the river to dry, the other lays one stone a day.", "total": 6, "why": "Good last picture, but it needs days to pass and flowing water, too much for 20 seconds. Near our bridge film."},
+  {"id": "", "title": "The Sled Nobody Pulled", "line": "Two pull a heavy sled, one lets go, and the other finds out how strong the rope made him.", "total": 5.5, "why": "The change is inside him and cannot be seen. Near our boulder film."},
+  {"id": "day:2026-12-28:imaginary-one", "title": "You Were The Imaginary One", "line": "One silent figure stands apart while a group laughs, until it moves.", "total": 4, "why": "Needs a whole group, is not about giving up, has no action in the first picture and would end in a flash of light, which we never do."}
+ ],
+ "choice": {
+  "id": "", "title": "Every Fall Cut a Step", "line": "One keeps sliding down an icy hill while the other laughs, until we see that every slide has scraped a step into the ice.", "type": "motivation",
+  "first_line": "Fall number four. Just quit.",
+  "first_frame": "Persistence is already sliding down a steep blue ice slope on his front, ice chips flying from his heels, straight towards Motivation, who sits comfortably on a crate at the bottom. A warm lamp burns at the top.",
+  "trap": "The ice is too smooth to climb. Each try ends at the bottom, and the friend who gave up after one try keeps count out loud.",
+  "twist": "The scrapes behind him are not damage. Every slide cut an edge into the ice, and now his foot finds one, then the next: his falls have become a staircase.",
+  "last_line": "You were counting falls. I was cutting steps.",
+  "why": "It keeps the person's wish exactly: about 20 seconds, 5 to 6 scenes, two stick figures, one simple idea about not giving up, family friendly. The measure is visible (marks in the ice), the turn grows out of what went wrong, and the last picture turns the first one round: the one who laughed climbs the same steps. To build: the slope needs a place of its own in world.py. The falls are slides, nobody gets hurt. The scores are my own judgement, not measurements."
+ }
+}

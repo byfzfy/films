@@ -1,0 +1,180 @@
+{
+ "idea": "I am the animation director. I see the collision: R and B are both at 'wall hold 3' at 1.2s. R is climbing up, B is climbing up. I must separate them. R is ahead. R will occupy the higher holds (3, 4) while B climbs the lower holds (1, 2) or waits on the ground longer. I will delay B's climb to 1.5s so R is already at the edge/top. B will climb 'wall hold 2' while R moves to 'wall edge' and 'wall top'. This avoids collision and keeps the narrative of R pulling B up from the lower section.",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 6",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.8,
+     "x": 2.7,
+     "y": 0.85
+    },
+    {
+     "at": 0.3,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 7",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.95,
+     "x": 3.15,
+     "y": 0.85
+    },
+    {
+     "at": 1.25,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 8",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.65,
+     "x": 3.6,
+     "y": 0.85
+    },
+    {
+     "at": 1.9,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.8,
+     "x": 3.6,
+     "y": 1.9
+    },
+    {
+     "at": 2.72,
+     "do": "stand",
+     "feels": "relief",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.2,
+     "x": 3.6,
+     "y": 1.9
+    },
+    {
+     "at": 2.94,
+     "do": "offer",
+     "feels": "relief",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 1.065,
+     "x": 3.6,
+     "y": 1.9
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    },
+    {
+     "at": 2.7,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "crouch",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.5,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0,
+     "do": "stand",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.5,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0.729,
+     "do": "stand",
+     "feels": "tired",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 1.771,
+     "x": 4.3,
+     "y": 2.1
+    },
+    {
+     "at": 2.53,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 0.35,
+     "x": 4.3,
+     "y": 2.1
+    },
+    {
+     "at": 3,
+     "do": "stand",
+     "feels": "relief",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "left and camera",
+     "takes": 1.005,
+     "x": 4.3,
+     "y": 2.1
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "R"
+    },
+    {
+     "at": 2.7,
+     "what": "R"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall top",
+  "size": "full",
+  "side": 0,
+  "height": 0.2,
+  "end_size": "full",
+  "end_side": 0,
+  "end_height": 0.2,
+  "lens": 50,
+  "why": "Starts close on R's effort, pulls back as help is offered, holds still at the end to let the image of shared success land.",
+  "x": 4.3,
+  "y": 2.1,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": []
+}

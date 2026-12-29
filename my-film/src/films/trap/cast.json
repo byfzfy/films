@@ -1,0 +1,16 @@
+{
+ "prefix": "trap",
+ "roles": { "ins": ["am_puck", 1.1], "ovr": ["bm_fable", 1.0], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "ovr-think", "role": "ovr", "text": "Wait. Let's think this through."},
+  {"id": "ins-move", "role": "ins", "text": "No time. Move!"},
+  {"id": "ovr-snap", "role": "ovr", "text": "What if it snaps?"},
+  {"id": "ovr-trap", "role": "ovr", "text": "What if it's a trap?"},
+  {"id": "ins-come", "role": "ins", "text": "Come on! Grab it!"},
+  {"id": "ovr-math", "role": "ovr", "text": "Ninety nine percent safe..."},
+  {"id": "ovr-now", "role": "ovr", "text": "Okay. Now!"},
+  {"id": "ins-hold", "role": "ins", "text": "Hold on!"},
+  {"id": "ovr-drop", "role": "ovr", "text": "Wait... what if you drop me?"},
+  {"id": "ins-serious", "role": "ins", "text": "Seriously?"}
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "before": {
+  "frame": { "ok": true, "say": "Yes, when it is drawn as planned: an arm hits, a ball flies at us, the one who lost it stares after it, and another one turns away. The risk is size: ball and eyes must fill the middle, everything else stays small. This picture has to be tested first." },
+  "stop": { "ok": true, "say": "First, a ball is flying at the viewer's face. Second, somebody is being shut out and his friend goes along with it. Third, the voice asks about being picked last, which most people remember from school." },
+  "question": { "ok": true, "say": "Why does the strongest player choose the one nobody wants? It opens at about 0:13 with 'Him.' and is answered at about 0:56. Until then the first question, whether anybody stands by Gold, carries the start, and from 0:21 to 0:44 whether he makes the second shot." },
+  "leave": {
+   "ok": true,
+   "say": "Four places. At 0:04 to 0:09 a lonely boy packs his things. At 0:17 the place in the story changes. At 0:44 the game is won and 16 seconds are left. At 0:50 a memory begins.",
+   "lines": ["s3", "s4", "s6", "s7"],
+   "done": "0:04: the taps and Purple's turning head come within two seconds, so something strange happens before Gold leaves. 0:17: the jersey itself is the cut, and score and clock are readable in the first picture of the final. 0:44: the celebration gets under two seconds, then Gold walks away from it and asks the question that is still open. 0:50: small Purple alone and the group that ignores him are one picture, not two, and the memory lasts only about five seconds."
+  },
+  "needed": { "ok": true, "say": "Yes. The first two lines belong together as question and answer. 'Wait', 'Him' and 'Again' are the three decisions of Purple. The last three lines are the question, the old kindness and the answer. Nothing describes a picture.", "cut": [] },
+  "scene": { "ok": true, "say": "Rejection: the friend is lost. Taps: somebody noticed. Gate: he gives up, and is stopped. Pick: a chance nobody understands. Final: the chance is wasted. Gate again: he could still leave. Steal and drive: Purple could win alone. Taps and pass: he does not. Comeback: Gold wins the second shot. Question: why me. Memory: the reason. Last picture: he belongs." },
+  "payoff": { "ok": true, "say": "The first sentence asks what is worse than being picked last, the last one says 'You picked me first'. Both promises are kept in full: the shot goes in, big and clear, and the reason is shown and not explained. The shot comes in the last third and the reason in the last five seconds." },
+  "again": { "ok": true, "say": "The second time one sees the golden band on Purple's wrist in the first picture and knows why his head turns at the taps. The last knock of the ball runs into the first one, with the opposite meaning. That this makes people watch twice is our hope, not a measurement." }
+ },
+ "after": {
+  "frame": { "ok": true, "say": "0.0 s, seen as a picture: Red's arm strikes across Gold, the ball fills the middle and comes at us, Gold looks worried, Purple with the band stands small at the back. The trouble is there at once." },
+  "second": { "ok": true, "say": "0 to 1 s, seen as pictures: the ball flies past us and at 0.7 s the film cuts to Gold's hurt face. I did not hear the sound or the voice." },
+  "pauses": { "ok": true, "say": "The long gaps without a word are filled with action: packing and leaving 7 to 9.5 s, the second chance 24 to 33 s, the comeback 35 to 44 s. The quietest picture is Red waiting at 10 s, he now acts. I looked at pictures and did not hear the sound." },
+  "confusing": { "ok": true, "say": "Three places were hard to read and are changed: the jersey at 15.7 s, the tying of the band at 51.5 s, and who asks WHY ME? at 48.7 s. Still a little unclear: the camera changes sides at 13.6 s." },
+  "middle": { "ok": true, "say": "19 to 31 s: miss, laugh, time stands still, steal, run, stop in front of the free hoop. Something new happens in every scene of about 1.4 s or less." },
+  "captions": { "ok": true, "say": "Few words, high in the picture, away from the lowest 22 percent. Gold's lines are gold now, WHY ME? at 48.7 s is below Purple's chin. Seen in the finished video. PICKED ANYBODY stood on Purple's eyes for a moment at 48.7 s; it now ends at the cut." },
+  "payoff": { "ok": true, "say": "The shot goes in at 43.7 s, 44.4 s shows the joy on Gold's face, 51.5 to 53 s shows the present, and at 56 s Purple says it. Both questions are answered in pictures." },
+  "loop": { "ok": false, "say": "59.7 s: same camera, same place, and the ball ends between Gold's hands like in the first picture. But the jerseys disappear at the jump, the ball changes its size a little, and by measurement the song stops 366 ms beside the bar. Closing that needs a film of 60.13 s, which is over the minute." }
+ },
+ "weak": [
+  { "n": 1, "state": "left", "why": "4 to 9.5 s: no word on purpose. Gold fetches the ball, taps twice, Purple's head turns, Gold packs and goes to the gate. A word would explain what the picture shows." },
+  { "n": 2, "state": "fixed", "why": "9.5 to 12.9 s: still no word, because the wait for the name is the tension. But Red now opens his arms, points at himself and offers his hand, so the wait has a joke in it." },
+  { "n": 3, "state": "fixed", "why": "10.3 to 11.1 s: this was the still picture. Red's big gesture fills it now." },
+  { "n": 4, "state": "left", "why": "12.9 to 33.1 s: the game is told by action, score board and faces. The next word is AGAIN and it is stronger because nobody spoke before it. Only the laugh and the jersey were repaired here." },
+  { "n": 5, "state": "fixed", "why": "33.1 to 46.6 s: no word was added, the comeback carries itself. The empty picture at 44.4 s after the basket is now Gold's face and his joy." },
+  { "n": 6, "state": "fixed", "why": "48.9 to 53.7 s: no word was added, but the band is now tied in a picture with both children, so the answer can be read without words." },
+  { "n": 7, "state": "fixed", "why": "57 to 59.7 s: the last words stay last. In the silence Gold understands, and the ball now really comes back to him." },
+  { "n": 8, "state": "fixed", "why": "58.8 to 59.7 s: Purple dips, pushes the ball low at 59.3 s and it arrives between Gold's hands, before it only rose in front of his chin." }
+ ],
+ "found": [
+  { "at": 53.0, "what": "Purple's far hand hung in front of the hips like a lump in the memory, also at 53.7 and 55.1 s.", "state": "fixed", "why": "The hand is behind the hip now, only the hand with the band is in front." },
+  { "at": 3.1, "what": "The skin under thick arms was tied to the chest, so hands of Red became blades in many scenes.", "state": "fixed", "why": "Repaired once for the four main people of this film; the shared engine still has the fault." },
+  { "at": 11.5, "what": "Purple's shoulders turn with the legs for 21 ticks while passing Red, by measurement up to 25 degrees.", "state": "left", "why": "In the pictures it reads as a calm walk and the band passes Red's hand at the right moment. A change would move that." },
+  { "at": 44.9, "what": "My first pull-back from the face to the wide picture was so fast that it measured as a jump.", "state": "fixed", "why": "Longer move with motion blur, the check finds 0 problems now." },
+  { "at": 59.3, "what": "The sound of the push came later than the new push.", "state": "fixed", "why": "Moved from 1.03 to 0.94 s of the scene and mixed again. Nobody has listened to it." },
+  { "at": 48.7, "what": "The words PICKED ANYBODY stayed on Purple's eyes for a moment after the cut.", "state": "fixed", "why": "They end at the cut now, seen in a caption picture at 48.7 s." },
+  { "at": 52.2, "what": "Gold's near forearm covered the band while it was tied, and his lower hand looked like a hook.", "state": "fixed", "why": "The near hand is a fist under the wrist, the far hand ties on top." },
+  { "at": 44.0, "what": "The final check heard words nobody says, and once not the word AGAIN. The second is not known, the report gives none. The same video file was checked three times: 24, 25 and 31 of 31 words.", "state": "left", "why": "The last check passed with 31 of 31 on the unchanged film. Most likely the recogniser guesses at the singing in the song, differently each time. A louder AGAIN was tried and taken back, because it only pressed the sound. Nobody has listened." }
+ ],
+ "uses": ["idea-with-a-payoff", "picture-tells-the-hook", "one-short-clear-hook", "hook-makes-a-promise", "answer-comes-last", "keep-the-promise-in-full", "let-it-go-wrong", "thrill-before-teaching"]
+}

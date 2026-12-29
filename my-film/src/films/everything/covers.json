@@ -1,0 +1,62 @@
+{
+ "about": "Five cover ideas, wide only (long video, 1280x720). python -X utf8 studio/covers/make.py everything out/everything-covers [id]",
+ "best": "3-shadow",
+ "why": "Claude's own judgement on the plain scene pictures at about 300 pixels wide (phone size), before the lettering was drawn: no blind ranking and no viewer numbers. It has the largest figures and the only clearly readable faces: he frowns, the shadow smiles down at him. Yellow stands against violet, the red 0 is one clear second point, and lettering and 0 read as one line that fits the title: 100 DAYS, 0. The worn shoes over the bin are in it too. It gives nothing of the ending away, 2-past and 5-before-now do. In 1-zero and 4-broken he is small and his face cannot be seen. All pictures are 960x540 test pictures of the real scenes, enlarged by a third or more; take the same moments from the finished video when it exists.",
+ "items": [
+  {
+   "id": "1-zero",
+   "idea": "The director's idea 1: he holds the worn shoes over the bin under the red zero",
+   "tick": 380,
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/everything/look/now-zero-380-my216ifz.jpg",
+    "crop": [1.15, -80, 36],
+    "shade": [["left", 0.6]],
+    "text": [["LOST", 130, 205, 110, -3, "white"], ["IT ALL?", 130, 205, 240, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "2-past",
+   "idea": "The director's idea 2: his exhausted past self looks up while he runs past",
+   "tick": 15215,
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/everything/look/now-both-15215-my218ukb.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["right", 0.5]],
+    "text": [["THAT WAS", 140, 1020, 395, -3, "white"], ["YOU", 230, 1015, 580, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "3-shadow",
+   "idea": "The director's idea 3: he faces his huge violet shadow, which holds the phone with the zero up to him. Lettering and red 0 read as one line: 100 DAYS, 0",
+   "tick": 12947,
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/everything/look/now-offer-12947-my215yka.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["top", 0.6]],
+    "text": [["100 DAYS", 155, 325, 84, -2, "yellow"]]
+   }
+  },
+  {
+   "id": "4-broken",
+   "idea": "The director's idea 4: the giant golden 100 breaks above him",
+   "tick": 14,
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/everything/look/now-open-14-my217n9i.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.5]],
+    "text": [["GONE?", 150, 735, 615, -3, "red"]]
+   }
+  },
+  {
+   "id": "5-before-now",
+   "idea": "The director's idea 5, as near as the film has it: his past self and his present self in one picture. He does not stand between two selves, the film has no such picture",
+   "tick": 15164,
+   "wide": {
+    "base": "C:/Users/gabri/studio-cache/everything/look/now-both-15164-my2172t8.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["right", 0.5]],
+    "text": [["NOW", 190, 270, 250, -3, "yellow"], ["BEFORE", 170, 1035, 480, -3, "white"]]
+   }
+  }
+ ]
+}

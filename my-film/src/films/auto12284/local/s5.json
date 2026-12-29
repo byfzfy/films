@@ -1,0 +1,193 @@
+{
+ "idea": "Fixed camera blocking to show faces and change perspective every ~1.5s as required. Added 'views' array with close-ups on Red's exertion and Blue's wide-eyed reaction, matching the spoken line timing and the rule about showing who decides and who sees the action.",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "lookup",
+     "feels": "fear",
+     "where": "wall foot",
+     "shift": 0.1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -0.15,
+     "y": 0.15
+    },
+    {
+     "at": 0.5,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 1",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 0.57,
+     "y": 0.85
+    },
+    {
+     "at": 1.08,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 2",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.02,
+     "y": 0.85
+    },
+    {
+     "at": 1.66,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 3",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.47,
+     "y": 0.85
+    },
+    {
+     "at": 2.24,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 4",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 1.92,
+     "y": 0.85
+    },
+    {
+     "at": 2.82,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 5",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.58,
+     "x": 2.37,
+     "y": 0.85
+    },
+    {
+     "at": 3.4,
+     "do": "climb",
+     "feels": "fear",
+     "where": "wall hold 6",
+     "shift": 0.3,
+     "faces": "away",
+     "takes": 0.6,
+     "x": 2.82,
+     "y": 0.85
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "lookdown",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.1,
+     "faces": "left",
+     "takes": 0.16,
+     "x": 0.15,
+     "y": 2
+    },
+    {
+     "at": 0.16,
+     "do": "scared",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.2,
+     "faces": "left",
+     "takes": 0.18,
+     "x": 0.25,
+     "y": 2
+    },
+    {
+     "at": 0.34,
+     "do": "lookdown",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.28,
+     "x": 0.35,
+     "y": 2
+    },
+    {
+     "at": 0.62,
+     "do": "stand",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.18,
+     "x": 0.35,
+     "y": 2
+    },
+    {
+     "at": 1.4,
+     "do": "breathe",
+     "feels": "fear",
+     "where": "wall corner",
+     "shift": 0.3,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 0.35,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "left",
+  "size": "medium",
+  "side": 35,
+  "height": 0.2,
+  "end_size": "medium",
+  "end_side": 35,
+  "end_height": 0.2,
+  "lens": 35,
+  "why": "Fixed camera side to match s4 axis, preventing line crossing. Lowered height to keep heads and necks fully in frame and avoid clipping artifacts.",
+  "x": -1.7,
+  "y": 0,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": [],
+ "views": [
+  {
+   "at": 1.5,
+   "who": "R",
+   "size": "close",
+   "shows": "face and upper torso in profile as he pulls to hold 2 and 3. Shows strain and fear. Side -15, height 0.3, lens 50"
+  },
+  {
+   "at": 2.5,
+   "who": "B",
+   "size": "close",
+   "shows": "face at wall corner, hands lowered, eyes wide, tracking Red. Shows fear turning to focus. Side 30, height 0.3, lens 50"
+  },
+  {
+   "at": 3.5,
+   "who": "R",
+   "size": "medium",
+   "shows": "Red reaches hold 4, chest high. Blue visible in upper right background watching. Side -20, height 0.25, lens 35"
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "items": [
+  {
+   "quote": "A LONG VIDEO, 1920x1080, real 60 pictures a second, about nine minutes.",
+   "where": "everything",
+   "how": "Planned as a wide film of about 9:10 (550 s, an estimate until the voice is recorded); 60 drawn pictures a second belong to the render."
+  },
+  {
+   "quote": "TITLE: I Lost My 100-Day Streak. Did I Lose Everything? Stickman.",
+   "where": "covers",
+   "how": "This is the title of the video, unchanged; Stickman is the style."
+  },
+  {
+   "quote": "The rest of the director's text (daily schedule, website, live view) is in research/daily-studio/BRIEF.md and is NOT part of this film: do not build anything of it.",
+   "where": "everything",
+   "how": "Nothing of it was built."
+  },
+  {
+   "quote": "Read its PLAN.md, script.json, world.py and shots.py first.",
+   "where": "story",
+   "how": "PLAN.md, script.json and shots.py were read, and of world.py the places up to the summit; the rest of world.py (effects and engine parts) is for the scene step."
+  },
+  {
+   "quote": "The golden hero, the violet shadow, the hill, the broken streetlamp, the bin, the bedroom, the worn shoes with tape and the summit are the same ones here: take over how they look, how they are built and which hand and side they use, as your own copy in the new folder.",
+   "where": "scenes",
+   "how": "brief.md keeps their look, the shoes in the right hand, the phone in the left and running to the right; the copies are made in the scene step."
+  },
+  {
+   "quote": "Never change a file of the Short.",
+   "where": "everything",
+   "how": "Its files were only read."
+  },
+  {
+   "quote": "here every place gets a life of its own, and at least six places are new.",
+   "where": "story",
+   "how": "Seven new places: kitchen, bus stop, stairwell, canal path in frost, parcel depot, tunnel and the bench on the summit."
+  },
+  {
+   "quote": "NO MUSIC in this film: narration, licensed sound effects and quiet background sound only.",
+   "where": "sound",
+   "how": "Kept, except for the two moments of the director's later wish (last entry)."
+  },
+  {
+   "quote": "5. TODAY'S NINE-MINUTE STICKMAN FILM",
+   "where": "background",
+   "how": "Heading of the order."
+  },
+  {
+   "quote": "- Approximately 9 minutes.",
+   "where": "story",
+   "how": "550 seconds planned, each part with its own window in script.json."
+  },
+  {
+   "quote": "- 1920x1080 widescreen.\n- Genuine 60 FPS.",
+   "where": "scenes",
+   "how": "All shots are planned wide; the scene step sets wide in render.json."
+  },
+  {
+   "quote": "- Premium fully animated 3D Stickman.",
+   "where": "scenes",
+   "how": "All figures come from the 3D stickman engine."
+  },
+  {
+   "quote": "- Cinematic emotional storytelling.",
+   "where": "story",
+   "how": "One figure, one number that takes his room, one shadow and one person who moves over for him."
+  },
+  {
+   "quote": "- Golden protagonist.\n- Dark violet shadow representing self-doubt.",
+   "where": "story",
+   "how": "Both as in the Short; the shadow is as tall as he believes it."
+  },
+  {
+   "quote": "Use the established protagonist, environments and visual identity from the Short.",
+   "where": "scenes",
+   "how": "Bedroom, friends' room, wet road, hill, lamp and summit come back."
+  },
+  {
+   "quote": "Create additional locations, interactions, challenges and emotional developments.",
+   "where": "story",
+   "how": "New: seven places, the runner who gives him her tape, the number that grows in his room, and the shadow that begins to guard the number."
+  },
+  {
+   "quote": "0:00–0:30 — THE FAILURE",
+   "where": "story",
+   "how": "0 to 29 s, lines s1 to s3."
+  },
+  {
+   "quote": "A massive golden 100-day streak counter shatters into zero.",
+   "where": "scenes",
+   "how": "It is already breaking in the first picture and slams down as a red 0 at about 9.5 s."
+  },
+  {
+   "quote": "The protagonist stands beside a trash bin holding his worn running shoes.",
+   "where": "scenes",
+   "how": "First picture: small under the number, shoes over the bin."
+  },
+  {
+   "quote": "His violet shadow watches him.",
+   "where": "scenes",
+   "how": "It stands behind him from the first picture and smiles at about 22 s."
+  },
+  {
+   "quote": "Yesterday, you could run all the way up that hill. This morning, a number on your phone convinced you that you couldn't.",
+   "where": "story",
+   "how": "Word for word the first spoken line, s1."
+  },
+  {
+   "quote": "Immediately establish curiosity and emotional stakes.",
+   "where": "story",
+   "how": "A contradiction in the first ten seconds, and a hand that stays open over the bin when we leave it."
+  },
+  {
+   "quote": "0:30–1:35 — THE BEGINNING",
+   "where": "story",
+   "how": "29 to 113 s, about twenty seconds longer than asked, because the rule of the app and the bus are needed later."
+  },
+  {
+   "quote": "Show his ordinary life before he started running.",
+   "where": "story",
+   "how": "The shoes stay seven months in their box, the kitchen, the bus he misses."
+  },
+  {
+   "quote": "He lacks confidence and struggles to follow through on promises to himself.",
+   "where": "story",
+   "how": "A guitar, nine pages of Spanish, a diet until lunch, and a promise he has made a thousand times."
+  },
+  {
+   "quote": "He decides to run up a steep hill.",
+   "where": "story",
+   "how": "At the bus stop he gets up from the bench of the shadow, line s8."
+  },
+  {
+   "quote": "He barely reaches the halfway point before collapsing beside a broken streetlamp.",
+   "where": "story",
+   "how": "77 s, with the same camera as Day 1 in the Short."
+  },
+  {
+   "quote": "He promises himself he will return tomorrow.",
+   "where": "story",
+   "how": "He lifts a finger to the lamp and promises it tomorrow; line s50 comes back to it."
+  },
+  {
+   "quote": "1:35–2:45 — THE FIRST IMPROVEMENT",
+   "where": "story",
+   "how": "113 to 180 s, lines s13 to s18."
+  },
+  {
+   "quote": "Show his difficult early mornings.",
+   "where": "scenes",
+   "how": "The foot that goes back into bed, and the stairs he has to go down backwards."
+  },
+  {
+   "quote": "Rain, cold weather, hesitation and small improvements.",
+   "where": "story",
+   "how": "Rain on Day 2, stairs on Day 4, frost on Day 9, and at the lamp he first lies, then kneels, then stands."
+  },
+  {
+   "quote": "Someone effortlessly runs past him.",
+   "where": "story",
+   "how": "The runner with the white braid, who becomes important later."
+  },
+  {
+   "quote": "He feels embarrassed but continues.",
+   "where": "story",
+   "how": "He pretends to tie a shoe that is tied, then he goes on."
+  },
+  {
+   "quote": "One morning, he passes the broken streetlamp without realizing it.",
+   "where": "scenes",
+   "how": "157 s: the camera stays at the lamp and he runs out of the picture, looking at a bird."
+  },
+  {
+   "quote": "Let the audience notice his improvement before he does.",
+   "where": "story",
+   "how": "About ten seconds pass before the voice says it, and he himself only understands it at the bin (s46)."
+  },
+  {
+   "quote": "2:45–3:55 — THE TEMPTATION",
+   "where": "story",
+   "how": "180 to 288 s, longer than asked, because the broken shoe, the missing runner and the growing number happen here."
+  },
+  {
+   "quote": "His friends invite him to play games.",
+   "where": "story",
+   "how": "Lines s19 to s21."
+  },
+  {
+   "quote": "His violet shadow offers him distractions.",
+   "where": "story",
+   "how": "The controller over the sofa, the blanket at the door, the umbrella over the broken shoe."
+  },
+  {
+   "quote": "He learns how to balance his responsibilities, training, friendships and recovery.",
+   "where": "story",
+   "how": "He stays two hours and leaves in time, works in the parcel depot, sleeps, and on some mornings only walks and stretches."
+  },
+  {
+   "quote": "Gradually, the streak counter becomes increasingly important to him.",
+   "where": "story",
+   "how": "The number is a thing in his room that gets bigger; he checks it at work, at dinner and at night, and stops visiting his friends."
+  },
+  {
+   "quote": "3:55–5:00 — THE ACHIEVEMENT",
+   "where": "story",
+   "how": "288 to 335 s, lines s33 to s37."
+  },
+  {
+   "quote": "He finally reaches Day 100.",
+   "where": "story",
+   "how": "Line s33."
+  },
+  {
+   "quote": "Create a beautiful cinematic sunrise sequence.",
+   "where": "scenes",
+   "how": "296 to 305 s, first with wind only and no words."
+  },
+  {
+   "quote": "The city stretches beneath him.",
+   "where": "scenes",
+   "how": "The camera rises over the edge and the gold runs over the windows toward us."
+  },
+  {
+   "quote": "However, he spends the entire moment looking at his phone instead of enjoying what he accomplished.",
+   "where": "story",
+   "how": "The camera goes round him and shows that he looks into the phone; he also misses the place somebody makes for him on the bench."
+  },
+  {
+   "quote": "5:00–6:05 — EVERYTHING FALLS APART",
+   "where": "story",
+   "how": "335 to 385 s, lines s38 to s42."
+  },
+  {
+   "quote": "After a tiring week, he sleeps through his alarm.",
+   "where": "story",
+   "how": "The bright number kept him awake all week, so the thing he guards makes him miss it."
+  },
+  {
+   "quote": "His streak resets.",
+   "where": "scenes",
+   "how": "361 s: 100 becomes 0 on the phone, without any sound."
+  },
+  {
+   "quote": "Everything becomes cold and desaturated.",
+   "where": "scenes",
+   "how": "The colour drains out of the room from the phone outward."
+  },
+  {
+   "quote": "The shadow grows taller.",
+   "where": "scenes",
+   "how": "It gets up until it has to bend its neck under the ceiling."
+  },
+  {
+   "quote": "You have to start all over.",
+   "where": "story",
+   "how": "Word for word, line s40, spoken for the shadow."
+  },
+  {
+   "quote": "He believes everything was pointless.",
+   "where": "story",
+   "how": "Line s41, and a whole grey day in which he does not move."
+  },
+  {
+   "quote": "Return to the opening trash-bin scene.",
+   "where": "scenes",
+   "how": "383 s: the first picture again from the other side, this time without its sound."
+  },
+  {
+   "quote": "6:05–7:05 — THE DECISION",
+   "where": "story",
+   "how": "385 to 452 s, lines s43 to s49."
+  },
+  {
+   "quote": "He notices the worn tape on his running shoes.",
+   "where": "story",
+   "how": "Line s43; his own thumbprint is still in the tape."
+  },
+  {
+   "quote": "He remembers the first morning.",
+   "where": "scenes",
+   "how": "The stairs, the rain and the lamp come back at 400 to 417 s, one breath each."
+  },
+  {
+   "quote": "The rain.\nThe hill.\nThe failures.\nThe quiet improvements nobody witnessed.",
+   "where": "scenes",
+   "how": "All four are shown as pictures; the last one is the lamp he passed, now seen from his side."
+  },
+  {
+   "quote": "He realizes he still has a choice.",
+   "where": "story",
+   "how": "The runner was gone nine mornings and simply ran again; his hand closes round the shoes."
+  },
+  {
+   "quote": "He puts his phone down.",
+   "where": "story",
+   "how": "Line s48: he lays it face down and the red 0 goes out."
+  },
+  {
+   "quote": "He ties his shoes.",
+   "where": "scenes",
+   "how": "445 s, before dawn, as the only answer to the last sentence of the shadow."
+  },
+  {
+   "quote": "7:05–8:20 — THE COMEBACK",
+   "where": "story",
+   "how": "452 to 516 s, about ten seconds shorter than asked, almost without words."
+  },
+  {
+   "quote": "Create an extraordinary cinematic aura sequence.",
+   "where": "scenes",
+   "how": "Fourteen planned pictures in brief.md, each with something new."
+  },
+  {
+   "quote": "Golden reflections.\nControlled breathing.\nSlow-motion rain.\nPowerful running mechanics.",
+   "where": "scenes",
+   "how": "Lamps catch fire in the wet street, breath in for three steps and out for three, rain bends round him, long even strides."
+  },
+  {
+   "quote": "Atmospheric lighting.\nDynamic tracking shots.\nGround-level camera movement.\nWater displacement.\nGolden energy and particles.",
+   "where": "scenes",
+   "how": "Street, tunnel and hill each have their own light; the first step throws a ring of water with gold in every drop."
+  },
+  {
+   "quote": "His violet shadow struggles to keep up.",
+   "where": "scenes",
+   "how": "It slips out of the house after him and leans on the tunnel wall, smaller."
+  },
+  {
+   "quote": "He reaches the same broken streetlamp.",
+   "where": "scenes",
+   "how": "500 s, with the same camera as Day 1."
+  },
+  {
+   "quote": "Show a translucent memory of his exhausted past self.",
+   "where": "scenes",
+   "how": "It lies beside the lamp and still lifts the finger with which he promised tomorrow."
+  },
+  {
+   "quote": "His current self effortlessly runs past him.",
+   "where": "scenes",
+   "how": "504 to 508 s, for a moment both in one picture."
+  },
+  {
+   "quote": "The audience understands everything he developed remains.",
+   "where": "story",
+   "how": "Shown by the picture; the only line, s50, speaks of the promise and explains nothing."
+  },
+  {
+   "quote": "8:20–9:00 — THE PAYOFF",
+   "where": "story",
+   "how": "516 to 550 s, lines s51 and s52."
+  },
+  {
+   "quote": "He reaches the summit.",
+   "where": "scenes",
+   "how": "The same camera as on Day 100."
+  },
+  {
+   "quote": "His phone displays DAY 1.",
+   "where": "scenes",
+   "how": "525 s, small and gold; he was up before seven, so the app counts it."
+  },
+  {
+   "quote": "This time, he puts the phone into his pocket.",
+   "where": "scenes",
+   "how": "529 s; he gets a running belt with a real pocket for it."
+  },
+  {
+   "quote": "He watches the sunrise.",
+   "where": "scenes",
+   "how": "He sits on the bench, in the place that is made free for him again."
+  },
+  {
+   "quote": "His shadow sits quietly beside him.",
+   "where": "scenes",
+   "how": "It arrives small and out of breath and sits down in the grass on his other side."
+  },
+  {
+   "quote": "Your streak started over. You didn't.",
+   "where": "story",
+   "how": "Word for word, s51 and s52, with a pause between them."
+  },
+  {
+   "quote": "End on the beautiful view he missed the first time.",
+   "where": "scenes",
+   "how": "The camera rises over the backs until only the city in gold is left."
+  },
+  {
+   "quote": "No unnecessary motivational lecture.\nNo repetitive filler.\nNo artificial extension just to reach nine minutes.",
+   "where": "story",
+   "how": "No line says the lesson, repeated pictures always change something, and brief.md names what goes first if time is short."
+  },
+  {
+   "quote": "Improve this structure creatively wherever necessary.",
+   "where": "story",
+   "how": "Added: the number that takes his room, the shadow that changes sides, the runner with the tape and the free place on the bench."
+  },
+  {
+   "quote": "6. PROFESSIONAL ANIMATION QUALITY",
+   "where": "background",
+   "how": "Heading; its points follow."
+  },
+  {
+   "quote": "- Fully modeled environments.\n- Genuine spatial depth.\n- Detailed backgrounds.",
+   "where": "scenes",
+   "how": "Every place in brief.md is a modelled 3D place with a near, a middle and a far layer."
+  },
+  {
+   "quote": "- Professional character rigs.\n- Natural movement.\n- Accurate foot planting.\n- Weight transfer.\n- Anticipation and follow-through.",
+   "where": "scenes",
+   "how": "Rules for the scene step, checked with the movement check and on picture strips."
+  },
+  {
+   "quote": "- Physical object interaction.\n- Emotional body language.",
+   "where": "scenes",
+   "how": "Shoes, tape, laces, parcels, blanket, phone and bench are all really handled, and the feelings are shown by the body."
+  },
+  {
+   "quote": "- Dynamic shadows.\n- Cinematic lighting.\n- Atmospheric perspective.\n- Environmental animation.\n- Reflections.\n- Motion blur.",
+   "where": "scenes",
+   "how": "Each new place has a list of what moves in it; wet road, tunnel tiles and phone glass carry the reflections."
+  },
+  {
+   "quote": "- Consistent character proportions.",
+   "where": "scenes",
+   "how": "The figures of the Short keep their measures; only the shadow changes size, and always for a reason."
+  },
+  {
+   "quote": "Avoid sliding characters, frozen frames, empty backgrounds, stiff movements and repetitive animation cycles.",
+   "where": "scenes",
+   "how": "Checked in the scene and checking steps; the repeated mornings at the lamp each have another pose."
+  },
+  {
+   "quote": "Make every environment feel alive.",
+   "where": "scenes",
+   "how": "A dripping tap, a moth, ducks, a conveyor belt, a train above the tunnel and so on, listed in brief.md."
+  },
+  {
+   "quote": "Develop stronger permanent editing skills.",
+   "where": "everything",
+   "how": "Belongs to the editing step, which may save a lesson only when it is proven."
+  },
+  {
+   "quote": "- Cutting on action.\n- Match cuts.\n- J-cuts and L-cuts.\n- Reaction shots.\n- Visual callbacks.\n- Motivated transitions.",
+   "where": "scenes",
+   "how": "brief.md names the second at which each of them is used."
+  },
+  {
+   "quote": "- Speed ramps.\n- Cinematic montages.\n- Dynamic camera tracking.\n- Camera orbits.\n- Dolly movements.\n- Rack focus.\n- Foreground transitions.",
+   "where": "scenes",
+   "how": "All planned, for example the week in five cuts at 340 s, the orbit at 473 s and the door that wipes the picture at 127 s."
+  },
+  {
+   "quote": "- Low-angle hero shots.\n- Emotional close-ups.\n- Cinematic color grading.\n- Rhythmic editing.\n- Continuity editing.\n- Seamless scene transitions.",
+   "where": "scenes",
+   "how": "Low shots only in the comeback, near pictures for tape and laces, and a colour plan for the whole film in brief.md."
+  },
+  {
+   "quote": "Perform a dedicated editing pass after animation.",
+   "where": "scenes",
+   "how": "The editing step comes after the scenes."
+  },
+  {
+   "quote": "Every cut should have a purpose.",
+   "where": "scenes",
+   "how": "The shot table gives a reason for the camera and the cut in most rows; the scene step has to name one for every shot."
+  },
+  {
+   "quote": "Remove unnecessary pauses while preserving emotional moments.",
+   "where": "story",
+   "how": "The long silences are chosen on purpose: the lamp, the sunrise, the zero, the bin and the comeback."
+  },
+  {
+   "quote": "Never allow accidental black frames between scenes.",
+   "where": "scenes",
+   "how": "No black picture is planned; the dark bedroom at 433 s keeps the light of the window."
+  },
+  {
+   "quote": "Review the finished moving footage at normal speed.",
+   "where": "everything",
+   "how": "Belongs to the checking step; no picture exists yet."
+  },
+  {
+   "quote": "Use our best established local voice system.",
+   "where": "sound",
+   "how": "Our own narrator; brief.md says why this long story must be recorded in four parts."
+  },
+  {
+   "quote": "The narrator must sound expressive, believable and emotionally engaged.",
+   "where": "sound",
+   "how": "Every line has a mood from director.json, and the style note asks for a quiet talk to one friend."
+  },
+  {
+   "quote": "- Pronunciation\n- Emotional delivery\n- Natural breathing\n- Pacing\n- Dramatic pauses\n- Emphasis",
+   "where": "sound",
+   "how": "Numbers are written as spoken, sentences are short, and voice_times holds the wanted pauses."
+  },
+  {
+   "quote": "- Character distinction\n- Dialogue timing\n- Audio clarity",
+   "where": "sound",
+   "how": "The eight lines of the shadow are marked and spoken low and close to a whisper by the same narrator; it has no second voice."
+  },
+  {
+   "quote": "Generate alternative takes for important lines.\n\nSelect the strongest delivery.",
+   "where": "sound",
+   "how": "script.json lists the seven lines that deserve more takes."
+  },
+  {
+   "quote": "Check for robotic speech, awkward pronunciation, clipping, repetition and unnatural silence.",
+   "where": "sound",
+   "how": "Belongs to the voice step."
+  },
+  {
+   "quote": "Use licensed sound effects and environmental ambience.",
+   "where": "sound",
+   "how": "Every place has its own quiet background in brief.md; only licensed recordings are used."
+  },
+  {
+   "quote": "For Stickman projects with my uploaded music, analyze the actual recording and synchronize movements, cuts and impacts with measured beats.",
+   "where": "background",
+   "how": "Does not concern this film, which has no music."
+  },
+  {
+   "quote": "Keep narration understandable.",
+   "where": "sound",
+   "how": "Short sentences with everyday words and room around them."
+  },
+  {
+   "quote": "Today's existing Short must retain its selected CRUSH TEKK track.",
+   "where": "everything",
+   "how": "The Short was not touched."
+  },
+  {
+   "quote": "For the long-form version, use narration, licensed sound effects and ambience unless I specifically select music for it.",
+   "where": "sound",
+   "how": "The director selected music for two moments (last entry); the rest has none."
+  },
+  {
+   "quote": "Never download or generate replacement music.",
+   "where": "sound",
+   "how": "No music is made or loaded."
+  },
+  {
+   "quote": "Treat thumbnails as an essential part of production.\n\nCreate at least five internal thumbnail concepts for each video.",
+   "where": "covers",
+   "how": "The five ideas stand in brief.md, the cover step makes the pictures."
+  },
+  {
+   "quote": "- Mobile readability.\n- Emotional impact.\n- Curiosity.\n- Contrast.\n- Character expressions.\n- Composition.\n- Lighting.\n- Clear focal point.\n- Relationship with the title.\n- Accuracy to the story.",
+   "where": "covers",
+   "how": "The list by which the cover step compares the five."
+  },
+  {
+   "quote": "Use actual original production assets.",
+   "where": "covers",
+   "how": "The covers are made from our own figures and places."
+  },
+  {
+   "quote": "1. Golden stickman holding worn shoes beneath a shattered red zero.",
+   "where": "covers",
+   "how": "Idea 1; the scene exists at about 10 s."
+  },
+  {
+   "quote": "2. His exhausted past self watching his powerful present self run past.",
+   "where": "covers",
+   "how": "Idea 2; the scene exists at 504 s, but it gives the ending away."
+  },
+  {
+   "quote": "3. Golden protagonist facing his enormous violet shadow.",
+   "where": "covers",
+   "how": "Idea 3; the scene exists at 366 s."
+  },
+  {
+   "quote": "4. A giant broken 100-day counter above the defeated protagonist.",
+   "where": "covers",
+   "how": "Idea 4; it is the first picture."
+  },
+  {
+   "quote": "5. The protagonist standing between his past and present transformation.",
+   "where": "covers",
+   "how": "Idea 5; it needs a picture of its own."
+  },
+  {
+   "quote": "Choose the strongest design after comparing them at phone size.",
+   "where": "covers",
+   "how": "Decided on real pictures later; on paper 1 or 4 leads."
+  },
+  {
+   "quote": "Avoid excessive text, clutter and misleading clickbait.",
+   "where": "covers",
+   "how": "The title is answered honestly by the film."
+  },
+  {
+   "quote": "Deliver a professional 1280x720 long-form thumbnail and a vertical cover for the Short.",
+   "where": "covers",
+   "how": "The wide cover belongs to this film; the upright one belongs to the production of the Short."
+  },
+  {
+   "quote": "11. STRICT QUALITY CONTROL",
+   "where": "background",
+   "how": "Heading; its points follow."
+  },
+  {
+   "quote": "Review the actual exported video.",
+   "where": "everything",
+   "how": "Belongs to the checking step at the end."
+  },
+  {
+   "quote": "- Opening quality.\n- Story consistency.\n- Emotional engagement.",
+   "where": "story",
+   "how": "Checked on paper with five openings, the timeline inside the story and the stranger test; the real check needs the video."
+  },
+  {
+   "quote": "- Voice quality.\n- Audio synchronization.",
+   "where": "sound",
+   "how": "Checked after recording and mixing."
+  },
+  {
+   "quote": "- Character movement.\n- Camera movement.\n- Background detail.\n- Animation fluidity.\n- Lighting.\n- Editing.\n- Black frames.\n- Frozen frames.\n- Clipping.\n- Floating characters.\n- Weak transitions.",
+   "where": "scenes",
+   "how": "The checklist for the pictures in the scene and checking steps."
+  },
+  {
+   "quote": "- Caption readability.",
+   "where": "captions",
+   "how": "Captions follow the spoken words; the lines are short enough for one or two rows."
+  },
+  {
+   "quote": "- Thumbnail quality.\n- Export resolution and frame rate.",
+   "where": "everything",
+   "how": "Checked at the end on the finished files."
+  },
+  {
+   "quote": "Have an independent reviewer identify the five weakest moments with timestamps.\n\nExplain why they are weak.",
+   "where": "everything",
+   "how": "Done on the finished preview by somebody who did not make it."
+  },
+  {
+   "quote": "Fix meaningful problems.\n\nRerender affected scenes.\n\nVerify improvements.",
+   "where": "everything",
+   "how": "Belongs to the correction step."
+  },
+  {
+   "quote": "Never claim footage was watched or audio was heard unless it actually was.",
+   "where": "everything",
+   "how": "brief.md says that no video was watched and no page opened for this step, and that all times are estimates."
+  },
+  {
+   "quote": "- Never fabricate analytics or quality reviews.",
+   "where": "everything",
+   "how": "The scores in hooks.json are called Claude's own judgement."
+  },
+  {
+   "quote": "- Never sacrifice quality simply to finish faster.",
+   "where": "everything",
+   "how": "What still has to be built is listed instead of being left out."
+  },
+  {
+   "quote": "- Preserve Normal, Roblox and Stickman as separate animation styles.",
+   "where": "everything",
+   "how": "Only the stickman engine is planned, no drawn people and no block people."
+  },
+  {
+   "quote": "- No automatic YouTube uploads.",
+   "where": "everything",
+   "how": "Nothing is uploaded; only the person can do that."
+  },
+  {
+   "quote": "at some parts i want u to add  some music that i have uploaded before aura moment and motivation moment",
+   "where": "sound",
+   "how": "Done on 2026-12-24: two songs from the director's own library lie in sound.json under \"music\", as a list of two moments: BLUFF from scene lampa to nobird (the drop is his step past the lamp in past1) and ETERNITY from porch to rise (drops on the first step in burst, on old and on swing). Everywhere else the film has no music. Nobody takes them out or changes them; when a scene of these moments changes its length, the drops have to stay on those pictures."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "blender": "studio/blender/zzstylenormal/film.py",
+ "composition": "Test-Short",
+ "plate": "",
+ "public": [],
+ "audio": "",
+ "overlay": [
+  "src/studio"
+ ],
+ "deliver": ""
+}

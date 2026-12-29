@@ -1,0 +1,12 @@
+[
+ {"scene": "over", "at": 0.0, "kind": "loss", "who": "Gold", "what": "Gold hangs alone on the bent pipe, seen from below, while Blue runs away above him", "big": 2},
+ {"scene": "mem2", "at": 0.0, "kind": "reveal", "who": "Purple", "what": "the memory: Gold lies on the track with his hand up and Purple runs past it", "big": 2},
+ {"scene": "stop", "at": 0.375, "kind": "decision", "who": "Purple", "what": "Purple's foot stops a few centimetres before the finish line", "big": 2},
+ {"scene": "turn", "at": 0.0, "kind": "turn", "who": "Purple", "what": "Purple swings round, away from the finish and back to Gold", "big": 3},
+ {"scene": "tear", "at": 0.375, "kind": "hit", "who": "Gold", "what": "the pipe tears out of the metal", "big": 1},
+ {"scene": "catch", "at": 0.0, "kind": "sacrifice", "who": "Purple", "what": "Purple's hand is closed round Gold's wrist, he has him; the weight follows 0.375 s later", "big": 2},
+ {"scene": "up", "at": 0.375, "kind": "calm", "who": "Gold and Purple", "what": "Purple falls back on the plate, Gold is up", "big": 1},
+ {"scene": "offer", "at": 0.0, "kind": "calm", "who": "Purple", "what": "the song turns quiet and Purple stands before Gold to hold out his hand", "big": 2},
+ {"scene": "offer", "at": 0.75, "kind": "reunion", "who": "Gold", "what": "Gold lays his hand into Purple's open hand", "big": 1},
+ {"scene": "lock", "at": 0.0, "kind": "reunion", "who": "Gold and Purple", "what": "the two hands hold each other, close up: the first picture again, but this grip stays closed", "big": 2}
+]

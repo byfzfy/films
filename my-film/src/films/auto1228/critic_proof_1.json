@@ -1,0 +1,54 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, the friend's arm hung down in front of the lifted leg, so hand, knee and boot were one lump under the hips, and the words lay on the back. Now the near arm reaches forward and bent, the lifted knee and the boot on the step stand free against the ice, and the words YOU CLIMBED THEM are up in the sky. A stranger reads it at once as a first step up. The pose with the boot on the step is still held for about half a second."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, the first picture showed four open holes with bright treads like a finished staircase. Now the camera is close on the sliding body beside the ice, and only two small bright notches are seen under the feet, so the stairs are not given away. In the fifth fall from 6.5 to 7.0 s the holes are also only notches, and from 11.5 to 12.5 s only one edge is seen, so the whole row appears for the first time at 12.6 s. The price: the lamp, which is the goal, is no longer in the opening, in the very first picture the near hand is cut off by the right edge, and the loose block seems to grow out of the hip."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "The camera is a little nearer and both bodies are larger, but the empty snow still fills the lower third. From about 8.4 s the friend stretches out one arm over the blue figure and holds it, slightly downwards, which reads as pointing; the forearm no longer covers the head at 9.2 to 9.5 s. The slap on the knee does not read: the hand goes up at 7.8 s, sinks, and rests above the lap at 8.0 s like folded hands. The blue figure lies in the same flat pose as before, its head is cut by the right edge at 8.8 to 9.0 s, and there are still more than two seconds without a word, and the pointing pose is held almost without movement from about 8.5 to 9.6 s, across the cut."
+  },
+  {
+   "n": 4,
+   "result": "same",
+   "say": "Only the number 5 is different: it comes a moment after the word, is large for about a tenth of a second and stays yellow until about 13.1 s. The new word STEPS is still white and small in the upper left corner. The blue figure does practically the same as before: it gets up from the crouch, lets the near arm hang and stands with bent knees at the lowest hole, without a visible look up to the lamp. A stranger who watches the figure would not notice a difference."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, the blue figure stood at the upper edge in a half step with a bent knee and running arms and did not move. Now it stands upright on straight legs beside the lamp with one arm raised, and the forearm swings from side to side until the last picture, so it greets the friend who climbs up. The pale cap on the hip can no longer be seen at this size. The figure is small and the wave is a small movement, but the raised arm is clear against the sky."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "look",
+   "who": "M",
+   "at": 9.6,
+   "code": "VZM",
+   "elbows": "In the first picture the near arm points forward and is nearly straight. In the second the elbow sinks beside the ribs with the forearm level, in the third it goes back behind the body, and in the last two the upper arm runs down behind the back. The bend stays on the same side the whole time and does not flip.",
+   "hands": "The near hand is drawn back from pointing, passes in front of the belly and the hip and goes behind the body to the crate. It keeps its round shape and no longer crosses the head. In the last two pictures it is at the left edge or outside the row, so whether it rests exactly on the crate is not seen. The far fist lies above the thigh and then goes out of sight behind the body.",
+   "legs": "The friend stays seated with the knees bent forward over the edge of the crate. While the upper body leans back, the lower legs move forward a little, without a jump. The feet are hidden behind the blue figure.",
+   "verdict": "right"
+  },
+  {
+   "scene": "steps",
+   "who": "Y",
+   "at": 13.3,
+   "code": "VDG",
+   "elbows": "In the first five pictures the near arm hangs almost straight beside the body. From the sixth to the ninth it is bent with the hand raised in front, and the elbow points down and back as it should. In the tenth the bent arm lies across the hip and melts together with the lifted leg. The elbow itself does not bend to the wrong side.",
+   "hands": "The near hand hangs down while the near leg is lifted and is up in front while the far leg lifts, so arms and legs go against each other correctly. In the tenth picture the hand can no longer be told apart from the knee and the foot at the hip. The far hand is mostly hidden behind the chest.",
+   "legs": "The far foot stays on the ground while it carries the body. But in the first three pictures the lifted near leg is not readable: it is hidden behind the hanging arm, only a small piece with loose black lines sticks out to the right of the forearm, and the figure looks as if it had one leg. In the fourth and fifth picture the leg comes out again and stands in the hole. In the tenth picture, about 14.2 s, the near leg is folded into a lump at hip height with a loose dark loop of outline beside it.",
+   "verdict": "wrong",
+   "fix": "Mainly at 13.3 to 13.6 s, and for the short moment at about 14.2 s, keep the lifted near leg apart from the near arm: swing the near arm further back behind the hip or turn the camera more to the side, so that thigh, knee and boot are seen beside the body, and remove the loose black lines at the knee. The later step from about 15.2 to 15.4 s, which was repaired and where thigh, knee and boot are now visible, can be the model."
+  }
+ ],
+ "say": "Four of the five moments are better, above all the last step of the friend and the hidden staircase at the start, while the wait after the fifth fall is only partly solved; the discovery on the turn at 12.6 s looks almost as before, and the first steps of the blue figure still have a near leg that disappears behind the arm."
+}

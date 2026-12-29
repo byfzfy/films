@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Trust",
+  "from": 0,
+  "to": 6,
+  "key": false
+ },
+ {
+  "text": "me,",
+  "from": 6,
+  "to": 16,
+  "key": false
+ },
+ {
+  "text": "we",
+  "from": 19,
+  "to": 22,
+  "key": false
+ },
+ {
+  "text": "go",
+  "from": 22,
+  "to": 27,
+  "key": false
+ },
+ {
+  "text": "tonight.",
+  "from": 27,
+  "to": 37,
+  "key": true
+ }
+]

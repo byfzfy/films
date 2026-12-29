@@ -1,0 +1,114 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, his body was milky and see-through with hard yellow patches. Now body, arms, legs and glove are solid with a full outline in every picture of both scenes, and the light shaft lies behind him. The cuts before (256 s) and after (262 s) are fine. Small new flaw: at the start of the close picture the dark pencil lies lower and passes behind the caption THE CURRENT HAS, so it is hard to see until it drifts up to the glove."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Juno is now in the picture twice, large in front at about 297-298 s and with him in one wide picture at about 301-303 s, so the swimming has a goal, and he no longer turns round to the left. Still weak: on the screen the space between his hand and Juno looks wider in the second picture than in the first, so it does not read as coming closer; within the second picture it shrinks only a little. His stretched pose still repeats between these shots. The cuts to the closing hole and the hat are unchanged and fine."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "Before, his hand left hers on the words LET GO OF and hers dropped empty. Now the two hands stay closed and glowing between the chests through the line and into the next scene, with no jump at the cut. The embrace is weaker than before: his other arm round her back cannot be made out, only a thin dark piece near her shoulder, so they stand close with a gap between them."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "Juno's arms now lie ahead of her head with low elbows instead of folding over her back. A new shot shows her getting on hands and knees, turning and looking into the hole, so it is clear why she is there in the close shot. The grey breath patches are gone. Still not perfect: right after she kneels at the edge the wide picture of the hole shows no trace of her, and her near forearm and elbow sink a little into the ice, the outline is missing below them."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "The fall is now a closer picture of Juno: the crack reaches her feet, the hole opens, she drops until only the hat shows, and the notebook lands on the edge. Before, she was a small splash at the right side. The next shot starts with him already running, and the notebook lies at the hole there too. The cut from the wide picture keeps her pose."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "juno",
+   "who": "JK",
+   "at": 44.3,
+   "code": "HHM",
+   "elbows": "near elbow folds up to the hat and opens again on the same side, far arm stays nearly straight",
+   "hands": "far hand stays at the edge of the notebook while the near hand fetches the pencil from the hat, the book no longer hovers",
+   "legs": "sitting still on the stool, right",
+   "verdict": "right"
+  },
+  {
+   "scene": "hides",
+   "who": "YK",
+   "at": 86.6,
+   "code": "FPY",
+   "elbows": "the elbow of the hiding arm stays outside the body beside the ribs in every picture, the bend no longer changes its side",
+   "hands": "the fist goes from the belly past the outside of the hip and then behind the back, step by step and not through the body",
+   "legs": "straight and apart, feet stay in place",
+   "verdict": "right"
+  },
+  {
+   "scene": "hides",
+   "who": "JK",
+   "at": 87.6,
+   "code": "RWZ",
+   "elbows": "bent backwards and outwards beside the body while she turns, no wrong bend seen",
+   "hands": "the closed notebook at her side is open in front of her about a tenth of a second later; her back covers both hands at that moment, so the change of grip is not seen. Afterwards one hand is at the book and one writes",
+   "legs": "she steps round with the turn, legs cross and open naturally",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "ache",
+   "who": "Y",
+   "at": 193.2,
+   "code": "BLF",
+   "elbows": "the elbow of the gloved arm stays behind the back line to the last picture, only the forearm rises, no stub out of the belly any more",
+   "hands": "the glove twitches up once and then rises, the bare hand comes to it from behind and rests on it; no yellow shows through the cuff, also not at the start of pocket",
+   "legs": "near leg stays in place, feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "six",
+   "who": "YK",
+   "at": 274.5,
+   "code": "PPL",
+   "elbows": "near arm nearly straight on the ice, far arm lifts and comes down with a slight bend",
+   "hands": "near hand stays on the ice, far hand lifts and slaps down again without a jump",
+   "legs": "in the water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "six",
+   "who": "JK",
+   "at": 272.9,
+   "code": "TDB",
+   "elbows": "stay bent and point backwards while the whole arm swings from the shoulder",
+   "hands": "near and far hand come forward in turn, against the legs; both come forward only when she brakes",
+   "legs": "clear stride in turn, knees bend the right way, then she stops with bent knees",
+   "verdict": "right"
+  },
+  {
+   "scene": "pushup",
+   "who": "Y",
+   "at": 339.7,
+   "code": "LLZ",
+   "elbows": "in the first three pictures the near elbow hangs below the line from shoulder to hand, from the fourth picture on it stands above it: the bend changes its side within about a tenth of a second while the shoulder hardly moves. It was the same before the repair",
+   "hands": "near hand leaves her foot and stays on the ice at the edge, no jump",
+   "legs": "in the water, hidden",
+   "verdict": "wrong",
+   "fix": "keep the elbow low while he pushes and let it rise over three or four tenths of a second, outwards and together with the sinking of the shoulder"
+  },
+  {
+   "scene": "pushup",
+   "who": "J",
+   "at": 339,
+   "code": "GMP",
+   "elbows": "stay low under the shoulder in every picture and never go over the back; the near elbow sinks slightly into the ice, its lower outline is missing",
+   "hands": "near hand goes ahead of the head, stretches forward and is drawn in again until she lies on the forearm, no jump",
+   "legs": "are pushed out of the water and come to rest on the ice, knees bend plausibly",
+   "verdict": "right"
+  }
+ ],
+ "say": "All five repairs are visible improvements and no cut beside them broke; what remains is small: his elbow flips at 339.8-340 s, the hug has no visible second arm, and the two pictures with Juno do not clearly show him coming closer."
+}

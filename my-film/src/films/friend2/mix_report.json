@@ -1,0 +1,286 @@
+{
+ "film": "friend2",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "youtube/cotton-rip.mp3",
+   "shot": "open",
+   "at_s": 1.14,
+   "db": -7
+  },
+  {
+   "file": "kenney/chop.ogg",
+   "shot": "open",
+   "at_s": 1.14,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/rock-break-03.ogg",
+   "shot": "wide",
+   "at_s": 3.48,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "boots",
+   "at_s": 4.69,
+   "db": -12
+  },
+  {
+   "file": "kenney/creak-01.ogg",
+   "shot": "boots",
+   "at_s": 5.02,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "grind",
+   "at_s": 6.3,
+   "db": -12
+  },
+  {
+   "file": "youtube/cotton-rip.mp3",
+   "shot": "strand",
+   "at_s": 10.9,
+   "db": -10
+  },
+  {
+   "file": "kenney/chop.ogg",
+   "shot": "strand",
+   "at_s": 10.9,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/rock-fall-04.ogg",
+   "shot": "crack",
+   "at_s": 12.59,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "crack",
+   "at_s": 13.2,
+   "db": -11
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "snap",
+   "at_s": 15.4,
+   "db": -13
+  },
+  {
+   "file": "youtube/cotton-rip.mp3",
+   "shot": "snap",
+   "at_s": 16.04,
+   "db": -7
+  },
+  {
+   "file": "kenney/chop.ogg",
+   "shot": "snap",
+   "at_s": 16.04,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "land",
+   "at_s": 16.63,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "land",
+   "at_s": 16.63,
+   "db": -10
+  },
+  {
+   "file": "kenney/creak-03.ogg",
+   "shot": "land",
+   "at_s": 16.72,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "land",
+   "at_s": 16.85,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "land",
+   "at_s": 17.15,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/rock-fall-07.ogg",
+   "shot": "up",
+   "at_s": 17.89,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "break",
+   "at_s": 18.37,
+   "db": -10
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "break",
+   "at_s": 18.69,
+   "db": -15
+  },
+  {
+   "file": "pixabay/heavy-whoosh-06.mp3",
+   "shot": "rock",
+   "at_s": 19.32,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "rock",
+   "at_s": 19.47,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "shot": "rock",
+   "at_s": 19.47,
+   "db": -8
+  },
+  {
+   "file": "pixabay/falling-pebbles-rocks-boulders.mp3",
+   "shot": "rock",
+   "at_s": 19.6,
+   "db": -13
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "heads",
+   "at_s": 20.83,
+   "db": -14
+  },
+  {
+   "file": "kenney/leather-handle-02.ogg",
+   "shot": "cut",
+   "at_s": 21.89,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "climb",
+   "at_s": 23.13,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "climb",
+   "at_s": 23.5,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "climb",
+   "at_s": 23.87,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "climb",
+   "at_s": 24.33,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "climb",
+   "at_s": 24.62,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "lamp",
+   "at_s": 25.34,
+   "db": -11
+  },
+  {
+   "file": "kenney/creak-03.ogg",
+   "shot": "lamp",
+   "at_s": 25.82,
+   "db": -11
+  },
+  {
+   "file": "kenney/metal-latch.ogg",
+   "shot": "hook",
+   "at_s": 26.91,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "hand",
+   "at_s": 27.8,
+   "db": -14
+  },
+  {
+   "file": "kenney/leather-handle-02.ogg",
+   "shot": "hand",
+   "at_s": 29.0,
+   "db": -13
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "music": {
+  "id": "fcb507fd6971",
+  "name": "BLUFF - Slowed - DJ Javi26, SASORIIXPP",
+  "sync": "auto",
+  "from": 0,
+  "to": 119.198,
+  "parts": [
+   {
+    "at": 0.0,
+    "play": 57.33
+   },
+   {
+    "at": 4.581,
+    "play": 61.912,
+    "db": -2,
+    "hp": 190,
+    "on": 1
+   },
+   {
+    "at": 16.035,
+    "play": 73.366,
+    "on": 1,
+    "hush": 1.145
+   },
+   {
+    "at": 18.326,
+    "play": 103.145,
+    "hush": 2.17
+   },
+   {
+    "at": 20.617,
+    "play": 105.436,
+    "db": -5,
+    "lp": 700,
+    "x": 0.9,
+    "on": 1
+   }
+  ],
+  "volume": 70.0,
+  "under_voice_db": 10.7,
+  "action_db": 7.9,
+  "lowered_most_db": 7.7,
+  "offset_ms": -0.98,
+  "loops": false,
+  "note": "under_voice_db: how far the song lies under the voice while somebody speaks. action_db: how much louder it is in between."
+ },
+ "made_from": "50fcf6b1c04a",
+ "loudness_lufs": -14.9,
+ "peak_db": -1.6,
+ "most_limiting_db": -8.1,
+ "rms_while_talking_db": {
+  "dialogue": -14.0,
+  "music": -26.6,
+  "ambience": -42.4,
+  "sfx": -37.0
+ },
+ "voice_over_everything_db": 12.1
+}

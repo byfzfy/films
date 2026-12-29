@@ -1,0 +1,39 @@
+=== FILES ===
+Short:  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\FINAL_SHORT.mp4   (0:51, 1080x1920, 60 fps, voice and sound effects only, no music)
+Cover:  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\THUMBNAIL.png
+All five covers (tall, and a wide version of each):  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\covers
+Quality report:  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\QUALITY_REPORT.md
+For ChatGPT:  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\CHATGPT_HANDOFF.md
+Credits and licences:  C:\Users\gabri\OneDrive\Escritorio\films\my-film\out\strength-final\CREDITS.md
+
+=== TITLE ===
+What If You Had Superhuman Strength but Your Bones Stayed Normal? #shorts
+
+=== DESCRIPTION ===
+You can lift a car now. Your elbow, your shoes and your spine never got the message.
+
+A made-up story with real physics in it: tendons pull close to the joint, a push always pushes back, and grip comes from your weight, not your muscles. Source for the physics: OpenStax, College Physics 2e.
+
+Original animation made in Blender. The narrator is a computer voice we designed ourselves. Sound effects: Kenney and rubberduck (CC0) and the YouTube Audio Library.
+
+Do not try to lift a car. Use a jack.
+
+#shorts #whatif #animation #science #superpowers
+
+=== TAGS ===
+what if, superhuman strength, super strength in real life, superpowers in real life, what if you had superpowers, lift a car, science animation, physics explained, animated story, 2d animation, brickmind
+
+=== PINNED COMMENT ===
+Which power sounds great until you think about it for ten seconds?
+
+=== RELATED VIDEO ===
+Your newest long video, so people who liked this one stay with you.
+
+=== SETTINGS ===
+Made for kids: decide yourself. It is aimed at everyone, not at small children.
+Altered or synthetic content: clearly a cartoon; the voice is computer made.
+Visibility: private until you say otherwise.
+
+=== CHECK BEFORE POSTING ===
+Nothing has been uploaded or published.
+The tags are our own choice. No search numbers were looked up for them.

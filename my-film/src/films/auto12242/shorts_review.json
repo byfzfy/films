@@ -1,0 +1,32 @@
+{
+ "by": "Claude, alone. Looked at pictures and strips, did not hear the sound. Not a Gemini review. The fixes were seen in new strips of the scenes, not in a finished video.",
+ "date": "2026-12-24",
+ "score": 8,
+ "after": {
+  "frame": {"ok": true, "say": "0.0 s: a huge cracked golden 100 DAY STREAK, a falling golden figure, worn shoes and a tall violet shadow. Clear without sound."},
+  "second": {"ok": true, "say": "0.0 to 1.0 s: the 100 breaks and the figure falls at once. No flash, no dark start, no rewind. The red 0 comes at about 1.5 s."},
+  "pauses": {"ok": true, "say": "6.0 to 8.0 s was almost still, now the camera moves and the figure lifts the head and sinks back. It is calm for a moment at the end of that scene, on purpose."},
+  "confusing": {"ok": true, "say": "Every scene has the golden figure as main person and the day numbers give the order. The weakest is Day 50 (about 10.5 s): short, and the controller is refused instead of put down."},
+  "middle": {"ok": true, "say": "Days 1, 20, 50, 80 and 100 get harder up to about 16 s, then the loss. The answer, DAY 1, only comes at about 42.5 s, in the last quarter."},
+  "captions": {"ok": true, "say": "Seen in the preview and in stills at 22.5 s and 42.5 s: right words, readable, at the top, away from the lower 22 % and the right 12 %. The timing was compared with the word times, not heard."},
+  "payoff": {"ok": true, "say": "Turn at 30.04 s, on the drop and before 0:35. The promise is answered by the past self at about 41.1 s, DAY 1 at about 42.5 s and the last words until 45.4 s."},
+  "loop": {"ok": true, "say": "47.6 s: the landing breaks into the same golden pieces that fill the first picture. No question, no goodbye, no card."}
+ },
+ "weak": [
+  {"n": 1, "state": "left", "why": "4.1 to 22.3 s: five days told in pictures, each with its number, a new scene every 0.5 to 2.5 s."},
+  {"n": 2, "state": "fixed", "why": "6.5 to 8.1 s: the camera now keeps moving, the figure lifts the head and sinks back on the beat. Seen in the new strip."},
+  {"n": 3, "state": "left", "why": "23.3 to 42.3 s: the order asks for a comeback without narration, the drop is in it and the picture changes all the time."},
+  {"n": 4, "state": "left", "why": "45.4 to 48.1 s: the ridge at 45.56 s and the landing at about 47.6 s still tell the story and lead into the first picture."}
+ ],
+ "found": [
+  {"at": 4.8, "what": "Stretched flat hand while running, and DAY 1 cut in half at the top", "state": "fixed", "why": "Loose fingers, and DAY 1 goes before the edge."},
+  {"at": 5.2, "what": "A finger lies across the face for a moment before the fall", "state": "left", "why": "A fraction of a second, hidden by the fall that follows."},
+  {"at": 9.5, "what": "Leg came into the picture late, weak splash", "state": "fixed", "why": "The camera runs along from the first picture, big splash on the beat."},
+  {"at": 10.5, "what": "The controller is refused from the shadow's hand, not put down gently as ordered", "state": "left", "why": "1.5 s scene, both hands hold phone and shoes. The meaning, saying no to it, is there."},
+  {"at": 30.0, "what": "Water of the comeback looked like spikes or was missing", "state": "fixed", "why": "Own water effect with round drops, in nine scenes up to 40 s."},
+  {"at": 39.5, "what": "Orange trail hid the feet in the climb from behind", "state": "fixed", "why": "Trail removed, small splashes instead."},
+  {"at": 39.6, "what": "Climb from behind is plain, and scarf ends lie over the back of the head", "state": "left", "why": "Only 0.5 s long, the scarf moves by itself in every running scene."},
+  {"at": 41.1, "what": "The face of the past self could not be read", "state": "fixed", "why": "The past self is denser now, the tired face is readable."},
+  {"at": 47.6, "what": "Gold specks at the end did not match the first picture", "state": "fixed", "why": "Thick golden pieces like those of the breaking 100."}
+ ]
+}

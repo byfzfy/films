@@ -1,0 +1,180 @@
+{
+ "n930": {
+  "dur": 3.45,
+  "text": "Four minds. One freezer. Who gets out?",
+  "words": [
+   [
+    "Four",
+    0
+   ],
+   [
+    "Minds,",
+    0.45
+   ],
+   [
+    "One",
+    1.45
+   ],
+   [
+    "Freezer,",
+    1.79
+   ],
+   [
+    "Who",
+    2.63
+   ],
+   [
+    "Gets",
+    2.75
+   ],
+   [
+    "Out?",
+    2.95
+   ]
+  ]
+ },
+ "b931": {
+  "dur": 1.11,
+  "text": "I got this!",
+  "words": [
+   [
+    "I",
+    0
+   ],
+   [
+    "got",
+    0.21
+   ],
+   [
+    "this.",
+    0.41
+   ]
+  ]
+ },
+ "b932": {
+  "dur": 1.18,
+  "text": "Doors open for me.",
+  "words": [
+   [
+    "Doors",
+    0
+   ],
+   [
+    "open",
+    0.27
+   ],
+   [
+    "for",
+    0.59
+   ],
+   [
+    "me?",
+    0.79
+   ]
+  ]
+ },
+ "b933": {
+  "dur": 1.28,
+  "text": "Open! Open!",
+  "words": [
+   [
+    "Open!",
+    0
+   ],
+   [
+    "Open!",
+    0.76
+   ]
+  ]
+ },
+ "b934": {
+  "dur": 1.09,
+  "text": "Not the handle.",
+  "words": [
+   [
+    "Not",
+    0
+   ],
+   [
+    "the",
+    0.33
+   ],
+   [
+    "handle",
+    0.51
+   ]
+  ]
+ },
+ "b935": {
+  "dur": 1.18,
+  "text": "Five more minutes.",
+  "words": [
+   [
+    "5",
+    0
+   ],
+   [
+    "more",
+    0.33
+   ],
+   [
+    "minutes",
+    0.53
+   ]
+  ]
+ },
+ "b936": {
+  "dur": 1.28,
+  "text": "Hello? Anyone?",
+  "words": [
+   [
+    "Hello?",
+    0
+   ],
+   [
+    "Anyone?",
+    0.72
+   ]
+  ]
+ },
+ "b937": {
+  "dur": 1.24,
+  "text": "One hinge at a time.",
+  "words": [
+   [
+    "One",
+    0
+   ],
+   [
+    "hinge",
+    0.26
+   ],
+   [
+    "at",
+    0.56
+   ],
+   [
+    "a",
+    0.76
+   ],
+   [
+    "time.",
+    0.88
+   ]
+  ]
+ },
+ "b938": {
+  "dur": 0.8,
+  "text": "So close.",
+  "words": [
+   [
+    "So",
+    0
+   ],
+   [
+    "close.",
+    0.22
+   ]
+  ]
+ }
+}

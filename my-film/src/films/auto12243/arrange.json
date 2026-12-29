@@ -1,0 +1,220 @@
+{
+ "v": 1,
+ "song": "ec0aed1ade0e",
+ "bar": 1.5,
+ "range": [
+  0.0,
+  154.57
+ ],
+ "asked": {
+  "roles": [
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "calm",
+   "drop",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "high",
+   "end",
+   "end"
+  ],
+  "turn": 15.0,
+  "source": "plan of the story"
+ },
+ "options": [
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 78.029,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 9.0,
+     "play": 87.029,
+     "on": 1
+    },
+    {
+     "at": 15.0,
+     "play": 93.029,
+     "on": 1,
+     "hush": 0.75
+    },
+    {
+     "at": 30.0,
+     "play": 72.029
+    },
+    {
+     "at": 33.0,
+     "play": 75.029,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 30.0,
+     "job": "drop"
+    },
+    {
+     "at": 30.0,
+     "to": 36.0,
+     "job": "end"
+    }
+   ],
+   "seconds": 36.0,
+   "turn": 15.0,
+   "drop": 93.03,
+   "scores": {
+    "story": 0.71,
+    "turn": 1.0,
+    "joins": 0.72,
+    "loop": 1.0,
+    "fresh": 1.0
+   },
+   "total": 0.822,
+   "joins": [
+    {
+     "at": 30.0,
+     "out": 108.03,
+     "into": 72.03,
+     "strange": 0.56
+    }
+   ],
+   "wrap": 0.0,
+   "why": "The turn at 15.0 s falls on the drop at 1:33.0 of the song, after a breath of half a bar. 2 passages: 1:18.0 for 30 s (drop), 1:12.0 for 6 s (end). Muffled where the story is quiet and the song is not: 0.0 to 9.0 s, 33.0 to 36.0 s. The end leads back into the beginning.",
+   "id": "a"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 78.029,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 9.0,
+     "play": 87.029,
+     "on": 1
+    },
+    {
+     "at": 15.0,
+     "play": 93.029,
+     "on": 1,
+     "hush": 0.75
+    },
+    {
+     "at": 33.0,
+     "play": 111.029,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 36.0,
+     "job": "drop"
+    }
+   ],
+   "seconds": 36.0,
+   "turn": 15.0,
+   "drop": 93.03,
+   "scores": {
+    "story": 0.71,
+    "turn": 1.0,
+    "joins": 1.0,
+    "loop": 0.37,
+    "fresh": 1.0
+   },
+   "total": 0.801,
+   "joins": [],
+   "wrap": 1.26,
+   "why": "The turn at 15.0 s falls on the drop at 1:33.0 of the song, after a breath of half a bar. One piece of the song, nothing is cut. Muffled where the story is quiet and the song is not: 0.0 to 9.0 s, 33.0 to 36.0 s. The end does not lead back smoothly into the beginning.",
+   "id": "b"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 114.029,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 15.0,
+     "play": 15.03,
+     "hush": 0.75
+    },
+    {
+     "at": 33.0,
+     "play": 33.029,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 15.0,
+     "job": "calm"
+    },
+    {
+     "at": 15.0,
+     "to": 36.0,
+     "job": "drop"
+    }
+   ],
+   "seconds": 36.0,
+   "turn": 15.0,
+   "drop": 15.03,
+   "scores": {
+    "story": 0.68,
+    "turn": 0.79,
+    "joins": 0.82,
+    "loop": 0.92,
+    "fresh": 1.0
+   },
+   "total": 0.755,
+   "joins": [
+    {
+     "at": 15.0,
+     "out": 129.03,
+     "into": 15.03,
+     "strange": 0.71
+    }
+   ],
+   "wrap": 0.16,
+   "why": "The turn at 15.0 s falls on the drop at 0:15.0 of the song, after a breath of half a bar. 2 passages: 1:54.0 for 15 s (calm), 0:15.0 for 21 s (drop). Muffled where the story is quiet and the song is not: 0.0 to 15.0 s, 33.0 to 36.0 s. The end leads back into the beginning.",
+   "id": "c"
+  }
+ ],
+ "best": "a",
+ "note": [],
+ "measured": "Chosen by a program from measurements. Nobody listened.",
+ "used": "a"
+}

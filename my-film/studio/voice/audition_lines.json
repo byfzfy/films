@@ -1,0 +1,14 @@
+[
+  {"id": "aud-wemmbu-sad", "who": "wemmbu", "emotion": "sad", "text": "Everyone left. Why are you still here?"},
+  {"id": "aud-wemmbu-relief", "who": "wemmbu", "emotion": "relief", "text": "Thanks, Eggchan. I mean it."},
+  {"id": "aud-wemmbu-determined", "who": "wemmbu", "emotion": "determined", "text": "Then I'll protect what's left. Every last block."},
+  {"id": "aud-wemmbu-fear", "who": "wemmbu", "emotion": "fear", "text": "No. No, no, not him. Get down!"},
+  {"id": "aud-eggchan-calm", "who": "eggchan", "emotion": "calm", "text": "Because you'd stay for me. That's how this works."},
+  {"id": "aud-eggchan-happy", "who": "eggchan", "emotion": "happy", "text": "Bread! I found bread! Okay, half for you."},
+  {"id": "aud-eggchan-urgent", "who": "eggchan", "emotion": "urgent", "text": "Wemmbu... run! The wall won't hold!"},
+  {"id": "aud-halastair-calm", "who": "halastair", "emotion": "calm", "text": "Power is shaped by purpose. Never forget yours."},
+  {"id": "aud-spoke-threat", "who": "spoke", "emotion": "calm", "text": "You built your home on borrowed time."},
+  {"id": "aud-null-whisper", "who": "null", "emotion": "whisper", "text": "I have waited longer than your world has existed."},
+  {"id": "aud-clown-mocking", "who": "clownpierce", "emotion": "happy", "text": "Ladies and gentlemen, the hero has arrived! Ha!"},
+  {"id": "aud-narrator-calm", "who": "narrator", "emotion": "calm", "text": "When the world turned against him, one friend stayed."}
+]

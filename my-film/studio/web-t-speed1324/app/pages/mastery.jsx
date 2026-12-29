@@ -1,0 +1,33 @@
+// YouTube Shorts Mastery: what our Shorts teacher says, where he says it, how we use it, and what our own numbers say. Three kinds of truth, never mixed.
+import { useState } from "react"; import { CircleCheck, CircleDashed, CircleMinus, ExternalLink, FlaskConical, GraduationCap } from "lucide-react";
+import { ago, api, useData } from "../kit.jsx"; import { Btn, Empty, Icon, Section, Select } from "../ui.jsx"; import { Loading, N, Note } from "./parts.jsx"; import { KEYS, nameOf } from "../../lib/styles.mjs"; import "../css/mastery.css";
+
+const USE = { "in use": [CircleCheck, "In use", "u-ok"], planned: [CircleDashed, "Not tried yet", "u-warn"], "not used": [CircleMinus, "Not used", "u-2"] };
+const SAYS = { opinion: "His opinion", his_example: "He shows an example" }, OURS = { fits: "Our numbers fit", against: "Our numbers speak against it", "no data": "No numbers of ours" }, STEP = { idea: "Ideas", story: "Script", storyboard: "Storyboard", scenes: "Animation", camera: "Camera", edit: "Editing", sound: "Sound", captions: "Captions", check: "Quality check", rivals: "Competitors", daily: "Daily research" };
+const min = (s) => (s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${s % 60 ? `${s % 60} s` : ""}`), url = (id, s) => `https://www.youtube.com/watch?v=${id}${s ? `&t=${s}s` : ""}`;
+const Result = ({ n, r }) => <p><b>{n}:</b> {!r.n ? "No Short with a number has used it yet." : r.enough ? `${r.with}% stayed to watch with it (${r.n} Shorts), ${r.without}% without it (${r.others}). That is a hint, not proof.` : `${r.n} ${r.n === 1 ? "Short" : "Shorts"} with it so far. An answer needs three with it and three without it.`}</p>;
+function Lesson({ l, V, load }) {
+  const [I, name, c] = USE[l.status] || USE.planned;
+  return <li><Section title={l.name} end={name}><div className="ms-one"><p className="ms-rule">{l.rule}</p>{l.why && <p><b>Why:</b> {l.why}</p>}<p><b>For our films:</b> {l.example}</p><p><b>How to see it in a video:</b> {l.check}</p>
+    <div className="ms-tags"><span className={c}><Icon i={I} />{name}</span><span>{SAYS[l.kind] || "His opinion"}</span><span>{OURS[l.ours?.state] || OURS["no data"]}</span></div>
+    {l.evidence && <p><b>What he shows:</b> {l.evidence}</p>}{l.ours?.text && <p><b>Our own numbers:</b> {l.ours.text}</p>}
+    {KEYS.filter((k) => l.result[k]).map((k) => <Result key={k} n={nameOf(k)} r={l.result[k]} />)}
+    <p><b>Used in:</b> {(l.steps || []).map((s) => STEP[s] || s).join(", ")}{l.status_why && `. ${l.status_why}`}</p>
+    <ul className="ms-src">{l.sources.map((s, i) => <li key={i}><a href={url(s.video, s.seconds)} target="_blank" rel="noreferrer noopener">{V[s.video]?.title || "Video"}, at {s.at}<ExternalLink className="u-ico" aria-hidden="true" /></a></li>)}</ul>
+    <Select size="s" label="Use this lesson" value={l.status} go={(x) => api("mastery", { id: l.id, status: x }).then(load)} list={[["in use", "Use it"], ["planned", "Try it later"], ["not used", "Do not use it"]]} /></div></Section></li>;
+}
+export function Mastery() {
+  const [D, load, e] = useData("mastery", ["event", "again"]), [step, setStep] = useState("all"), [use, setUse] = useState("all"); if (!D) return <Loading e={e} again={load} />;
+  if (!D.ready) return <Empty icon={GraduationCap} title="Not studied yet"><p>His videos are being watched and written down. The lessons appear here when they are saved.</p></Empty>;
+  const V = Object.fromEntries(D.videos.map((v) => [v.id, v])), hit = D.lessons.filter((l) => (step === "all" || l.steps?.includes(step)) && (use === "all" || l.status === use)), T = [...new Set(hit.map((l) => l.topic))], n = (s) => D.lessons.filter((l) => l.status === s).length, open = D.fresh.filter((v) => !v.short);
+  return <div className="pg-stack ms"><p className="pg-sub">Lessons from {D.teacher.name}. Claude reads the ones in use before it makes a Short in any of the three animation styles, and checks the finished Short against them. Nobody can promise that a video goes viral.</p>
+    <div className="ms-sum">{Object.entries(USE).map(([k, [I, name, c]]) => <button key={k} aria-pressed={use === k} onClick={() => setUse(use === k ? "all" : k)}><Icon i={I} className={c} /><b className="u-num">{n(k)}</b><span>{name}</span></button>)}<div><Icon i={FlaskConical} /><b className="u-num">{D.films.length}</b><span>{D.films.length === 1 ? "Finished Short made with them" : "Finished Shorts made with them"}</span></div></div>
+    {open.length > 0 && <Note s="info"><p><b>{open.length === 1 ? "One video is not studied yet" : `${open.length} videos are not studied yet`}:</b> {open.slice(0, 4).map((v) => v.title).join(", ")}. The 4:00 research reads one every morning while Chrome is open.</p></Note>}
+    <div className="pg-bar"><Select label="Step" value={step} go={setStep} list={[["all", "Every step"], ...Object.entries(STEP).filter(([k]) => D.lessons.some((l) => l.steps?.includes(k)))]} /><Select label="State" value={use} go={setUse} list={[["all", "All lessons"], ...Object.entries(USE).map(([k, x]) => [k, x[1]])]} /></div>
+    {!hit.length && <p className="u-2">No lesson fits this choice.</p>}{T.map((t) => <section key={t}><h2 className="pg-h">{t}</h2><ul className="ms-list">{hit.filter((l) => l.topic === t).map((l) => <Lesson key={l.id} l={l} V={V} load={load} />)}</ul></section>)}
+    <section><h2 className="pg-h">Every Short is asked</h2><div className="ms-two"><div><h3>Before it is made</h3><ol>{D.review.before.map(([k, q]) => <li key={k}>{q}</li>)}</ol></div><div><h3>When it is finished</h3><ol>{D.review.after.map(([k, q]) => <li key={k}>{q}</li>)}</ol></div></div></section>
+    {D.conflicts.length > 0 && <Section title="Where he and we disagree" end={D.conflicts.length}><ul className="ms-plain">{D.conflicts.map((c, i) => <li key={i}><b>{c.what}</b><p>He says: {c.his}</p><p>Our rule: {c.ours}</p><p>We decided: {c.decision}{c.why ? `. ${c.why}` : ""}</p></li>)}</ul></Section>}
+    <Section title="Videos we studied" end={D.videos.length}><ul className="ms-plain">{D.videos.map((v) => <li key={v.id}><a href={url(v.id)} target="_blank" rel="noreferrer noopener">{v.title}<ExternalLink className="u-ico" aria-hidden="true" /></a><p>{[v.length && min(+v.length || 0), v.views != null && `${N(+v.views) ?? v.views} views`, `read ${v.read}`, v.transcript ? "all words read" : "words could not be read", v.pictures ? `${v.pictures} moments looked at` : "pictures not looked at"].filter(Boolean).join(", ")}</p>{v.about && <p>{v.about}</p>}</li>)}</ul></Section>
+    {D.not_covered.length > 0 && <Section title="What he does not teach" end={D.not_covered.length}><p className="u-2">{D.not_covered.join(", ")}.</p></Section>}
+    {D.looked && <p className="pg-src">His channel was last checked {ago(D.looked)}.</p>}</div>;
+}

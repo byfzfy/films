@@ -1,0 +1,214 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py auto12252 out/auto12252-covers [id]. The bases are full 1080x1920 pictures from studio/blender/zzcover12252 (same figures and court as the film, own camera and own poses, a longer pointing finger). If a base is gone (pictures in look/ are kept 14 days): node studio/web/cli.mjs look zzcover12252 picked 0 | nobody 0 | me 0 | notyou 0 | last 0",
+ "best": "6-not-you-him",
+ "why": "Claude's choice on 2026-12-26: at phone size it came before '1-picked' in 6 of 6 blind Gemini rounds (one model's taste, no viewer numbers). One gesture, three faces, three short words; it does not repeat the title. Claude's judgement on the finished base pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the promised picture: Purple points past an angry Red at Gold, who holds the straps of his backpack at the open gate. Three colours, three faces, one gesture tell who is chosen and who is not, and the words ask the question the title opens. The memory, the last line and the winning shot are not shown.",
+ "items": [
+  {
+   "id": "1-picked",
+   "idea": "The promise: the strongest player points past angry Red straight at Gold, who was about to leave",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-picked-0-my4232xd.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "PICKED HIM",
+      205,
+      540,
+      130,
+      -2,
+      "white"
+     ],
+     [
+      "FIRST?",
+      235,
+      540,
+      325,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-nobody",
+   "idea": "The rejection: Red's arm, the ball knocked away, Gold's hurt face and empty hands; Purple small behind them",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-nobody-30-my41t98w.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "NOBODY",
+      235,
+      540,
+      150,
+      -2,
+      "white"
+     ],
+     [
+      "WANTS HIM",
+      210,
+      540,
+      355,
+      -2,
+      "red"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-me",
+   "idea": "Disbelief: a violet finger points at Gold and he points at himself",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-me-60-my4216gt.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "WAIT...",
+      210,
+      540,
+      150,
+      -2,
+      "white"
+     ],
+     [
+      "ME?",
+      290,
+      540,
+      385,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-not-you",
+   "idea": "The one who was sure of it: Red furious in front, Purple points at somebody else",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-notyou-90-my423sj2.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "NOT YOU.",
+      260,
+      540,
+      235,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-last-pick",
+   "idea": "The comeback: Gold with burning eyes and the ball, Red behind him with wide arms",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-last-120-my41w9hp.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.6
+     ]
+    ],
+    "text": [
+     [
+      "THE",
+      150,
+      540,
+      95,
+      -2,
+      "white"
+     ],
+     [
+      "LAST PICK",
+      220,
+      540,
+      285,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "6-not-you-him",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover12252/look/now-picked-0-my4232xd.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "NOT YOU.",
+      190,
+      500,
+      115,
+      -2,
+      "white"
+     ],
+     [
+      "HIM.",
+      310,
+      470,
+      325,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

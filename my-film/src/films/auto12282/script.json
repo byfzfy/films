@@ -1,0 +1,140 @@
+{
+ "by": "Local AI",
+ "prefix": "au",
+ "style": "tells a short, warm, restrained story to one friend, close to the microphone, never like a speech",
+ "seconds": 20,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "explain",
+   "speaker": "Narrator",
+   "act": "",
+   "lines": [
+    "He climbs.",
+    "She counts."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "",
+   "lines": [
+    "On the seventh slip, she marks the wall."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "",
+   "lines": [
+    "Fingers skid past eight.",
+    "The rock shrugs them off."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "rising",
+   "speaker": "Narrator",
+   "act": "",
+   "lines": [
+    "She marked the way."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "payoff",
+   "speaker": "Narrator",
+   "act": "",
+   "lines": [
+    "You thought the marks were chalk.",
+    "They were a bridge."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "s1",
+   "seconds": 2.5,
+   "picture": "Close shot of a blue stick figure slipping at grip 7 on a tall wall. Their hand slams against the rough surface, fingers skidding. They dangle, body twisted in pain.",
+   "lines": [
+    "s1"
+   ]
+  },
+  {
+   "key": "s2",
+   "seconds": 2.5,
+   "picture": "A red stick figure steps up. Presses palms firmly against the wall at grips 8, 9, and 10. Fresh white chalk marks appear under each hand.",
+   "lines": [
+    "s2"
+   ]
+  },
+  {
+   "key": "s3",
+   "seconds": 3,
+   "picture": "The blue figure looks up, tries to reach for the new marks, but their fingers slip again. They hit the wall harder, sliding down slightly.",
+   "lines": [
+    "s3"
+   ]
+  },
+  {
+   "key": "s4",
+   "seconds": 3,
+   "picture": "The red figure steps forward, places their hands on the chalk marks, mirroring the blue figure's dangling height.",
+   "lines": [
+    "s4"
+   ]
+  },
+  {
+   "key": "s5",
+   "seconds": 4,
+   "picture": "The blue figure grabs the red figure's fingers. The red figure leans back, pulling. They rise together, hand over hand.",
+   "lines": [
+    "s5"
+   ]
+  },
+  {
+   "key": "s6",
+   "seconds": 5,
+   "picture": "The red figure stands tall at the 10th grip, looking down at the blue figure who is now safe. The chalk marks glow faintly under their hands.",
+   "lines": []
+  }
+ ],
+ "turn": {
+  "scene": "s4",
+  "planted_in": "s2",
+  "what": "The chalk marks become a physical bridge when the second figure mirrors the height.",
+  "line": "s4"
+ },
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "Failure at grip 7 is immediate, visible, and painful."
+  },
+  "goal": {
+   "ok": true,
+   "say": "Reach the top, but the real goal is trusting the marks."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "Dangling, slipping again, and the risk of falling."
+  },
+  "grows": {
+   "ok": true,
+   "say": "Failure -> Marking -> Failed reach -> Mirrored hands -> The pull -> The stance."
+  },
+  "picture": {
+   "ok": true,
+   "say": "Every line is paired with a clear physical action or change."
+  },
+  "ending": {
+   "ok": true,
+   "say": "Earned through the chalk marks and the pull; no luck."
+  },
+  "cut": {
+   "ok": true,
+   "say": "Removed all explanation; only the count, the slip, the mark, and the pull remain."
+  }
+ }
+}

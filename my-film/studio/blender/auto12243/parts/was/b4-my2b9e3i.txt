@@ -1,0 +1,181 @@
+import motion
+from storykit import P, PO, sym
+from cinema import *
+"""Shot list of "Everyone Left Him Behind... Except His Rival." (36.0 s, 133.34 beats a minute, drop 14.40). The plan is in src/films/auto12243/PLAN.md.
+People: G Gold, B Blue, R Red, P Purple.   Seconds `at` are fixed. Everything above the scene list is shared: do not change a helper or a pose here, add your own with your own prefix.
+HOW TWO HANDS HOLD EACH OTHER: one point w = wrist of Gold's right arm.  root of Gold = under(w).  cling=grip("B", w) puts both hands there.  A moving grip: grip("P", [(second, w), ...]) and the same keys through rootz() for Gold's height.
+fingers=[WRAP("B", "L", "G", "R"), WRAP("G", "R", "B", "L")] draws the fingers round the wrists (k = 1 closed, 0 open)."""
+import math
+from cinema import hold, push, pull, travel, track, orbit, crane, rack
+from mathutils import Matrix, Vector
+from storykit import PO
+from stick_beats import _lines
+import stick_acts as A, stick_motion as SMO
+P, Q, sym, two = A.P, A.Q, A.sym, A.two
+FINISH = "round"
+CAST = dict(G=dict(trait="You", name="GOLD", col="#ffb71c", mark="scarf", markc="#d8452e", face=True, size=1.),
+            B=dict(trait="You", name="BLUE", col="#2f8cf0", mark="cap", markc="#123a78", face=True, build=.88, size=.98),
+            R=dict(trait="You", name="RED", col="#e2362e", mark="belt", markc="#3a0f14", face=True, build=1.24, size=1.04),
+            P=dict(trait="You", name="PURPLE", col="#7d45d8", mark="headband", markc="#e9ddff", face=True, build=.96, size=1.06, aura="#a65cff"))
+VOICE, HUD, EVENTS, GROUND, SIZE = {}, [], [], {}, {}
+LENGTH = 36.0
+WANT = dict(s1=.10, s2=27.45, s3=30.60); HEAD = WANT["s1"]; GAP = {}; _e = None
+for _i, _d, _w in _lines(): GAP.update({_i: round(WANT[_i] - _e, 4)} if _e is not None else {}); _e = WANT[_i] + _d
+def sh(at, key, set_, cam, act, **k):
+    [e.setdefault("col", "#d99a72") for e in k.get("fx", ()) if e["k"] == "dust"]   # dust of the canyon, never grey
+    return dict(at=at, key=key, set=set_, cam=cam, act=act, **{"look": dict(canyon="canyon", track="memory")[set_], **k})   # the engine does not know the moods of world.py by itself
+# WHO LIES OR HANGS HEAD DOWN gets no eyes=: the engine counts the look for people who stand. Use nod in the pose (-1.2 = along the body, forward)
+
+# ------------------------------------------------------------------ shared geometry
+GA = -160                                   # Gold hangs with his face to the gap and a little to the camera
+W0 = (-.45, .02, -.46)                      # Gold's right wrist while Blue holds him
+W1 = (-.45, -.32, -1.16)                    # Gold's right wrist when Purple catches him
+BLIE, PLIE = (.234, .17, 180), (.25, -.17, 180)   # Blue and Purple lying on plate B, head over the edge
+POVER = (-.14, -.17, 180)                   # Purple hanging over the edge, his hips at the edge
+def add(a, *b): return tuple(a[i] + sum(q[i] for q in b) for i in range(3))
+def turn(q, deg): a = math.radians(deg); return (math.cos(a) * q[0] - math.sin(a) * q[1], math.sin(a) * q[0] + math.cos(a) * q[1], q[2])
+def under(w, hand="R", deg=GA, h=1.98): o = turn((.03, -.16 if hand == "R" else .16, h), deg); return (round(w[0] - o[0], 4), round(w[1] - o[1], 4), round(w[2] - o[2], 4))   # root of the one who hangs on wrist w
+def ease(u): u = max(0., min(1., u)); return u * u * (3 - 2 * u)
+def at_(K, t):
+    v = K[0][1]
+    for a, b in zip(K, K[1:]):
+        if t >= b[0]: v = b[1]
+        elif t > a[0]: e = ease((t - a[0]) / (b[0] - a[0])); return tuple(p + (q - p) * e for p, q in zip(a[1], b[1])) if isinstance(a[1], tuple) else a[1] + (b[1] - a[1]) * e
+    return v
+def held(hand, path, t0=-1., t1=9., off=(0, 0, 0), step=.066):
+    """cling that follows a moving point"""
+    if isinstance(path[0], (int, float)): return [(t0, t1, hand, add(path, off))]
+    a, b = path[0][0], path[-1][0]; n = max(1, math.ceil((b - a) / step)); return [(t0, t1, hand, add(path[0][1], off))] + [(a + (b - a) * i / n, t1, hand, add(at_(path, a + (b - a) * i / n), off)) for i in range(1, n + 1)]
+TOPOFF = (.05, -.02, .10)                   # the wrist of the one above lies here from Gold's wrist
+def grip(top, w, t0=-1., t1=9., g0=None, g1=None): return {top: held("L", w, t0, t1, TOPOFF), "G": held("R", w, t0 if g0 is None else g0, t1 if g1 is None else g1)}
+def rootz(w, h=1.98): return [(w[2] - h + 0., )] if isinstance(w[0], (int, float)) else [(t, round(p[2] - h, 4)) for t, p in w]
+def WRAP(who, hand, on, onhand=None, k=((0, 1.), (1, 1.))): return dict(who=who, hand=hand, on=(on, onhand) if onhand else on, k=k)
+LOCK = lambda top, k=((0, 1.), (1, 1.)), kg=((0, 1.), (1, 1.)): [WRAP(top, "L", "G", "R", k), WRAP("G", "R", top, "L", kg)]
+STRUTD = 1.66                               # Gold's left hand is so far from the hinge
+def strutw(deg): a = math.radians(deg); return (round(1.30 - STRUTD * math.cos(a), 4), -.62, round(-.97 - STRUTD * math.sin(a) - .09, 4))   # his left wrist on the strut
+def strutpath(K): return [(t, strutw(d)) for t, d in K]
+S0 = strutw(4)
+ONSTRUT = [WRAP("G", "L", "strut")]
+NEAR = ((-.98, -.44, .04), (.07, -.07, -.17), 35)   # camera, target (both counted from Gold's wrist) and lens of the FIRST picture. The last picture uses the same numbers
+def near(w, k=1., dz=0.): return (add(w, tuple(q * k for q in NEAR[0]), (0, 0, dz)), add(w, NEAR[1]), NEAR[2])
+FALLBITS = lambda t=0., n=9, at=(-.1, -.2, .0), **k: dict(k="bits", t=t, at=at, n=n, **k)
+DRIFT = dict(k="drift", n=46)
+RUN = dict(brow=-.5)
+
+# ------------------------------------------------------------------ poses
+FEAR = dict(brow=1.3, wide=1.35)
+_OH = A.POSES["onehand"]
+def poses():
+    PO.update(
+        # Gold hangs on his right hand (Blue, Purple)
+        dangle=Q(_OH, nod=-.42, yaw=-.25, **FEAR), danglekick=Q(_OH, side=.04, hands=two((.24, .40, 1.12), (.03, -.16, 1.98)), feet=two((.26, .10, .16), (-.20, -.10, .10)), nod=-.36, yaw=-.1, toe=(.3, .8), **FEAR),
+        dangleup=Q(_OH, hands=two((.06, .02, 1.88), (.03, -.16, 1.98)), side=-.02, nod=-.42, brow=.6, wide=1.1),
+        # Gold hangs on his left hand (strut)
+        strut1=Q(A.mirror(_OH), nod=-.45, yaw=.2, **FEAR), strut2=Q(A.mirror(_OH), side=-.06, hands=two((.03, .16, 1.98), (.22, -.40, 1.05)), feet=two((-.24, .10, .10), (.24, -.10, .18)), nod=-.2, toe=(.8, .3), **FEAR), strutreach=Q(A.mirror(_OH), hip=(0, 0, .955), hands=two((.03, .16, 1.62), (.05, -.16, 1.94)), side=0., feet=two((-.18, .08, .30), (.10, -.10, .16)), nod=-.5, el=[(.1, .9, -.6), (-.2, -.2, -.8)], **FEAR),
+        lostgrip=Q(A.mirror(_OH), hands=two((.16, .34, 1.72), (.05, -.16, 1.96)), side=0., feet=two((-.30, .12, .24), (.24, -.12, .10)), nod=-.5, toe=(.8, .4), **FEAR),
+        # the one above
+        lieover=P(hip=(0, 0, .13), lean=1.54, feet=sym(-.80, .11, .03), toe=(1.4, 1.4), hands=two((.68, .15, -.30), (.34, -.38, .06)), nod=-.25, brow=.9, wide=1.1), lielook=P(hip=(0, 0, .13), lean=1.46, curl=-.4, feet=sym(-.80, .11, .03), toe=(1.4, 1.4), hands=two((.68, .15, -.30), (.34, -.36, .06)), nod=-1.15, yaw=.5, brow=.2),
+        hangover=P(hip=(.02, 0, .03), lean=2.72, curl=-.3, feet=two((-.80, .12, .12), (-.74, -.12, .10)), toe=(1.3, 1.3), hands=two((.30, .15, -1.0), (.08, -.30, -.18)), al=(1.08, 1.), nod=-1.05, brow=-.7, wide=1.1), halfover=P(hip=(0, 0, .10), lean=2.10, curl=-.1, feet=sym(-.78, .12, .06), toe=(1.35, 1.35), hands=two((.45, .15, -.70), (.10, -.34, .02)), nod=-.75, brow=-.9, wide=.8),
+        dive=P(hip=(0, 0, .55), lean=1.52, curl=-.5, hands=two((.98, .16, .50), (.92, -.18, .58)), feet=two((-.74, .10, .60), (-.70, -.12, .46)), toe=(1.3, 1.3), nod=-.95, brow=-.9, wide=1.2),
+        # up over the edge
+        climbup=P(hip=(0, 0, .925), lean=.38, hands=two((.62, .24, 1.27), (.62, -.15, 1.50)), feet=two((.02, .10, .10), (-.12, -.10, .16)), toe=(.6, .8), nod=-.3, brow=.4, el=[(-.2, .9, .4), (-.5, .5, -.6)]), kneeup=P(hip=(-.06, 0, .46), lean=.72, hands=two((.42, .22, .04), (.44, -.15, .46)), feet=two((.10, .20, .02), (-.46, -.11, .03)), toe=(0, 1.1), nod=-.2, brow=.4), allfours=P(hip=(-.14, 0, .40), lean=1.05, curl=.6, hands=two((.42, .20, .04), (.46, -.17, .06)), feet=sym(-.50, .11, .03), toe=(1.2, 1.2), nod=-.05, brow=.7),
+        haul=P(hip=(-.02, 0, .50), lean=.45, hands=two((.50, .15, .40), (.34, -.20, .50)), feet=two((-.42, .11, .03), (.30, -.13, 0)), toe=(.9, 0), nod=0., brow=-.8), haulback=P(hip=(-.24, 0, .34), lean=-.30, hands=two((.32, .15, .60), (-.10, -.34, .30)), feet=two((.22, .12, 0), (.30, -.14, 0)), nod=.1, brow=-.6),
+        # talk
+        kneelG=P(hip=(-.10, 0, .47), lean=.26, curl=.7, nod=.06, hands=sym(.16, .15, .50), feet=sym(-.46, .11, .03), toe=(1.2, 1.2), brow=.7), kneelG2=P(hip=(-.10, 0, .47), lean=.18, curl=.6, nod=-.05, hands=sym(.18, .15, .52), feet=sym(-.46, .11, .03), toe=(1.2, 1.2), brow=.9, wide=1.15), kneelP=P(hip=(-.05, 0, .50), lean=.12, hands=two((.02, .24, .56), (.30, -.14, .60)), feet=two((-.42, .11, .02), (.27, -.12, 0)), toe=(.9, 0), nod=.02, brow=-.1), kneelP2=P(hip=(-.05, 0, .505), lean=.05, hands=two((.02, .24, .57), (.30, -.14, .60)), feet=two((-.42, .11, .02), (.27, -.12, 0)), toe=(.9, 0), nod=.0, brow=.15),
+        giveL=P(hip=(-.02, 0, .89), lean=.40, hands=two((.52, .15, 1.0), (.0, -.22, .80)), feet=two((.12, .12, 0), (-.20, -.13, 0)), nod=.12, brow=.2), sitG=P(hip=(-.05, 0, .15), feet=two((.52, .16, 0), (.36, -.14, 0)), hands=two((-.16, .30, .05), (.24, -.16, .42)), lean=-.12, curl=.6, nod=-.25, brow=.7), sitGup=P(hip=(-.05, 0, .15), feet=two((.52, .16, 0), (.36, -.14, 0)), hands=two((-.16, .30, .05), (.50, -.16, .95)), lean=.05, curl=.4, nod=-.25, brow=.5),
+        lockG=P(hip=(-.02, 0, .15), feet=two((.50, .18, 0), (.34, -.16, 0)), hands=two((-.14, .30, .05), (.03, -.16, 1.175)), lean=.02, side=-.08, tilt=.14, nod=-.42, yaw=-.25, brow=.25, wide=1.05), lockP=P(hip=(-.04, 0, .90), lean=.20, curl=.2,hands=two((.56, .15, 1.16), (.10, -.24, .80)), feet=two((.16, .12, 0), (-.26, -.13, 0)), nod=.20, brow=.15),
+        # memory
+        beg=P(hip=(0, 0, .14), lean=1.24, curl=-.3, feet=sym(-.80, .12, .03), toe=(1.4, 1.4), hands=two((.46, .30, .05), (.95, -.10, .54)), nod=-1.05, yaw=-.15, brow=1.2), begdown=P(hip=(0, 0, .13), lean=1.38, curl=0., feet=sym(-.80, .12, .03), toe=(1.4, 1.4), hands=two((.46, .30, .05), (.92, -.30, .28)), nod=-.80, yaw=-.1, brow=1.2),
+        # Purple at the line
+        calmP=P(lean=-.03, curl=-.25, hands=sym(.02, .20, .80), feet=APART_, brow=-.15), inhale=P(hip=(0, 0, .93), lean=-.08, curl=-.6, nod=-.08, hands=sym(-.02, .22, .83), feet=APART_, brow=.0, wide=.55), coil=P(hip=(-.06, 0, .72), lean=.66, curl=.2, hands=two((.42, .24, .86), (-.30, -.36, .98)), feet=two((.22, .12, 0), (-.34, -.12, 0)), toe=(0, .6), nod=-.45, brow=-1., wide=1.15))
+    A.FREE.update({"dangle", "danglekick", "dangleup", "strut1", "strut2", "strutreach", "lostgrip", "climbup"}); A.AIRY.add("dive")
+    A.LOW.update({"lieover", "lielook", "hangover", "halfover", "kneeup", "allfours", "haul", "haulback", "kneelG", "kneelG2", "kneelP", "kneelP2", "sitG", "sitGup", "lockG", "beg", "begdown"}); SMO.BUSY.update({"beg", "begdown", "lockG", "sitGup"})
+APART_ = A.APART
+
+# ------------------------------------------------------------------ values that several scenes use
+G0 = under(W0); GS = under(S0, "L"); G1 = under(W1)
+XP, LINE = 28.20, 28.60                     # Purple's place before the line
+CATCH = [(0, W1), (.42, W1), (.56, add(W1, (0, 0, -.07))), (.80, add(W1, (0, 0, -.05)))]
+SLIDE = [(0, add(W1, (.08, 0, -.05))), (.42, add(W1, (0, 0, -.07)))]
+PULL = [(0, add(W1, (0, 0, -.06))), (.45, add(W1, (0, 0, -.06))), (.82,add(W1, (0, 0, .28))), (1.35, add(W1, (0, 0, .25))), (1.75, (-.45, -.32, -.42))]
+TEAR = [(0, 6), (.40, 6), (.52, 15), (.64, 13.5), (.9, 14)]
+UPW = [(0, (.27, .30, .30)), (.15, (.27, .30, .30)), (.70, (.72, .30, .46))]
+GK, PK = (1.50, -.35), (3.0, -.75)          # where the two kneel and talk
+OW = (2.02, -.16, .98)                      # wrist of Gold when he takes the hand
+LG = (1.50, 0.); LW = add((LG[0], LG[1], 0), turn((.03, -.16, 1.175), GA))   # last scene: Gold's place and his wrist
+GRIPB, GRIPP = grip("B", W0), grip("P", W1)
+
+# ---- b5
+b5_Y = -.36
+b5_X = 26.30
+b5_K = .084
+b5_VT = 6.3
+b5_VL = 6.6
+POSES_0_ = dict(
+    b5_look=P(hip=(0, 0, .885), lean=.03, curl=.15, hands=sym(.04, .20, .79), feet=APART_, brow=.35, wide=1.05),
+    b5_in=P(hip=(0, 0, .895), lean=-.09, curl=-.75, nod=-.10, hands=sym(-.03, .23, .84), feet=APART_, brow=.45, wide=.95),
+    b5_shut=P(hip=(0, 0, .895), lean=-.10, curl=-.80, nod=.10, hands=sym(-.03, .23, .845), feet=APART_, brow=.1, wide=.12),
+    b5_pivot=P(hip=(.02, 0, .79), lean=.20, curl=.1, tw=-.30, nod=.0, hands=two((.12, .34, .98), (-.10, -.30, .94)), feet=two((.05, .19, 0), (.03, -.21, 0)), brow=-.75, wide=1.02),
+    b5_set=P(hip=(-.05, 0, .60), lean=.84, curl=.1, nod=-.58, hands=two((.44, .22, .66), (-.30, -.30, .86)), feet=two((.24, .13, 0), (-.38, -.13, 0)), toe=(0, .75), brow=-.9, wide=1.05),
+    b5_drive=P(hip=(.10, 0, .78), lean=.36, nod=-.26, hands=two((-.16, .24, .98), (.36, -.16, 1.18)), feet=two((.24, .13, 0), (-.38, -.13, 0)), toe=(0, .9), brow=-.9, wide=1.2))
+def b5_foot(t): return (b5_X - b5_VL * t + .25, -.20 + b5_K * b5_VL * t, 0)
+SHOTS = [
+    sh(0.0, "open", "canyon", travel([(0, *near(W0)), (.10, *near(W0, 1.06)), (.45, (-2.35, -1.05, .30), (-.25, -.04, -.55), 31), (.80, (-3.45, -1.55, 1.05), (.45, -.10, -.42), 26), (1, (-3.55, -1.60, 1.10), (.50, -.10, -.38), 26)], "first only fear and a slipping hand, then the drop and the finish he could lose", hand=.5),
+       dict(G=[(-1, "danglekick", *G0[:2], GA), (.5, "dangle", *G0[:2], GA, .5), (1.6, "danglekick", *G0[:2], GA, .6), (2.7, "dangle", *G0[:2], GA, .6)], B=[(-1, "lieover", *BLIE)], P=[(-1, "run", 8, 0, 0), (-.9, "run", 23, 0, 0, 5.2)]),
+       gait=dict(P="run"), z=dict(G=[(0, G0[2])]), cling=GRIPB, fingers=LOCK("B", [(0, 1), (.5, .82), (.9, 1)]), fx=[FALLBITS(0, 16, (-.1, -.25, -.1), spread=3., dur=2.4), DRIFT], focus=[(0, "G"), (2.2, "G"), (3.2, (6, 0, .5))], fstop=4., life=1.3),
+    sh(3.6, "trust", "canyon", push((.10, -.62, .78), (-.42, -.10, -.74), 34, "we look down with Blue at a face that trusts him", by=.12),
+       dict(G=[(0, "dangle", *G0[:2], GA)], B=[(0, "lieover", *BLIE)]), z=dict(G=[(0, G0[2])]), cling=GRIPB, fingers=LOCK("B"), eyes=dict(G=[(0, "B")]), focus="G", fx=[DRIFT]),
+    sh(4.5, "redcome", "canyon", rack((1.95, -.62, .60), (-2.4, .34, .50), 38, "Blue sees that another one will be faster", "B", "R", .30),
+       dict(G=[(0, "dangle", *G0[:2], GA)], B=[(0, "lieover", *BLIE), (.35, "lielook", *BLIE, .3)], R=[(-1, "run", -13.8, .75, 0), (-.9, "run", -3.9, .75, 0, 2.3)]), gait=dict(R="run"), z=dict(G=[(0, G0[2])]), cling=GRIPB, fingers=LOCK("B"), fx=[dict(k="dust", t=.2, at=(-7, .75, 0), n=8)], fstop=2.),
+    sh(5.4, "loosen", "canyon", push(add(W0, (-.80, -.46, .12)), add(W0, (.03, 0, .04)), 56, "the friendship ends finger by finger", by=.14),
+       dict(G=[(0, "dangle", *G0[:2], GA)], B=[(0, "lieover", *BLIE)]), z=dict(G=[(0, G0[2]), (.5, G0[2]), (.9, G0[2] - .035)]), cling=dict(B=held("L", W0, off=TOPOFF), G=held("R", [(.5, W0), (.9, add(W0, (0, 0, -.035)))])),
+       fingers=[WRAP("B", "L", "G", "R", [[(.10, 1), (.24, .05)], [(.30, 1), (.44, .10)], [(.55, 1), (.70, .15)], [(0, 1), (1, .85)]]), WRAP("G", "R", "B", "L")], focus=add(W0, (0, 0, .05)), fstop=2.8),
+    sh(6.3, "drop", "canyon", push((-2.05, -1.15, -.42), (-.36, -.12, -.70), 34, "we fall with him and stop as hard as he does", to=((-2.05, -1.70, -1.05), (-.34, -.42, -1.42), 30), t=(.40, .70), ease=(.6, .25)),
+       dict(G=[(0, "dangle", *G0[:2], GA), (.55, "lostgrip", *GS[:2], GA, .30), (.90, "strut1", *GS[:2], GA, .12), (1.05, "strut2", *GS[:2], GA, .3)], B=[(0, "lieover", *BLIE), (.72, "crouch", .62, .17, 90, .3), (1.0, "ready", .95, .17, 0, .3)]),
+       z=dict(G=[(0, G0[2] - .035), (.55, G0[2] - .05), (.90, GS[2])]), cling=dict(B=held("L", W0, -1, .55, TOPOFF), G=held("R", add(W0, (0, 0, -.04)), -1, .50) + held("L", S0, .90)), strut=[(0, 0), (.88, 0), (.96, 5.5), (1.15, 4)],
+       fingers=[WRAP("B", "L", "G", "R", [(0, .5), (.45, .4), (.55, 0)]), WRAP("G", "L", "strut", None, [(.80, .2), (.92, 1)])], eyes=dict(G=[(0, add(W0, (0, 0, .1))), (.22, "B")]), hit=[.90], fx=[FALLBITS(.90, 12, (-.4, -.6, -1.0)), dict(k="dust", t=.90, at=(-.36, -.62, -.95), n=7, size=.6)], focus="G", fstop=3.2, blur=.6),
+    sh(7.65, "over", "canyon", hold((-1.55, -2.35, -2.55), (.0, -.05, -.55), 27, "from down here even the last helper is only a shadow that jumps away"),
+       dict(G=[(0, "strut2", *GS[:2], GA), (.5, "strut1", *GS[:2], GA, .5)], B=[(-.2, "run", .95, .17, 0), (-.15, "run", 9, .17, 0, 2.2)], R=[(-1, "run", -9.2, .75, 0), (-.95, "run", 8.5, .75, 0, 3.5)]), gait=dict(R="run", B="run"), jump=dict(R=[(.12, .84, .55)]),
+       z=dict(G=[(0, GS[2])]), cling=dict(G=held("L", S0)), strut=[(0, 4)], fingers=ONSTRUT, eyes=dict(G=[(0, "B"), (.5, "R")]), focus="G", fstop=4., fx=[FALLBITS(.95, 8, (.2, .5, -.3)), DRIFT]),
+    sh(9.0, "lead", "canyon", track("P", "calm and alone at the front, the finish is already his", off=(1.5, -3.6, .15), h=1.12, lens=34, lead=.5, lag=.10), dict(P=[(-1, "run", 15.5, 0, 0), (-.95, "run", 32, 0, 0, 3.3)]), gait=dict(P="run"), fx=[DRIFT], fstop=4.),
+    sh(9.9, "mem1", "track", track("P", "once they ran side by side", off=(1.3, -3.3, .1), h=1.15, lens=36, lead=.2, lag=.08), dict(P=[(-1, "run", -7.6, -.05, 0), (-.95, "run", 9, -.05, 0, 2.6)], G=[(-1, "run", -8.45, .65, 0), (-.95, "run", 8.15, .65, 0, 2.6)]), gait=dict(P="sprint", G="sprint"), fx=[dict(k="motes", n=60, col="#fff0d0"), dict(k="dust", t=0, at=(-1.6, .2, 0), n=9, col="#e0b583")], blur=.6),
+    sh(10.35, "mem2", "track", push((3.0, -1.75, .60), (.75, .12, .66), 30, "and once he walked past this same hand", by=.08),
+       dict(G=[(0, "beg", 0, 0, 0), (.55, "begdown", 0, 0, 0, .35)], P=[(-1, "walk", -1.15, .72, 0), (-.95, "walk", 3.6, .72, 0, 2.9)]), fx=[dict(k="motes", n=60, col="#fff0d0")], focus="G", fstop=4.),
+    sh(11.25, "stop", "canyon", hold((28.42, -2.15, .24), (28.36, -.02, .34), 34, "a few centimetres are missing and he does not take them"), dict(P=[(-1, "run", 21.4, 0, 0), (-.95, "calmP", XP, 0, 0, 1.45)]), gait=dict(P="run"), fx=[dict(k="dust", t=.42, at=(28.2, 0, 0), n=8, size=.6), DRIFT], focus=(28.35, -.1, .1), fstop=2.8),
+    sh(12.15, "back", "canyon", orbit("P", "something behind him is stronger than the line in front", 38, -12, r=2.1, h=1.62, z=(-.05, 0), lens=48), dict(P=[(0, "calmP", XP, 0, 0)]), eyes=dict(P=[(0, (40, 0, 1.6)), (.22, (18, -1.8, 1.2))]), fx=[DRIFT], focus="P", fstop=2.4),
+    sh(13.05, "slip", "canyon", hold(add(S0, (-.86, -.42, .16)), add(S0, (.02, 0, .03)), 52, "his time is running out"), dict(G=[(0, "strut1", *GS[:2], GA)]), z=dict(G=[(0, GS[2]), (.45, under(strutw(6), "L")[2])]), cling=dict(G=held("L", strutpath([(0, 4), (.45, 6)]))), strut=[(0, 4), (.45, 6)], fingers=[WRAP("G", "L", "strut", None, [[(.08, 1), (.24, .1)], [(0, 1), (.45, .9)], [(0, 1), (1, 1)], [(0, 1), (1, 1)]])], focus=add(S0, (0, 0, .06)), fx=[FALLBITS(.05, 6, (-.5, -.6, -1.0), size=.7)]),
+    sh(13.5, "price", "canyon", push((29.30, -.99, 1.58), (XP + .05, b5_Y + .02, 1.67), 42, "we see in his eyes what it costs", by=.16, hand=.1),
+       dict(P=[(0, "b5_look", XP, b5_Y, 0), (.12, "b5_in", XP, b5_Y, 0, .34), (.42, "b5_shut", XP, b5_Y, 0, .20)]),
+       eyes=dict(P=[(0, (29.8, -.45, 1.35)), (.12, (40, -.36, 2.0))]), slow=[(.25, .9, .60)], focus="P", fstop=2.4, fx=[DRIFT]),
+    sh(14.4, "turn", "canyon", travel([(0, (28.50, -1.30, 1.22), (28.20, b5_Y, 1.42), 23), (.26, (27.72, -1.27, 1.14), (28.12, b5_Y, 1.36), 24), (.50, (26.05, -1.16, .50), (27.95, -.42, .80), 25), (1, (24.20, -1.10, .36), (26.15, -.42, .92), 25)], "with him the whole race turns round", hand=.2),
+       dict(P=[(0, "b5_shut", XP, b5_Y, 0), (.01, "b5_pivot", XP, b5_Y, -90, .15), (.17, "b5_set", XP, b5_Y, -180, .14), (.33, "b5_drive", XP, b5_Y, -180, .06), (.36, "b5_drive", XP - 1.08 * b5_VT, b5_Y + 1.08 * b5_VT * b5_K, 180, 1.4)]),
+       gait=dict(P="sprint"), eyes=dict(P=[(0, None), (.22, (18, -1.9, 1.0))]), slow=[(.27, .45, .5)], eyelight=dict(P=[(0, 0), (.09, 0), (.20, 1)]),
+       fx=[dict(k="dust", t=.45, at=(XP + .60, b5_Y + .10, 0), n=50, size=2.1), dict(k="dust", t=.64, at=(XP - .35, b5_Y + .10, 0), n=9, size=.7), dict(k="ring", t=.45, at=(XP + .25, b5_Y, .02), flat=1, col="#d9b8ff", size=1.1), dict(k="trail", who="P", t=.45, a=.85, col="#b98cff")],
+       hit=[.45], hitk=.6, focus="P", fstop=4., blur=.6),
+    sh(15.3, "launch", "canyon", track("P", "low at the ground we feel how fast he gives the win away", off=(-.90, -2.25, -.62), h=1.0, lens=27, lead=.55, lag=.07),
+       dict(P=[(-1, "b5_drive", b5_X + .8 * b5_VL, -.20 - .8 * b5_VL * b5_K, 180), (-.95, "b5_drive", b5_X - 1.48 * b5_VL, -.20 + 1.48 * b5_VL * b5_K, 180, 2.6)]),
+       gait=dict(P="sprint"), eyelight=dict(P=1), fx=[dict(k="trail", who="P", t=-1, a=.85, col="#b98cff"), *[dict(k="dust", t=q, at=b5_foot(q), n=6, size=.55, seed=i) for i, q in enumerate((.0, .2, .4, .6, .8))], DRIFT], hit=[.45], hitk=.25, focus="P", fstop=4., blur=.8),
+    sh(16.2, "pass", "canyon", track("P", "the others run to the prize and he runs to a person", off=(-2.5, -3.0, -.35), h=1.05, lens=27, lead=.2, lag=.05), dict(P=[(-1, "run", 27.0, .48, 180), (-.95, "run", 2.5, .48, 180, 3.5)], B=[(-1, "run", 6.6, -.42, 0), (-.95, "run", 16.5, -.42, 0, 3.6)], R=[(-1, "run", 5.5, -.30, 0), (-.95, "run", 15.4, -.30, 0, 3.6)]), gait=dict(P="sprint", B="run", R="run"), eyelight=dict(P=1), eyes=dict(B=[(.45, "P")], R=[(.55, "P")]), fx=[dict(k="trail", who="P", t=-1), DRIFT], focus="P", fstop=4.5, blur=.8),
+    sh(18.0, "eyes", "canyon", track("P", "nothing but Gold exists for him now", off=(-1.75, -.80, .06), h=1.62, lens=54, lead=.34, lag=.05), dict(P=[(-1, "run", 15.0, 0, 180), (-.95, "run", 1.5, 0, 180, 2.0)]), gait=dict(P="sprint"), eyelight=dict(P=1), focus="P", fstop=2.4),
+    sh(18.45, "tear", "canyon", push((-1.75, -1.55, -1.02), (-.34, -.50, -1.30), 38, "the last thing that carries him breaks", to=((-2.55, -2.35, -.95), (-.05, -.45, -1.45), 30), t=(.2, .75)), dict(G=[(0, "strut1", *GS[:2], GA), (.44, "strut2", *GS[:2], GA, .12), (.62, "strutreach", *GS[:2], GA, .25)]), z=dict(G=[(0, under(strutw(6), "L")[2]), (.40, under(strutw(6), "L")[2]), (.52, under(strutw(15), "L")[2]), (.64, under(strutw(13.5), "L")[2]), (.88, under(strutw(14), "L", h=1.62)[2])]), cling=dict(G=held("L", strutpath(TEAR))), strut=TEAR, fingers=ONSTRUT, hit=[.45], fx=[dict(k="sparks", t=.45, at=(1.25, -.62, -.97), n=18), FALLBITS(.45, 14, (.6, -.6, -1.0)), DRIFT], focus="G", fstop=4.),
+    sh(19.35, "leap", "canyon", hold((-1.75, -1.75, .42), (.95, -.12, .72), 27, "he does not slow down where every other one would"), dict(P=[(-.8, "run", 7.0, -.17, 180), (-.75, "run", 1.35, -.17, 180, .98), (.23, "dive", .62, -.17, 180, .26)]), gait=dict(P="sprint"), z=dict(P=[(.20, 0), (.45, .22)]), eyelight=dict(P=1), fx=[dict(k="trail", who="P", t=-1), dict(k="dust", t=.22, at=(1.3, -.17, 0), n=14, size=1.2)], focus="P", fstop=4., blur=.8),
+    sh(19.8, "fall", "canyon", push((-2.75, -2.55, -.55), (-.15, -.25, -.85), 28, "both must be in one picture or nobody believes it", by=.05), dict(G=[(0, "strutreach", *under(strutw(14), "L")[:2], GA), (.22, "lostgrip", *G1[:2], GA, .22)], P=[(0, "dive", .50, -.17, 180), (.06, "hangover", *POVER, .36)]), z=dict(G=[(0, under(strutw(14), "L", h=1.62)[2]), (.22, under(strutw(14), "L", h=1.62)[2] + .02), (.45, G1[2] - .10)], P=[(0, .16), (.30, 0)]), cling=dict(P=held("L", add(W1, (.06, 0, .34)), .26, 9, TOPOFF), G=held("L", strutw(14), -1, .20) + held("R", add(W1, (-.02, 0, -.10)), .30)),   # they do NOT touch yet: "reach" starts with exactly this distance
+ strut=[(0, 14)], strutgone=.20, fingers=[WRAP("G", "L", "strut", None, [(.10, 1), (.20, 0)])] , eyelight=dict(P=1), fx=[dict(k="sparks", t=.20, at=(1.25, -.62, -.97), n=12), FALLBITS(.20, 14, (.2, -.6, -1.1)), dict(k="dust", t=.28, at=(.1, -.17, 0), n=10)], focus="G", fstop=4.),
+    sh(20.25, "reach", "canyon", push(add(W1, (-1.00, -.62, .10)), add(W1, (.03, 0, .12)), 46, "for one breath nobody knows if it is enough", by=.10, hand=.1), dict(G=[(0, "lostgrip", *G1[:2], GA)], P=[(0, "hangover", *POVER)]), z=dict(G=[(0, G1[2] - .10), (.45, G1[2])]), cling=dict(P=held("L", [(0, add(W1, (.06, 0, .34))), (.45, add(W1, (.01, 0, .02)))], off=TOPOFF), G=held("R", [(0, add(W1, (-.02, 0, -.10))), (.45, W1)])), slow=[(0, .45, .8)], strut=[(0, 14)], strutgone=-.25, fingers=[dict(WRAP("P", "L", "G", "R", [(0, .05), (.36, .15), (.45, .3)]), free=1), dict(WRAP("G", "R", "P", "L", [(0, .05), (.45, .1)]), free=1)], focus=add(W1, (0, 0, .08)), fstop=3.2),
+    sh(20.7, "catch", "canyon", push(add(W1, (-1.35, -1.05, .10)), add(W1, (.05, 0, -.05)), 34, "the hand closes and then the weight comes", to=((-2.55, -2.45, -.75), (-.15, -.22, -1.15), 30), t=(.05, .75)), dict(G=[(0, "lostgrip", *G1[:2], GA), (.10, "dangle", *G1[:2], GA, .4), (.50, "danglekick", *G1[:2], GA, .2)], P=[(0, "hangover", *POVER)]), z=dict(G=rootz(CATCH)), cling=grip("P", CATCH), strut=[(0, 14)], strutgone=-9, fingers=[dict(f, free=[(0, 1), (e, 0)]) for f, e in zip(LOCK("P", [(0, .3), (.12, 1)], [(0, .1), (.22, 1)]), (.10, .20))], hit=[.45], fx=[dict(k="dust", t=.45, at=(.15, -.45, -.02), n=9, size=.5, col="#d39a78"), FALLBITS(.45, 9, (0, -.3, -.3)), DRIFT], focus="G", fstop=4.),
+    sh(21.6, "slide", "canyon", crane((-1.0, -3.75, -.55), (.10, -.2, -.55), ((-1.35, -3.75, -1.35), (-.05, -.2, -1.30)), 27, "he could go down with him, one foot decides"), dict(G=[(0, "danglekick", *under(SLIDE[0][1])[:2], GA), (.15, "dangle", *G1[:2], GA, .4), (.55, "dangleup", *G1[:2], GA, .35)], P=[(0, "hangover", POVER[0] + .10, -.17, 180), (.05, "hangover", *POVER, .38)]), z=dict(G=rootz(SLIDE)), cling=grip("P", SLIDE), strut=[(0, 14)], strutgone=-9, fingers=LOCK("P"), hit=[.42], hitk=.6, fx=[dict(k="dust", t=.05, at=(.35, -.45, 0), n=9, size=.6, col="#d39a78"), FALLBITS(.42, 8, (0, -.3, -.3)), DRIFT], focus="G", fstop=5.),
+    sh(22.5, "pull", "canyon", push((-2.45, -2.35, -1.15), (-.20, -.22, -1.10), 30, "we rise with every pull, it costs all he has", to=((-2.25, -2.15, .05), (-.18, -.20, -.42), 30), t=(.18, 1.)), dict(G=[(0, "dangleup", *G1[:2], GA)], P=[(0, "hangover", *POVER), (.45, "halfover", .02, -.17, 180, .42), (1.35, "lieover", *PLIE, .42)]), z=dict(G=rootz(PULL)), cling=grip("P", PULL), strut=[(0, 14)], strutgone=-9, fingers=LOCK("P"), hit=[.45, 1.35], hitk=.35, fx=[DRIFT, dict(k="sweat", who="P", t=.4, dur=1.4)], focus="G", fstop=4.),
+    sh(24.3, "up", "canyon", push((-1.15, -3.0, .55), (.42, .35, .30), 32, "one knee on the metal and he is back", to=((-.55, -2.9, .80), (.70, .35, .50), 32)), dict(G=[(0, "climbup", -.34, .45, 0), (.22, "kneeup", .05, .45, 0, .34), (.58, "allfours", .42, .45, 0, .28)], P=[(0, "haul", .92, .45, 180), (.18, "haulback", 1.30, .45, 180, .5)]), z=dict(G=[(0, -1.22), (.20, -1.20), (.52, 0)]), cling=dict(P=held("L", UPW, off=(.09, 0, .05), t1=.62), G=held("R", UPW, t1=.60)), strut=[(0, 14)], strutgone=-9, fingers=LOCK("P", [(0, 1), (.6, 1), (.72, .2)], [(0, 1), (.6, 1), (.72, .2)]), fx=[dict(k="dust", t=.50, at=(.3, .4, 0), n=9), DRIFT], focus="G", fstop=5.),
+    sh(25.2, "both", "canyon", hold((-2.45, -1.72, 1.45), (6.0, -.12, .92), 38, "the winner is small and alone, the two here are not"), dict(G=[(0, "allfours", *GK, 0), (.7, "kneelG", *GK, 0, .6)], P=[(0, "kneelP", *PK, 180), (.8, "kneelP2", *PK, 180, .6)], B=[(-1, "run", 21.6, -.15, 0), (-.95, "run", 29.6, -.15, 0, 1.85), (1.0, "cheerjump", 29.6, -.15, 0)], R=[(-1, "run", 17.8, .45, 0), (-.95, "run", 27.0, .45, 0, 3.6)]), gait=dict(B="run", R="run"), eyes=dict(G=[(.8, "B")], P=[(1.0, "B")]), strut=[(0, 14)], strutgone=-9, fx=[DRIFT], focus="G", fstop=8.),
+    sh(27.0, "gold", "canyon", push((3.05, -1.75, 1.10), (GK[0] + .05, GK[1], 1.06), 46, "he does not understand why anybody would do this", by=.10), dict(G=[(0, "kneelG", *GK, 0), (.35, "kneelG2", *GK, 0, .4)]), eyes=dict(G=[(0, (28, 0, 1.5)), (.30, (*PK, 1.25))]), strut=[(0, 14)], strutgone=-9, focus="G", fstop=2.8, fx=[DRIFT]),
+    sh(28.8, "looks", "canyon", hold((.95, -1.65, 1.12), (PK[0], PK[1], 1.10), 42, "the gold is still there behind him and he lets it be"), dict(P=[(0, "kneelP", *PK, 180), (1.0, "kneelP2", *PK, 180, .5)]), eyes=dict(P=[(0, (*GK, 1.2)), (.30, (20, 3.6, 1.6)), (1.05, (*GK, 1.2))]), strut=[(0, 14)], strutgone=-9, focus="P", fstop=2.8, fx=[DRIFT]),
+    sh(30.6, "answer", "canyon", push((1.45, -1.55, 1.15), (PK[0], PK[1], 1.20), 50, "he says it as if it was nothing", to=((1.35, -1.60, 1.25), (PK[0], PK[1], 1.52), 44), t=(.62, 1.)), dict(P=[(0, "kneelP2", *PK, 180), (1.15, "calmP", *PK, 180, .55)]), eyes=dict(P=[(0, (*GK, 1.2))]), strut=[(0, 14)], strutgone=-9, focus="P", fstop=2.8, fx=[DRIFT]),
+    sh(32.4, "offer", "canyon", push((-.15, -1.05, .82), (2.05, -.02, .95), 33, "the hand from the memory comes back, this time from above", by=.16, t=(.3, 1.)), dict(G=[(0, "sitG", *LG, 0), (.55, "sitGup", *LG, 0, .28)], P=[(0, "calmP", 2.62, 0, 180), (.05, "giveL", 2.62, 0, 180, .45)]), cling=dict(P=held("L", OW, .42, 9, (.09, 0, .05)), G=held("R", OW, .80)), fingers=LOCK("P", [(0, .1), (.72, .15), (.86, 1)], [(0, .1), (.74, .15), (.88, 1)]), eyes=dict(G=[(0, "P")], P=[(0, "G")]), strut=[(0, 14)], strutgone=-9, focus=OW, fstop=3.5, fx=[DRIFT]),
+    sh(34.2, "lock", "canyon", push(near(LW, 1.5, .10)[0], near(LW)[1], 35, "the same grip as in the first picture, but this one holds", to=near(LW), t=(0., 1.)), dict(G=[(0, "lockG", *LG, GA)], P=[(0, "lockP", LW[0] + .56, LW[1] + .17, 180)]), cling=grip("P", LW), fingers=LOCK("P"), eyes=dict(P=[(0, "G")]), strut=[(0, 14)], strutgone=-9, focus="G", fstop=4., fx=[DRIFT]),
+]
+import stick_body; stick_body.on(globals())
+HP = globals().get("HP", {})
+_poses_0 = poses
+def poses():
+    _poses_0()
+    motion.relax(POSES_0_); PO.update(POSES_0_)

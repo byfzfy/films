@@ -1,0 +1,61 @@
+{
+ "title": "Test of the forms",
+ "segments": [
+  {
+   "id": "p1",
+   "who": "mia",
+   "mood": "sad",
+   "lines": [
+    "Dad, I cannot do it."
+   ]
+  },
+  {
+   "id": "p2",
+   "who": "narrator",
+   "mood": "calm",
+   "lines": [
+    "He thought about it for a long moment."
+   ]
+  },
+  {
+   "id": "p3",
+   "who": "dad",
+   "mood": "calm",
+   "lines": [
+    "Then we go there together."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "talk",
+   "seconds": 4,
+   "lines": [
+    "p1"
+   ],
+   "picture": "picture of talk"
+  },
+  {
+   "key": "think",
+   "seconds": 3,
+   "lines": [
+    "p2"
+   ],
+   "picture": "picture of think"
+  },
+  {
+   "key": "walk",
+   "seconds": 5,
+   "lines": [
+    "p3"
+   ],
+   "picture": "picture of walk"
+  },
+  {
+   "key": "sun",
+   "seconds": 4,
+   "lines": [],
+   "picture": "picture of sun"
+  }
+ ]
+}

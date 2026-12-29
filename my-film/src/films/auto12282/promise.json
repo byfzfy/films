@@ -1,0 +1,18 @@
+{
+ "sentence": "One fails on the wall, the other marks the path, and together they reach the top.",
+ "wants": "entertainment",
+ "question": "How do they overcome the impossible wall?",
+ "title": "The 10-Grip Wall",
+ "cover": {
+  "see": "A stick figure dangling from a wall, another figure reaching up with chalked hands.",
+  "words": "Mark the way."
+ },
+ "goal": "Show that marking the path is as hard as climbing it, and teamwork wins.",
+ "grows": "The wall seems unclimbable, the marks appear impossible, then the hands join.",
+ "unsure": "Whether the marks will actually hold or if the climber can trust them.",
+ "better": {
+  "film": "auto1228",
+  "n": 3,
+  "now": "Cut the repetitive lying scenes and give the second fall its own closer camera immediately, keeping the pacing tight."
+ }
+}

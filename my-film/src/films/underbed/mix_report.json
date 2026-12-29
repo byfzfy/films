@@ -1,0 +1,215 @@
+{
+ "film": "underbed",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "glow",
+   "at_s": 0.02,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "glow",
+   "at_s": 0.22,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "glow",
+   "at_s": 0.42,
+   "db": -10
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "wake",
+   "at_s": 1.42,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "socks",
+   "at_s": 3.82,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "socks",
+   "at_s": 3.99,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/switch-01.ogg",
+   "shot": "ask",
+   "at_s": 4.8,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "old",
+   "at_s": 7.43,
+   "db": -22
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "look",
+   "at_s": 10.88,
+   "db": -15
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "look",
+   "at_s": 10.95,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "night",
+   "at_s": 14.12,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/switch-02.ogg",
+   "shot": "night",
+   "at_s": 15.67,
+   "db": -11
+  },
+  {
+   "file": "pixabay/crackling-fire.mp3",
+   "shot": "fry",
+   "at_s": 16.3,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "shot": "fry",
+   "at_s": 16.92,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/glass-02.ogg",
+   "shot": "fry",
+   "at_s": 17.18,
+   "db": -16
+  },
+  {
+   "file": "pixabay/crackling-fire.mp3",
+   "shot": "fork",
+   "at_s": 17.73,
+   "db": -25
+  },
+  {
+   "file": "kenney-impact/step-carpet-000.ogg",
+   "shot": "monsters",
+   "at_s": 20.99,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/switch-01.ogg",
+   "shot": "monsters",
+   "at_s": 21.17,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "shot": "thisone",
+   "at_s": 24.61,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/bell-02.ogg",
+   "shot": "bell",
+   "at_s": 26.73,
+   "db": -7
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "bell",
+   "at_s": 27.63,
+   "db": -22
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "scream",
+   "at_s": 28.85,
+   "db": -16
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "open",
+   "at_s": 37.02,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/dishes-04.ogg",
+   "shot": "open",
+   "at_s": 37.42,
+   "db": -19
+  },
+  {
+   "file": "rubberduck/glass-02.ogg",
+   "shot": "open",
+   "at_s": 38.32,
+   "db": -15
+  },
+  {
+   "file": "kenney/book-open.ogg",
+   "shot": "table",
+   "at_s": 39.09,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/glass-01.ogg",
+   "shot": "coffee",
+   "at_s": 43.83,
+   "db": -24
+  },
+  {
+   "file": "rubberduck/bell-02.ogg",
+   "shot": "coffee",
+   "at_s": 46.35,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "ask",
+   "at_s": 5.78,
+   "db": -22
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "six",
+   "at_s": 35.83,
+   "db": -22
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "shrink",
+   "at_s": 33.75,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/metal-hit-b-02.ogg",
+   "shot": "scream",
+   "at_s": 28.99,
+   "db": -20
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "glow",
+   "at_s": 0.66,
+   "db": -17
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "loudness_lufs": -14.5,
+ "peak_db": -1.6,
+ "most_limiting_db": -3.8,
+ "rms_while_talking_db": {
+  "dialogue": -16.1,
+  "music": -177.6,
+  "ambience": -54.2,
+  "sfx": -47.6
+ },
+ "voice_over_everything_db": 30.6
+}

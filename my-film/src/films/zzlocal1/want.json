@@ -1,0 +1,23 @@
+{
+ "engine": "code:desktop",
+ "idea": "One keeps sliding down an icy hill while the other laughs, until we see that every slide has scraped a step into the ice.\nFirst line: Fall number four. Just quit.\nFirst picture: Persistence is already sliding down a steep blue ice slope on his front, ice chips flying from his heels, straight towards Motivation, who sits comfortably on a crate at the bottom. A warm lamp burns at the top.\nTrap: The ice is too smooth to climb. Each try ends at the bottom, and the friend who gave up after one try keeps count out loud.\nTwist: The scrapes behind him are not damage. Every slide cut an edge into the ice, and now his foot finds one, then the next: his falls have become a staircase.\nLast line: You were counting falls. I was cutting steps.",
+ "animation": "stick",
+ "kind": "short",
+ "seconds": 20,
+ "song": "auto",
+ "refs": [],
+ "rules": 6,
+ "auto": true,
+ "wish": "Keep it small and clear: about 20 seconds, 5 to 6 scenes, two stick figures, one simple idea about not giving up. Family friendly.",
+ "recipe": "custom",
+ "type": "motivation",
+ "track": {
+  "id": "e0b9bc2c8655",
+  "name": "ETERNITYФX+Я+7 - SUPER SLOWED - Zurvyy, pvlsxr",
+  "from": 0,
+  "to": 118.677,
+  "volume": 70,
+  "sync": "auto",
+  "pick": "auto"
+ }
+}

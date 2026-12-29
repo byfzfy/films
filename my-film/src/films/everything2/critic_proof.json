@@ -1,0 +1,113 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, his body was a milky, see-through shape with hard yellow patches and one leg fading out. Now body, arm, glove and both legs are solid with a clean outline, and the light shaft lies behind him. The cuts before (wide ice) and after (holes from above) look the same as before. Small thing left: at the start of the close picture the pencil lies low behind the caption."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, he was alone in every swimming picture and the turn round him made him point left for a moment. Now Juno hangs large in front with him small behind her, later both are in one wide picture, and he always swims to the right. Not perfect: in the first new picture he seems almost within reach of her, in the second the water between them looks wider, so the distance reads as growing and not as shrinking. From about 302.5 to 311 s it is still him alone in the dark."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "Before, his hand opened at the words LET GO OF and went to her back. Now the two hands stay closed, glowing between the two chests, through the line and through the cold picture after it. The cost: the embrace is weaker, his other arm is hidden behind the hands and only a thin dark line of it shows, and the frost on his arm is now a small grey patch instead of a whole white arm."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "Before, her arm folded under her, an elbow stood up over her back, and after a long empty hole she suddenly lay the other way round. Now she lies on her forearms, gets on hands and knees, turns and looks into the hole, then comes a short empty hole and her arm in the water. The grey breath with the straight edge over the water is gone. The turn itself is quick (about half a second) and she is rather small in it, but it is understood."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, she vanished small at the right edge. Now there is a closer picture: the crack is at her feet, the hole opens, she throws up her arms and goes down to the hat, the notebook lies on the edge. The next picture starts with him already running. The cut from the wide picture fits, she has the same pose and the crack the same side. She could still be larger in the picture."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "juno",
+   "who": "JK",
+   "at": 44.3,
+   "code": "LTW",
+   "elbows": "near elbow folds up to the hat and comes down again, bend always on the same side; far arm stays nearly straight",
+   "hands": "near hand goes from the book to the pencil at the hat and back; the far hand now reaches the edge of the notebook and the book stays with it, it no longer hovers",
+   "legs": "sitting, still, right",
+   "verdict": "right"
+  },
+  {
+   "scene": "hides",
+   "who": "YK",
+   "at": 86.6,
+   "code": "DVD",
+   "elbows": "the elbow moves out to the side of the body and stays outside in every picture, it no longer sinks into the belly or changes side",
+   "hands": "the hand goes from the belly past the front of the hip and then behind the back, closed all the time, no jump and not through the body",
+   "legs": "straight and apart, stay in place",
+   "verdict": "right"
+  },
+  {
+   "scene": "hides",
+   "who": "JK",
+   "at": 87.6,
+   "code": "TTK",
+   "elbows": "bent backwards and outwards beside the body, same side",
+   "hands": "while she turns her back to us both hands are covered by the body and the book changes from the hip to the front there, the grip is not seen; afterwards one hand is on the book and one holds the pencil",
+   "legs": "turn with the body, feet outside the picture",
+   "verdict": "cannot tell"
+  },
+  {
+   "scene": "ache",
+   "who": "Y",
+   "at": 193.2,
+   "code": "VLT",
+   "elbows": "the elbow of the gloved arm stays behind the back line to the last picture, only the forearm rises; the line between arm and body is always seen",
+   "hands": "the glove twitches up, sinks a little and rises again, it stays closed blue; the bare hand comes to it from behind and does not go through it, also in the first pictures of the next scene",
+   "legs": "thigh stays in place, knees and feet outside the picture",
+   "verdict": "right"
+  },
+  {
+   "scene": "six",
+   "who": "YK",
+   "at": 274.5,
+   "code": "NVW",
+   "elbows": "near arm is a little bent over the edge, then nearly straight, same side",
+   "hands": "near hand stays on the ice, the far hand lifts and slaps down again, no jump",
+   "legs": "in the water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "six",
+   "who": "JK",
+   "at": 272.9,
+   "code": "HHF",
+   "elbows": "both bent backwards, the whole arms swing from the shoulder",
+   "hands": "near and far hand are in front in turn, each against the leg of the same side; both go forward only when she brakes",
+   "legs": "clear strides in turn, knees fold back, the standing foot carries her",
+   "verdict": "right"
+  },
+  {
+   "scene": "pushup",
+   "who": "Y",
+   "at": 339.7,
+   "code": "SXH",
+   "elbows": "low in the first three pictures, level with the arm in the fourth, above it from the fifth on; shoulder and head sink at the same time, so it now reads as an arm giving way and not as a flip",
+   "hands": "near hand leaves her foot and stays on the ice at the edge",
+   "legs": "in the water, hidden",
+   "verdict": "right"
+  },
+  {
+   "scene": "pushup",
+   "who": "J",
+   "at": 339,
+   "code": "CJW",
+   "elbows": "bent low under the shoulder, stretched when she reaches, then low again; never over the back",
+   "hands": "flat on the ice ahead of the head in every picture, at the end she lies on the forearm",
+   "legs": "outside this row; in the wider pictures of the same second they are pushed out and lie down, right",
+   "verdict": "right"
+  }
+ ],
+ "say": "All five repairs can be seen by a stranger, no cut next to them is broken and the repaired arms now bend correctly; what stays weakest is the swim, where the two new pictures of Juno do not yet show him getting nearer."
+}

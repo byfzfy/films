@@ -1,0 +1,100 @@
+{
+ "seen": {
+  "pictures": "The strip of the whole video (one sheet, one picture a second, 36 pictures), all 4 sheets of the moving pictures (31 rows), and 29 'moment' sheets of twelve pictures that together cover 0 to 35.9 s without a gap; looked at a second time and closer: 0-0.9, 6-7, 9-9.9, 9.8-10.9, 14.2-15.2, 15.2-16.1, 16.2-17.1, 17-18, 18.6-19.3, 19.6-20.8, 24.1-25.1, 25.4-26.4 and 32.3-33.3 s. Only still pictures, never the running video. script.json also contains the makers' music plan, so the intention was partly known to me; the judgement below uses only what the pictures show.",
+  "from": 0,
+  "to": 35.9,
+  "heard": false
+ },
+ "score": 6,
+ "story": "In a race over a canyon the blue friend holds Gold by the wrist, lets go and runs for the finish, and Red jumps past as well. Purple, one step from winning and once somebody who ran past Gold on the ground, turns round, catches Gold, gives up the win and says it is just a race.",
+ "strong": [
+  "0.0-2.5 s: the first picture is already the danger, a worried face and a gripped wrist, and the pull-back shows the drop, the finish and Purple in one move.",
+  "11.4-14.2 s: the foot stops right before the finish line, then the look back and the look at the line again; the decision is clear without a word.",
+  "16.2-18.0 s: Purple runs towards us with glowing eyes while Blue and Red run the other way; the strongest picture of the film for its idea."
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 32.4,
+   "to": 35.9,
+   "what": "Purple's offered hand is never an open hand. It hangs from a bent wrist with the fingers down (32.7-33.1 s), Gold's hand twists up beside it, and from 33.2 s both are one round purple and orange ball in front of Purple's hip. In the last close-up Purple's fingers lie in two separate clumps left and right of Gold's fist, with torn outlines, and Gold's upper arm cuts into the head and one eyebrow.",
+   "why": "This handshake is the payoff and the last picture. The viewer has to guess what the hands do, so the answer to the first picture does not land.",
+   "fix": "Hold Purple's hand out flat, palm up, clear of both bodies against the bright sky for about half a second, then let Gold's hand close round it. In the close-up use one clean wrist grip like the catch at 20.8 s, and move Gold's head away from the arm.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "33.2-33.7 s (seen in the finished video): Purple stands farther off and holds the hand out flat, palm up, clear against the bright sky. Gold's hand at his chest is stretched out and laid in, then both close. The camera stands to the side now. On 2026-12-25 one more fault in this scene was repaired: Purple's other hand hung in front of the hip and looked like a lump on the body, now it is beside the hip. 34.5-36 s: one wrist grip like the catch, Gold's head beside the arm, his whole face in the last picture. What stays: Purple's fingertips have flat cut ends, and Gold still looks more worried than relieved, because the end is meant to run into the first picture again."}
+  },
+  {
+   "n": 2,
+   "from": 6.0,
+   "to": 7.0,
+   "what": "In the close-up Blue's fingers open one after the other until only one still holds (6.1-6.3 s). After the cut the same hand has four fingers round Gold's hand again, slips, grips the wrist once more at about 6.9 s, and one picture later it is already back up on the plate as a fist.",
+   "why": "The betrayal is told twice and the second telling contradicts the first. The moment of letting go itself is almost not there, so it can look like an accident instead of a choice.",
+   "fix": "Start the wide picture with the hand as the close-up left it, one finger holding. Open that finger, keep Blue's open hand visible in the air over the falling Gold for about a third of a second, and only then pull it back.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "Seen in the finished video: from 6.0 s the wide picture starts with the hand as the close-up leaves it, one finger holding. It opens until about 6.75 s, the open hand is still in the air at about 7.0-7.2 s while Gold falls away, and then Blue pulls it back. It never closes on the wrist again. What stays: thumb and first finger look a little stiff, and Gold hangs almost still on them for about 0.7 s."}
+  },
+  {
+   "n": 3,
+   "from": 19.8,
+   "to": 20.7,
+   "what": "The pipe breaks away but Gold does not fall: the body stays upright just below the plate, about as far from the edge as before, while the pipe drops past. Purple lies flat in the air above the plate, lands, and the two open hands are only a hand's width apart and simply overlap at 20.5 s.",
+   "why": "The most dangerous second of the film has no fall in it. Without a growing distance the catch is never in doubt, and the slow hands have nothing to win back.",
+   "fix": "Let Gold drop clearly, at least half a body length away from the edge with legs and scarf streaming up, before Purple's arm shoots down after them. Close Purple's fingers on the wrist inside the close-up instead of on the cut.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "19.9-20.6 s (seen in the finished video): when the pipe goes, Gold drops about 0.7 m away from the edge, knees up, while Purple lands and the arm shoots down after him. 20.8-20.95 s: the fingers of both hands close round the wrists inside the close-up, and the next picture starts with the closed grip. The sound of the grip was moved to that moment. What stays: for about two pictures while they close, fingers pass through each other."}
+  },
+  {
+   "n": 4,
+   "from": 22.4,
+   "to": 24.2,
+   "what": "Gold hangs with both arms pressed to the head. Arms, head and chest have the same orange and no line between them, so they become one bell shape with a face on it, and the joined hands sit on the forehead. It stays like this for almost two seconds; the hands and Gold rise only a little.",
+   "why": "The pull should show weight and effort, but the person being saved is hard to read as a body and the picture hardly changes.",
+   "fix": "Raise the grip above the head so that sky shows between the arms and the head, or turn the camera about 40 degrees to the side. Add one slip downwards between the two pulls.",
+   "size": "big",
+   "done": {"state": "fixed", "say": "22.5-24.3 s: Gold hangs on one arm now, the other arm is free, and background shows between arm and head, so he reads as a body. They rise, slip down again at about 23.5 s, and rise a second time to the edge. The slip got its own soft sound in the sound list."}
+  },
+  {
+   "n": 5,
+   "from": 28.7,
+   "to": 30.4,
+   "what": "Between the two sentences Purple kneels and turns the head to Gold, to the line, to Gold, with two round eyes, no eyebrows and both fists held still. Behind, small and blurred, Blue throws the arms up and down again and again and Red stands with hands on hips.",
+   "why": "After the rescue the tension is gone and this is where I would leave. Purple's face shows no feeling about the lost win. How long a pause may be is partly a matter of taste.",
+   "fix": "Keep one single look at the line and one look back, about 0.8 s shorter, give Purple a small sign of feeling (lowered lids, shoulders that sink with a breath), and let Blue cheer once and then stand alone.",
+   "size": "small",
+   "done": {"state": "fixed", "say": "28.8-30.6 s: one look at the line and one look back. The shoulders sink, the fists go down and the lids lower at about 29.7-30 s, and the camera comes slowly closer. Blue cheers once and then stands still. The pause was not made shorter: the length of the film, the words and the cuts sit on the song and had to stay."}
+  }
+ ],
+ "movement": [
+  {"scene": "open", "who": "G", "at": 1.2, "code": "TEF", "elbows": "The free arm bends at one elbow and swings from low to raised, the bend stays believable; the held arm stays nearly straight.", "hands": "The held hand stays in Blue's grip in all ten pictures; the free hand is a closed round fist.", "legs": "Mostly outside the picture, they hang at the end.", "verdict": "right"},
+  {"scene": "redcome", "who": "R", "at": 4.5, "code": "XFN", "elbows": "Seen from the front, bent, the arms swing one after the other.", "hands": "They change sides from step to step, nothing jumps.", "legs": "The knees lift in turn, but the feet are cut off in this row; in the larger pictures one foot at a time is on the plate.", "verdict": "right"},
+  {"scene": "drop", "who": "G", "at": 6.6, "code": "XFN", "elbows": "Both bend the possible way, also when the second arm hooks the pipe.", "hands": "One hand leaves Blue's, the other closes on the pipe and stays there while the body swings.", "legs": "They hang and swing after the body.", "verdict": "right"},
+  {"scene": "drop", "who": "B", "at": 6.8, "code": "SGW", "elbows": "The bend looks possible in every picture.", "hands": "The fingers had opened in the close-up before, here they hold again, slip, close once more on the wrist at about 6.9 s and are a fist on the plate one picture later; one finger or thumb sticks out stiffly to the side.", "legs": "From lying to crouching within about two pictures, partly hidden by the edge.", "verdict": "wrong", "fix": "Begin with the opened hand of the close-up, do not let it close again, show the open hand for about a third of a second and give the getting up two or three more pictures.", "done": {"state": "fixed", "say": "The hand starts as the close-up left it, opens until about 6.75 s, stays open in the air until about 7.1 s and does not close on the wrist again. The getting up is spread over about 7.1-7.6 s. The program still notes one quick turn of Blue's right elbow at 7.6 s, small in the picture; that one was left."}},
+  {"scene": "over", "who": "G", "at": 8.2, "code": "TRU", "elbows": "The free arm sinks from raised to hanging, the elbow bends the same way all the time; the holding arm is straight.", "hands": "The holding hand stays on the pipe.", "legs": "They hang quietly, partly cut off.", "verdict": "right"},
+  {"scene": "over", "who": "R", "at": 8.4, "code": "DTN", "elbows": "One bent arm in the first two pictures, then hidden behind the plate.", "hands": "Hidden after two pictures.", "legs": "Hidden by the edge of the plate.", "verdict": "cannot tell"},
+  {"scene": "lead", "who": "P", "at": 9.0, "code": "LXB", "elbows": "Bent all the time, the whole arm swings from the shoulder, elbows point back.", "hands": "The near arm goes forward when the far leg goes forward.", "legs": "The knees bend the right way, the back foot pushes off, one foot at a time is on the ground.", "verdict": "right"},
+  {"scene": "mem1", "who": "P", "at": 9.9, "code": "XUH", "elbows": "Bent, swinging from the shoulder.", "hands": "Opposite arm and leg go forward; the far fist passes in front of Gold's chest in the picture but does not visibly go into it.", "legs": "The knees bend correctly, high and lively.", "verdict": "right"},
+  {"scene": "mem1", "who": "G", "at": 9.9, "code": "ZAU", "elbows": "What can be seen is bent the possible way.", "hands": "The near arm is covered by Purple in several pictures.", "legs": "The knees bend correctly where they are free, one leg is often behind Purple.", "verdict": "cannot tell"},
+  {"scene": "mem2", "who": "P", "at": 10.3, "code": "LEC", "elbows": "Bent, the forearm swings in front of the body, nothing bends backwards.", "hands": "They change in turn; no hand jumps.", "legs": "The knees lift in turn, the feet come down one after the other; in the last three pictures Purple leaves the picture.", "verdict": "right"},
+  {"scene": "launch", "who": "P", "at": 15.3, "code": "WFR", "elbows": "Bent, swinging far from the shoulder, elbows go back past the body.", "hands": "The near arm is forward when the near leg is back.", "legs": "Deep run with a long push-off, knees bend correctly; the foot that pushes stays behind with the ground.", "verdict": "right"},
+  {"scene": "pass", "who": "P", "at": 17.1, "code": "RKW", "elbows": "Bent, seen from the front; in some pictures the forearm lies right across the chest, which is much but possible.", "hands": "The raised arm and the raised knee are on opposite sides.", "legs": "The knees lift in turn, one foot at a time on the planks.", "verdict": "right"},
+  {"scene": "pass", "who": "B", "at": 17.1, "code": "JUE", "elbows": "Seen from behind in the first four pictures, slightly bent, then hidden.", "hands": "In front of the body, not to be seen.", "legs": "Purple covers Blue in the middle of the row.", "verdict": "cannot tell"},
+  {"scene": "pass", "who": "R", "at": 16.2, "code": "VYA", "elbows": "Bent, close to the body, seen from behind.", "hands": "Mostly in front of the body and hidden.", "legs": "The knees bend backwards correctly and change in turn while Red looks back; the arms cannot be judged against them.", "verdict": "cannot tell"},
+  {"scene": "eyes", "who": "P", "at": 18.0, "code": "HME", "elbows": "Bent the possible way, the arms change in turn.", "hands": "Only one fist is visible now and then.", "legs": "Outside the picture.", "verdict": "cannot tell"},
+  {"scene": "tear", "who": "G", "at": 18.5, "code": "FUM", "elbows": "The holding elbow bends to the same side in all pictures.", "hands": "The only hand that carries the body opens flat under the pipe for a moment at about 18.9 s (clear in the larger pictures) and is closed again right after, without the body dropping.", "legs": "They come into the picture late and hang loosely.", "verdict": "wrong", "fix": "Keep the fingers closed round the pipe the whole time, or let the hand really slip a little along the pipe with the body following.", "done": {"state": "fixed", "say": "The hand followed the breaking pipe too late, so the palm came above the pipe and the fingers flipped open. Now it goes down with the pipe. Looked at one by one from 18.9 to 19.1 s: the fingers stay closed round the pipe in each of them."}},
+  {"scene": "fall", "who": "G", "at": 19.8, "code": "RBH", "elbows": "Both bend the possible way.", "hands": "One hand lets go of the pipe and opens, the other reaches up open; no jump.", "legs": "They kick lightly; the body stays at nearly the same height, that is weak place 3 and not a wrong joint.", "verdict": "right"},
+  {"scene": "fall", "who": "P", "at": 19.8, "code": "FLN", "elbows": "Arms stretched forward, then the near arm bends down over the edge the possible way.", "hands": "The near hand is open and reaches down; the far hand disappears behind the body after the landing.", "legs": "Bent behind the body in the air, then on the plate.", "verdict": "right"},
+  {"scene": "catch", "who": "G", "at": 20.8, "code": "SEK", "elbows": "The held arm is pulled straighter, the free elbow keeps its side.", "hands": "The held hand stays in Purple's grip in all pictures.", "legs": "Hanging, mostly at the lower edge of the picture.", "verdict": "right"},
+  {"scene": "slide", "who": "G", "at": 21.6, "code": "SLC", "elbows": "The free arm bends and lifts, the bend stays believable.", "hands": "The grip holds without a jump.", "legs": "They swing after the body.", "verdict": "right"},
+  {"scene": "pull", "who": "P", "at": 22.9, "code": "UBC", "elbows": "Straight at first, then the elbows bend outwards while pulling, always to the same side.", "hands": "They stay on Gold's hands, but all four hands are one lump on Gold's forehead and single fingers cannot be told apart.", "legs": "Behind on the plate, mostly outside this row.", "verdict": "right"},
+  {"scene": "up", "who": "G", "at": 24.3, "code": "LMR", "elbows": "The arms stretch and bend the possible way.", "hands": "Hands and forearms stay connected until Gold lets go at about 25 s and puts the hand on the plate.", "legs": "From behind the edge to kneeling very quickly, but in the larger pictures the knee does come over the edge.", "verdict": "right"},
+  {"scene": "up", "who": "P", "at": 24.3, "code": "TCB", "elbows": "Long arms, slightly bent the right way.", "hands": "They hold Gold until the end and then let go.", "legs": "From kneeling to sitting back, the knees bend correctly and the feet then stay on the plate.", "verdict": "right"},
+  {"scene": "both", "who": "P", "at": 25.6, "code": "STM", "elbows": "Bent the possible way while the arm leaves the floor.", "hands": "One hand leaves the floor and both become fists in front of the body; no jump.", "legs": "From sitting to one knee, quick but in order; the rail covers the feet.", "verdict": "right"},
+  {"scene": "both", "who": "B", "at": 25.2, "code": "JEV", "elbows": "Small and from behind, slightly bent.", "hands": "In front of the body, not to be seen.", "legs": "The knees bend backwards in turn.", "verdict": "cannot tell"},
+  {"scene": "both", "who": "R", "at": 25.2, "code": "MWB", "elbows": "Small and from behind, bent close to the body.", "hands": "Hidden in front of the body.", "legs": "The post of the bridge covers them in most pictures.", "verdict": "cannot tell"},
+  {"scene": "looks", "who": "B", "at": 28.8, "code": "KPC", "elbows": "Both arms go up and down and bend outwards the possible way.", "hands": "Small and blurred, both the same at the same time.", "legs": "Small hops on the spot, partly behind the bridge.", "verdict": "right"},
+  {"scene": "looks", "who": "R", "at": 29.3, "code": "HRL", "elbows": "Both point outwards, hands on the hips, believable.", "hands": "They stay on the hips.", "legs": "Red stands; no step can be seen although the row is called walk. The figure is nearly still and blurred.", "verdict": "right"},
+  {"scene": "offer", "who": "G", "at": 33.5, "code": "WVG", "elbows": "The elbow stays bent on the same side while the hands go up.", "hands": "Gold's hand stays on Purple's, but the two are one ball and it cannot be seen who holds whom.", "legs": "Kneeling, the knee on the floor stays in place.", "verdict": "right"},
+  {"scene": "offer", "who": "P", "at": 32.4, "code": "XMT", "elbows": "The elbow bends the possible way.", "hands": "The hand first lies in front of the hip, then rises with a sharply bent wrist and hanging fingers, palm down; it is not an offered hand.", "legs": "A small step, then standing.", "verdict": "wrong", "fix": "Straighten the wrist, turn the palm up and stretch the open hand towards Gold, free of both bodies, before Gold takes it.", "done": {"state": "fixed", "say": "The wrist is straight, the palm looks up and the open hand is free against the sky from about 33.2 to 33.7 s, before Gold's hand is laid in. The other hand now stays beside the hip; before, it showed as a lump in front of the body."}},
+  {"scene": "offer", "who": "B", "at": 32.4, "code": "VMG", "elbows": "Small, arms raised in the first pictures.", "hands": "Soon covered by Purple's body and Gold's hand.", "legs": "Covered or outside the picture.", "verdict": "cannot tell"}
+ ]
+}

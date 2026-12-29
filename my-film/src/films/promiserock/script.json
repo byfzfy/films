@@ -1,0 +1,154 @@
+{
+ "prefix": "pr",
+ "title": "In This Town, Every Promise Turns Into A Rock",
+ "style": "a girl of about twelve tells the strangest thing in his town to a friend, quick, dry and honest, never like an announcer",
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "mystery",
+   "act": "Quick and plain, as if everybody knew this.",
+   "lines": [
+    "In this town, every promise turns into a rock."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "explain",
+   "act": "Straight on, no pause.",
+   "lines": [
+    "And you carry it until you keep it."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "deadpan",
+   "act": "Copies the brother in half a second, then flat.",
+   "lines": [
+    "My brother said, I'll clean my room tomorrow.",
+    "That was in March."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "deadpan",
+   "act": "One dry fact.",
+   "lines": [
+    "Our mayor needs a wheelbarrow."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "explain",
+   "act": "Fast, a trick everybody uses.",
+   "lines": [
+    "Too heavy? Just break it. Then it's only dust."
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "deadpan",
+   "act": "Dry.",
+   "lines": [
+    "The mayor does that every Monday."
+   ]
+  },
+  {
+   "id": "s7",
+   "mood": "worried",
+   "act": "A little ashamed.",
+   "lines": [
+    "My dad has one rock. It's bigger than our fridge."
+   ]
+  },
+  {
+   "id": "s8",
+   "mood": "deadpan",
+   "act": "Embarrassed, fast.",
+   "lines": [
+    "He's late for everything. He gets stuck in doors. But he always comes."
+   ]
+  },
+  {
+   "id": "s9",
+   "mood": "rising",
+   "act": "Getting angry, it still hurts.",
+   "lines": [
+    "At the father and daughter race, we came last.",
+    "After the grandmas."
+   ]
+  },
+  {
+   "id": "s10",
+   "mood": "excited",
+   "act": "She shouts it at her dad.",
+   "lines": [
+    "So I yelled, just break it, dad!"
+   ]
+  },
+  {
+   "id": "s11",
+   "mood": "tender",
+   "act": "Quieter, she did not expect that answer.",
+   "lines": [
+    "He said, not this one."
+   ]
+  },
+  {
+   "id": "s12",
+   "mood": "menace",
+   "act": "A guilty secret, close and quick.",
+   "lines": [
+    "That night, I took the big hammer."
+   ]
+  },
+  {
+   "id": "s13",
+   "mood": "discovery",
+   "act": "Slows down, she is reading.",
+   "lines": [
+    "Then I saw what was written on it."
+   ]
+  },
+  {
+   "id": "s14",
+   "mood": "wonder",
+   "act": "Soft.",
+   "lines": [
+    "It was from the day I was born."
+   ]
+  },
+  {
+   "id": "s15",
+   "mood": "tender",
+   "act": "Reads it word by word, very quiet.",
+   "lines": [
+    "I'll always be there."
+   ]
+  },
+  {
+   "id": "s16",
+   "mood": "payoff",
+   "act": "She understands. Simple, not sweet.",
+   "lines": [
+    "You can't finish that one. You just carry it."
+   ]
+  },
+  {
+   "id": "s17",
+   "mood": "relief",
+   "act": "Light and fast again, proud.",
+   "lines": [
+    "Next year, I pushed. We still came last."
+   ]
+  },
+  {
+   "id": "s18",
+   "mood": "deadpan",
+   "act": "Warm, then one small surprised word.",
+   "lines": [
+    "I said, I'll always help you, dad.",
+    "Ow."
+   ]
+  }
+ ]
+}

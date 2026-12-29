@@ -1,0 +1,85 @@
+{
+ "about": "Permanent voices of the Mommy Shorts cast. Every voice is an original, designed from a written description; no real person or creator is imitated or cloned. 'reference' is our own synthetic recording: every later line is made from it, so the character always sounds like the same person.",
+ "cast": {
+  "mommy": {
+   "voice": "MOMMY_VOICE",
+   "name": "Mommy (Marigold Thistle)",
+   "audition": "It's late, sweetheart. Did you check underneath it? Nothing here, baby. Just socks. Tater Theodore Thistle. I have to be up at six. Is that coffee fresh?",
+   "act": "She starts tender and soft, almost a lullaby. Then calm and practical. The full name is said slowly through her teeth, tired and firm but never shouting. The last question is flat and deadpan, completely serious.",
+   "candidates": {
+    "a": "A woman in her late thirties, a warm and loving mother. Low-medium soft voice with a smooth, slightly husky warmth. Natural American English. Relaxed, close to the microphone, speaks gently like at a bedside, real and conversational, a smile in the voice. Not breathy, not an announcer.",
+    "b": "A mother of about forty with a rich, velvety, calm alto voice. Natural American English, unhurried, dry sense of humour under the kindness. Sounds like a real tired mum at bedtime, intimate and clear.",
+    "c": "A gentle young mother, early thirties, light and clear mezzo voice, sweet and soothing, natural American English, playful, soft consonants, sounds like she is reading a bedtime story to her own child.",
+    "d": "A warm, funny, slightly raspy mother in her forties. Mid-low voice, natural American English, very expressive face you can hear, patient on the surface with comic exhaustion underneath."
+   },
+   "chosen": "b",
+   "reference": "studio/series/mommy/voices/MOMMY_VOICE.wav",
+   "reference_text": "It's late, sweetheart. Did you check underneath it? Nothing here, baby. Just socks. Tater Theodore Thistle. I have to be up at six. Is that coffee fresh?",
+   "made_with": "Qwen3-TTS VoiceDesign 1.7B (Apache 2.0), from a written description",
+   "heard_by": "Gemini, blind, 2 rounds, 2026-12-23",
+   "score": {
+    "human": 9,
+    "expressive": 9,
+    "clear": 9
+   },
+   "chosen_take": "mommy-b1"
+  },
+  "tater": {
+   "voice": "TATER_VOICE",
+   "name": "Tater Thistle",
+   "audition": "Mommy? There's something under my bed. You check. You already had a long life. It has a fork. This one does. Can I have pancakes?",
+   "act": "A frightened loud whisper on the first two sentences. Then completely matter-of-fact, very serious, as if this is obvious. The last question is bright, hopeful and innocent.",
+   "candidates": {
+    "a": "A little boy about six years old. Small, high, slightly raspy natural child's voice, round vowels, a tiny bit of a lisp. Natural American English. Very serious about silly things. Sounds like a real child, not an adult pretending.",
+    "b": "A six-year-old cartoon boy with a soft, squeaky, breathy little voice, cute and stubborn, natural American English, speaks in short careful sentences.",
+    "c": "A small child of five, clear bright high voice, sleepy and stuffy-nosed, natural American English, honest and dramatic, animated family film character."
+   },
+   "chosen": "a",
+   "reference": "studio/series/mommy/voices/TATER_VOICE.wav",
+   "reference_text": "Mommy? There's something under my bed. You check. You already had a long life. It has a fork. This one does. Can I have pancakes?",
+   "made_with": "Qwen3-TTS VoiceDesign 1.7B (Apache 2.0), from a written description",
+   "heard_by": "Gemini, blind, 2 rounds, 2026-12-23",
+   "score": {
+    "human": 9,
+    "expressive": 9,
+    "clear": 9
+   },
+   "chosen_take": "tater-a0"
+  },
+  "crumb": {
+   "voice": "CRUMB_VOICE",
+   "name": "Chef Crumb",
+   "audition": "Order up! Good evening. Table for two? The soup is excellent tonight.",
+   "act": "'Order up' is a quick bright kitchen call. The rest is smooth, polite and very proud, like the head waiter of the finest restaurant in the world.",
+   "candidates": {
+    "a": "A tiny hamster head waiter: a small, high, nasal, elegant male cartoon voice, very polite and self-important, light old-world European accent, crisp diction.",
+    "b": "A very small older gentleman with a thin, warm, squeaky tenor voice, extremely courteous and proud, neutral American English with a hint of theatre."
+   },
+   "chosen": "a",
+   "reference": "studio/series/mommy/voices/CRUMB_VOICE.wav",
+   "reference_text": "Order up! Good evening. Table for two? The soup is excellent tonight.",
+   "made_with": "Qwen3-TTS VoiceDesign 1.7B (Apache 2.0), from a written description",
+   "heard_by": "Gemini, blind, 2 rounds, 2026-12-23",
+   "score": {
+    "human": 8,
+    "expressive": 9,
+    "clear": 9
+   },
+   "chosen_take": "crumb-a2"
+  }
+ },
+ "benchmark": {
+  "date": "2026-12-23",
+  "listener": "Gemini (blind, shuffled, 2 rounds). Claude cannot hear.",
+  "mommy_human_score": {
+   "Qwen3 VoiceDesign (chosen b1)": 9,
+   "Qwen3 CustomVoice (serena)": 3,
+   "Kokoro (af_heart)": 2
+  },
+  "not_tested": [
+   "Chatterbox",
+   "Kokoro af_bella, bf_emma: made, not listened to"
+  ],
+  "words": "whisper heard every word in all 27 auditions (3 with one small difference)"
+ }
+}

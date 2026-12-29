@@ -1,0 +1,13 @@
+{
+ "wide": true,
+ "blender": "studio/blender/fallup/film.py",
+ "composition": "Fallup-Film",
+ "plate": "life/fallup.mp4",
+ "public": [],
+ "audio": "public/audio/fallup-mix.wav",
+ "overlay": [
+  "src/films/fallup/FallupFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/fallup-final"
+}

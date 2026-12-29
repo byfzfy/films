@@ -1,0 +1,34 @@
+[
+ {
+  "scene": "come",
+  "at": 1,
+  "kind": "reveal",
+  "who": "P",
+  "what": "the present",
+  "big": 2
+ },
+ {
+  "scene": "steps",
+  "at": 1,
+  "kind": "calm",
+  "who": "P",
+  "what": "the way up",
+  "big": 1
+ },
+ {
+  "scene": "hug",
+  "at": 1,
+  "kind": "reunion",
+  "who": "P",
+  "what": "the hug",
+  "big": 2
+ },
+ {
+  "scene": "leap",
+  "at": 0,
+  "kind": "turn",
+  "who": "B",
+  "what": "the turn of the story",
+  "big": 3
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-28 18:05",
+ "film_a": {
+  "id": "auto1228",
+  "state": "ready, waits for the person's approval before the big render",
+  "review": "independent reviewer 7.5 of 10",
+  "watch_copy": "out/local-ai-tests/A-claude-every-fall-cut-a-step-preview.mp4"
+ },
+ "local": "stage kit built in (studio/local/forms/stage.mjs)",
+ "tests": {
+  "passed": [
+   "providers",
+   "crew",
+   "two",
+   "make",
+   "runs",
+   "again",
+   "research",
+   "refs",
+   "turns",
+   "restart",
+   "writer-backup"
+  ],
+  "live": "28 of 29, the last one was a slip in the changed test, being run again",
+  "limit": "39 of 41, see KNOWN_ISSUES.md"
+ },
+ "backups": [
+  "D:/studio/web-data/backup-desktop-bridge-2026-12-28",
+  "D:/studio/web-data/backup-providers-2026-12-28",
+  "D:/studio/web-data/backup-senses-2026-12-28"
+ ],
+ "start_again": "node studio/web/start.mjs --quiet; then node studio/web/desktop.mjs next in a Claude desktop session",
+ "film_b": {
+  "id": "auto12284",
+  "what": "made only by the local AI, same wish as auto1228, all outside AIs switched off on the AI Team page",
+  "earlier_tries": {
+   "auto12282": "paused, weak plan, kept as evidence",
+   "auto12283": "stopped, wrong wish"
+  }
+ },
+ "must_do_after": "switch the five outside AIs on again, see studio/swarm/switches-before-local-test.json"
+}

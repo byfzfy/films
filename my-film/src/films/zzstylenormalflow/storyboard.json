@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "k": "talk",
+   "line": "p1",
+   "word": "Dad",
+   "picture": "picture of talk",
+   "set": "kitchen",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "think",
+   "line": "p2",
+   "word": "He",
+   "picture": "picture of think",
+   "set": "room",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "walk",
+   "line": "p3",
+   "word": "Then",
+   "picture": "picture of walk",
+   "set": "town",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  },
+  {
+   "k": "sun",
+   "line": "",
+   "word": "",
+   "picture": "picture of sun",
+   "set": "town",
+   "work": 2,
+   "in": "begins",
+   "out": "ends"
+  }
+ ]
+}

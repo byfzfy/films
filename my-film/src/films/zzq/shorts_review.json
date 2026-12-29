@@ -1,0 +1,48 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "Clear. Red attacking, Blue terrified. The conflict is visible instantly."
+  },
+  "stop": {
+   "ok": true,
+   "say": "Hidden danger, escalating force, and a clear turn."
+  },
+  "question": {
+   "ok": true,
+   "say": "Will Red break the wall or learn to climb? Opens at 0:00, answered at 0:18."
+  },
+  "leave": {
+   "ok": true,
+   "say": "Potential drag at the stop (s3-s4) and the climb (s5). Fixed by shortening the wind-up to 0.5s and speeding up the climb cuts to maintain momentum.",
+   "lines": [
+    "s3",
+    "s5"
+   ],
+   "done": "Shortened s3's wind-up to keep tension high. Added quick cuts in s5 to show rapid progress, preventing the climb from feeling like a repetitive loop."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Every line advances the plot or reveals Blue's fear.",
+   "cut": []
+  },
+  "scene": {
+   "ok": true,
+   "say": "Each scene moves from force to fear to adaptation to resolution."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "The climb replaces the smash, fulfilling the hook's promise."
+  },
+  "again": {
+   "ok": true,
+   "say": "Blue's initial terror recontextualized as fear of collapse, not Red."
+  }
+ },
+ "uses": [
+  "hook-makes-a-promise",
+  "answer-comes-last",
+  "let-it-go-wrong",
+  "join-with-but"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "at": "Mon Dec 28 2026 15:51:33 GMT-0500 (Eastern Standard Time)",
+ "keep": {
+  "autopilot": "{\"on\":false,\"mode\":\"manual\",\"shorts\":3,\"long\":0,\"start\":\"01:00\",\"times\":[\"05:00\",\"12:00\",\"17:00\"],\"research\":true,\"least\":60,\"promise\":false}",
+  "claudewait": "0",
+  "studio-models": "{\"engine\":\"code:desktop\",\"native\":\"desktop\",\"local\":false}",
+  "provider:claude:seen": "1798463587381",
+  "provider:claude:last": "1798463526232"
+ }
+}

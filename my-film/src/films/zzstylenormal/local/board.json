@@ -1,0 +1,308 @@
+{
+ "cast": [
+  {
+   "id": "M",
+   "name": "Mia",
+   "trait": "shy, stubborn",
+   "colour": "",
+   "figure": "mia",
+   "clothes": "as drawn",
+   "moves": "small steps",
+   "voice": "mia"
+  },
+  {
+   "id": "D",
+   "name": "Dad",
+   "trait": "calm, big",
+   "colour": "#3f7a5a",
+   "figure": "leo",
+   "clothes": "jacket",
+   "moves": "slow and sure",
+   "voice": "dad"
+  }
+ ],
+ "places": [
+  {
+   "key": "kitchen",
+   "base": "kitchen",
+   "what": "their kitchen",
+   "light": "morning",
+   "surf": [],
+   "blocks": [],
+   "lights": [],
+   "spots": {
+    "left": {
+     "x": -1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 0.1,
+     "faces": "camera"
+    },
+    "at the stove": {
+     "x": 1.95,
+     "y": 0.95,
+     "faces": "away",
+     "say": "in front of the stove"
+    },
+    "at the sink": {
+     "x": 0.55,
+     "y": 0.95,
+     "faces": "away",
+     "say": "at the sink under the window"
+    },
+    "at the door": {
+     "x": -2.2,
+     "y": 1.2,
+     "faces": "right",
+     "say": "in front of the door"
+    },
+    "at the fridge": {
+     "x": 2.55,
+     "y": 0.85,
+     "faces": "right",
+     "say": "in front of the fridge"
+    },
+    "at the heater": {
+     "x": -0.55,
+     "y": 0.85,
+     "faces": "right",
+     "say": "beside the small heater"
+    }
+   }
+  },
+  {
+   "key": "town",
+   "base": "town",
+   "what": "the street",
+   "light": "rain2",
+   "surf": [],
+   "blocks": [],
+   "lights": [],
+   "spots": {
+    "far left": {
+     "x": -2.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "left": {
+     "x": -1.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "far right": {
+     "x": 2.3,
+     "y": 1.2,
+     "faces": "camera"
+    },
+    "at the bakery": {
+     "x": -5.7,
+     "y": 1.4,
+     "faces": "camera",
+     "say": "in front of the bakery"
+    },
+    "at the book shop": {
+     "x": -1.7,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "in front of the book shop"
+    },
+    "at the stairs": {
+     "x": 1.2,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "where stairs lead up the hill"
+    },
+    "at the flower shop": {
+     "x": 4.1,
+     "y": 1.45,
+     "faces": "camera",
+     "say": "in front of the flower shop"
+    }
+   }
+  },
+  {
+   "key": "room",
+   "base": "bedroom",
+   "what": "her room",
+   "light": "night",
+   "surf": [],
+   "blocks": [],
+   "lights": [],
+   "spots": {
+    "middle left": {
+     "x": -0.65,
+     "y": 0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0,
+     "y": 0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0,
+     "faces": "camera"
+    }
+   }
+  }
+ ],
+ "things": [
+  "mug",
+  "umbrella"
+ ],
+ "scenes": [
+  {
+   "key": "talk",
+   "seconds": 4,
+   "lines": [
+    "p1"
+   ],
+   "picture": "picture of talk",
+   "place": "kitchen",
+   "light": "morning",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "think",
+   "seconds": 3,
+   "lines": [
+    "p2"
+   ],
+   "picture": "picture of think",
+   "place": "room",
+   "light": "night",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "walk",
+   "seconds": 5,
+   "lines": [
+    "p3"
+   ],
+   "picture": "picture of walk",
+   "place": "town",
+   "light": "rain2",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "sun",
+   "seconds": 4,
+   "lines": [],
+   "picture": "picture of sun",
+   "place": "town",
+   "light": "sunny",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  }
+ ],
+ "turn_scene": "walk",
+ "moments": [
+  {
+   "scene": "talk",
+   "at": 1,
+   "kind": "loss",
+   "who": "M",
+   "what": "she gives up",
+   "big": 2
+  },
+  {
+   "scene": "walk",
+   "at": 1,
+   "kind": "turn",
+   "who": "D",
+   "what": "they go",
+   "big": 3
+  },
+  {
+   "scene": "sun",
+   "at": 1,
+   "kind": "calm",
+   "who": "M",
+   "what": "she smiles",
+   "big": 1
+  }
+ ],
+ "always": "colours stay",
+ "best": [
+  "the walk"
+ ],
+ "voices": {
+  "p1": "M",
+  "p3": "D"
+ },
+ "v": 2,
+ "given": [
+  {
+   "key": "talk",
+   "seconds": 4,
+   "lines": [
+    "p1"
+   ]
+  },
+  {
+   "key": "think",
+   "seconds": 3,
+   "lines": [
+    "p2"
+   ]
+  },
+  {
+   "key": "walk",
+   "seconds": 5,
+   "lines": [
+    "p3"
+   ]
+  },
+  {
+   "key": "sun",
+   "seconds": 4,
+   "lines": []
+  }
+ ]
+}

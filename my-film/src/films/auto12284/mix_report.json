@@ -1,0 +1,175 @@
+{
+ "film": "auto12284",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/body-hit-01.ogg",
+   "shot": "s1",
+   "at_s": 0.0,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "shot": "s1",
+   "at_s": 1.42,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/body-hit-04.ogg",
+   "shot": "s1",
+   "at_s": 1.72,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/stones-02.ogg",
+   "shot": "s1",
+   "at_s": 2.02,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "s1",
+   "at_s": 3.32,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "shot": "s2",
+   "at_s": 6.0,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/body-hit-02.ogg",
+   "shot": "s2",
+   "at_s": 7.5,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/grunt-01.ogg",
+   "shot": "s2",
+   "at_s": 8.0,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/air-03.ogg",
+   "shot": "s3",
+   "at_s": 10.0,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/footstep-plain-01.ogg",
+   "shot": "s3",
+   "at_s": 10.5,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/footstep-plain-02.ogg",
+   "shot": "s3",
+   "at_s": 10.6,
+   "db": -20
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "s4",
+   "at_s": 12.0,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/wood-knock-01.ogg",
+   "shot": "s5",
+   "at_s": 14.53,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/wood-knock-02.ogg",
+   "shot": "s5",
+   "at_s": 16.03,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/slam-02.ogg",
+   "shot": "s6",
+   "at_s": 18.03,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/wood-knock-03.ogg",
+   "shot": "s6",
+   "at_s": 18.33,
+   "db": -15
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "s6",
+   "at_s": 19.53,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "s6",
+   "at_s": 19.93,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/grunt-02.ogg",
+   "shot": "s6",
+   "at_s": 20.97,
+   "db": -15
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "music": {
+  "id": "dc9229863d59",
+  "name": "CRUSH TEKK - (Super Slowed) - silver seraph",
+  "sync": "auto",
+  "from": 0,
+  "to": 96.184,
+  "parts": [
+   {
+    "at": 0.0,
+    "play": 44.093,
+    "db": -5,
+    "lp": 700
+   },
+   {
+    "at": 4.005,
+    "play": 48.098,
+    "db": -2,
+    "hp": 190,
+    "on": 1
+   },
+   {
+    "at": 12.015,
+    "play": 56.108,
+    "on": 1,
+    "hush": 1.001
+   },
+   {
+    "at": 18.023,
+    "play": 62.116,
+    "db": -5,
+    "lp": 700,
+    "x": 0.9,
+    "on": 1
+   }
+  ],
+  "volume": 70.0,
+  "under_voice_db": 9.8,
+  "action_db": 9.0,
+  "lowered_most_db": 12.6,
+  "offset_ms": 0.0,
+  "loops": false,
+  "note": "under_voice_db: how far the song lies under the voice while somebody speaks. action_db: how much louder it is in between."
+ },
+ "made_from": "62fdd6bb78b2",
+ "loudness_lufs": -15.2,
+ "peak_db": -1.6,
+ "most_limiting_db": -3.8,
+ "rms_while_talking_db": {
+  "dialogue": -13.8,
+  "music": -25.7,
+  "ambience": -49.9,
+  "sfx": -43.7
+ },
+ "voice_over_everything_db": 11.8
+}

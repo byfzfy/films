@@ -1,0 +1,18 @@
+{
+ "sentence": "Your best friend cuts the rope you hang on, and he never says why.",
+ "wants": "entertainment",
+ "question": "Why would your best friend, of all people, cut the rope that keeps you alive?",
+ "title": "Your Best Friend Just Cut Your Rope",
+ "cover": {
+  "see": "A big blade halfway through a frayed rope, Blue's calm face right behind it, and far below him small golden Gold over white fog, mouth wide open, one arm reaching up.",
+  "words": "HE CUT IT"
+ },
+ "goal": "Gold has to come out of the drop alive, and we have to learn what Blue knew when he used the knife.",
+ "grows": "The rope has three strands and loses them one by one, the crack in the rock gets longer in every picture, and every pull of the two loud friends lifts Gold closer to that rock.",
+ "unsure": "Two strong friends are really pulling him up, only one strand is left, and the one with the knife does not even look at him.",
+ "better": {
+  "film": "auto1225",
+  "n": 4,
+  "now": "The edge of the cliff is seen six times before the rope snaps, and no view comes twice: down past the blade, wide from the side, close on Purple's boots, beside Gold in the air, close on Blue's knees and belt, up from below. Every one of them shows new damage: a strand less or a longer crack. Gold's body changes too, from terror to hope to disbelief. Only the picture of the snap repeats the first one, on purpose, because it finishes it."
+ }
+}

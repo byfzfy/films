@@ -1,0 +1,37 @@
+{
+ "s1": {
+  "source": [
+   "D:/studio/voice/friend2/whole/w10_t2.wav"
+  ],
+  "heard": "Your best friend just cut your rope!",
+  "seconds": 1.8
+ },
+ "s2": {
+  "source": [
+   "D:/studio/voice/friend2/whole/w10_t2.wav"
+  ],
+  "heard": "Hold on!",
+  "seconds": 0.85
+ },
+ "s3": {
+  "source": [
+   "D:/studio/voice/friend2/whole/w10_t2.wav"
+  ],
+  "heard": "He won't even look at you!",
+  "seconds": 1.4
+ },
+ "s4": {
+  "source": [
+   "D:/studio/voice/friend2/whole/w10_t2.wav"
+  ],
+  "heard": "He never said a word.",
+  "seconds": 1.46
+ },
+ "s5": {
+  "source": [
+   "D:/studio/voice/friend2/whole/w10_t2.wav"
+  ],
+  "heard": "He just put his light where I would land",
+  "seconds": 2.25
+ }
+}

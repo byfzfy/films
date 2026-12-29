@@ -1,0 +1,43 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, the rock slid out at the right edge. Now it comes down large beside the lamp, nearly whole in one picture, covers half of the frame at Gold's height and passes close to the viewer, and the thick rope with its pale cut end stands up behind it. Now it looks like a rock that would have taken him along. Still not good: Gold is as small as before and stands at the left edge, and the right side of the rock is cut off. The cuts before and after it are fine."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, the camera tilted down with Gold and he kept his size. Now Blue and the blade stay in the picture while Gold drops away, shrinks to about half and reaches the light. It reads as a fall. For about the first tenth of a second after the snap he still seems to hang. The cut to the landing works."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "Before, the open hands stopped short of each other and the knife pointed into the bright free space. Now Gold's hand closes round Blue's at about 29.0 s and holds to the last picture, and the knife is gone. The gesture is finished. Gold's face is still hidden, the wall still fills the right side, and the pull upwards is so small that the last half second looks nearly still."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "The caption is gone at the cut, and Blue's head clearly turns from the left to the right with a frown instead of staring forward without moving. Not perfect: the eyes end up pointing down to the right, not up at the rock, and for a moment around 15.1 s the face still points forward and down, so some viewers may still think he looks at Gold."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "The picture no longer stands still: after a short look at all four, the camera pushes in to the rock and the two who pull, and the crack is now a wide black line that can be read on a phone. Blue and Gold leave the picture at about 3.1 s, Red's open mouth is still tiny, and the lower half stays empty cliff. The cut at 4.6 s goes to a similar view, only closer, but it does not break."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "climb",
+   "who": "B",
+   "at": 24.0,
+   "code": "CXV",
+   "elbows": "Both bend to the outside while he climbs and stay on that side; they hang down naturally once he stands.",
+   "hands": "Both hands are free, the knife hangs at the belt. Each hand stays at its place on the wall while the body sinks, then moves down to the next one; the stones come into view when the hands leave them. Small flaw at about 24.4 s: the fingertips of the right hand show as separate dots below the stone for two or three pictures.",
+   "legs": "One foot stays on its stone while the other steps down, then both stand on the ledge and he turns with a small step. The knees bend the right way and nothing is frozen.",
+   "verdict": "right"
+  }
+ ],
+ "say": "All five repairs can be seen without being told, the fall, the rock and the joined hands most of all, and no cut next to them is broken; the weakest one is Blue's look before the snap, which still points partly downwards."
+}

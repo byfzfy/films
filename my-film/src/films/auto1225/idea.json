@@ -1,0 +1,105 @@
+{
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-25",
+   "what": "1,430 subscribers and 48,657 views from 2026-11-28 up to now. In the saved Studio readings of 2026-12-21/22, Shorts whose stakes were visible at once held best (10 Shots 74.6% stayed to watch), grey rewinds and small figures held badly (Bridge 34.2%, Trap 44.5%), and our long What If story No Shadow held 36.6%. No Roblox Style film of ours is published yet, so there are no numbers for this style.",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-25",
+   "what": "The search box offers 'roblox animated story', '... shorts', '... in this world' and '... sad'. The day's Google Trends list is mostly sport, film and company news and gives nothing for a story. Two extra web searches for water that copies a climber found flood games and endless stairs, but no story with this rule. Only search results were read, no video was opened, so this is no proof that nobody made it.",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-25",
+   "what": "926 videos of 24 channels were compared, and YouTube Studio Research was read. In Roblox Style, big things one can see and be hurt by stand out: SensBlox 'The Ocean Pulls Back' 39,361,425 views and 'Don't Cross The Blue Line' 27,887,607, and 'If I Let Go Of Her Hand, Her Heart Stops' 2,600,975 on 10,100 subscribers, 119 times that channel's usual. Our notes on ten watched films say the rule should be a thing in the set and should hurt somebody at once.",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "date": "2026-12-25",
+   "what": "Not used. A question costs 5 of the 24 credits left, so it waits for the person's OK.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "saved",
+   "date": "2026-12-24",
+   "what": "Our channel next to similar ones, read in Chrome or typed in by hand. sources.json holds no separate TubeBuddy figures, so it did not decide anything here.",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "",
+   "title": "The Water Climbs When You Climb",
+   "line": "Every step you take to safety lifts the water around your little brother.",
+   "total": 8.3,
+   "why": "Won. New idea. The rule is a big thing in every picture, somebody you love pays in the first second, and the steps are a counter anybody can read. The solution is frightening to do: walk down into the water. The ending gives his very first shout a new meaning. Weak: some viewers will guess 'go down' early, floods are common, and it shares one mechanism with a saved idea from 2026-12-23 that we never made (your steps push your brother back)."
+  },
+  {
+   "id": "day:2026-12-25:fog-takes-runners",
+   "title": "The Fog Takes Everyone Who Runs",
+   "line": "Fog swallows whoever runs, and your little sister just ran.",
+   "total": 7.6,
+   "why": "Close second. A huge wall of fog reads at once, and the reveal is kind. Lost because one picture cannot show that running is what the fog punishes, walking slowly is the slowest movement there is, and the broken bridge has to be explained at the end."
+  },
+  {
+   "id": "",
+   "title": "Your Street Tips Toward Whoever Is Loudest",
+   "line": "Every shout tilts the whole street, and the quiet kid is at the edge.",
+   "total": 6.8,
+   "why": "New idea. A tilting block street with sliding cars is a great first picture. Lost because loudness cannot be seen without sound, and every place and every pair of feet would have to work on a slope."
+  },
+  {
+   "id": "day:2026-12-25:grandpa-floats",
+   "title": "Grandpa Floats Higher With Every Name He Forgets",
+   "line": "Each lost name lifts Grandpa higher, and the only name left is yours.",
+   "total": 6.7,
+   "why": "The warmest ending of all. Lost because the rule lives in names and memory, which nobody sees without sound, the painted stone is a small thing for block hands, and the two closest animated stories had only 1,369 and 3,347 views."
+  },
+  {
+   "id": "early-alarm",
+   "title": "What If Your Alarm Rang Earlier Every Morning?",
+   "line": "Your alarm has no battery, and it wakes you for a reason.",
+   "total": 6.0,
+   "why": "A good family ending, but the clock is a small danger one has to read, the same night repeats four times in dark rooms, and the written version runs 90 seconds. Drawn people would tell it just as well."
+  },
+  {
+   "id": "day:2026-12-25:dad-shrinks-when-you-grow",
+   "title": "Your Dad Shrinks Every Time You Grow",
+   "line": "Every inch you grow is an inch your dad loses.",
+   "total": 5.6,
+   "why": "Clear at first sight and easy to build with blocks, but a Short with birthdays and a shrinking dad already has 4,202,286 views. Ours would look like a copy, and we want our own stories."
+  },
+  {
+   "id": "empty-locker",
+   "title": "What If Your Locker Knew What You'd Need?",
+   "line": "Everyone got a life jacket, and your locker is empty.",
+   "total": 5.5,
+   "why": "A good first line, but it needs two ideas at once, lockers that know the future and a flood. That is too much to explain in a Short."
+  }
+ ],
+ "choice": {
+  "id": "",
+  "title": "The Water Climbs When You Climb",
+  "line": "Every step you take to safety lifts the water around your little brother.",
+  "recipe": "survival",
+  "first_line": "You climbed one step. So did the water.",
+  "first_frame": "Warm golden light on a tall block tower with wide stone steps on its outside wall. You are large in the upper half, one foot just landing on the next step, looking back over your shoulder with a shocked face. Two steps' height below, close enough to read his face, your little brother stands behind a barred gate with the water at his waist, and it jumps up with a ring of foam at the moment your foot lands. One arm is raised to you, his mouth is open. No title on the picture.",
+  "trap": "The bell at the top of the tower calls the rescue boat, so climbing looks like the only way to save him. The water presses the gate shut, so he cannot come out and you cannot pull him free. He keeps shouting 'Come down!', and you think he is begging you not to leave him. So you climb faster to reach the bell, and with every step the water rises on him: waist, chest, shoulders.",
+  "twist": "The water copies you in both directions. It is planted in the first third: you slip back one step, and behind your back the water drops by one step and leaves a dark wet line on the wall, which only your brother sees. That is why he shouts 'Come down!'. One step below the bell you look back, see him pointing at the wet line, and understand. You have to turn round and walk down towards the water you were running from. It sinks in front of your feet, step by step, until the gate swings open by itself. The bell is never rung.",
+  "last_line": "He wasn't calling for help. He was telling you how.",
+  "why": "It has the clearest rule of the seven: one step, one step of water, visible in every shot without sound. The moment to wait for is whether you reach the bell before the water reaches his face, and then whether you dare to walk down. The turn needs no new rule, it uses the words of the first line backwards, and the last line changes what the viewer heard at the start. It is stronger with block people than with drawn ones: square steps can be counted, block bodies show a water height exactly, and climbing, stopping, pointing and walking down are big movements they do well. The engine already has water with a level that rises and falls and foam around whoever stands in it (fxmore.py, seen on its test picture). Still to build: our own stair tower with a barred gate and a bell, and climbing by height keys, because there is no ready climbing pose; test both first. Rules for the script: the water never goes above his chin and he never goes under, nobody else is in sight and the water follows only you, and the wet line must be shown early without the voice explaining it. Keep it apart from other channels' ocean films and from our own Flood battle: no giant wave, no town, no lanes. Aim for about 45 seconds, no music, only the voice, the two children, steps, water and one silence when you turn round. The scores are Claude's judgement, not measurements, and no Roblox Style film of ours has met viewers yet, so this is a test and not a safe bet."
+ }
+}

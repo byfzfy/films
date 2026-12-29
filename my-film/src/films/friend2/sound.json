@@ -1,0 +1,69 @@
+{
+ "music": null,
+ "sfx_duck": 7,
+ "amb": [
+  {"file": "youtube/soft-wind.mp3", "from": ["open", 0], "to": ["snap", 0], "db": -12, "skip": 7.57, "lp": 1800, "in": 0.05, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["wide", 0], "to": ["boots", 0], "db": -16, "skip": 20, "hp": 500, "lp": 5000, "in": 0.2, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["snap", 0], "to": ["snap", 1.1], "db": -17, "skip": 24, "lp": 1200, "in": 0.4, "out": 0.15},
+  {"file": "youtube/soft-wind.mp3", "from": ["snap", 1.1], "to": ["land", 0.1], "db": -20, "skip": 9, "lp": 900, "in": 0.1, "out": 0.2},
+  {"file": "youtube/soft-wind.mp3", "from": ["land", 0.1], "to": ["break", 0], "db": -11, "skip": 10, "lp": 1100, "in": 0.35, "out": 0.05},
+  {"file": "youtube/soft-wind.mp3", "from": ["break", 0], "to": ["heads", 0], "db": -14, "skip": 13, "lp": 1800, "in": 0.1, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["heads", 0], "to": ["lamp", 0], "db": -13, "skip": 16, "lp": 1100, "in": 0.4, "out": 0.4},
+  {"file": "youtube/soft-wind.mp3", "from": ["lamp", 0], "to": ["hand", 2.5], "db": -12, "skip": 3, "lp": 1800, "in": 0.4, "out": 0.02}
+ ],
+ "sfx": [
+  {"s": "open", "t": 1.137, "file": "youtube/cotton-rip.mp3", "db": -7, "skip": 0.5, "len": 0.22, "hp": 300, "lp": 7000, "out": 0.08},
+  {"s": "open", "t": 1.137, "file": "kenney/chop.ogg", "db": -12, "rate": 0.9, "lp": 5000},
+
+  {"s": "wide", "t": 1.18, "file": "rubberduck/rock-break-03.ogg", "db": -12, "hp": 80, "lp": 2500, "rev": 0.15, "pan": 0.15},
+
+  {"s": "boots", "t": 0.12, "file": "kenney-impact/step-snow-001.ogg", "db": -12, "rate": 0.85},
+  {"s": "boots", "t": 0.45, "file": "kenney/creak-01.ogg", "db": -14, "rate": 0.6, "lp": 2500, "out": 0.2},
+
+  {"s": "grind", "t": 0.567, "file": "rubberduck/rock-break-02.ogg", "db": -12, "hp": 70, "lp": 4500, "rev": 0.15, "pan": 0.1, "out": 0.25},
+
+  {"s": "strand", "t": 0.03, "file": "youtube/cotton-rip.mp3", "db": -10, "skip": 0.5, "len": 0.22, "rate": 0.93, "hp": 300, "lp": 7000, "out": 0.08},
+  {"s": "strand", "t": 0.03, "file": "kenney/chop.ogg", "db": -13, "rate": 0.82, "lp": 5000},
+
+  {"s": "crack", "t": 1.12, "file": "rubberduck/rock-fall-04.ogg", "db": -14, "hp": 80, "lp": 3500, "pan": 0.1},
+  {"s": "crack", "t": 1.733, "file": "rubberduck/rock-break-01.ogg", "db": -11, "hp": 60, "lp": 5000, "rev": 0.2, "pan": -0.1, "out": 0.3},
+
+  {"s": "snap", "t": 0.5, "file": "youtube/short-breath-series.mp3", "db": -13, "skip": 0.4, "len": 0.5, "hp": 250, "lp": 5000, "in": 0.05, "out": 0.15},
+  {"s": "snap", "t": 1.137, "file": "youtube/cotton-rip.mp3", "db": -7, "skip": 0.5, "len": 0.26, "rate": 0.85, "hp": 250, "out": 0.08},
+  {"s": "snap", "t": 1.137, "file": "kenney/chop.ogg", "db": -13, "rate": 0.7, "lp": 6000},
+
+  {"s": "land", "t": 0.033, "file": "kenney-impact/impact-soft-heavy-001.ogg", "db": -9, "hp": 50, "lp": 3000},
+  {"s": "land", "t": 0.033, "file": "kenney-impact/step-snow-000.ogg", "db": -10, "rate": 0.8},
+  {"s": "land", "t": 0.12, "file": "kenney/creak-03.ogg", "db": -14, "rate": 1.5, "hp": 700, "lp": 6000, "pan": -0.3, "out": 0.08},
+  {"s": "land", "t": 0.25, "file": "kenney-impact/step-snow-003.ogg", "db": -12, "pan": 0.2},
+  {"s": "land", "t": 0.55, "file": "rubberduck/breath.ogg", "db": -13, "hp": 200, "lp": 5000, "in": 0.04, "out": 0.25},
+
+  {"s": "up", "t": 0.12, "file": "rubberduck/rock-fall-07.ogg", "db": -14, "hp": 150, "lp": 4000, "rev": 0.2, "pan": 0.15},
+
+  {"s": "break", "t": 0.033, "file": "rubberduck/rock-break-01.ogg", "db": -10, "rate": 0.75, "hp": 50, "lp": 5000, "rev": 0.25, "out": 0.3},
+  {"s": "break", "t": 0.36, "file": "kenney-impact/impact-soft-medium-002.ogg", "db": -15, "hp": 90, "lp": 2000, "pan": 0.35},
+
+  {"s": "rock", "t": 0.42, "file": "pixabay/heavy-whoosh-06.mp3", "db": -10, "len": 0.5, "hp": 90, "pan": 0.25, "out": 0.15},
+  {"s": "rock", "t": 0.567, "file": "rubberduck/rock-break-02.ogg", "db": -12, "rate": 0.7, "hp": 50, "rev": 0.25, "pan": 0.3, "out": 0.3},
+  {"s": "rock", "t": 0.567, "file": "kenney-impact/impact-soft-heavy-002.ogg", "db": -8, "rate": 0.8, "hp": 45, "lp": 2500, "pan": 0.2},
+  {"s": "rock", "t": 0.7, "file": "pixabay/falling-pebbles-rocks-boulders.mp3", "db": -13, "len": 1.1, "hp": 150, "lp": 5000, "pan": 0.3, "out": 0.6},
+
+  {"s": "heads", "t": 0.2, "file": "youtube/short-breath-series.mp3", "db": -14, "skip": 0.4, "len": 0.8, "rate": 0.88, "hp": 200, "lp": 4500, "in": 0.05, "out": 0.3, "pan": -0.1},
+
+  {"s": "cut", "t": 0.12, "file": "kenney/leather-handle-02.ogg", "db": -13, "rate": 0.6, "lp": 3500, "pan": 0.1},
+
+  {"s": "climb", "t": 0.23, "file": "kenney-impact/step-snow-002.ogg", "db": -13, "rate": 1.1, "lp": 4500, "pan": -0.3},
+  {"s": "climb", "t": 0.6, "file": "kenney-impact/step-snow-004.ogg", "db": -14, "rate": 1.1, "lp": 4500, "pan": -0.3},
+  {"s": "climb", "t": 0.97, "file": "kenney-impact/step-snow-001.ogg", "db": -13, "rate": 1.1, "lp": 4500, "pan": -0.3},
+  {"s": "climb", "t": 1.432, "file": "kenney-impact/step-snow-000.ogg", "db": -9, "rate": 0.9, "pan": -0.25},
+  {"s": "climb", "t": 1.718, "file": "kenney-impact/step-snow-003.ogg", "db": -11, "rate": 0.95, "pan": -0.3},
+
+  {"s": "lamp", "t": 0.14, "file": "kenney/cloth-move-02.ogg", "db": -11, "rate": 0.9, "lp": 5000, "pan": -0.1},
+  {"s": "lamp", "t": 0.616, "file": "kenney/creak-03.ogg", "db": -11, "rate": 1.4, "hp": 700, "lp": 6000, "pan": -0.1, "out": 0.08},
+
+  {"s": "hook", "t": 0.573, "file": "kenney/metal-latch.ogg", "db": -9, "hp": 200, "pan": 0.05},
+
+  {"s": "hand", "t": 0.3, "file": "kenney/cloth-move-04.ogg", "db": -14, "rate": 0.8, "lp": 4000, "pan": -0.1},
+  {"s": "hand", "t": 1.5, "file": "kenney/leather-handle-02.ogg", "db": -13, "rate": 0.75, "lp": 3500}
+ ]
+}

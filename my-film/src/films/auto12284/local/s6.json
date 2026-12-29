@@ -1,0 +1,194 @@
+{
+ "idea": "Fixed continuity: Blue stays on the top ledge, faces camera consistently, and transitions smoothly from crouch to kneeling to standing. Red's climb shows clear wall contact. Camera side locked to match previous scene. All timing smoothed to prevent head/elbow jumps.",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 6",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.8,
+     "x": 2.7,
+     "y": 0.85
+    },
+    {
+     "at": 0.3,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 7",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.95,
+     "x": 3.15,
+     "y": 0.85
+    },
+    {
+     "at": 1.25,
+     "do": "climb",
+     "feels": "tired",
+     "where": "wall hold 8",
+     "shift": 0,
+     "faces": "away",
+     "takes": 0.65,
+     "x": 3.6,
+     "y": 0.85
+    },
+    {
+     "at": 1.9,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.8,
+     "x": 3.6,
+     "y": 1.9
+    },
+    {
+     "at": 2.5,
+     "do": "offer",
+     "feels": "relief",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.4,
+     "x": 3.6,
+     "y": 1.9
+    },
+    {
+     "at": 2.9,
+     "do": "pulling",
+     "feels": "relief",
+     "where": "wall edge",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 1.105,
+     "x": 3.6,
+     "y": 1.9
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    },
+    {
+     "at": 2.7,
+     "what": "B"
+    }
+   ]
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "cower",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.5,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0,
+     "do": "stand",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.5,
+     "x": 0.05,
+     "y": 2
+    },
+    {
+     "at": 0.729,
+     "do": "stand",
+     "feels": "tired",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 1.771,
+     "x": 4.3,
+     "y": 2.1
+    },
+    {
+     "at": 2.53,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.35,
+     "x": 4.3,
+     "y": 2.1
+    },
+    {
+     "at": 3,
+     "do": "stand",
+     "feels": "relief",
+     "where": "wall top",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 1.005,
+     "x": 4.3,
+     "y": 2.1
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "R"
+    },
+    {
+     "at": 2.7,
+     "what": "R"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall top",
+  "size": "full",
+  "side": 0,
+  "height": 0.4,
+  "end_size": "full",
+  "end_side": 0,
+  "end_height": 0.4,
+  "lens": 50,
+  "why": "Starts close on R's effort, pulls back as help is offered, holds still at the end to let the image of shared success land. Side locked to 0 to prevent left/swap",
+  "x": 4.3,
+  "y": 2.1,
+  "z": 1
+ },
+ "things": [],
+ "effects": [],
+ "hits": [],
+ "views": [
+  {
+   "at": 0,
+   "who": "R",
+   "size": "full",
+   "shows": "Red hanging at hold 6, Blue crouching at the wall corner below. Both are in frame, showing the gap between them and the"
+  },
+  {
+   "at": 2,
+   "who": "R",
+   "size": "close",
+   "shows": "face and upper body as he reaches the ledge and shifts from climbing to kneeling. The camera pushes in slightly to catch"
+  }
+ ]
+}

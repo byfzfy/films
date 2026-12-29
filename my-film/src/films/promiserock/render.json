@@ -1,0 +1,11 @@
+{
+ "title": "In This Town, Every Promise Turns Into A Rock",
+ "series": "blocky",
+ "blender": "studio/blender/promiserock/film.py",
+ "composition": "Promiserock-Short",
+ "plate": "life/promiserock.mp4",
+ "public": [],
+ "overlay": ["src/films/promiserock/PromiserockShort.tsx", "src/films/mommy/CastFilm.tsx", "src/studio"],
+ "deliver": "out/promiserock-final",
+ "audio": "public/audio/promiserock-mix.wav"
+}

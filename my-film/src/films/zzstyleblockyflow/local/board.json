@@ -1,0 +1,919 @@
+{
+ "v": 2,
+ "cast": [
+  {
+   "id": "B",
+   "name": "Bo",
+   "trait": "slow, kind",
+   "colour": "#f0b429",
+   "age": "adult",
+   "skin": "dark",
+   "hair": "curls",
+   "hair_colour": "#241a1c",
+   "trousers": "#39405e",
+   "shoes": "#f2f0ea",
+   "hat": "none",
+   "hat_colour": "",
+   "wear": [
+    "glasses"
+   ],
+   "moves": "heavy and careful",
+   "voice": "Bo"
+  },
+  {
+   "id": "P",
+   "name": "Pip",
+   "trait": "quick, brave",
+   "colour": "#e76f8a",
+   "age": "child",
+   "skin": "light",
+   "hair": "ponytail",
+   "hair_colour": "#c4602c",
+   "trousers": "#5d4a8a",
+   "shoes": "#f2f0ea",
+   "hat": "cap",
+   "hat_colour": "#3f8fd0",
+   "wear": [
+    "hoodie"
+   ],
+   "moves": "never stands still",
+   "voice": "Pip"
+  }
+ ],
+ "places": [
+  {
+   "key": "home",
+   "base": "living",
+   "what": "their living room",
+   "light": "room_evening",
+   "pieces": [],
+   "surf": [],
+   "blocks": [],
+   "lights": [],
+   "spots": {
+    "left": {
+     "x": -1.3,
+     "y": 0,
+     "faces": "camera"
+    },
+    "middle left": {
+     "x": -0.65,
+     "y": 0,
+     "faces": "camera"
+    },
+    "middle": {
+     "x": 0,
+     "y": 0,
+     "faces": "camera"
+    },
+    "middle right": {
+     "x": 0.65,
+     "y": 0,
+     "faces": "camera"
+    },
+    "right": {
+     "x": 1.3,
+     "y": 0,
+     "faces": "camera"
+    },
+    "on the rug": {
+     "x": 0,
+     "y": 1,
+     "faces": "camera",
+     "say": "on the blue rug"
+    },
+    "in front of the sofa": {
+     "x": 0,
+     "y": 2.1,
+     "faces": "camera",
+     "say": "in front of the sofa"
+    },
+    "at the television": {
+     "x": 2.6,
+     "y": 2.9,
+     "faces": "right",
+     "say": "beside the television"
+    },
+    "seat on the sofa, left": {
+     "x": -0.715,
+     "y": 2.68,
+     "deg": -90,
+     "faces": "camera",
+     "seat": true,
+     "say": "a seat, only for sitting"
+    },
+    "seat on the sofa, right": {
+     "x": 0.715,
+     "y": 2.68,
+     "deg": -90,
+     "faces": "camera",
+     "seat": true,
+     "say": "a seat, only for sitting"
+    }
+   }
+  },
+  {
+   "key": "park",
+   "base": "plaza",
+   "what": "a square with steps",
+   "light": "gold",
+   "pieces": [
+    {
+     "kind": "stairs",
+     "x": -1,
+     "count": 4,
+     "high": 0.2,
+     "wide": 0,
+     "on": "floor",
+     "colour": "#a79a8c",
+     "accent": "#ffb52e",
+     "stuff": "stone"
+    },
+    {
+     "kind": "block",
+     "x": 5,
+     "count": 0,
+     "high": 0.7,
+     "wide": 1.6,
+     "on": "floor",
+     "colour": "#8a6a4c",
+     "accent": "#ffb52e",
+     "stuff": "wood"
+    },
+    {
+     "kind": "flag",
+     "x": 6,
+     "count": 0,
+     "high": 0,
+     "wide": 0,
+     "on": "stairs",
+     "colour": "#888888",
+     "accent": "#e2483c",
+     "stuff": "metal"
+    },
+    {
+     "kind": "lamppost",
+     "x": 9,
+     "count": 0,
+     "high": 0,
+     "wide": 0,
+     "on": "floor",
+     "colour": "#333333",
+     "accent": "#ffb52e",
+     "stuff": "metal"
+    }
+   ],
+   "surf": [
+    {
+     "x0": -1,
+     "x1": -0.45,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.2,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": -0.45,
+     "x1": 0.1,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.4,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 0.1,
+     "x1": 0.65,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.6,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 0.65,
+     "x1": 3.05,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.8,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 5,
+     "x1": 6.6,
+     "y0": -0.45,
+     "y1": 1.05,
+     "c": 0.7,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    }
+   ],
+   "blocks": [
+    {
+     "shape": "box",
+     "x": -0.725,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.2,
+     "turn": 0,
+     "colour": "#a79a8c",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": -0.175,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.4,
+     "turn": 0,
+     "colour": "#bbac9d",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 0.375,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.6,
+     "turn": 0,
+     "colour": "#a79a8c",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 1.85,
+     "y": 0.3,
+     "z": 0,
+     "wide": 2.4,
+     "deep": 1.9,
+     "high": 0.8,
+     "turn": 0,
+     "colour": "#bbac9d",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 5.8,
+     "y": 0.3,
+     "z": 0,
+     "wide": 1.6,
+     "deep": 1.5,
+     "high": 0.7,
+     "turn": 0,
+     "colour": "#8a6a4c",
+     "stuff": "wood",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 5.8,
+     "y": 0.3,
+     "z": 0.64,
+     "wide": 1.66,
+     "deep": 1.56,
+     "high": 0.07,
+     "turn": 0,
+     "colour": "#b38a63",
+     "stuff": "wood",
+     "stand": false
+    },
+    {
+     "shape": "rod",
+     "x": 9,
+     "y": 1.1,
+     "z": 0,
+     "wide": 0.08,
+     "deep": 0.08,
+     "high": 2.6,
+     "turn": 0,
+     "colour": "#3a3f4a",
+     "stuff": "metal",
+     "stand": false
+    },
+    {
+     "shape": "ball",
+     "x": 9,
+     "y": 1.1,
+     "z": 2.55,
+     "wide": 0.3,
+     "deep": 0.3,
+     "high": 0.3,
+     "turn": 0,
+     "colour": "#ffd28a",
+     "stuff": "glow",
+     "stand": false
+    },
+    {
+     "shape": "rod",
+     "x": 2.7,
+     "y": 0.5,
+     "z": 0.8,
+     "wide": 0.07,
+     "deep": 0.07,
+     "high": 2.3,
+     "turn": 0,
+     "colour": "#d8dbe2",
+     "stuff": "metal",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 3.1,
+     "y": 0.5,
+     "z": 2.52,
+     "wide": 0.76,
+     "deep": 0.035,
+     "high": 0.5,
+     "turn": 0,
+     "colour": "#e2483c",
+     "stuff": "cloth",
+     "stand": false
+    }
+   ],
+   "lights": [
+    {
+     "x": 9,
+     "y": 0.8500000000000001,
+     "z": 2.6,
+     "colour": "#ffc27a",
+     "strength": 260
+    }
+   ],
+   "spots": {
+    "stairs step 1": {
+     "x": -0.73,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 1 of 4"
+    },
+    "stairs step 2": {
+     "x": -0.18,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 2 of 4"
+    },
+    "stairs step 3": {
+     "x": 0.37,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 3 of 4"
+    },
+    "stairs step 4": {
+     "x": 0.92,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 4 of 4"
+    },
+    "stairs foot": {
+     "x": -1.55,
+     "y": 0,
+     "faces": "right",
+     "say": "on the floor in front of the first step"
+    },
+    "stairs top": {
+     "x": 2.25,
+     "y": 0,
+     "faces": "left",
+     "say": "on the landing at the top"
+    },
+    "block left": {
+     "x": 4.5,
+     "y": 0,
+     "faces": "right",
+     "say": "on the floor, close to its left side"
+    },
+    "block right": {
+     "x": 7.1,
+     "y": 0,
+     "faces": "left",
+     "say": "on the floor, close to its right side"
+    },
+    "block top": {
+     "x": 5.8,
+     "y": 0,
+     "faces": "camera",
+     "say": "standing on it"
+    },
+    "lamppost under": {
+     "x": 9,
+     "y": 0.1,
+     "faces": "camera",
+     "say": "in the light under the lamp"
+    },
+    "far left": {
+     "x": -3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "left": {
+     "x": -1.7,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "far right": {
+     "x": 3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    }
+   }
+  },
+  {
+   "key": "yard",
+   "base": "plaza",
+   "what": "another square",
+   "light": "gold",
+   "pieces": [
+    {
+     "kind": "stairs",
+     "x": -1,
+     "count": 4,
+     "high": 0.2,
+     "wide": 0,
+     "on": "floor",
+     "colour": "#a79a8c",
+     "accent": "#ffb52e",
+     "stuff": "stone"
+    },
+    {
+     "kind": "block",
+     "x": 5,
+     "count": 0,
+     "high": 0.7,
+     "wide": 1.6,
+     "on": "floor",
+     "colour": "#8a6a4c",
+     "accent": "#ffb52e",
+     "stuff": "wood"
+    },
+    {
+     "kind": "flag",
+     "x": 6,
+     "count": 0,
+     "high": 0,
+     "wide": 0,
+     "on": "stairs",
+     "colour": "#888888",
+     "accent": "#e2483c",
+     "stuff": "metal"
+    },
+    {
+     "kind": "lamppost",
+     "x": 9,
+     "count": 0,
+     "high": 0,
+     "wide": 0,
+     "on": "floor",
+     "colour": "#333333",
+     "accent": "#ffb52e",
+     "stuff": "metal"
+    }
+   ],
+   "surf": [
+    {
+     "x0": -1,
+     "x1": -0.45,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.2,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": -0.45,
+     "x1": 0.1,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.4,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 0.1,
+     "x1": 0.65,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.6,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 0.65,
+     "x1": 3.05,
+     "y0": -0.65,
+     "y1": 1.25,
+     "c": 0.8,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    },
+    {
+     "x0": 5,
+     "x1": 6.6,
+     "y0": -0.45,
+     "y1": 1.05,
+     "c": 0.7,
+     "a": 0,
+     "b": 0,
+     "ya": null,
+     "yb": null,
+     "air": false
+    }
+   ],
+   "blocks": [
+    {
+     "shape": "box",
+     "x": -0.725,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.2,
+     "turn": 0,
+     "colour": "#a79a8c",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": -0.175,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.4,
+     "turn": 0,
+     "colour": "#bbac9d",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 0.375,
+     "y": 0.3,
+     "z": 0,
+     "wide": 0.55,
+     "deep": 1.9,
+     "high": 0.6,
+     "turn": 0,
+     "colour": "#a79a8c",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 1.85,
+     "y": 0.3,
+     "z": 0,
+     "wide": 2.4,
+     "deep": 1.9,
+     "high": 0.8,
+     "turn": 0,
+     "colour": "#bbac9d",
+     "stuff": "stone",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 5.8,
+     "y": 0.3,
+     "z": 0,
+     "wide": 1.6,
+     "deep": 1.5,
+     "high": 0.7,
+     "turn": 0,
+     "colour": "#8a6a4c",
+     "stuff": "wood",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 5.8,
+     "y": 0.3,
+     "z": 0.64,
+     "wide": 1.66,
+     "deep": 1.56,
+     "high": 0.07,
+     "turn": 0,
+     "colour": "#b38a63",
+     "stuff": "wood",
+     "stand": false
+    },
+    {
+     "shape": "rod",
+     "x": 9,
+     "y": 1.1,
+     "z": 0,
+     "wide": 0.08,
+     "deep": 0.08,
+     "high": 2.6,
+     "turn": 0,
+     "colour": "#3a3f4a",
+     "stuff": "metal",
+     "stand": false
+    },
+    {
+     "shape": "ball",
+     "x": 9,
+     "y": 1.1,
+     "z": 2.55,
+     "wide": 0.3,
+     "deep": 0.3,
+     "high": 0.3,
+     "turn": 0,
+     "colour": "#ffd28a",
+     "stuff": "glow",
+     "stand": false
+    },
+    {
+     "shape": "rod",
+     "x": 2.7,
+     "y": 0.5,
+     "z": 0.8,
+     "wide": 0.07,
+     "deep": 0.07,
+     "high": 2.3,
+     "turn": 0,
+     "colour": "#d8dbe2",
+     "stuff": "metal",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 3.1,
+     "y": 0.5,
+     "z": 2.52,
+     "wide": 0.76,
+     "deep": 0.035,
+     "high": 0.5,
+     "turn": 0,
+     "colour": "#e2483c",
+     "stuff": "cloth",
+     "stand": false
+    }
+   ],
+   "lights": [
+    {
+     "x": 9,
+     "y": 0.8500000000000001,
+     "z": 2.6,
+     "colour": "#ffc27a",
+     "strength": 260
+    }
+   ],
+   "spots": {
+    "stairs step 1": {
+     "x": -0.73,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 1 of 4"
+    },
+    "stairs step 2": {
+     "x": -0.18,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 2 of 4"
+    },
+    "stairs step 3": {
+     "x": 0.37,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 3 of 4"
+    },
+    "stairs step 4": {
+     "x": 0.92,
+     "y": 0,
+     "faces": "right",
+     "say": "on step 4 of 4"
+    },
+    "stairs foot": {
+     "x": -1.55,
+     "y": 0,
+     "faces": "right",
+     "say": "on the floor in front of the first step"
+    },
+    "stairs top": {
+     "x": 2.25,
+     "y": 0,
+     "faces": "left",
+     "say": "on the landing at the top"
+    },
+    "block left": {
+     "x": 4.5,
+     "y": 0,
+     "faces": "right",
+     "say": "on the floor, close to its left side"
+    },
+    "block right": {
+     "x": 7.1,
+     "y": 0,
+     "faces": "left",
+     "say": "on the floor, close to its right side"
+    },
+    "block top": {
+     "x": 5.8,
+     "y": 0,
+     "faces": "camera",
+     "say": "standing on it"
+    },
+    "lamppost under": {
+     "x": 9,
+     "y": 0.1,
+     "faces": "camera",
+     "say": "in the light under the lamp"
+    },
+    "far left": {
+     "x": -3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "left": {
+     "x": -1.7,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    },
+    "far right": {
+     "x": 3.4,
+     "y": 0,
+     "faces": "camera",
+     "say": "on the floor"
+    }
+   }
+  }
+ ],
+ "things": [
+  "gift",
+  "ball"
+ ],
+ "scenes": [
+  {
+   "key": "come",
+   "picture": "picture of come",
+   "place": "home",
+   "light": "room_evening",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "think",
+   "picture": "picture of think",
+   "place": "home",
+   "light": "room_day",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "steps",
+   "picture": "picture of steps",
+   "place": "park",
+   "light": "gold",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "leap",
+   "picture": "picture of leap",
+   "place": "yard",
+   "light": "gold",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  },
+  {
+   "key": "hug",
+   "picture": "picture of hug",
+   "place": "park",
+   "light": "dusk",
+   "hard": 2,
+   "begins": "begins",
+   "ends": "ends"
+  }
+ ],
+ "turn_scene": "leap",
+ "moments": [
+  {
+   "scene": "come",
+   "at": 1,
+   "kind": "reveal",
+   "who": "P",
+   "what": "the present",
+   "big": 2
+  },
+  {
+   "scene": "steps",
+   "at": 1,
+   "kind": "calm",
+   "who": "P",
+   "what": "the way up",
+   "big": 1
+  },
+  {
+   "scene": "hug",
+   "at": 1,
+   "kind": "reunion",
+   "who": "P",
+   "what": "the hug",
+   "big": 2
+  },
+  {
+   "scene": "leap",
+   "at": 0,
+   "kind": "turn",
+   "who": "B",
+   "what": "the turn of the story",
+   "big": 3
+  }
+ ],
+ "always": "colours stay",
+ "best": [
+  "the leap"
+ ],
+ "voices": {
+  "p1": "P",
+  "p3": "B"
+ },
+ "given": [
+  {
+   "key": "come",
+   "seconds": 4,
+   "lines": [
+    "p1"
+   ],
+   "picture": "picture of come"
+  },
+  {
+   "key": "think",
+   "seconds": 3.5,
+   "lines": [
+    "p2"
+   ],
+   "picture": "picture of think"
+  },
+  {
+   "key": "steps",
+   "seconds": 5,
+   "lines": [
+    "p3"
+   ],
+   "picture": "picture of steps"
+  },
+  {
+   "key": "leap",
+   "seconds": 3.5,
+   "lines": [],
+   "picture": "picture of leap"
+  },
+  {
+   "key": "hug",
+   "seconds": 4,
+   "lines": [],
+   "picture": "picture of hug"
+  }
+ ],
+ "by": "Local AI"
+}

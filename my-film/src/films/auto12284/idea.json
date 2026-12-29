@@ -1,0 +1,100 @@
+{
+ "by": "Local AI",
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "Our own videos and channel, straight from YouTube",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "YouTube's search box and the daily list of Google Trends",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "1032 videos of 24 channels, compared with their usual and YouTube Studio Research",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "date": "",
+   "what": "Not used. Costs 5 of 24 credits, so it waits for your OK.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "saved",
+   "date": "2026-12-24",
+   "what": "Our channel next to similar ones, read in your Chrome or typed in by hand",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "new_1",
+   "title": "The Wall That Bounces Back",
+   "line": "He throws himself at the wall and falls. Each time he changes how he hits it.",
+   "total": 8,
+   "why": "Strong visual for falling/getting up. The wall is a simple prop. The change is small: first he throws himself head-on, then he rolls, then he slides, then he climbs. Fits the 'changed something small' rule perfectly. Family friendly."
+  },
+  {
+   "id": "new_2",
+   "title": "The Heavy Rock",
+   "line": "He tries to lift the rock and falls back. He tries again with a stick, then a lever, then just his hands on the smooth side.",
+   "total": 7,
+   "why": "Good, but lifting is more about strength than falling/getting up rhythm. The 'changed something small' is a bit more technical (tools) than physical adaptation to the fall."
+  },
+  {
+   "id": "new_3",
+   "title": "The Slippery Slope",
+   "line": "He tries to run up the slope and slides back down. Each time he tries a different way to grip the grass.",
+   "total": 6,
+   "why": "Sliding back is falling, but the change is less visceral. It feels more like a physics puzzle."
+  },
+  {
+   "id": "new_4",
+   "title": "The Jump Over the Gap",
+   "line": "He tries to jump the gap and falls short. He tries again with a run-up, then a run-up with a jump, then a jump from a block.",
+   "total": 7,
+   "why": "Falling short is good. The changes are pacing-based. It's a classic obstacle course moment."
+  },
+  {
+   "id": "new_5",
+   "title": "The Balance Beam",
+   "line": "He tries to cross the beam and falls. He tries again with arms out, then with a stick, then with eyes closed.",
+   "total": 5,
+   "why": "Falling from a beam is less impactful. It's more about balance than the struggle of getting up."
+  },
+  {
+   "id": "new_6",
+   "title": "The Pull-Up Bar",
+   "line": "He tries to pull himself up and drops. He tries again with a grip change, then a kip, then a muscle-up.",
+   "total": 6,
+   "why": "Good for fitness niche, but might be too technical. The 'fall' is a drop, which is less about hitting the ground and getting up."
+  }
+ ],
+ "choice": {
+  "id": "new_1",
+  "title": "The Wall That Bounces Back",
+  "line": "He throws himself at the wall and falls. Each time he changes how he hits it.",
+  "first_line": "He tries to break the wall.",
+  "first_frame": "Upright, close: Red stands before a tall, unmarked grey wall. He winds up his arm and throws himself forward. The wall does not move. He bounces off and hits the floor hard.",
+  "trap": "The wall is too strong for him. He will never break it if he keeps hitting it the same way.",
+  "twist": "He does not try to break it harder. He rolls with the impact, then slides under the top, then climbs the side. He changes his body to the wall, not the wall to his body.",
+  "last_line": "He walks over the top.",
+  "why": "It perfectly matches the 'Falling, and getting up again' theme. The 'changed something small' is the physical adaptation (roll, slide, climb). It is family friendly, uses simple props (one wall), and fits the 20-second/5-6 scenes constraint. The first picture shows the failure immediately. The last picture shows success in the same place. No slogans, no speech.",
+  "type": "motivation",
+  "recipe": "custom"
+ }
+}

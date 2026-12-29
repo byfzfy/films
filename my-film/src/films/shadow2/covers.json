@@ -1,0 +1,329 @@
+{
+ "about": "Five cover ideas. python -X utf8 studio/covers/make.py shadow2 out/shadow-final/covers [id]",
+ "items": [
+  {
+   "id": "1-night",
+   "idea": "Danger: the monster towers over them",
+   "tall": {
+    "base": "D:/studio/covers/shadow2/pictures/enormous_90.jpg",
+    "crop": [
+     1.12,
+     0,
+     60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "DON'T STAY",
+      225,
+      540,
+      1500,
+      -3,
+      "white"
+     ],
+     [
+      "TILL NIGHT",
+      262,
+      540,
+      1712,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/shadow2/wide2/f_00864.jpg",
+    "crop": [
+     1.35,
+     0,
+     20
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "DON'T STAY TILL",
+      130,
+      640,
+      520,
+      -2,
+      "white"
+     ],
+     [
+      "NIGHT",
+      175,
+      640,
+      632,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-left",
+   "idea": "Impossible event",
+   "tall": {
+    "base": "D:/studio/covers/shadow2/pictures/tear_20.jpg",
+    "crop": [
+     1.15,
+     20,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "YOUR SHADOW",
+      195,
+      530,
+      1450,
+      -3,
+      "white"
+     ],
+     [
+      "RAN AWAY",
+      272,
+      530,
+      1655,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/shadow2/wide2/f_00058.jpg",
+    "crop": [
+     1.9,
+     -10,
+     -10
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "YOUR SHADOW",
+      135,
+      640,
+      508,
+      -2,
+      "white"
+     ],
+     [
+      "RAN AWAY",
+      170,
+      640,
+      630,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-saved",
+   "idea": "Question about the small one",
+   "tall": {
+    "base": "D:/studio/covers/shadow2/pictures/caught_90.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "WHO JUST",
+      215,
+      520,
+      1550,
+      -3,
+      "white"
+     ],
+     [
+      "SAVED YOU?",
+      236,
+      520,
+      1738,
+      -3,
+      "blue"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/shadow2/wide2/f_01067.jpg",
+    "crop": [
+     1.22,
+     60,
+     40
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "WHO JUST SAVED YOU?",
+      158,
+      640,
+      632,
+      -2,
+      "blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-lamp",
+   "idea": "The trick with the light",
+   "tall": {
+    "base": "D:/studio/covers/shadow2/pictures/grow_104.jpg",
+    "crop": [
+     1.04,
+     0,
+     -20
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "ONE LAMP",
+      225,
+      540,
+      1535,
+      -3,
+      "yellow"
+     ],
+     [
+      "ONE GIANT",
+      225,
+      540,
+      1728,
+      -3,
+      "blue"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/shadow2/wide2/f_01461.jpg",
+    "crop": [
+     1.45,
+     -60,
+     30
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "ONE LAMP",
+      140,
+      360,
+      630,
+      -2,
+      "yellow"
+     ],
+     [
+      "ONE GIANT",
+      140,
+      900,
+      630,
+      -2,
+      "blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-fight",
+   "idea": "Says the title",
+   "tall": {
+    "base": "D:/studio/covers/shadow2/pictures/punch_14.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "IF SHADOWS",
+      200,
+      530,
+      1520,
+      -3,
+      "white"
+     ],
+     [
+      "COULD FIGHT",
+      222,
+      530,
+      1705,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/shadow2/wide2/f_01482.jpg",
+    "crop": [
+     1.3,
+     0,
+     30
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "IF SHADOWS COULD FIGHT",
+      138,
+      640,
+      632,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "ok": true,
+ "sync": "auto",
+ "song": "e0b9bc2c8655",
+ "beat": true,
+ "cuts": {
+  "n": 5,
+  "on": 5,
+  "share": 1.0,
+  "bars": 1.0,
+  "chance": 0.23,
+  "as_good_by_luck": 0.0,
+  "dice": 0.00064,
+  "need": 0.4
+ },
+ "drop": {
+  "want": 12.599,
+  "got": 12.6,
+  "by": "cut",
+  "off_ms": 1
+ },
+ "slow": null,
+ "hits": {
+  "n": 4,
+  "on": 3,
+  "chance": 0.23
+ },
+ "end": {
+  "on_bar": true,
+  "loops": true,
+  "off_ms": 2,
+  "want": 19.798
+ },
+ "chance": 0.23,
+ "moments": {
+  "n": 3,
+  "on": 3,
+  "chance": 0.12,
+  "list": [
+   {
+    "t": 0.9,
+    "scene": "fall",
+    "kind": "hit",
+    "who": "Y",
+    "what": "He lands in the snow at the foot of the ice, beside the friend",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 7.2,
+    "scene": "slip",
+    "kind": "loss",
+    "who": "Y",
+    "what": "The fifth piece has broken out under his boot, he lands at the bottom again. FALLS jumps from 4 to 5",
+    "big": 2,
+    "on": "a new passage",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.12
+   },
+   {
+    "t": 9.85,
+    "scene": "look",
+    "kind": "calm",
+    "who": "Y",
+    "what": "Near silence. He lifts his head and sees a clean ledge",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 12.6,
+    "scene": "steps",
+    "kind": "reveal",
+    "who": "Y",
+    "what": "Seen from the front the five broken pieces are a staircase to the lamp. FALLS turns into STEPS",
+    "big": 3,
+    "on": "the drop",
+    "off_ms": 1,
+    "ok": true,
+    "chance": 0.11
+   },
+   {
+    "t": 18.67,
+    "scene": "top",
+    "kind": "transformation",
+    "who": "M",
+    "what": "The friend who quit puts his boot on the first step",
+    "big": 2,
+    "on": "sudden quiet",
+    "off_ms": -4,
+    "ok": true,
+    "chance": 0.12
+   }
+  ]
+ },
+ "faults": [],
+ "made_from": "4d4300e4d3f1",
+ "note": "Measured on the plan, before drawing. music_verify.py measures the finished video."
+}

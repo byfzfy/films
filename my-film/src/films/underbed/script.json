@@ -1,0 +1,134 @@
+{
+ "prefix": "ub",
+ "series": "mommy",
+ "title": "Mommy, There's Something Under My Bed!",
+ "style": "Mommy Short: dialogue only, no narrator, no music. voices in studio/series/mommy/voices.json",
+ "segments": [
+  {
+   "id": "t1",
+   "who": "tater",
+   "mood": "scared",
+   "lines": [
+    "Mommy? There's something under my bed."
+   ],
+   "act": "A frightened little voice, almost a whisper, slow, a pause after the first word."
+  },
+  {
+   "id": "m1",
+   "who": "mommy",
+   "mood": "gentle",
+   "lines": [
+    "Did you check underneath it?"
+   ],
+   "act": "Tender and soft at the bedside, patient, a small smile."
+  },
+  {
+   "id": "t2",
+   "who": "tater",
+   "mood": "flat",
+   "lines": [
+    "You check. You already had a long life."
+   ],
+   "act": "Completely serious and matter of fact, like a tiny lawyer. A short pause between the two sentences."
+  },
+  {
+   "id": "m2",
+   "who": "mommy",
+   "mood": "practical",
+   "lines": [
+    "Nothing here, baby. Just socks."
+   ],
+   "act": "Light and relaxed, a little strained because she is bending down, amused."
+  },
+  {
+   "id": "m3",
+   "who": "mommy",
+   "mood": "gentle",
+   "lines": [
+    "Goodnight, Tater."
+   ],
+   "act": "Very soft and warm, already leaving, a sleepy goodnight."
+  },
+  {
+   "id": "t3",
+   "who": "tater",
+   "mood": "flat",
+   "lines": [
+    "Mommy. It has a fork."
+   ],
+   "act": "Whispering but very sure of himself, an important report."
+  },
+  {
+   "id": "m4",
+   "who": "mommy",
+   "mood": "tired",
+   "lines": [
+    "Monsters don't use forks."
+   ],
+   "act": "Tired, flat, patient, very dry."
+  },
+  {
+   "id": "t4",
+   "who": "tater",
+   "mood": "flat",
+   "lines": [
+    "This one does."
+   ],
+   "act": "Flat, calm, absolutely certain."
+  },
+  {
+   "id": "c1",
+   "who": "crumb",
+   "mood": "call",
+   "lines": [
+    "Order up!"
+   ],
+   "act": "A quick bright kitchen call, proud, short."
+  },
+  {
+   "id": "t5",
+   "who": "tater",
+   "mood": "shout",
+   "lines": [
+    "Mommy!"
+   ],
+   "act": "A loud panicked scream for his mother, long and high."
+  },
+  {
+   "id": "m5",
+   "who": "mommy",
+   "mood": "fullname",
+   "lines": [
+    "Tater. Theodore. Thistle. I have to be up at six."
+   ],
+   "act": "Slow and controlled through her teeth, each name on its own, very tired, never shouting. Then exhausted and dry."
+  },
+  {
+   "id": "c2",
+   "who": "crumb",
+   "mood": "waiter",
+   "lines": [
+    "Table for two?"
+   ],
+   "act": "Smooth, polite and very proud, like the head waiter of the finest restaurant in the world."
+  },
+  {
+   "id": "t6",
+   "who": "tater",
+   "mood": "hopeful",
+   "lines": [
+    "Can I have pancakes?"
+   ],
+   "act": "Bright, hopeful and innocent, as if nothing strange happened."
+  },
+  {
+   "id": "m6",
+   "who": "mommy",
+   "mood": "deadpan",
+   "lines": [
+    "Is that coffee fresh?"
+   ],
+   "act": "Flat, quiet, completely serious, deadpan, after a long silence."
+  }
+ ]
+}

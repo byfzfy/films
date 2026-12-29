@@ -1,0 +1,112 @@
+{
+ "note": "Claude's own judgement, not a measurement. Three forms were tried: two lanes side by side (the slope gets too small), a day counter (needs time jumps in 20 seconds) and one slope with one count. The last one is used.",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "Fourth fall. Your friend quit after one.",
+   "frame": "You slide feet first down steep blue ice, big in the middle, chips flying from the boots. At the bottom the yellow friend sits on a crate. Far above a warm lamp. Counter: FALLS 4.",
+   "camera": "Runs down beside the slide and stops hard when you hit the snow, so the fall is felt.",
+   "sound": "Boots scraping over ice, in picture 0.",
+   "problem": "You are falling, and it is not the first time.",
+   "question": "Will you ever get up there, and why go on when the other one stopped?",
+   "stay": "A fall that is happening now, a goal in the same picture, somebody comfortable who gave up.",
+   "weakness": "Falling and trying again is a known subject; the answer has to be new.",
+   "scores": {
+    "firstframe": 9,
+    "conflict": 8,
+    "curiosity": 7,
+    "emotion": 7,
+    "movement": 9,
+    "mute": 9,
+    "reason": 8,
+    "payoff": 9
+   }
+  },
+  {
+   "id": "h2",
+   "line": "Everybody says this hill can't be climbed.",
+   "frame": "A wide slope with a tiny lamp on top, you stand before it.",
+   "camera": "Slow tilt up to show the height.",
+   "sound": "Wind.",
+   "problem": "The hill is high.",
+   "question": "Can it be climbed?",
+   "stay": "A challenge.",
+   "weakness": "Nothing happens yet, and the figure is small.",
+   "scores": {
+    "firstframe": 5,
+    "conflict": 4,
+    "curiosity": 5,
+    "emotion": 3,
+    "movement": 2,
+    "mute": 5,
+    "reason": 5,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h3",
+   "line": "Your best friend is laughing at you.",
+   "frame": "Close on the yellow friend, shaking with laughter on his crate, pointing past the camera.",
+   "camera": "Whips round to you in the snow.",
+   "sound": "A short laugh.",
+   "problem": "Somebody laughs at you.",
+   "question": "What is so funny?",
+   "stay": "Being laughed at hurts everybody.",
+   "weakness": "The slope and the goal are missing in the first picture.",
+   "scores": {
+    "firstframe": 6,
+    "conflict": 7,
+    "curiosity": 6,
+    "emotion": 7,
+    "movement": 6,
+    "mute": 6,
+    "reason": 6,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h4",
+   "line": "One boot is holding your whole weight.",
+   "frame": "Very close: a boot tip on a small edge of ice, it cracks.",
+   "camera": "Holds still, then drops with you.",
+   "sound": "A thin crack.",
+   "problem": "The hold is breaking.",
+   "question": "Will it hold?",
+   "stay": "Tension in one detail.",
+   "weakness": "A close detail that could be anything; no person, no place.",
+   "scores": {
+    "firstframe": 5,
+    "conflict": 8,
+    "curiosity": 7,
+    "emotion": 5,
+    "movement": 6,
+    "mute": 6,
+    "reason": 7,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h5",
+   "line": "You were one step from the top.",
+   "frame": "Your hand is almost at the lamp, then it goes away from you.",
+   "camera": "Falls away backwards with you.",
+   "sound": "A gasp.",
+   "problem": "The goal is lost at the last moment.",
+   "question": "How did that happen?",
+   "stay": "Loss right at the goal.",
+   "weakness": "It spends the longest fall at once; the later ones would be smaller.",
+   "scores": {
+    "firstframe": 8,
+    "conflict": 8,
+    "curiosity": 6,
+    "emotion": 7,
+    "movement": 8,
+    "mute": 8,
+    "reason": 6,
+    "payoff": 5
+   }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It shows the fall, the goal and the one who quit in one picture without sound, and it plants the count that the ending turns round. h5 is as strong in the first second but has nothing left to grow."
+}

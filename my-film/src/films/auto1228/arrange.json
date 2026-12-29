@@ -1,0 +1,231 @@
+{
+ "v": 1,
+ "song": "e0b9bc2c8655",
+ "bar": 1.8,
+ "range": [
+  0.0,
+  118.68
+ ],
+ "asked": {
+  "roles": [
+   "calm",
+   "calm",
+   "build",
+   "build",
+   "build",
+   "build",
+   "build",
+   "drop",
+   "high",
+   "end",
+   "end"
+  ],
+  "turn": 12.6,
+  "source": "plan of the story"
+ },
+ "options": [
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 55.824
+    },
+    {
+     "at": 5.4,
+     "play": 61.224,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 7.2,
+     "play": 84.622,
+     "db": -2,
+     "hp": 190
+    },
+    {
+     "at": 10.8,
+     "play": 88.222,
+     "on": 1
+    },
+    {
+     "at": 14.4,
+     "play": 50.425
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 7.2,
+     "job": "calm"
+    },
+    {
+     "at": 7.2,
+     "to": 14.4,
+     "job": "drop"
+    },
+    {
+     "at": 14.4,
+     "to": 19.8,
+     "job": "end"
+    }
+   ],
+   "seconds": 19.8,
+   "turn": 12.6,
+   "drop": 90.02,
+   "scores": {
+    "story": 0.6,
+    "turn": 1.0,
+    "joins": 0.61,
+    "loop": 1.0,
+    "fresh": 1.0
+   },
+   "total": 0.782,
+   "joins": [
+    {
+     "at": 7.2,
+     "out": 63.02,
+     "into": 84.62,
+     "strange": 0.19
+    },
+    {
+     "at": 14.4,
+     "out": 91.82,
+     "into": 50.42,
+     "strange": 1.36
+    }
+   ],
+   "wrap": 0.0,
+   "why": "The turn at 12.6 s falls on the drop at 1:30.0 of the song, straight after near silence. 3 passages: 0:55.8 for 7 s (calm), 1:24.6 for 7 s (drop), 0:50.4 for 5 s (end). The join at 14.4 s is the weakest: the music changes more there than it usually does. The bass is held back before the turn: 5.4 to 7.2 s, 7.2 to 10.8 s. The end leads back into the beginning.",
+   "id": "a"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 55.824
+    },
+    {
+     "at": 5.4,
+     "play": 61.224,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 7.2,
+     "play": 84.622,
+     "db": -2,
+     "hp": 190
+    },
+    {
+     "at": 10.8,
+     "play": 88.222,
+     "on": 1
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 7.2,
+     "job": "calm"
+    },
+    {
+     "at": 7.2,
+     "to": 19.8,
+     "job": "drop"
+    }
+   ],
+   "seconds": 19.8,
+   "turn": 12.6,
+   "drop": 90.02,
+   "scores": {
+    "story": 0.61,
+    "turn": 1.0,
+    "joins": 0.91,
+    "loop": 0.0,
+    "fresh": 1.0
+   },
+   "total": 0.73,
+   "joins": [
+    {
+     "at": 7.2,
+     "out": 63.02,
+     "into": 84.62,
+     "strange": 0.19
+    }
+   ],
+   "wrap": 2.33,
+   "why": "The turn at 12.6 s falls on the drop at 1:30.0 of the song, straight after near silence. 2 passages: 0:55.8 for 7 s (calm), 1:24.6 for 13 s (drop). The bass is held back before the turn: 5.4 to 7.2 s, 7.2 to 10.8 s. The end does not lead back smoothly into the beginning.",
+   "id": "b"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 39.625,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 3.6,
+     "play": 43.225,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 12.6,
+     "play": 61.224,
+     "hush": 0.9
+    },
+    {
+     "at": 16.2,
+     "play": 64.824,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 12.6,
+     "job": "build"
+    },
+    {
+     "at": 12.6,
+     "to": 19.8,
+     "job": "drop"
+    }
+   ],
+   "seconds": 19.8,
+   "turn": 12.6,
+   "drop": 61.22,
+   "scores": {
+    "story": 0.54,
+    "turn": 0.57,
+    "joins": 0.56,
+    "loop": 0.88,
+    "fresh": 1.0
+   },
+   "total": 0.609,
+   "joins": [
+    {
+     "at": 12.6,
+     "out": 52.22,
+     "into": 61.22,
+     "strange": 1.74
+    }
+   ],
+   "wrap": 0.25,
+   "why": "The turn at 12.6 s falls on the drop at 1:01.2 of the song, after a breath of half a bar. 2 passages: 0:39.6 for 13 s (build), 1:01.2 for 7 s (drop). Muffled where the story is quiet and the song is not: 0.0 to 3.6 s, 16.2 to 19.8 s. The bass is held back before the turn: 3.6 to 12.6 s. The end leads back into the beginning.",
+   "id": "c"
+  }
+ ],
+ "best": "a",
+ "note": [],
+ "measured": "Chosen by a program from measurements. Nobody listened.",
+ "used": "a"
+}

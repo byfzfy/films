@@ -1,0 +1,3 @@
+// A film that has no captions file of its own yet: the pictures that exist, the recorded voice and plain captions.
+import { AbsoluteFill, Html5Audio, Sequence, staticFile } from "remotion"; import { Captions } from "../../../src/studio/Captions"; import { Plate } from "./live-plate.jsx";
+export const plain = (film, mix, prefix) => { const cuts = film.shots.map((s) => s.f); return function Film({ sound = true, captions = true }) { return <AbsoluteFill><Plate />{captions && <Captions lines={film.lines} cuts={cuts} />}{sound && (mix ? <Html5Audio src={staticFile(mix)} /> : film.lines.map((l) => <Sequence key={l.id} from={l.f} durationInFrames={l.n + 20} layout="none"><Html5Audio src={staticFile(`voice/${prefix}-${l.id}.wav`)} /></Sequence>))}</AbsoluteFill>; }; };

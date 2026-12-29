@@ -1,0 +1,18 @@
+{
+ "sentence": "He tries to break the wall until he climbs it and reaches for you.",
+ "wants": "entertainment",
+ "question": "Will he break the wall or find another way?",
+ "title": "The Wall That Bounces Back",
+ "cover": {
+  "see": "Red's fist hits the grey wall. Blue's hand presses from the other side.",
+  "words": "The Wall"
+ },
+ "goal": "Red reaches Blue on top of the wall.",
+ "grows": "Force fails. Climbing works. Connection wins.",
+ "unsure": "The wall is too strong for force.",
+ "better": {
+  "film": "auto1228",
+  "n": 1,
+  "now": "Lift the near arm forward and bent, away from the body, so the pose reads clearly and avoids the lump under the hips."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "sentence": "He smashes a wall to reach his friend, then learns to climb instead.",
+ "wants": "entertainment",
+ "question": "Will he break the wall, or will he finally understand how to reach him?",
+ "title": "The Wall That Bounces Back",
+ "cover": {
+  "see": "Red's shoulder mid-impact against a tall grey wall. Blue on top is terrified, arms out.",
+  "words": "HE TRIES TO BREAK"
+ },
+ "goal": "Red reaches Blue safely by changing his approach.",
+ "grows": "Each impact gets harder, but Blue's fear grows faster, hinting the wall is not the enemy.",
+ "unsure": "If Red keeps hitting it, the wall might collapse on Blue.",
+ "better": {
+  "film": "auto1228",
+  "n": 3,
+  "now": "Red stops smashing and climbs, changing the physical adaptation mid-action instead of waiting for the end."
+ }
+}

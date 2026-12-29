@@ -1,0 +1,1 @@
+scratch note (can be deleted): the leg simulation lives in r1d.py only while tuning

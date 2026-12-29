@@ -1,0 +1,24 @@
+// The person's table with 100 points (mission of 28 December 2026, section 19), used on the STORY before anything expensive is drawn.
+// Three judges who did not write it answer at the same time, each looks first for another kind of fault, the middle answer counts. It is a judgement of a small model, no measurement and no promise of views.
+import { crew } from "./who.mjs";
+export const TARGET = 85, TABLE = {
+  hook: [25, "First five seconds. Is a conflict, contradiction or riddle visible at once, with the first picture already in the middle of the action? 23 and more: a stranger without sound stops and wants one exact answer. 15: clear but seen before. 8 or less: explaining, setting up, walking in."],
+  story: [20, "Story and feeling. Does somebody want something a viewer knows from the own life, and does the turn follow from something seen before? 18 and more: the turn changes what the beginning meant. 12: understandable, expected. 6 or less: a lesson with pictures."],
+  original: [15, "Originality. 13 and more: never seen in this form. 8: a known pattern with one own thing. 4 or less: a poster slogan as a film."],
+  pace: [15, "Editing and pace. Something new every one to three seconds, no scene that can be left out, no words that only describe the picture."],
+  ending: [10, "Ending. The last picture and the last line pay for the first ones, short, without advice."],
+  craft: [10, "Can pictures and sound become good? Everybody is at one clear place, every action can be shown by the whole body, light and sound have a job. Somebody who is in two places or does something impossible: 3 at most."],
+  part: [5, "Does the viewer take part: decide, guess, notice something before the hero does? No begging for comments."],
+}, KEYS = Object.keys(TABLE);
+const EYES = ["You look first for places where one does not understand who is where and what is happening.", "You look first for what one has seen a hundred times and for words nobody needs.", "You look first at the first five seconds and the last three."], mid = (L) => [...L].sort((a, b) => a - b)[Math.floor(L.length / 2)];
+const schema = { type: "object", additionalProperties: false, required: ["seen", "faults", ...KEYS, "repair"], properties: { seen: { type: "string", maxLength: 400, description: "what a stranger understands without sound, in two sentences" }, faults: { type: "array", maxItems: 4, items: { type: "string", maxLength: 220 }, description: "real faults, each with its place" }, ...Object.fromEntries(KEYS.map((k) => [k, { type: "integer", minimum: 0, maximum: TABLE[k][0] }])), repair: { type: "string", maxLength: 300, description: "the one change that would help most" } } };
+/** talk(messages, schema, think) -> { d }. Gives null when no judge answered: then there is no score, never an invented one */
+export async function rate(talk, work, asked = "", out = () => {}) {
+  const W = crew(out, EYES.map((e, i) => ({ id: `points${i + 1}`, role: `Judge ${i + 1}`, task: ["Checks if one understands it", "Checks if it is new", "Checks the opening and the ending"][i] }))), V = (await Promise.all(EYES.map((e, i) => W.run(`points${i + 1}`, () => talk([{ role: "system", content: `You judge the story of one short animated video before it is drawn. You did not write it and nobody tells you who did. ${e} Most stories get 50 to 65 points. More than 85 only for something you would send to a friend. Write down the faults first, then the points, and let the points follow from the faults.\n${KEYS.map((k) => `${k}, 0 to ${TABLE[k][0]}: ${TABLE[k][1]}`).join("\n")}` }, { role: "user", content: `${asked ? `WHAT THE PERSON ORDERED (given, never a fault): ${asked}\n\n` : ""}THE STORY, SCENE BY SCENE:\n${typeof work === "string" ? work : JSON.stringify(work)}` }], schema, 1500)).then(({ d }) => d, () => null)))).filter(Boolean); W.close(); if (!V.length) return null;
+  const by = Object.fromEntries(KEYS.map((k) => [k, mid(V.map((v) => v[k]))])), total = KEYS.reduce((a, k) => a + by[k], 0), each = V.map((v) => KEYS.reduce((a, k) => a + v[k], 0)), lost = [...KEYS].sort((a, b) => by[a] / TABLE[a][0] - by[b] / TABLE[b][0])[0];
+  return { total, by, each, judges: V.length, target: TARGET, weakest: lost, faults: [...new Set(V.flatMap((v) => v.faults))], repairs: V.map((v) => v.repair) };
+}
+/** the story as a viewer meets it: only pictures and words, no notes of the writer that would praise it */
+export const plain = (d) => (d.scenes || []).map((x, i) => `${i + 1}. PICTURE: ${x.picture}${x.line?.trim() ? `\n   SAID: "${x.line.trim()}"` : "\n   (nobody speaks)"}`).join("\n");
+/** a finished film's story, to test the judges with films whose numbers are known */
+export const ofFilm = (story, script) => { const S = script?.segments || []; return (story?.scenes || S.map((x) => ({ picture: x.picture || x.see || "", line: (x.lines || [x.text]).join(" ") }))); };

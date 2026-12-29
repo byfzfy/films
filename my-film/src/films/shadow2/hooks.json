@@ -1,0 +1,56 @@
+{
+ "film": "shadow2",
+ "note": "The rip opening was in the locked script before this list existed; the others were written afterwards as a check. Scores 1 to 5 are the assistant's own estimates.",
+ "hooks": [
+  {
+   "line": "Everyone's shadow can fight. Yours ripped itself off your feet, and ran.",
+   "picture": "A boy pulled backwards while his glowing shadow tears off his shoes",
+   "type": "impossible event",
+   "clear_muted": 5,
+   "question": 5,
+   "honest": 5,
+   "chosen": true,
+   "why": "Rule and problem in one breath, and the picture works without sound"
+  },
+  {
+   "line": "The biggest shadow in the city just picked a little girl.",
+   "picture": "A giant shadow bends over a girl",
+   "type": "danger",
+   "clear_muted": 5,
+   "question": 4,
+   "honest": 5,
+   "chosen": false,
+   "why": "Strong picture, but the viewer does not know why shadows matter"
+  },
+  {
+   "line": "Sixty seconds until noon. Then every shadow dies.",
+   "picture": "Clock tower, shadows shrinking",
+   "type": "countdown",
+   "clear_muted": 3,
+   "question": 4,
+   "honest": 5,
+   "chosen": false,
+   "why": "Needs the rule first"
+  },
+  {
+   "line": "You are the only person in the city without a shadow.",
+   "picture": "Crowd with shadows, you without",
+   "type": "odd one out",
+   "clear_muted": 3,
+   "question": 4,
+   "honest": 5,
+   "chosen": false,
+   "why": "Close to the opening of No Shadow, which lost 63% of viewers"
+  },
+  {
+   "line": "Something just blocked the hit. It has your hair.",
+   "picture": "Small blue shadow holding back a claw",
+   "type": "mystery from the middle",
+   "clear_muted": 4,
+   "question": 5,
+   "honest": 5,
+   "chosen": false,
+   "why": "Gives the turn away"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "prefix": "frd",
+ "lines": [
+  {
+   "id": "b301",
+   "role": "you",
+   "emotion": "fear",
+   "text": "I'm stuck! Help me!"
+  },
+  {
+   "id": "b302",
+   "role": "twin",
+   "emotion": "happy",
+   "text": "Hold still, bro. I'm filming this!"
+  },
+  {
+   "id": "b303",
+   "role": "twin",
+   "emotion": "happy",
+   "text": "Good luck!"
+  },
+  {
+   "id": "b304",
+   "role": "scout",
+   "emotion": "determined",
+   "text": "I got you. Always."
+  },
+  {
+   "id": "b305",
+   "role": "scout",
+   "emotion": "sad",
+   "text": "Sorry, bro."
+  },
+  {
+   "id": "b306",
+   "role": "you",
+   "emotion": "sad",
+   "text": "Wait. Don't go!"
+  },
+  {
+   "id": "b307",
+   "role": "you",
+   "emotion": "sad",
+   "text": "You came back?"
+  },
+  {
+   "id": "b308",
+   "role": "maya",
+   "emotion": "warm",
+   "text": "I went to get a ladder."
+  },
+  {
+   "id": "b309",
+   "role": "you",
+   "emotion": "sad",
+   "text": "Is anybody there?"
+  }
+ ]
+}

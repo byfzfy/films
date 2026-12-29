@@ -1,0 +1,72 @@
+{
+ "s8b": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "You run as if somebody is chasing you, it lasts 1 minute",
+  "seconds": 3.43
+ },
+ "s18b": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "and the bus, you don't run for it anymore, you run beside it.",
+  "seconds": 3.28
+ },
+ "s38b": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "The Shadow stands guard, it never sleeps",
+  "seconds": 2.41
+ },
+ "s49b": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "Your legs still know this road.",
+  "seconds": 1.58
+ },
+ "s49c": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "You're on day one.",
+  "seconds": 0.94
+ },
+ "s49d": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "They kept your seat.",
+  "seconds": 1.0
+ },
+ "s49e": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "Slow down please",
+  "seconds": 1.09
+ },
+ "s49f": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "Halfway up, somebody is still lying next to the lamp",
+  "seconds": 2.75
+ },
+ "s50b": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "This time you see her move over.",
+  "seconds": 1.71
+ },
+ "s50c": {
+  "source": [
+   "D:/studio/voice/zzevlines/whole/w10_t0.wav"
+  ],
+  "heard": "Your phone has news.",
+  "seconds": 1.09
+ }
+}

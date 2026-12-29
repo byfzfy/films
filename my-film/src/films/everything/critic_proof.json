@@ -1,0 +1,103 @@
+{
+ "heard": false,
+ "moments": [
+  {
+   "n": 1,
+   "result": "better",
+   "say": "Before, the sea was a violet wedge ending in the air and the pink glow was cut by an upright edge beside plain blue-grey. Now sea and glow run across the whole picture behind the hero, also behind the runner and the hero at 408-422. The horizon is visibly curved, which looks a little like a small planet but not like a mistake. The cuts before and after are fine. In the side shot just before (289.5-291.5) a flat blue-grey area with a hard edge is still under the sea at the left; it was there before too."
+  },
+  {
+   "n": 2,
+   "result": "better",
+   "say": "Before, the red 0 hung over the same wide room for about four seconds. Now it stands for a bit over a second while the shadow walks up, then a close picture shows the hero's worried face looking up and down at the shoes with the grinning shadow behind. The shadow's head covers the last letter of STREAK just before the cut, and the last second or so of the close picture moves very little. The cut to the floor with the alarm clock is fine."
+  },
+  {
+   "n": 3,
+   "result": "better",
+   "say": "The yellow lump that broke through the blanket is gone. The phone is large, the 79 can be read (lying on its side), the face is seen, and the phone falls on the face and is picked up again. While it lies there, for about half a second, the picture is dark and the phone is only a black slab, so the joke is quick and a bit hard to see. The cuts from the dinner and to the window are fine."
+  },
+  {
+   "n": 4,
+   "result": "better",
+   "say": "Before, the umbrella hung like a blue ball in front of the shadow's chest and hid the hand. Now it is held up over the kneeling hero, with handle, hand and face visible. The wide grin only comes with the end of 'a good reason', not from the first word. The umbrella covers the top of the shadow's head for the first moments. The cuts before and after are fine."
+  },
+  {
+   "n": 5,
+   "result": "better",
+   "say": "Before, the camera flew over the two and left about five seconds of empty city. Now both backs on the bench, the lamp and the sun stay in the picture until the end. The small shadow slips down to the lower edge and only its head is left in the last pictures. It is still a quiet ending with little movement."
+  }
+ ],
+ "movement": [
+  {
+   "scene": "wetrun",
+   "who": "Y",
+   "at": 67.3,
+   "code": "FWX",
+   "elbows": "both stay bent, the bend is always on the same side and the elbow points back; no windmill over the head any more",
+   "hands": "near arm is forward while the far knee is forward and back while the near knee is up; fists reach shoulder height in front and the hip behind, without a jump",
+   "legs": "knees bend backwards only, legs change evenly, the splash comes where the foot lands",
+   "verdict": "right"
+  },
+  {
+   "scene": "umbrella",
+   "who": "S",
+   "at": 229.2,
+   "code": "TEA",
+   "elbows": "the holding arm is partly behind the hero's head, what is seen is bent normally; the free elbow points out and stays on that side",
+   "hands": "the holding hand stays on the handle in all five pictures; the free hand swings slowly out from the hip without a jump",
+   "legs": "standing still, feet partly behind the hero; the upper body and free arm move",
+   "verdict": "right"
+  },
+  {
+   "scene": "window",
+   "who": "F1",
+   "at": 271.5,
+   "code": "JMV",
+   "elbows": "the free arm opens from the lap to the side with a normal bend, same side in every picture",
+   "hands": "one hand keeps the controller at the lap, the other lets go and reaches towards the free seat; no jump",
+   "legs": "sitting, knees bent over the edge of the seat, no sliding",
+   "verdict": "right"
+  },
+  {
+   "scene": "window",
+   "who": "F3",
+   "at": 272.3,
+   "code": "HCW",
+   "elbows": "the raised arm folds and comes down with a normal bend",
+   "hands": "the controller now stays in the other hand at the lap; the raised hand passes close in front of the face in the third picture and goes back to the controller, quickly but in a clear path",
+   "legs": "sitting, knees bent over the edge of the seat, no sliding",
+   "verdict": "right"
+  },
+  {
+   "scene": "blue",
+   "who": "Y",
+   "at": 290.1,
+   "code": "CZX",
+   "elbows": "the near elbow is behind the body in the back swing and beside it in front, always bent to the same side",
+   "hands": "the near arm swings from the shoulder, forward with the far leg and back with the near leg; the far hand keeps the phone at chest height, and the near fist covers it for a moment when it passes",
+   "legs": "knees bend backwards, legs change, feet land on the wall line in the larger pictures",
+   "verdict": "right"
+  },
+  {
+   "scene": "passlamp",
+   "who": "Y",
+   "at": 294.4,
+   "code": "GDH",
+   "elbows": "the free elbow points out and back and stays on that side; the phone arm stays bent in front",
+   "hands": "the free hand swings between the hip and the belly against the legs; the phone hand stays in front of the chest and is seen in all ten pictures. In the eighth the phone is close to the chin, but neither hand nor phone goes into the face",
+   "legs": "knees lift in turn and bend the right way, feet land on the road",
+   "verdict": "right"
+  },
+  {
+   "scene": "w98",
+   "who": "Y",
+   "at": 343.7,
+   "code": "DAK",
+   "elbows": "the arms are crossed over the face with the pillow, then the throwing arm stretches out; no wrong bend to be seen",
+   "hands": "the hand takes the pillow to the side and lets go; in the larger pictures up to 345.2 the whole arm then stays on top of the bed and is not cut by the blanket. It lies very still after that",
+   "legs": "under the blanket",
+   "verdict": "right"
+  }
+ ],
+ "say": "All five repairs can be seen at a glance and none of them breaks the cut next to it, and the seven repaired movements now look right; what is left is small: the curved horizon, the late grin, the dark half second with the phone on the face, and the flat blue-grey area under the sea at 289.5-291.5."
+}

@@ -1,0 +1,117 @@
+{
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "The Quiet Friend Left Without A Word (29 s): 11,461 views, 195 likes, 4 comments, read 2026-12-24 18:56, two days after posting. YouTube's report up to 2026-12-22 says 215.4% viewed on average, but from only 572 engaged views. There is no retention curve and no stayed-to-watch number for it yet. Seen on 12 of its pictures: danger and all four people in picture 0, a shrinking number, two friends leave one after the other, the overlooked one stands in the background from the first picture, seems to leave too (LEFT YOU?) and comes back with a ladder, and at the end hands reach for each other.",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "YouTube's search box offers 'what if everyone abandoned you except the villain' (also in two misspelled forms), which is very close to the feeling of this title. The daily Google Trends list holds nothing that fits. One free web search on 2026-12-24 found no stickman film with this story; it returned no YouTube pages, so that is no proof that there is none.",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "899 videos of 24 channels were compared by a program. Friendship and betrayal are watched in this style: 'Fake Friend vs Real Friend: Who Falls With You?' by IVO has 6.2M views in a month, 59 times its usual (YouTube Studio Research). MindFrame's 'They Laughed. He Kept Going.' has 9,257,951 since 2026-12-03. MindFrame and Day One Films were studied through our notes of 2026-12-23, not watched again today. From the notes: one situation held better than rows of scenes, long wind-up before a short hit, and the warm light stands where the goal is.",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "what": "Not used. Costs 5 of 24 credits, so it waits for your OK.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "today",
+   "date": "2026-12-24",
+   "what": "Our channel next to similar ones, read in your Chrome or typed in by hand. It was not used to judge this story.",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "The complete story, told through one hand: Blue's hand lets go, a memory shows Purple once walking past Gold's outstretched hand, and in the end it is Purple who offers his.",
+   "total": 9,
+   "why": "WINS. It keeps every scene and every spoken line of the person's text and adds one small plant inside the memory that was asked for. That plant makes us misjudge Purple and gives the last picture a meaning without a word. The first picture is understood without sound, and one question stays open: who will come?"
+  },
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "The same story exactly in the written order, with a memory that only shows the two racing side by side.",
+   "total": 8.5,
+   "why": "Strong and true to the text. It loses narrowly, because the offered hand at the end is then only friendly. With the refused hand before it, it answers something."
+  },
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "Told from Purple's side: we run with him to the line, hear metal break behind us and only then see who is hanging there.",
+   "total": 7,
+   "why": "The decision would be very strong. It loses because the text wants Gold's terrified face in the very first picture, and because Blue's betrayal would happen where we cannot see it."
+  },
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "The camera never leaves Gold: he hangs the whole time and we see the others only as shadows and feet on the metal above him.",
+   "total": 7,
+   "why": "Tight and full of fear, and easy to follow. It loses the foot in front of the line, the turn and the sprint back, which the text places on the drop."
+  },
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "Two pictures above each other: Gold's slipping hand below, the race to the line above, until Purple runs from the upper one into the lower one.",
+   "total": 6.5,
+   "why": "A clever crossing, and the clock is always visible. It loses because both pictures are small on a phone, faces and grips would be lost, and it feels like a contest instead of a film."
+  },
+  {
+   "id": "",
+   "title": "Everyone Left Him Behind… Except His Rival.",
+   "line": "Three checkpoints: at each one Gold helps Blue up, and at the third one Blue does not help him back.",
+   "total": 6,
+   "why": "The betrayal would hurt even more. It loses because the danger comes late, and 40 seconds are not enough for three obstacles and an earned rescue."
+  }
+ ],
+ "saved_ideas_compared": "The two saved stick Shorts, the lighthouse with four candles (judged 61) and Ego vs Patience in the snow (judged 56), tell other stories. The person's text decides, so they are not candidates. Two of their principles help here: plant the rescue early, and let the viewer misjudge the one who comes.",
+ "choice": {
+  "id": "",
+  "title": "Everyone Left Him Behind… Except His Rival.",
+  "line": "A race on hanging metal platforms over a canyon at sunset. Gold hangs over the abyss, his best friend Blue holds his wrist, sees Red sprinting for the golden line, loosens his grip and runs. Gold catches a lower support with one hand, Red runs past. Purple, the rival who once left Gold's outstretched hand hanging in the air, stops one step before victory. On the drop he turns, his eyes light up violet and he sprints back past Blue and Red. The platform breaks, Gold falls, Purple dives and catches his wrist. Far away Blue celebrates. \"You could've won.\" \"It's just a race.\" Purple offers his hand, Gold takes it, and the locked hands lead into the first picture.",
+  "type": "custom",
+  "first_line": "Your best friend has to choose. You… or first place.",
+  "first_frame": "Upright extreme close-up: Gold's terrified face fills the middle of the picture, eyes wide, looking up. Just above it Blue's hand holds his wrist and the fingers are already slipping. Pieces of the metal platform fall past his face into the hazy canyon. Behind them the golden finish line glows small, with Purple's dark violet figure already close to it. Sunset light, no title, no flash, no fade-in.",
+  "trap": "Blue can only have one of the two, his friend or first place, and Red makes him choose now. After that the only person near enough to help is the rival who wants the win most, one step away from it.",
+  "twist": "The one we expected least comes back. Planted twice: Purple stands small near the line in the first picture, and the short memory of old races ends with him walking past Gold's outstretched hand. We take him for cold, until he gives up the win and is the one who holds out his hand.",
+  "last_line": "It's just a race.",
+  "why": "One action carries everything: a hand that lets go and a hand that holds. That is readable as black shapes and without sound. It uses what is visible in The Quiet Friend: danger in picture 0, the helpful one in view from the start and misjudged, people leaving one after the other, the return late, hands at the end. That those things caused its views is our judgement, not measured. It has one moment everybody waits for (the catch) and one real decision (the foot before the line).",
+  "for_the_next_steps": {
+   "length": "The person asks for 30 to 40 seconds, want.json says 45. The person's text decides. Aim: about 38 s.",
+   "music": "The song is there. MUSIC.md puts the strongest drop at 14.40 s, and that is where Purple turns round. Everything before it, from the slipping hand to the foot in front of the line, must fit into 14.4 s with only the opening line spoken. Untouched, the song loops at 43.20 s, which is too long. Proposal, calculated and NOT run: score.json {\"parts\": [{\"at\": 0, \"play\": 0.03}, {\"at\": 19.8, \"play\": 25.23}]} leaves out three bars. The song's own short quiet (27.45 to 27.87 s) would then lie at about 22.05 to 22.47 s, for the breath before the catch, the strong bass hit of 28.58 s at about 23.18 s, for the hands meeting, and the film could end at 37.8 s. Run studio/tools/music_fit.py and check drop, join and loop before anything is locked.",
+   "music_open": "The song has full energy from the drop on, also under the last two sentences. They need the song clearly lower to breathe. Before the drop the song is medium loud, not silent, so the calm of Purple's decision must come from lowering it.",
+   "rough_order": "0 to 3.6 s opening and the line. 3.6 to 7.2 s Blue sees Red, the grip loosens, he runs, Gold catches the support, Red passes. 7.2 to 14.4 s Purple, the short memory, metal breaks, the foot, the look back, the look at the line. 14.4 s the turn. To about 22 s the sprint past Blue and Red, the platform breaks, the fall, the dive. About 23 s the catch. To about 29 s strain and pull-up, Blue celebrates far away. To the end the two sentences and the hand.",
+   "faces": "The style has no faces on purpose, but the person asks for a terrified face, expressive eyes and eyes that ignite. The person's text decides. The stick engine has small eyes and brows that a film can switch on (face=True in stick_people.py). Switch them on for all four and test the first close-up early. No mouth was found there.",
+   "people": "Four clearly different outlines and ways of moving. Gold: scarf as our hero mark, open and trusting, looks at people. Blue: cap, light and quick, looks over his shoulder at the race. Red: broad, chest out, never looks at anyone. Purple: tall and narrow with a headband, still, no wasted movement. Purple gets a solid violet body, not a black body with a glowing line.",
+   "geography": "The finish is always on the right. Blue and Red run right, Purple alone runs left after the drop, so everybody sees that he goes the wrong way. Order on the course from left to right at the turn: Gold, Blue and Red on their way, Purple at the line.",
+   "loop": "In the last picture the locked hands stand at the same place and size as Blue's grip on the wrist in the first one, with the same sunset light, so Purple's hand is replaced by Blue's and the story begins again.",
+   "must_be_built": [
+    "The place: hanging metal platforms, breaking bridges, cliffs, far mountains, fog, checkpoints and the golden line. No canyon was found among the finished places.",
+    "Real grips: hand round wrist in close-up, fingers that slip, the release, the catch with weight, the pull-up. In the skeleton limbs normally end round, so fingers for the close pictures must be checked first. This is the biggest risk of the film.",
+    "The dive, the fall next to a breaking platform and the braced catch. The movement sheet shows hang, onehand, slipping, regrab, prone, pulling, offer and leap as starting points.",
+    "Violet eyes and a thin violet trail, restrained."
+   ],
+   "checks": "Last line of shots.py is import stick_body; stick_body.on(globals()). Repair every JOINT line. Look at release, fall, sprint, dive, catch and pull-up in close strips without effects before the preview, and give the preview to an independent checker.",
+   "keep_away_from": "MindFrame has a climber who is kicked off a rock and passes everybody as a black figure, IVO has a film about which friend falls with you, Varkyn has a falling bridge with four lanes. Ours has no lanes, no kick and no revenge. It also differs from our own Quiet Friend and Bridge films: another place, a race, a rival instead of a friend.",
+   "rights": "The song is a released track. Nobody here can confirm the rights, and YouTube may claim or block the video."
+  }
+ }
+}

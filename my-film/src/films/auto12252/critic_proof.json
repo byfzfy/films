@@ -1,0 +1,103 @@
+{
+  "heard": false,
+  "moments": [
+    {
+      "n": 1,
+      "result": "better",
+      "say": "Before: a wide picture with Gold's back and one arm sinking. Now the cut from the net lands close on Gold, his tight mouth opens to a laugh, both fists go up while the camera pulls back, and the crowd behind the fence is clearly brighter with raised arms. The cuts before and after fit, and he now walks on with a smile. Still weak: the crowd is grey, and Purple is not in the picture until about 46.8 s."
+    },
+    {
+      "n": 2,
+      "result": "better",
+      "say": "Before: large hands without bodies, one like a hook, and a forearm over the band. Now both children are seen with heads and arms, the band slides over Purple's hand onto the wrist, and at about 52.8 s they look at each other. It is clear at once who gives and who gets. Still weak: Gold's lower hand is still a round shape with one finger hanging down, his forearm hides the band for one picture at about 52.2 s, and the fingers do not really grip it."
+    },
+    {
+      "n": 3,
+      "result": "better",
+      "say": "Both now wear their jerseys from 55 s to the end, so it reads as after the final, and the ball ends at belly height between Gold's two hands with his face free; before it hung in front of his chin. Still weak: from 59.4 to 59.6 s the ball swings out to the right and towards the camera with no hand on it before it comes back to the middle. At the loop to the first picture the jerseys vanish and the ball jumps to a larger size."
+    },
+    {
+      "n": 4,
+      "result": "better",
+      "say": "Before: the jersey hung beside the hip without a hand and then changed sides. Now it hangs from Purple's outstretched fist from the first picture, dips and flies off, and in the next scene the same arm is still raised behind the cloth that comes towards us. The change into Gold's jersey at about 17.4 s still works. Still weak: violet cloth in front of a violet person in the second scene."
+    },
+    {
+      "n": 5,
+      "result": "better",
+      "say": "Before: white and yellow words on Purple's forehead. Now the words are gold and stand below the chin, so eyes and brows are free while Purple looks down at the band. Still weak: only Purple is in the picture, so without sound the colour alone says that Gold is asking. Right after the cut at about 48.65 s the old words PICKED ANYBODY still lie across Purple's eyes for a moment, as before."
+    }
+  ],
+  "movement": [
+    {
+      "scene": "away",
+      "who": "R",
+      "at": 3.1,
+      "code": "YHG",
+      "elbows": "The front arm sweeps across the belly and out again; the elbow stays on the outer side and bends only forwards. The far arm hangs almost straight.",
+      "hands": "The front hand is a normal hand with fingers and a straight wrist, the far one is closed beside the thigh. The blades at the hips are gone, also while he turns away at 3.8 to 4.1 s. The sweep is quick but the hand does not go through the body.",
+      "legs": "Both feet stand during the sweep, then one foot lifts and he turns away with a knee that bends correctly.",
+      "verdict": "right"
+    },
+    {
+      "scene": "away",
+      "who": "B",
+      "at": 2.9,
+      "code": "LCF",
+      "elbows": "Where they are visible both are slightly bent outwards and stay on their side.",
+      "hands": "They hang beside the hips. In about half of the pictures Red's arm covers one of them, so it cannot be judged whether they swing against the legs.",
+      "legs": "He walks away from us and gets a little smaller; the lower leg lifts backwards correctly. The feet are outside the row and partly behind Red and Gold in the larger pictures.",
+      "verdict": "cannot tell"
+    },
+    {
+      "scene": "pick",
+      "who": "R",
+      "at": 10.5,
+      "code": "SWK",
+      "elbows": "The arms open to the sides almost straight, then the near elbow bends in front of the chest and stretches out again towards Purple; no wrong bend.",
+      "hands": "Both hands follow the forearms, no blades. One hand lies on his own chest for about two pictures and then reaches forward in one line. The way from wide open to the chest is fast, a tenth of a second, but in a readable arc.",
+      "legs": "He finishes a step, stands with feet apart and shifts his weight; knees bend correctly and both feet are visible on the ground.",
+      "verdict": "right"
+    },
+    {
+      "scene": "throw",
+      "who": "P",
+      "at": 15.7,
+      "code": "CSN",
+      "elbows": "The throwing arm is stretched out, bends a little for the swing and stretches again; the arm with the band is bent backwards beside the body and keeps its side.",
+      "hands": "The fist holds the strap from the first picture, dips with the jersey and lets it go at about 16.1 s; then the hand stays out. The other hand swings back beside the hip as a counterweight.",
+      "legs": "Feet apart, the weight goes forward into the throw; no sliding is visible in the larger pictures.",
+      "verdict": "right"
+    },
+    {
+      "scene": "jersey",
+      "who": "P",
+      "at": 16.7,
+      "code": "VDD",
+      "elbows": "Only the first picture of the row shows the arm; there and in the larger pictures from 16.5 s the throwing arm is raised from the shoulder with a natural bend. After that the cloth covers him.",
+      "hands": "The throwing hand is still up behind the jersey, so the throw goes on over the cut. How the arm sinks is hidden behind the cloth.",
+      "legs": "In the larger pictures one foot stands in front and the other behind, both on the ground.",
+      "verdict": "right"
+    },
+    {
+      "scene": "laugh",
+      "who": "R",
+      "at": 22.4,
+      "code": "ZUL",
+      "elbows": "One arm goes from the belly over a bent elbow to a straight pointing arm, the other stays bent over the belly; both directions are possible.",
+      "hands": "The belly hand has a straight wrist and curled fingers and stays on the body, the long flap is gone. The other hand points clearly. Not a limb fault, and it was there before: from 22.6 s the red body shows through the top of the jersey while he bends forward.",
+      "legs": "He bends the knees while he laughs, both feet stay in place.",
+      "verdict": "right"
+    },
+    {
+      "scene": "rush",
+      "who": "R",
+      "at": 35.8,
+      "code": "NYP",
+      "elbows": "Bent all the time and moving with a swing from the shoulder; the elbows stay beside and behind the body.",
+      "hands": "Closed fists with straight wrists instead of flat blades. The fist opposite to the raised knee is in front, then they change. One forearm passes close in front of the chest without going into it.",
+      "legs": "The knee comes up and the lower leg folds back correctly, then the other leg takes over; he comes clearly nearer.",
+      "verdict": "right"
+    }
+  ],
+  "say": "All five repairs are visible without being told and none of them broke the cut beside it; what is left is small: the ball's detour to the right at 59.5 s, the jump of jerseys and ball size at the loop, and Red's body showing through the jersey at 22.6 s."
+}

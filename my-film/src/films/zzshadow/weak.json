@@ -1,0 +1,41 @@
+{
+ "film": "auto12242",
+ "video": "C:/Users/gabri/studio-cache/auto12242/auto12242-preview.mp4",
+ "made": "2026-12-24 06:02",
+ "note": "Measured from pictures and word times. An estimate, no viewer has seen it.",
+ "length": 48.07,
+ "first_word": 0.07,
+ "opening": 0.0925,
+ "usual": 0.0412,
+ "loop": 0.333,
+ "weak": [
+  {
+   "n": 1,
+   "from": 4.1,
+   "to": 22.3,
+   "what": "no word for 18.2 s before \"You\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 2,
+   "from": 6.5,
+   "to": 8.1,
+   "what": "picture almost stands still",
+   "fix": "add an action, a look or a camera move that means something"
+  },
+  {
+   "n": 3,
+   "from": 23.3,
+   "to": 42.3,
+   "what": "no word for 19.0 s before \"Your\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 4,
+   "from": 45.4,
+   "to": 48.1,
+   "what": "2.7 s after the last word",
+   "fix": "stop when the story stops, unless the picture still tells something"
+  }
+ ]
+}

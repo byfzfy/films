@@ -1,0 +1,34 @@
+{
+ "film": "auto1225",
+ "video": "C:/Users/gabri/studio-cache/auto1225/auto1225-preview.mp4",
+ "made": "2026-12-25 20:01",
+ "note": "Measured from pictures and word times. An estimate, no viewer has seen it.",
+ "length": 44.67,
+ "first_word": 0.2,
+ "opening": 0.0285,
+ "usual": 0.0178,
+ "loop": 0.168,
+ "weak": [
+  {
+   "n": 1,
+   "from": 31.1,
+   "to": 31.9,
+   "what": "picture almost stands still",
+   "fix": "add an action, a look or a camera move that means something"
+  },
+  {
+   "n": 2,
+   "from": 33.1,
+   "to": 35.1,
+   "what": "no word for 2.0 s before \"You\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 3,
+   "from": 36.7,
+   "to": 40.3,
+   "what": "no word for 3.6 s before \"He\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "blender": "studio/blender/zzshadow/film.py",
+ "composition": "none",
+ "plate": "life/auto12242.mp4",
+ "public": [],
+ "audio": "public/audio/auto12242-mix.wav",
+ "overlay": [],
+ "deliver": "out/zzshadow-final"
+}

@@ -1,0 +1,30 @@
+{
+ "s1": {
+  "source": [
+   "D:/studio/voice/auto12242/whole/w10_t2.wav"
+  ],
+  "heard": "You worked a hundred days for this, and yesterday, you lost it.",
+  "seconds": 4.55
+ },
+ "s2": {
+  "source": [
+   "D:/studio/voice/auto12242/whole/w10_t2.wav"
+  ],
+  "heard": "You have to start all over.",
+  "seconds": 1.71
+ },
+ "s3": {
+  "source": [
+   "D:/studio/voice/auto12242/whole/w10_t2.wav"
+  ],
+  "heard": "Your streak started over.",
+  "seconds": 1.88
+ },
+ "s4": {
+  "source": [
+   "D:/studio/voice/auto12242/whole/w10_t2.wav"
+  ],
+  "heard": "You didn't.",
+  "seconds": 0.93
+ }
+}

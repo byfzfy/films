@@ -1,0 +1,18 @@
+{
+ "fps": 30, "first": 7, "shot": 48, "contact": 9, "flight": 13,
+ "lastRun": 26, "lastFlight": 34, "lastAfter": 84,
+ "lanes": {
+  "talent": ["G","G","G","G","G","S","G","S","S","S"],
+  "ego": ["G","G","P","G","S","G","S","G","S","O"],
+  "discipline": ["O","P","W","G","G","G","G","G","G","G"]
+ },
+ "captions": {
+  "1": "PICK YOUR WINNER",
+  "3": "DISCIPLINE: 0 FOR 3",
+  "4": "HE CHANGES HIS AIM",
+  "6": "TALENT USED ONE CORNER",
+  "8": "THE KEEPER KNOWS IT NOW",
+  "9": "6 TO 6",
+  "10": "LAST KICK"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "by": "Local AI",
+ "prefix": "au",
+ "style": "tells a short, warm, restrained story to one friend, close to the microphone, never like a speech",
+ "seconds": 20,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "urgent",
+   "speaker": "Narrator",
+   "act": "intense, fast",
+   "lines": [
+    "You throw yourself at the wall to get to him."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "relief",
+   "speaker": "Narrator",
+   "act": "calm",
+   "lines": [
+    "He's on top.",
+    "But the wall won't break."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "low",
+   "lines": [
+    "So you stop."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "low",
+   "lines": [
+    "You climb."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "low",
+   "lines": [
+    "You climb the wall to hold him."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "s1",
+   "seconds": 4.4,
+   "picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+   "lines": [
+    "s1"
+   ]
+  },
+  {
+   "key": "s2",
+   "seconds": 3.6,
+   "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face.",
+   "lines": [
+    "s2"
+   ]
+  },
+  {
+   "key": "s3",
+   "seconds": 2.2,
+   "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+   "lines": [
+    "s3"
+   ]
+  },
+  {
+   "key": "s4",
+   "seconds": 2.4,
+   "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+   "lines": [
+    "s4"
+   ]
+  },
+  {
+   "key": "s5",
+   "seconds": 4.4,
+   "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+   "lines": [
+    "s5"
+   ]
+  },
+  {
+   "key": "s6",
+   "seconds": 3,
+   "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+   "lines": []
+  }
+ ],
+ "turn": {
+  "scene": "s4",
+  "planted_in": "s1",
+  "what": "Red stops smashing. He realizes Blue is terrified because the wall is unstable. He climbs to brace it instead.",
+  "line": "s4"
+ },
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "Red's force is endangering Blue, creating immediate stakes."
+  },
+  "goal": {
+   "ok": true,
+   "say": "Red must reach Blue without causing collapse."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "The wall's stability is the hidden threat."
+  },
+  "grows": {
+   "ok": true,
+   "say": "Each impact raises Blue's panic, forcing Red to adapt."
+  },
+  "picture": {
+   "ok": true,
+   "say": "The numbered holds and Blue's position carry the tension visually."
+  },
+  "ending": {
+   "ok": true,
+   "say": "Red's climb replaces the smash, fulfilling the hook's promise."
+  },
+  "cut": {
+   "ok": true,
+   "say": "All filler removed; every beat shifts the dynamic."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+scoreboard players set #vault pk 0
+execute in minecraft:map_ironhold_prison run setblock 49 49 -7 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 48 -7 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 47 -7 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 46 -7 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 45 -7 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 49 -6 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 48 -6 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 47 -6 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 46 -6 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 45 -6 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 49 -5 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 48 -5 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 47 -5 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 46 -5 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 45 -5 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 49 -4 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 48 -4 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 47 -4 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 46 -4 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 45 -4 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 49 -3 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 48 -3 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 47 -3 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 46 -3 minecraft:iron_block
+execute in minecraft:map_ironhold_prison run setblock 49 45 -3 minecraft:iron_block

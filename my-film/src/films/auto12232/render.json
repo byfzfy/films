@@ -1,0 +1,12 @@
+{
+ "blender": "studio/blender/auto12232/film.py",
+ "composition": "Auto12232-Short",
+ "plate": "life/auto12232.mp4",
+ "public": [],
+ "audio": "public/audio/auto12232-mix.wav",
+ "overlay": [
+  "src/films/auto12232/Auto12232Short.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/auto12232-final"
+}

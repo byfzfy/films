@@ -1,0 +1,24 @@
+// The public address for the ChatGPT door: Cloudflare's own small program makes a secure tunnel from the internet to port 4861 on this PC, and only there. The website (4860) is never behind it.
+// A quick tunnel needs no account, but its address changes each time it is opened again. It runs apart from the website, so a restart of the website does not change the address.
+import fs from "node:fs"; import https from "node:https"; import dns from "node:dns/promises"; import path from "node:path"; import { spawn, spawnSync } from "node:child_process"; import { DATA, get, set, event, tell, Bad } from "./core.mjs";
+export const EXE = process.env.STUDIO_TUNNEL_EXE || "D:/studio/tools/cloudflared/cloudflared.exe"; const LOG = `${DATA}/tunnel.log`, ARGS = process.env.STUDIO_TUNNEL_ARGS ? JSON.parse(process.env.STUDIO_TUNNEL_ARGS) : [];
+const alive = (pid) => { try { process.kill(pid, 0); return true; } catch { return false; } }, now = () => get("tunnel", null), read = () => { try { return fs.readFileSync(LOG, "utf8"); } catch { return ""; } };
+/** after a restart of the PC another program can have the same number: never trust or stop that one */
+const ours = (pid) => alive(pid) && (spawnSync("tasklist", ["/FI", `PID eq ${+pid}`, "/FO", "CSV", "/NH"], { encoding: "utf8", windowsHide: true }).stdout || "").toLowerCase().includes(`"${path.basename(EXE).toLowerCase()}"`);
+let mine = null; const lives = (t) => !!t?.pid && (mine ? mine.exitCode === null && mine.pid === t.pid : alive(t.pid));
+export const state = () => { const t = now(); return { ready: fs.existsSync(EXE), on: lives(t), url: lives(t) ? t.url || "" : "", since: t?.at || null, seen: t?.ok || null, problem: t?.problem || "" }; };
+/** opens the tunnel and gives back its address. use() gets the address before anybody can come in */
+export async function open(port, use) {
+  if (!fs.existsSync(EXE)) throw new Bad("The tunnel program is not on this computer yet", 409); const t = now(); if (lives(t) && t.url) return t.url; if (lives(t)) stop();
+  fs.writeFileSync(LOG, ""); const fd = fs.openSync(LOG, "a"); mine = spawn(EXE, [...ARGS, "tunnel", "--no-autoupdate", "--url", `http://127.0.0.1:${port}`], { detached: true, windowsHide: true, stdio: ["ignore", fd, fd] }); fs.closeSync(fd); const p = mine; p.on("error", () => {}); p.unref(); set("tunnel", { pid: p.pid, at: Date.now() });
+  for (let i = 0; i < 120; i++) { const m = read().match(/https:\/\/[a-z0-9-]+\.trycloudflare\.com/); if (m && m[0] !== "https://api.trycloudflare.com") { set("tunnel", { pid: p.pid, at: Date.now(), url: m[0] }); use(m[0]); event({ kind: "settings", title: "A secure public address for ChatGPT was opened", detail: m[0] }); tell("settings", {}); return m[0]; } if (p.exitCode !== null) break; await new Promise((r) => setTimeout(r, 250)); }
+  const why = read().split("\n").filter((l) => /ERR|error|failed/i.test(l)).at(-1)?.slice(0, 200) || "no answer from Cloudflare"; stop(); set("tunnel", { problem: "The address could not be opened. Is the internet working?" }); console.error("tunnel:", why); throw new Bad("The address could not be opened. Is the internet working?", 502);
+}
+export function stop() { const t = now(); if (lives(t) && ours(t.pid)) { try { process.kill(t.pid); } catch { /* gone */ } } mine = null; set("tunnel", null); }
+/** true when an address was open and its program is gone */
+export const lost = () => { const t = now(); return !!t?.pid && !(lives(t) && (mine || ours(t.pid))); };
+/** a new name takes a moment. Cloudflare's own name server is asked, because every other one remembers "does not exist" for half an hour when it is asked too early */
+async function where(host) { const ns = (await dns.resolveNs("trycloudflare.com"))[0], r = new dns.Resolver({ timeout: 4000, tries: 2 }); r.setServers([(await dns.resolve4(ns))[0]]); return (await r.resolve4(host))[0]; }
+const ask = async (u) => { const ip = await where(new URL(u).hostname); return new Promise((ok, no) => { const q = https.get(u, { timeout: 10000, lookup: (h, o, f) => (o.all ? f(null, [{ address: ip, family: 4 }]) : f(null, ip, 4)) }, (r) => { let s = ""; r.on("data", (d) => (s += d)); r.on("end", () => { try { ok(JSON.parse(s)); } catch (e) { no(e); } }); }); q.on("timeout", () => q.destroy(new Error("timeout"))); q.on("error", no); }); };
+/** asks from outside whether the door really answers */
+export async function check(good) { const t = now(); if (!lives(t) || !t.url) return state(); try { const j = await ask(`${t.url}/.well-known/oauth-protected-resource`); if (!good(j)) throw 0; set("tunnel", { ...t, ok: Date.now(), problem: "" }); } catch { set("tunnel", { ...t, problem: Date.now() - t.at < 25 * 60e3 && !t.ok ? "The address is new. Cloudflare can take up to about 20 minutes before it answers" : "The address does not answer right now" }); } return state(); }

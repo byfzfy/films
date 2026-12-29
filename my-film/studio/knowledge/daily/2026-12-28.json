@@ -1,0 +1,2124 @@
+{
+ "day": "2026-12-28",
+ "finished": "2026-12-28T10:00:28.975Z",
+ "note": "Scores are Claude's judgement, not measurements.",
+ "miss": {
+  "studio": "Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic AP",
+  "covers": "Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic AP",
+  "craft": "Claude Code can't use your Claude subscription, usually because a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, try again shortly), or use an Anthropic AP",
+  "research": "YouTube gave no results"
+ },
+ "own": {
+  "at": 1798448402018,
+  "how": "",
+  "subs": 1470,
+  "subsDay": 20,
+  "viewsDay": 6006,
+  "moved": [
+   {
+    "id": "N9tFQPU6sgE",
+    "title": "Your Best Friend Just Cut Your Rope",
+    "short": true,
+    "views": 9865,
+    "day": 2947
+   },
+   {
+    "id": "XSG3MP91vmg",
+    "title": "In This Town, Every Promise Turns Into A Rock",
+    "short": true,
+    "views": 1274,
+    "day": 1274
+   },
+   {
+    "id": "9Kcay1dxnGE",
+    "title": "The Water Rises When You Climb. Your Brother Is Trapped",
+    "short": true,
+    "views": 20982,
+    "day": 984
+   },
+   {
+    "id": "zF1AXDDE8X4",
+    "title": "When your rival is the only one who cares. #motivation #rival",
+    "short": true,
+    "views": 11920,
+    "day": 392
+   },
+   {
+    "id": "-ZjxzXOg_g0",
+    "title": "Everyone Picked Him Last. Until Today.",
+    "short": true,
+    "views": 1645,
+    "day": 110
+   },
+   {
+    "id": "8-EwIr0J2YE",
+    "title": "You Lost Your 100-Day Streak. Now What?",
+    "short": true,
+    "views": 2359,
+    "day": 78
+   }
+  ],
+  "month": {
+   "views": 55821,
+   "engaged": 28014,
+   "minutes": 16656,
+   "shares": 5,
+   "subs": 117,
+   "revenue": 0,
+   "n": 28,
+   "from": "2026-11-28",
+   "to": "2026-12-25"
+  },
+  "goal": {
+   "hours": 0,
+   "shorts": 9400,
+   "rounded": true,
+   "asof": "2026-12-21",
+   "said": [
+    "0",
+    "9.4K"
+   ],
+   "how": "read by itself in your Chrome",
+   "at": 1798339710788
+  },
+  "stayed": {
+   "mean": 52.5,
+   "n": 14,
+   "best": [
+    {
+     "id": "JAx53-o-A1I",
+     "title": "Talent vs. Ego vs. Discipline | Who Wins in 10 Shots?",
+     "stayed": 74.6,
+     "opening": "Question or stakes with named rivals"
+    },
+    {
+     "id": "8759AtUh1XY",
+     "title": "Obsession vs Discipline vs Motivation: who's still standing? 🧱",
+     "stayed": 63.4,
+     "opening": "One character or race, already moving"
+    },
+    {
+     "id": "dNUwG77XKjY",
+     "title": "Talent vs. Ego vs. Discipline | Who Wins in Sudden Death? ⚽",
+     "stayed": 59.6,
+     "opening": "Question or stakes with named rivals"
+    }
+   ],
+   "worst": [
+    {
+     "id": "RzPW_QRvCe0",
+     "title": "Only One Crosses the Bridge 🌉 Which One Are You?",
+     "stayed": 34.2,
+     "opening": "Grey picture, then a rewind"
+    },
+    {
+     "id": "gJ8-C1FRtag",
+     "title": "Only One Escapes the Flood 🌊 Which One Are You?",
+     "stayed": 43,
+     "opening": "Grey picture, then a rewind"
+    },
+    {
+     "id": "CzisgK9BzPI",
+     "title": "Only One Gets Out of the Trap 😳 Instinct vs Overthinking",
+     "stayed": 44.5,
+     "opening": "Question or stakes with named rivals"
+    }
+   ],
+   "waiting": 26
+  }
+ },
+ "ok": [
+  "own",
+  "studio",
+  "market",
+  "trends",
+  "covers",
+  "craft",
+  "teacher",
+  "audience",
+  "think",
+  "research",
+  "rank",
+  "save"
+ ],
+ "took": {
+  "own": 217,
+  "studio": 6232,
+  "market": 6965,
+  "trends": 805,
+  "covers": 5483,
+  "craft": 5213,
+  "teacher": 130,
+  "audience": 9175,
+  "think": 131966,
+  "research": 2342,
+  "rank": 24174,
+  "save": 41
+ },
+ "market": {
+  "at": 1798448415316,
+  "channels": 24,
+  "videos": 907,
+  "fresh": 4,
+  "styles": {
+   "normal": [
+    {
+     "id": "Vr3xlHxFdHU",
+     "title": "What If El Silbón Was Your Dad? Venezuelan Urban Legend",
+     "by": "Little Dex",
+     "style": "normal",
+     "subs": 3300,
+     "short": false,
+     "views": 1206926,
+     "published": 1797422420000,
+     "length": 580,
+     "thumb": "https://i.ytimg.com/vi/Vr3xlHxFdHU/mqdefault.jpg",
+     "usual": {
+      "x": 113.66257004284974,
+      "middle": 10619,
+      "n": 14,
+      "from": 8,
+      "to": 34,
+      "near": true,
+      "young": false
+     },
+     "now": 1649.8508118890713,
+     "life": 4234.876123224002
+    },
+    {
+     "id": "W8RMcaNcU10",
+     "title": "What If Your GRANDMA Secretly Trained You to Survive JAPANESE URBAN LEGENDS?",
+     "by": "MIRKFALL",
+     "style": "normal",
+     "subs": 9320,
+     "short": false,
+     "views": 2171888,
+     "published": 1798319610000,
+     "length": 906,
+     "thumb": "https://i.ytimg.com/vi/W8RMcaNcU10/mqdefault.jpg",
+     "usual": {
+      "x": 91.63697734272816,
+      "middle": 23701,
+      "n": 14,
+      "from": 9,
+      "to": 24,
+      "near": false,
+      "young": true
+     },
+     "now": 124225.63264977644,
+     "life": 60705.71800301989
+    },
+    {
+     "id": "i6uMvou3VYI",
+     "title": "What If You Wore 1,000-Pound Weights for 10 Years?",
+     "by": "Miko",
+     "style": "normal",
+     "subs": 188000,
+     "short": false,
+     "views": 12372588,
+     "published": 1796487808000,
+     "length": 892,
+     "thumb": "https://i.ytimg.com/vi/i6uMvou3VYI/mqdefault.jpg",
+     "usual": {
+      "x": 72.44243290083844,
+      "middle": 170792,
+      "n": 32,
+      "from": 9,
+      "to": 66,
+      "near": true,
+      "young": false
+     },
+     "now": 33337.33530002297,
+     "life": 22718.202931186042
+    },
+    {
+     "id": "BQgftxQ0l5U",
+     "title": "What If You Secretly Trained in the Bermuda Triangle for 10 Years?",
+     "by": "Miko",
+     "style": "normal",
+     "subs": 188000,
+     "short": false,
+     "views": 11228914,
+     "published": 1798038002000,
+     "length": 1477,
+     "thumb": "https://i.ytimg.com/vi/BQgftxQ0l5U/mqdefault.jpg",
+     "usual": {
+      "x": 57.01837662172798,
+      "middle": 196935,
+      "n": 38,
+      "from": 4,
+      "to": 72,
+      "near": false,
+      "young": false
+     },
+     "now": 18238.005376477966,
+     "life": 98497.71966739366
+    },
+    {
+     "id": "8jaGkx9ivZA",
+     "title": "What If Kunekune Was Your Mom? | Japanese Urban Legend",
+     "by": "MIRKFALL",
+     "style": "normal",
+     "subs": 9320,
+     "short": false,
+     "views": 884271,
+     "published": 1797496520000,
+     "length": 525,
+     "thumb": "https://i.ytimg.com/vi/8jaGkx9ivZA/mqdefault.jpg",
+     "usual": {
+      "x": 40.32243502051983,
+      "middle": 21930,
+      "n": 13,
+      "from": 9,
+      "to": 24,
+      "near": true,
+      "young": false
+     },
+     "now": 1018.7635815766989,
+     "life": 3344.274119171442
+    },
+    {
+     "id": "JjM6StimdM4",
+     "title": "What If You Grew Up in 100x Gravity?",
+     "by": "Miko",
+     "style": "normal",
+     "subs": 188000,
+     "short": false,
+     "views": 7958235,
+     "published": 1797016533000,
+     "length": 1134,
+     "thumb": "https://i.ytimg.com/vi/JjM6StimdM4/mqdefault.jpg",
+     "usual": {
+      "x": 37.310581020830114,
+      "middle": 213297,
+      "n": 25,
+      "from": 6,
+      "to": 49,
+      "near": true,
+      "young": false
+     },
+     "now": 35417.95452328918,
+     "life": 20008.47758146837
+    },
+    {
+     "id": "39h7ZJbRcsw",
+     "title": "OVERGROWN - Blender Feature Film (Teaser)",
+     "by": "Blender Studio",
+     "style": "normal",
+     "subs": 579000,
+     "short": true,
+     "views": 447906,
+     "published": 1789398076000,
+     "length": 82,
+     "thumb": "https://i.ytimg.com/vi/39h7ZJbRcsw/mqdefault.jpg",
+     "usual": {
+      "x": 34.08202708872318,
+      "middle": 13142,
+      "n": 23,
+      "from": 53,
+      "to": 298,
+      "near": true,
+      "young": false
+     },
+     "now": 15.585790395792023,
+     "life": 178.16600940347476
+    },
+    {
+     "id": "TS8_3wJwg68",
+     "title": "What If Jorogumo Was Your Mom? | Japanese Urban Legend",
+     "by": "MIRKFALL",
+     "style": "normal",
+     "subs": 9320,
+     "short": false,
+     "views": 671464,
+     "published": 1797391715000,
+     "length": 528,
+     "thumb": "https://i.ytimg.com/vi/TS8_3wJwg68/mqdefault.jpg",
+     "usual": {
+      "x": 30.618513451892383,
+      "middle": 21930,
+      "n": 13,
+      "from": 9,
+      "to": 24,
+      "near": true,
+      "young": false
+     },
+     "now": 434.57747186138903,
+     "life": 2287.5798184017735
+    },
+    {
+     "id": "o97dsgUKtGQ",
+     "title": "What If Noppera-bo Was Your Mom? | Japanese Urban Legend",
+     "by": "MIRKFALL",
+     "style": "normal",
+     "subs": 9320,
+     "short": false,
+     "views": 572472,
+     "published": 1797430771000,
+     "length": 553,
+     "thumb": "https://i.ytimg.com/vi/o97dsgUKtGQ/mqdefault.jpg",
+     "usual": {
+      "x": 26.104514363885087,
+      "middle": 21930,
+      "n": 13,
+      "from": 9,
+      "to": 24,
+      "near": true,
+      "young": false
+     },
+     "now": 823.4411932674134,
+     "life": 2025.1803688205403
+    },
+    {
+     "id": "QHTmeMT2XPs",
+     "title": "What If Teke Teke Was Your Mom? (She Has No Legs) | Japanese Urban Legend",
+     "by": "Little Dex",
+     "style": "normal",
+     "subs": 3300,
+     "short": false,
+     "views": 270508,
+     "published": 1797163336000,
+     "length": 559,
+     "thumb": "https://i.ytimg.com/vi/QHTmeMT2XPs/mqdefault.jpg",
+     "usual": {
+      "x": 25.475161275133022,
+      "middle": 10619,
+      "n": 14,
+      "from": 8,
+      "to": 34,
+      "near": true,
+      "young": false
+     },
+     "now": 35.947871396746116,
+     "life": 757.8007525705412
+    }
+   ],
+   "stick": [
+    {
+     "id": "8atK0pF4oJY",
+     "title": "DISCIPLINE | An Animated Short Film",
+     "by": "Day One Films",
+     "style": "stick",
+     "subs": 130000,
+     "short": true,
+     "views": 7893713,
+     "published": 1790549094000,
+     "length": 159,
+     "thumb": "https://i.ytimg.com/vi/8atK0pF4oJY/mqdefault.jpg",
+     "usual": {
+      "x": 114.4314893740396,
+      "middle": 68982,
+      "n": 13,
+      "from": 33,
+      "to": 91,
+      "near": true,
+      "young": false
+     },
+     "now": 1102.3175949281938,
+     "life": 3597.4472608778283
+    },
+    {
+     "id": "oKhoUx_J-KQ",
+     "title": "Mentalities Stuck In Prison: Who Escapes First? #shorts",
+     "by": "Varkyn",
+     "style": "stick",
+     "subs": 70800,
+     "short": true,
+     "views": 30984925,
+     "published": 1796208349000,
+     "length": 36,
+     "thumb": "https://i.ytimg.com/vi/oKhoUx_J-KQ/mqdefault.jpg",
+     "usual": {
+      "x": 66.62522066902764,
+      "middle": 465063,
+      "n": 20,
+      "from": 10,
+      "to": 45,
+      "near": true,
+      "young": false
+     },
+     "now": 330.9885594805295,
+     "life": 49795.88134646207
+    },
+    {
+     "id": "MBghiGJ6Gso",
+     "title": "Motivation vs Discipline vs Obsession: 365 Days on One Bar🩸 #animation #discipline #motivation",
+     "by": "MindFrame Animation ",
+     "style": "stick",
+     "subs": 149000,
+     "short": true,
+     "views": 36695361,
+     "published": 1794345263000,
+     "length": 50,
+     "thumb": "https://i.ytimg.com/vi/MBghiGJ6Gso/mqdefault.jpg",
+     "usual": {
+      "x": 58.122333677042896,
+      "middle": 631347,
+      "n": 21,
+      "from": 18,
+      "to": 50,
+      "near": true,
+      "young": false
+     },
+     "now": 2853.8755338703477,
+     "life": 32195.617769776312
+    },
+    {
+     "id": "WVBLVdNaJvo",
+     "title": "Lust Is Killing You.",
+     "by": "Day One Films",
+     "style": "stick",
+     "subs": 130000,
+     "short": false,
+     "views": 3677582,
+     "published": 1792316404000,
+     "length": 201,
+     "thumb": "https://i.ytimg.com/vi/WVBLVdNaJvo/mqdefault.jpg",
+     "usual": {
+      "x": 43.404052921667905,
+      "middle": 84729,
+      "n": 14,
+      "from": 25,
+      "to": 87,
+      "near": true,
+      "young": false
+     },
+     "now": 176.806546963017,
+     "life": 2159.04856341591
+    },
+    {
+     "id": "TLBR9uUSXXc",
+     "title": "Discipline #animation #shortfilm #discipline",
+     "by": "Day One Films",
+     "style": "stick",
+     "subs": 130000,
+     "short": true,
+     "views": 2671655,
+     "published": 1791484906000,
+     "length": 159,
+     "thumb": "https://i.ytimg.com/vi/TLBR9uUSXXc/mqdefault.jpg",
+     "usual": {
+      "x": 39.27489360451014,
+      "middle": 68025,
+      "n": 14,
+      "from": 29,
+      "to": 91,
+      "near": true,
+      "young": false
+     },
+     "now": 145.55117159941258,
+     "life": 1381.195482608035
+    },
+    {
+     "id": "bcJZ7HANeNY",
+     "title": "Motivation vs Discipline vs Obsession vs Anger: The Mine 🩸 #motivation #discipline #animation",
+     "by": "MindFrame Animation ",
+     "style": "stick",
+     "subs": 149000,
+     "short": true,
+     "views": 26879504,
+     "published": 1794779322000,
+     "length": 32,
+     "thumb": "https://i.ytimg.com/vi/bcJZ7HANeNY/mqdefault.jpg",
+     "usual": {
+      "x": 38.32087050428944,
+      "middle": 701433,
+      "n": 22,
+      "from": 14,
+      "to": 50,
+      "near": true,
+      "young": false
+     },
+     "now": 579.9422329531,
+     "life": 26373.381533801446
+    },
+    {
+     "id": "pA3OAR7Aee8",
+     "title": "Escaping First Isn't Winning — Which Mindset Truly Won? #shorts",
+     "by": "Varkyn",
+     "style": "stick",
+     "subs": 70800,
+     "short": true,
+     "views": 9544023,
+     "published": 1796380832000,
+     "length": 49,
+     "thumb": "https://i.ytimg.com/vi/pA3OAR7Aee8/mqdefault.jpg",
+     "usual": {
+      "x": 20.52200024512808,
+      "middle": 465063,
+      "n": 20,
+      "from": 10,
+      "to": 45,
+      "near": true,
+      "young": false
+     },
+     "now": 146.38911731961647,
+     "life": 16617.757630598717
+    },
+    {
+     "id": "gOFdeyq2BTM",
+     "title": "He Wasn't Better. He Just Started Again.",
+     "by": "MindFrame Animation ",
+     "style": "stick",
+     "subs": 149000,
+     "short": true,
+     "views": 12374100,
+     "published": 1797706941000,
+     "length": 35,
+     "thumb": "https://i.ytimg.com/vi/gOFdeyq2BTM/mqdefault.jpg",
+     "usual": {
+      "x": 20.068993703959595,
+      "middle": 616578,
+      "n": 10,
+      "from": 5,
+      "to": 25,
+      "near": true,
+      "young": false
+     },
+     "now": 2784.976667352153,
+     "life": 60079.19231961658
+    },
+    {
+     "id": "NWG0GXvzKu8",
+     "title": "Who Actually Wins? Ego vs Confidence vs Fear vs Laziness vs Anger vs Patience vs Obsession ",
+     "by": "stickman tournaments",
+     "style": "stick",
+     "subs": 2460,
+     "short": false,
+     "views": 360438,
+     "published": 1796148012000,
+     "length": 628,
+     "thumb": "https://i.ytimg.com/vi/NWG0GXvzKu8/mqdefault.jpg",
+     "usual": {
+      "x": 17.783599763173477,
+      "middle": 20268,
+      "n": 15,
+      "from": 11,
+      "to": 28,
+      "near": true,
+      "young": false
+     },
+     "now": 468.6630413100257,
+     "life": 564.0666207314522
+    },
+    {
+     "id": "iOSajvozN78",
+     "title": "DOPAMINE | An Animated Short Film",
+     "by": "Day One Films",
+     "style": "stick",
+     "subs": 130000,
+     "short": true,
+     "views": 715707,
+     "published": 1790788870000,
+     "length": 161,
+     "thumb": "https://i.ytimg.com/vi/iOSajvozN78/mqdefault.jpg",
+     "usual": {
+      "x": 10.3752718100374,
+      "middle": 68982,
+      "n": 13,
+      "from": 33,
+      "to": 91,
+      "near": true,
+      "young": false
+     },
+     "now": 48.76844091586536,
+     "life": 336.3838758388003
+    }
+   ],
+   "blocky": [
+    {
+     "id": "HwSX4fLgFJQ",
+     "title": "In This Town, the GIANT Only Moves in the DARK",
+     "by": "OddlyBlox",
+     "style": "blocky",
+     "subs": 31500,
+     "short": true,
+     "views": 11124893,
+     "published": 1796312405000,
+     "length": 144,
+     "thumb": "https://i.ytimg.com/vi/HwSX4fLgFJQ/mqdefault.jpg",
+     "usual": {
+      "x": 213.52551774438112,
+      "middle": 52101,
+      "n": 17,
+      "from": 9,
+      "to": 31,
+      "near": true,
+      "young": false
+     },
+     "now": 3474.625723397376,
+     "life": 18749.790186425354
+    },
+    {
+     "id": "UReWujcfcKU",
+     "title": "If I Let Go Of Her Hand, Her Heart Stops 🤝",
+     "by": "Sorry About The Ending",
+     "style": "blocky",
+     "subs": 10500,
+     "short": true,
+     "views": 2606239,
+     "published": 1796425237000,
+     "length": 139,
+     "thumb": "https://i.ytimg.com/vi/UReWujcfcKU/mqdefault.jpg",
+     "usual": {
+      "x": 115.23872479660417,
+      "middle": 22616,
+      "n": 43,
+      "from": 8,
+      "to": 31,
+      "near": true,
+      "young": false
+     },
+     "now": 54.29888266921092,
+     "life": 4637.501595156528
+    },
+    {
+     "id": "vlVsIhHNmhg",
+     "title": "I got the Weakest Power and Still WON! 😭",
+     "by": "AzureBlox",
+     "style": "blocky",
+     "subs": 201000,
+     "short": true,
+     "views": 10582325,
+     "published": 1794606868000,
+     "length": 122,
+     "thumb": "https://i.ytimg.com/vi/vlVsIhHNmhg/mqdefault.jpg",
+     "usual": {
+      "x": 104.45437541024869,
+      "middle": 101311,
+      "n": 40,
+      "from": 16,
+      "to": 79,
+      "near": true,
+      "young": false
+     },
+     "now": 507.62751729950577,
+     "life": 9916.951652132038
+    },
+    {
+     "id": "mgpxR6CLJ_4",
+     "title": "The Last Guardian 🪽",
+     "by": "AzureBlox",
+     "style": "blocky",
+     "subs": 201000,
+     "short": true,
+     "views": 8725388,
+     "published": 1794682738000,
+     "length": 144,
+     "thumb": "https://i.ytimg.com/vi/mgpxR6CLJ_4/mqdefault.jpg",
+     "usual": {
+      "x": 86.12520913429506,
+      "middle": 101311,
+      "n": 40,
+      "from": 16,
+      "to": 79,
+      "near": true,
+      "young": false
+     },
+     "now": 1345.824621219439,
+     "life": 8341.515271847382
+    },
+    {
+     "id": "Rl4Epr6kbdY",
+     "title": "In This Town, EVERYONE Has a RANK | Roblox Animation",
+     "by": "Koozo",
+     "style": "blocky",
+     "subs": 4850,
+     "short": false,
+     "views": 1353285,
+     "published": 1796836372000,
+     "length": 628,
+     "thumb": "https://i.ytimg.com/vi/Rl4Epr6kbdY/mqdefault.jpg",
+     "usual": {
+      "x": 69.9299813972716,
+      "middle": 19352,
+      "n": 7,
+      "from": 9,
+      "to": 40,
+      "near": true,
+      "young": false
+     },
+     "now": 318.0004008173695,
+     "life": 3022.1564022565303
+    },
+    {
+     "id": "EVWXqk_ET2Y",
+     "title": "The Last Guardian: Forbidden Prison (Part 2)",
+     "by": "AzureBlox",
+     "style": "blocky",
+     "subs": 201000,
+     "short": true,
+     "views": 5140681,
+     "published": 1794809919000,
+     "length": 167,
+     "thumb": "https://i.ytimg.com/vi/EVWXqk_ET2Y/mqdefault.jpg",
+     "usual": {
+      "x": 50.74183821025461,
+      "middle": 101311,
+      "n": 40,
+      "from": 16,
+      "to": 79,
+      "near": true,
+      "young": false
+     },
+     "now": 512.5713970487086,
+     "life": 5086.30087355061
+    },
+    {
+     "id": "iy7yOAQOnr8",
+     "title": "If a GIANT Taps on Your Window, WIN A GAME... or It Keeps You",
+     "by": "OddlyBlox",
+     "style": "blocky",
+     "subs": 31500,
+     "short": true,
+     "views": 2380134,
+     "published": 1796373564000,
+     "length": 153,
+     "thumb": "https://i.ytimg.com/vi/iy7yOAQOnr8/mqdefault.jpg",
+     "usual": {
+      "x": 45.683077100247594,
+      "middle": 52101,
+      "n": 17,
+      "from": 9,
+      "to": 31,
+      "near": true,
+      "young": false
+     },
+     "now": 106.67049018195293,
+     "life": 4129.698869682639
+    },
+    {
+     "id": "YC7kiScw35Q",
+     "title": "The Ocean Pulls Back 🌊",
+     "by": "SensBlox",
+     "style": "blocky",
+     "subs": 302000,
+     "short": true,
+     "views": 39943401,
+     "published": 1794319066000,
+     "length": 136,
+     "thumb": "https://i.ytimg.com/vi/YC7kiScw35Q/mqdefault.jpg",
+     "usual": {
+      "x": 39.0855895657994,
+      "middle": 1021947,
+      "n": 40,
+      "from": 17,
+      "to": 139,
+      "near": true,
+      "young": false
+     },
+     "now": 8553.247144409004,
+     "life": 34823.03745568969
+    },
+    {
+     "id": "XgHrK-zRj2k",
+     "title": "Water And Fire Don't Mix ❌",
+     "by": "SensBlox",
+     "style": "blocky",
+     "subs": 302000,
+     "short": true,
+     "views": 33604715,
+     "published": 1794146128000,
+     "length": 127,
+     "thumb": "https://i.ytimg.com/vi/XgHrK-zRj2k/mqdefault.jpg",
+     "usual": {
+      "x": 32.88303111609506,
+      "middle": 1021947,
+      "n": 40,
+      "from": 17,
+      "to": 139,
+      "near": true,
+      "young": false
+     },
+     "now": 2239.074758956767,
+     "life": 28119.26790755183
+    },
+    {
+     "id": "kVLq4xxQKUE",
+     "title": "Don't Cross The Blue Line 🌊",
+     "by": "SensBlox",
+     "style": "blocky",
+     "subs": 302000,
+     "short": true,
+     "views": 27914702,
+     "published": 1793419520000,
+     "length": 120,
+     "thumb": "https://i.ytimg.com/vi/kVLq4xxQKUE/mqdefault.jpg",
+     "usual": {
+      "x": 32.500601934106264,
+      "middle": 858898,
+      "n": 39,
+      "from": 20,
+      "to": 139,
+      "near": true,
+      "young": false
+     },
+     "now": 209.1512517628865,
+     "life": 19983.129480322415
+    }
+   ]
+  },
+  "top": [
+   {
+    "id": "Vr3xlHxFdHU",
+    "title": "What If El Silbón Was Your Dad? Venezuelan Urban Legend",
+    "by": "Little Dex",
+    "style": "normal",
+    "subs": 3300,
+    "short": false,
+    "views": 1206926,
+    "published": 1797422420000,
+    "length": 580,
+    "thumb": "https://i.ytimg.com/vi/Vr3xlHxFdHU/mqdefault.jpg",
+    "usual": {
+     "x": 113.66257004284974,
+     "middle": 10619,
+     "n": 14,
+     "from": 8,
+     "to": 34,
+     "near": true,
+     "young": false
+    },
+    "now": 1649.8508118890713,
+    "life": 4234.876123224002
+   },
+   {
+    "id": "W8RMcaNcU10",
+    "title": "What If Your GRANDMA Secretly Trained You to Survive JAPANESE URBAN LEGENDS?",
+    "by": "MIRKFALL",
+    "style": "normal",
+    "subs": 9320,
+    "short": false,
+    "views": 2171888,
+    "published": 1798319610000,
+    "length": 906,
+    "thumb": "https://i.ytimg.com/vi/W8RMcaNcU10/mqdefault.jpg",
+    "usual": {
+     "x": 91.63697734272816,
+     "middle": 23701,
+     "n": 14,
+     "from": 9,
+     "to": 24,
+     "near": false,
+     "young": true
+    },
+    "now": 124225.63264977644,
+    "life": 60705.71800301989
+   },
+   {
+    "id": "Rl4Epr6kbdY",
+    "title": "In This Town, EVERYONE Has a RANK | Roblox Animation",
+    "by": "Koozo",
+    "style": "blocky",
+    "subs": 4850,
+    "short": false,
+    "views": 1353285,
+    "published": 1796836372000,
+    "length": 628,
+    "thumb": "https://i.ytimg.com/vi/Rl4Epr6kbdY/mqdefault.jpg",
+    "usual": {
+     "x": 69.9299813972716,
+     "middle": 19352,
+     "n": 7,
+     "from": 9,
+     "to": 40,
+     "near": true,
+     "young": false
+    },
+    "now": 318.0004008173695,
+    "life": 3022.1564022565303
+   },
+   {
+    "id": "BQgftxQ0l5U",
+    "title": "What If You Secretly Trained in the Bermuda Triangle for 10 Years?",
+    "by": "Miko",
+    "style": "normal",
+    "subs": 188000,
+    "short": false,
+    "views": 11228914,
+    "published": 1798038002000,
+    "length": 1477,
+    "thumb": "https://i.ytimg.com/vi/BQgftxQ0l5U/mqdefault.jpg",
+    "usual": {
+     "x": 57.01837662172798,
+     "middle": 196935,
+     "n": 38,
+     "from": 4,
+     "to": 72,
+     "near": false,
+     "young": false
+    },
+    "now": 18238.005376477966,
+    "life": 98497.71966739366
+   },
+   {
+    "id": "8jaGkx9ivZA",
+    "title": "What If Kunekune Was Your Mom? | Japanese Urban Legend",
+    "by": "MIRKFALL",
+    "style": "normal",
+    "subs": 9320,
+    "short": false,
+    "views": 884271,
+    "published": 1797496520000,
+    "length": 525,
+    "thumb": "https://i.ytimg.com/vi/8jaGkx9ivZA/mqdefault.jpg",
+    "usual": {
+     "x": 40.32243502051983,
+     "middle": 21930,
+     "n": 13,
+     "from": 9,
+     "to": 24,
+     "near": true,
+     "young": false
+    },
+    "now": 1018.7635815766989,
+    "life": 3344.274119171442
+   },
+   {
+    "id": "JjM6StimdM4",
+    "title": "What If You Grew Up in 100x Gravity?",
+    "by": "Miko",
+    "style": "normal",
+    "subs": 188000,
+    "short": false,
+    "views": 7958235,
+    "published": 1797016533000,
+    "length": 1134,
+    "thumb": "https://i.ytimg.com/vi/JjM6StimdM4/mqdefault.jpg",
+    "usual": {
+     "x": 37.310581020830114,
+     "middle": 213297,
+     "n": 25,
+     "from": 6,
+     "to": 49,
+     "near": true,
+     "young": false
+    },
+    "now": 35417.95452328918,
+    "life": 20008.47758146837
+   },
+   {
+    "id": "TS8_3wJwg68",
+    "title": "What If Jorogumo Was Your Mom? | Japanese Urban Legend",
+    "by": "MIRKFALL",
+    "style": "normal",
+    "subs": 9320,
+    "short": false,
+    "views": 671464,
+    "published": 1797391715000,
+    "length": 528,
+    "thumb": "https://i.ytimg.com/vi/TS8_3wJwg68/mqdefault.jpg",
+    "usual": {
+     "x": 30.618513451892383,
+     "middle": 21930,
+     "n": 13,
+     "from": 9,
+     "to": 24,
+     "near": true,
+     "young": false
+    },
+    "now": 434.57747186138903,
+    "life": 2287.5798184017735
+   },
+   {
+    "id": "fSbU3rBxLrg",
+    "title": "Our TOWN is on a CLIFF... this morning a GIANT started climbing it!",
+    "by": "OddlyBlox",
+    "style": "blocky",
+    "subs": 31500,
+    "short": true,
+    "views": 1696164,
+    "published": 1797351245000,
+    "length": 158,
+    "thumb": "https://i.ytimg.com/vi/fSbU3rBxLrg/mqdefault.jpg",
+    "usual": {
+     "x": 29.932658031270957,
+     "middle": 56666,
+     "n": 21,
+     "from": 5,
+     "to": 31,
+     "near": true,
+     "young": false
+    },
+    "now": 603.7777170533233,
+    "life": 5565.434131094998
+   },
+   {
+    "id": "ax4q4C0DJkI",
+    "title": "ONE CHAIN is the only thing holding the GIANT in our town",
+    "by": "OddlyBlox",
+    "style": "blocky",
+    "subs": 31500,
+    "short": true,
+    "views": 6221638,
+    "published": 1797953894000,
+    "length": 150,
+    "thumb": "https://i.ytimg.com/vi/ax4q4C0DJkI/mqdefault.jpg",
+    "usual": {
+     "x": 29.09360343045794,
+     "middle": 213849,
+     "n": 9,
+     "from": 4,
+     "to": 16,
+     "near": true,
+     "young": false
+    },
+    "now": 15048.729175877717,
+    "life": 45292.71281542851
+   },
+   {
+    "id": "IdJvApFc46Y",
+    "title": "If My Bride's Feet Touch The Ground Before We're Home, She Dies 👰",
+    "by": "Sorry About The Ending",
+    "style": "blocky",
+    "subs": 10500,
+    "short": true,
+    "views": 1791837,
+    "published": 1797764423000,
+    "length": 137,
+    "thumb": "https://i.ytimg.com/vi/IdJvApFc46Y/mqdefault.jpg",
+    "usual": {
+     "x": 29.02183314167247,
+     "middle": 61741,
+     "n": 37,
+     "from": 3,
+     "to": 23,
+     "near": true,
+     "young": false
+    },
+    "now": 610.90193790351,
+    "life": 9430.922935049146
+   },
+   {
+    "id": "Kcm4KE5gVf0",
+    "title": "My Wife Woke Up Next To Me For 9 Years. Today It Was Just Her Coat 🧥",
+    "by": "Sorry About The Ending",
+    "style": "blocky",
+    "subs": 10500,
+    "short": true,
+    "views": 1634738,
+    "published": 1797807600000,
+    "length": 130,
+    "thumb": "https://i.ytimg.com/vi/Kcm4KE5gVf0/mqdefault.jpg",
+    "usual": {
+     "x": 27.08874435560711,
+     "middle": 60348,
+     "n": 34,
+     "from": 3,
+     "to": 22,
+     "near": true,
+     "young": false
+    },
+    "now": 163.85707955429424,
+    "life": 9183.801563337287
+   },
+   {
+    "id": "o97dsgUKtGQ",
+    "title": "What If Noppera-bo Was Your Mom? | Japanese Urban Legend",
+    "by": "MIRKFALL",
+    "style": "normal",
+    "subs": 9320,
+    "short": false,
+    "views": 572472,
+    "published": 1797430771000,
+    "length": 553,
+    "thumb": "https://i.ytimg.com/vi/o97dsgUKtGQ/mqdefault.jpg",
+    "usual": {
+     "x": 26.104514363885087,
+     "middle": 21930,
+     "n": 13,
+     "from": 9,
+     "to": 24,
+     "near": true,
+     "young": false
+    },
+    "now": 823.4411932674134,
+    "life": 2025.1803688205403
+   },
+   {
+    "id": "QHTmeMT2XPs",
+    "title": "What If Teke Teke Was Your Mom? (She Has No Legs) | Japanese Urban Legend",
+    "by": "Little Dex",
+    "style": "normal",
+    "subs": 3300,
+    "short": false,
+    "views": 270508,
+    "published": 1797163336000,
+    "length": 559,
+    "thumb": "https://i.ytimg.com/vi/QHTmeMT2XPs/mqdefault.jpg",
+    "usual": {
+     "x": 25.475161275133022,
+     "middle": 10619,
+     "n": 14,
+     "from": 8,
+     "to": 34,
+     "near": true,
+     "young": false
+    },
+    "now": 35.947871396746116,
+    "life": 757.8007525705412
+   },
+   {
+    "id": "JSsMp1rzE10",
+    "title": "What If You Went Undercover at a Bully School?",
+    "by": "What If Hours",
+    "style": "normal",
+    "subs": 6300,
+    "short": false,
+    "views": 176955,
+    "published": 1797275891000,
+    "length": 1187,
+    "thumb": "https://i.ytimg.com/vi/JSsMp1rzE10/mqdefault.jpg",
+    "usual": {
+     "x": 25.462982948413554,
+     "middle": 6950,
+     "n": 8,
+     "from": 5,
+     "to": 17,
+     "near": true,
+     "young": false
+    },
+    "now": 241.03613876465022,
+    "life": 543.3079481967038
+   },
+   {
+    "id": "tUWb-weFDBM",
+    "title": "My Phone Says 4%. That's How Long The Person I Love Most Has Left 🔋",
+    "by": "Sorry About The Ending",
+    "style": "blocky",
+    "subs": 10500,
+    "short": true,
+    "views": 605355,
+    "published": 1796814036000,
+    "length": 147,
+    "thumb": "https://i.ytimg.com/vi/tUWb-weFDBM/mqdefault.jpg",
+    "usual": {
+     "x": 25.262070692317323,
+     "middle": 23963,
+     "n": 46,
+     "from": 6,
+     "to": 31,
+     "near": true,
+     "young": false
+    },
+    "now": 87.39773861726387,
+    "life": 1333.4036086285791
+   }
+  ],
+  "fast": [
+   {
+    "id": "9eMKB-gfRHs",
+    "title": "Blindfold World...🫣#shorts #roblox #viral",
+    "by": "Noobified",
+    "style": "blocky",
+    "subs": 764000,
+    "short": true,
+    "views": 11308219,
+    "published": 1798331434000,
+    "length": 170,
+    "thumb": "https://i.ytimg.com/vi/9eMKB-gfRHs/mqdefault.jpg",
+    "usual": {
+     "x": 2.6776774983664424,
+     "middle": 4223145,
+     "n": 52,
+     "from": 3,
+     "to": 70,
+     "near": false,
+     "young": true
+    },
+    "now": 460679.4296863314,
+    "life": 348021.4732189426
+   },
+   {
+    "id": "W8RMcaNcU10",
+    "title": "What If Your GRANDMA Secretly Trained You to Survive JAPANESE URBAN LEGENDS?",
+    "by": "MIRKFALL",
+    "style": "normal",
+    "subs": 9320,
+    "short": false,
+    "views": 2171888,
+    "published": 1798319610000,
+    "length": 906,
+    "thumb": "https://i.ytimg.com/vi/W8RMcaNcU10/mqdefault.jpg",
+    "usual": {
+     "x": 91.63697734272816,
+     "middle": 23701,
+     "n": 14,
+     "from": 9,
+     "to": 24,
+     "near": false,
+     "young": true
+    },
+    "now": 124225.63264977644,
+    "life": 60705.71800301989
+   },
+   {
+    "id": "KpyNkqweNXg",
+    "title": "Et Si Tu étais le CHEF De La MAFIA Mais Tu FAIS comme Si Tu étais Un ÉTUDIANT NORMAL..",
+    "by": "TOI",
+    "style": "normal",
+    "subs": 624000,
+    "short": false,
+    "views": 8048513,
+    "published": 1798293614000,
+    "length": 1313,
+    "thumb": "https://i.ytimg.com/vi/KpyNkqweNXg/mqdefault.jpg",
+    "usual": {
+     "x": 5.119798707027888,
+     "middle": 1572037,
+     "n": 35,
+     "from": 4,
+     "to": 37,
+     "near": false,
+     "young": true
+    },
+    "now": 113653.28890809936,
+    "life": 187181.54314125582
+   },
+   {
+    "id": "1rNuK_D5VB4",
+    "title": "The Falling Star 💫",
+    "by": "SensBlox",
+    "style": "blocky",
+    "subs": 302000,
+    "short": true,
+    "views": 563535,
+    "published": 1798377872000,
+    "length": 171,
+    "thumb": "https://i.ytimg.com/vi/1rNuK_D5VB4/mqdefault.jpg",
+    "usual": {
+     "x": 0.4705494816553462,
+     "middle": 1197611,
+     "n": 50,
+     "from": 3,
+     "to": 139,
+     "near": false,
+     "young": true
+    },
+    "now": 99867.32787791724,
+    "life": 28761.422584364223
+   },
+   {
+    "id": "WYiZAbafCcg",
+    "title": "The World's Narrowest Drivable Car 😮",
+    "by": "Zack D. Films",
+    "style": "normal",
+    "subs": 30100000,
+    "short": true,
+    "views": 1434241,
+    "published": 1798405231000,
+    "length": 28,
+    "thumb": "https://i.ytimg.com/vi/WYiZAbafCcg/mqdefault.jpg",
+    "usual": {
+     "x": 0.3194588465709216,
+     "middle": 4489596,
+     "n": 56,
+     "from": 3,
+     "to": 15,
+     "near": false,
+     "young": true
+    },
+    "now": 83866.92153346875,
+    "life": 119582.75909331924
+   },
+   {
+    "id": "irlvsHaVVl4",
+    "title": "Et Si Tu Étais le SEUL à Comprendre les SECRETS des BÉBÉS ?",
+    "by": "TOI",
+    "style": "normal",
+    "subs": 624000,
+    "short": false,
+    "views": 3574473,
+    "published": 1798380919000,
+    "length": 1320,
+    "thumb": "https://i.ytimg.com/vi/irlvsHaVVl4/mqdefault.jpg",
+    "usual": {
+     "x": 2.27378426843643,
+     "middle": 1572037,
+     "n": 35,
+     "from": 4,
+     "to": 37,
+     "near": false,
+     "young": true
+    },
+    "now": 82405.26888903878,
+    "life": 190668.62067349936
+   },
+   {
+    "id": "2KFjndrlosY",
+    "title": "The Sea Rises ONE STEP Every 3 Seconds... Today We Reached the TOP",
+    "by": "OddlyBlox",
+    "style": "blocky",
+    "subs": 31500,
+    "short": true,
+    "views": 1029634,
+    "published": 1798395907000,
+    "length": 161,
+    "thumb": "https://i.ytimg.com/vi/2KFjndrlosY/mqdefault.jpg",
+    "usual": {
+     "x": 14.750358145665006,
+     "middle": 69804,
+     "n": 23,
+     "from": 4,
+     "to": 31,
+     "near": false,
+     "young": true
+    },
+    "now": 77637.38408505132,
+    "life": 70601.6480564179
+   },
+   {
+    "id": "kMn8gHGgkso",
+    "title": "Tout le monde te croit FAIBLE… mais tu es le plus FORT de l’ÉCOLE !",
+    "by": "TOI",
+    "style": "normal",
+    "subs": 624000,
+    "short": false,
+    "views": 9703019,
+    "published": 1798207232000,
+    "length": 1340,
+    "thumb": "https://i.ytimg.com/vi/kMn8gHGgkso/mqdefault.jpg",
+    "usual": {
+     "x": 6.172258668212008,
+     "middle": 1572037,
+     "n": 35,
+     "from": 4,
+     "to": 37,
+     "near": false,
+     "young": true
+    },
+    "now": 66080.7104959068,
+    "life": 144835.37561339242
+   }
+  ],
+  "met": 17,
+  "found": [
+   {
+    "id": "UCFPrTzo47PcKvTAh6eeTv4g",
+    "name": "Harika souls",
+    "handle": "@harikaunfiltered1728",
+    "subs": 8150,
+    "why": {
+     "title": "Not Everyone Deserves Your Kindness 💔 |  #animation #animatedshorts #moralstory #shorts",
+     "id": "GJuVuhP7EvI",
+     "views": 10568072,
+     "x": 1296.7
+    }
+   },
+   {
+    "id": "UCfo8V5uS9WLOlSSvxvx1FKg",
+    "name": "ANIMFOON",
+    "handle": "@animfoon",
+    "subs": 109000,
+    "why": {
+     "title": "#animatedstory #animatedcartoon #dios #shorts",
+     "id": "AOW50k6qhkc",
+     "views": 139186323,
+     "x": 1276.9
+    }
+   },
+   {
+    "id": "UCjFilePYOT8stDzOJHfM2UA",
+    "name": "Ifinity",
+    "handle": "@ifinity-05",
+    "subs": 920,
+    "why": {
+     "title": "Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny",
+     "id": "Qnj9fmrHQYo",
+     "views": 1082133,
+     "x": 1176.2
+    }
+   },
+   {
+    "id": "UCj1wEWVzxNx6TSNS9fV6sGg",
+    "name": "Rajaa 3D",
+    "handle": "@rajaa3d",
+    "subs": 781,
+    "why": {
+     "title": "What If You Hid Inside a Haystack? 🌾🐕🔥 #shorts",
+     "id": "J34iHW1SNiQ",
+     "views": 744896,
+     "x": 953.8
+    }
+   },
+   {
+    "id": "UCvX9eo3uhouCKrUT1PYAzvg",
+    "name": "Sheru raja 1k🦁",
+    "handle": "@sheru-raja_1k",
+    "subs": 1300,
+    "why": {
+     "title": "Kiwi Waffle Boy Betrayed His Girlfriend! 😭💔 | AI Cartoon Story",
+     "id": "XoquzPxvAqE",
+     "views": 1142285,
+     "x": 878.7
+    }
+   },
+   {
+    "id": "UCbUCsMd-Dj95ndp4hEZ9q0Q",
+    "name": "ApniKahani",
+    "handle": "@apnikahanishorts",
+    "subs": 12800,
+    "why": {
+     "title": "How One Rope Stops Crashes on a Blind One-Lane Bridge  #animation #facts #engeenering",
+     "id": "rTJ3eMyq8tU",
+     "views": 11124910,
+     "x": 869.1
+    }
+   },
+   {
+    "id": "UCIPg3kqMHpSreLlQx7NqYOA",
+    "name": "Aakash playZ",
+    "handle": "@aakshplayzz",
+    "subs": 1160,
+    "why": {
+     "title": "A Giant Protects Our City 🛡️😱 | Animated Story",
+     "id": "EPxMG75Sfa8",
+     "views": 927338,
+     "x": 799.4
+    }
+   },
+   {
+    "id": "UC1PZIKjiVOr9oNCx30C-OJg",
+    "name": "OxrmindWrld",
+    "handle": "@oxrmindswrld",
+    "subs": 1620,
+    "why": {
+     "title": "His 16th Smile Killed Him (48th Hunger Games) #shorts  #animation #truestory",
+     "id": "c29CG5cptPU",
+     "views": 1269711,
+     "x": 783.8
+    }
+   }
+  ],
+  "why": ""
+ },
+ "trends": {
+  "at": 1798448416127,
+  "list": [
+   {
+    "word": "lol",
+    "searches": "100+",
+    "at": "Mon, 28 Dec 2026 00:40:00 -0800",
+    "news": "Tencent to shut down League of Legends Esports Manager"
+   },
+   {
+    "word": "war",
+    "searches": "200+",
+    "at": "Mon, 28 Dec 2026 00:20:00 -0800",
+    "news": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report"
+   },
+   {
+    "word": "微博",
+    "searches": "100+",
+    "at": "Mon, 28 Dec 2026 00:20:00 -0800",
+    "news": "知名自媒体“兽爷”微博被禁言"
+   },
+   {
+    "word": "the guardian",
+    "searches": "200+",
+    "at": "Mon, 28 Dec 2026 00:20:00 -0800",
+    "news": "Trump Jr says campaigning for the Republican party has become ‘harder’"
+   },
+   {
+    "word": "politico",
+    "searches": "100+",
+    "at": "Mon, 28 Dec 2026 00:20:00 -0800",
+    "news": "Why Russia’s war against Ukraine won’t end in 2027"
+   },
+   {
+    "word": "ozempic",
+    "searches": "100+",
+    "at": "Mon, 28 Dec 2026 00:20:00 -0800",
+    "news": "The curious collision of cannabis and weight-loss drugs"
+   },
+   {
+    "word": "ataque a cuba",
+    "searches": "500+",
+    "at": "Mon, 28 Dec 2026 00:10:00 -0800",
+    "news": "Donald Trump afirma que EE.UU. lanzó un \"ataque de precisión\" contra Cuba"
+   },
+   {
+    "word": "firefly wedding",
+    "searches": "100+",
+    "at": "Mon, 28 Dec 2026 00:10:00 -0800",
+    "news": "Firefly Wedding Anime Gets 2nd Season in 2027"
+   },
+   {
+    "word": "美国打击古巴",
+    "searches": "500+",
+    "at": "Mon, 28 Dec 2026 00:00:00 -0800",
+    "news": "特朗普：美国对古巴发动攻击"
+   },
+   {
+    "word": "raul castro",
+    "searches": "200+",
+    "at": "Mon, 28 Dec 2026 00:00:00 -0800",
+    "news": "1996 plane downing families would love to see Raúl Castro brought to justice, Rep Claudia Tenney says"
+   }
+  ],
+  "box": [
+   {
+    "w": "what if you",
+    "list": [
+     "what if your crush",
+     "what if your crush could feel everything you do",
+     "what if you",
+     "what if you were a mafia boss pretending to be a normal student",
+     "what if you had infinite iq",
+     "what if you become a magic teacher without magic",
+     "what if you lifted 10 tons for 10 years",
+     "what if you could never miss"
+    ]
+   },
+   {
+    "w": "animated story",
+    "list": [
+     "animated story",
+     "animated storytime",
+     "animated story for kids",
+     "animated story books",
+     "animated storytime shorts",
+     "animated storytelling",
+     "animated storytime youtubers",
+     "animated story show"
+    ]
+   },
+   {
+    "w": "what if everyone",
+    "list": [
+     "what if everyone was secretly paid to keep you calm",
+     "what if everyone was paid to keep you calm",
+     "what if everyone did that read aloud",
+     "what if everyone abandoned you except the villain",
+     "what if everyone had no shame except you",
+     "what if everyone on earth slept for 1000 years",
+     "what if everyone said that read aloud",
+     "what if everyone jumped at once"
+    ]
+   },
+   {
+    "w": "stickman discipline motivation animation",
+    "list": [
+     "motivation discipline obsession stickman animation",
+     "stickman motivational video"
+    ]
+   },
+   {
+    "w": "stickman who wins challenge",
+    "list": []
+   },
+   {
+    "w": "roblox animated story",
+    "list": [
+     "roblox animated story",
+     "roblox animated story love",
+     "roblox animated story shorts",
+     "roblox animation story time",
+     "roblox animated story bl",
+     "roblox animated story in this world",
+     "roblox animated story compilation",
+     "roblox animated story gay"
+    ]
+   },
+   {
+    "w": "blocky animation story",
+    "list": [
+     "blocky animation story",
+     "block animation story"
+    ]
+   }
+  ]
+ },
+ "teacher": {
+  "at": 1798448426963,
+  "fresh": [],
+  "read": null,
+  "wait": 0
+ },
+ "audience": {
+  "at": 1798448436138,
+  "facts": 20,
+  "advice": 3,
+  "said": ""
+ },
+ "fewer": [
+  "Normal: 3 of 4",
+  "Stickman: 3 of 4"
+ ],
+ "ideas": [
+  {
+   "id": "imaginary-one",
+   "format": "short",
+   "title": "You Were The Imaginary One",
+   "story": "A group of figures plays a game. One person stands alone while everyone else laughs at them silently.",
+   "first_frame": "Four colorful stickmen laughing in circle, one grey figure standing apart with no sound coming from mouth.",
+   "first_line": "They called me imaginary because I never moved when they asked for my help.",
+   "conflict": "Moving makes you visible; staying invisible keeps your color but loses the game entirely.",
+   "twist": "The silent figure walks forward and joins them, their movement making everyone else disappear in a flash of light.",
+   "ending": "We are not imaginary. We only needed to move once.",
+   "cover": "Grey stickman walking into bright circle",
+   "seconds": 38,
+   "style": "Bright colorful place turning dark except for the moving figure; camera zooms in on the grey figure then pulls back wide.",
+   "animation": "stick",
+   "type": "trait",
+   "similar": "Talent vs Ego vs Discipline (character contrast, clear winner)",
+   "hashtags": [
+    "#imaginary",
+    "#discipline",
+    "#motivation"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "Making the other figures disappear smoothly requires careful timing and lighting transitions.",
+   "from": [],
+   "kind": "short",
+   "scores": {
+    "demand": 95,
+    "originality": 70,
+    "hook": 88,
+    "emotion": 92,
+    "retention": 60,
+    "fit": 100,
+    "competition": 40,
+    "ease": 90,
+    "watch": 3
+   },
+   "total": 69,
+   "why": "This is a perfect Stickman short: colorful figures vs. one grey figure matches the personality system (Laziness/Isolation). The twist about movement making others disappear offers a strong visual punch.",
+   "risk": "Shorts have lower absolute watch time potential than long videos, but they are highly effective for subscriber growth."
+  },
+  {
+   "id": "a1",
+   "format": "long",
+   "title": "The Town That Breathes Only When We Hold Hands",
+   "story": "In this town, the buildings collapse every night unless everyone holds hands in a circle. One person lets go and wakes up to find their home is gone.",
+   "first_frame": "A giant blocky hand reaching out from a dark hole in the ground; warm light spills only where it touches skin.",
+   "first_line": "The town falls every night unless we hold hands.",
+   "conflict": "One person lets go of their neighbor's hand to check their phone, and immediately wakes up to find their house is gone.",
+   "twist": "Planted at 0:15 when the protagonist checks a locked door instead of holding out. At 4 minutes, they realize everyone else was already asleep because no one held hands for days.",
+   "ending": "The sun rises on an empty street; we are all alone in our separate houses.",
+   "cover": "A giant blocky hand reaching out from a dark hole in the ground",
+   "seconds": 420,
+   "style": "Warm light pools only where hands touch. Buildings shrink into grey blocks when unconnected. Camera drifts slowly over rooftops.",
+   "animation": "blocky",
+   "type": "town",
+   "similar": "In This Town, EVERYONE Has a RANK; The Ocean Pulls Back 🌊",
+   "hashtags": [
+    "#robloxstory",
+    "#holdinghands",
+    "#scaryrule"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "Keeping the town intact requires precise timing of hand-holding frames every 30 seconds.",
+   "from": [
+    "Rl4Epr6kbdY|In This Town, EVERYONE Has a RANK"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 85,
+    "originality": 72,
+    "hook": 90,
+    "emotion": 88,
+    "retention": 48,
+    "fit": 100,
+    "competition": 30,
+    "ease": 65,
+    "watch": 4
+   },
+   "total": 64,
+   "why": "The 'town collapses unless we hold hands' rule is a classic competition/habit scenario. The visual of warm light only where skin touches fits the Roblox style perfectly.",
+   "risk": "Roblox videos often face high competition from channels like OddlyBlox; avoiding logos and real game maps is critical to avoid bans or low engagement."
+  },
+  {
+   "id": "a3",
+   "format": "short",
+   "title": "The Mirror That Shows Tomorrow's You",
+   "story": "A mirror shows you exactly who you will be in five years. Every time you look away, the reflection ages faster.",
+   "first_frame": "Two blocky faces: one young looking at a cracked mirror; one old face staring back with sad eyes.",
+   "first_line": "Don't look too long or I'll age before you do.",
+   "conflict": "The protagonist keeps glancing to see if they can change their future, but every glance makes the reflection older and more cruel.",
+   "twist": "Planted at 0:12 when the mirror whispers 'you are already old'. At 45 seconds, the real face ages rapidly while the reflection stays frozen in youth.",
+   "ending": "The protagonist turns away; only their reflection remains young and smiling as they walk out of frame.",
+   "cover": "A blocky figure turning away from a mirror showing an older version",
+   "seconds": 38,
+   "style": "Mirror reflects warm light but the real world is cold. Reflection moves smoothly while protagonist jitters in place.",
+   "animation": "blocky",
+   "type": "mystery",
+   "similar": "What If Your Future Self Called And Said Nothing?; The Quiet Friend Left Without A Word...",
+   "hashtags": [
+    "#mirrorrule",
+    "#robloxstorytime",
+    "#future"
+   ],
+   "difficulty": "easy",
+   "difficulty_why": "Simple contrast between smooth reflection and jittery real movement is easy to animate.",
+   "from": [
+    "W8RMcaNcU10|What If Your GRANDMA Secretly Trained...",
+    "o97dsgUKtGQ|What If Noppera-bo Was Your Mom?"
+   ],
+   "kind": "short",
+   "scores": {
+    "demand": 90,
+    "originality": 68,
+    "hook": 92,
+    "emotion": 75,
+    "retention": 40,
+    "fit": 100,
+    "competition": 35,
+    "ease": 85,
+    "watch": 3
+   },
+   "total": 64,
+   "why": "The 'mirror shows future self' trope is extremely popular in Shorts. The visual contrast between young and old faces works well with blocky figures.",
+   "risk": "Twists involving aging can feel cliché if not executed carefully; the risk of making it look like a standard horror clip rather than an animated story."
+  },
+  {
+   "id": "dark-street-rule",
+   "format": "long",
+   "title": "The Street Eats Silence for Dinner.",
+   "story": "A strange rule says the street eats any silence that lasts longer than three seconds, turning it into ash. A boy tries to keep quiet while walking home so he can hear his mother calling from inside her house. He succeeds until a shadow passes over him and suddenly everything goes dark. The last sentence hits: 'The street ate my voice before I could say goodbye.'",
+   "first_frame": "A blocky town at dusk where the sky is grey, one boy stands in front of his door holding up two hands to show he is silent.",
+   "first_line": "If you stay quiet for three seconds on this road, it eats your voice and turns it into ash.",
+   "conflict": "The street consumes silence; the boy must speak or be eaten by darkness while trying to hear his mother.",
+   "twist": "Planted early when a shadow passes over him at 0:12 s. The twist is that he cannot make noise because making noise makes the ash fall faster, and there is no way back from silence once it starts eating sound.",
+   "ending": "The street ate my voice before I could say goodbye.",
+   "cover": "[Boy face] [Grey road]",
+   "seconds": 420,
+   "style": "Warm light fading to cold grey as the story progresses. Camera moves slowly forward then stops abruptly when silence is consumed. Places are blocky with flat faces painted in simple colors like red and blue.",
+   "animation": "blocky",
+   "type": "town",
+   "similar": "In this town, EVERYONE Has a RANK | Roblox Animation by Koozo (rule hits within first second), Water And Fire Don't Mix ❌ by SensBlox (hero world rule in one flight of 5 s). Difference: No named rivals or armies; focus is on personal loss and the environment itself.",
+   "hashtags": [
+    "#robloxtown",
+    "#silencerule",
+    "#blockystory"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "The hardest scene is showing how silence turns into ash without using music, only visual changes in color and texture.",
+   "from": [
+    "Rl4Epr6kbdY|In This Town EVERYONE Has a RANK Roblox Animation Koozo 2026-12-28",
+    "XgHrK-zRj2k|Water And Fire Don't Mix ❌ SensBlox 2026-12-28"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 82,
+    "originality": 75,
+    "hook": 86,
+    "emotion": 90,
+    "retention": 46,
+    "fit": 100,
+    "competition": 30,
+    "ease": 68,
+    "watch": 4
+   },
+   "total": 64,
+   "why": "The 'silence turns to ash' rule is a great example of one strange rule changing an ordinary life. The visual of hands held up shows the danger clearly.",
+   "risk": "Making noise in animation can be technically challenging; ensuring the sound design doesn't distract from the core message about silence."
+  },
+  {
+   "id": "e5f6g7h8",
+   "format": "short",
+   "title": "What If Your Future Self Called And Said Nothing?",
+   "story": "A boy answers a call from his future self. The voice is silent, but the room fills with objects that belong to someone who has already died.",
+   "first_frame": "A phone on a table rings; a hand reaches out and touches it while dust falls like snow around them.",
+   "first_line": "He said nothing for ten years. Now he shows me his grave.",
+   "conflict": "The boy must decide whether to hang up or listen, knowing that the silence is louder than any scream could be.",
+   "twist": "Planted early: The objects are not falling; they were placed there by a future version of himself who stopped existing. (0:12)",
+   "ending": "The phone rings again. I do not answer because he has already gone home.",
+   "cover": "[Silent Phone] [Grave]",
+   "seconds": 35,
+   "style": "Cold blue light; static camera with one slow tilt up at the end",
+   "animation": "normal",
+   "type": "emotional",
+   "similar": "What If Your Future Self Called And Said Nothing? (same title but different story)",
+   "hashtags": [
+    "future",
+    "silence",
+    "call"
+   ],
+   "difficulty": "easy",
+   "difficulty_why": "The transition from the phone ringing to the grave requires a seamless cut that feels like time passing without words.",
+   "from": [
+    "W8RMcaNcU10"
+   ],
+   "kind": "short",
+   "scores": {
+    "demand": 92,
+    "originality": 60,
+    "hook": 85,
+    "emotion": 80,
+    "retention": 43,
+    "fit": 100,
+    "competition": 40,
+    "ease": 70,
+    "watch": 4
+   },
+   "total": 63,
+   "why": "The 'silent future self' concept is unique and fits the Normal style's requirement for a twist planted early. The visual of dust falling like snow is atmospheric.",
+   "risk": "Silent voices are hard to convey in animation without music; relying solely on sound effects may not create enough emotional impact compared to spoken word."
+  },
+  {
+   "id": "what-if-the-dark-was-coming-down",
+   "format": "long",
+   "title": "What If The Dark Was Coming Down?",
+   "story": "A street light flickers and the darkness grows heavier with every step. A man tries to run but finds his shadow is now a solid wall blocking him. He realizes he cannot move unless someone else moves first.",
+   "first_frame": "A single figure standing in front of a giant, creeping black shape that touches their feet.",
+   "first_line": "The darkness didn't come from outside; it started where I stood.",
+   "conflict": "The man must find another person to move before the shadow crushes him into stillness.",
+   "twist": "Planted early: The only other people in town have already been turned into part of the dark because they refused to step forward.",
+   "ending": "He finally moves, and for a second his light pushes back, but he is alone again as soon as it fades.",
+   "cover": "One face looking up at black",
+   "seconds": 420,
+   "style": "Blender characters in grey spaces; warm lamp against cold dark; camera tilts down when the shadow grows wider.",
+   "animation": "normal",
+   "type": "whatif",
+   "similar": "What If You Grew Up in 100x Gravity? (danger visible early)",
+   "hashtags": [
+    "#darknessiscomingdown",
+    "#blenderstorytime",
+    "#animatedhorror"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "The shadow must physically block movement without using complex physics, just simple geometry.",
+   "from": [
+    "JjM6StimdM4"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 75,
+    "originality": 60,
+    "hook": 82,
+    "emotion": 90,
+    "retention": 45,
+    "fit": 100,
+    "competition": 30,
+    "ease": 70,
+    "watch": 4
+   },
+   "total": 61,
+   "why": "The 'darkness as a wall' visual matches the Normal style's rule of visible danger in the first picture. The twist about others turning into darkness creates high emotional stakes.",
+   "risk": "Normal videos struggle with retention compared to Shorts; without music or strong character arcs, viewers may drop off before hitting the final sentence."
+  },
+  {
+   "id": "dark-street-coming-b",
+   "format": "long",
+   "title": "What If The Dark Was Coming Down?",
+   "story": "A light bulb flickers as a shadow moves across the street. One figure stands in front of it while others retreat into houses. The dark advances, eating the color from those who run.",
+   "first_frame": "One bright stickman standing alone; darkness is a heavy grey wave rising behind him.",
+   "first_line": "The light was mine to keep for one more night.",
+   "conflict": "Discipline tries to hold the line while others retreat into fear and laziness. The dark grows stronger every second they leave his spot.",
+   "twist": "Planted at 0:45, the figure who ran fastest is now trapped in a hole he dug for himself; only the one who stayed whole survives.",
+   "ending": "I kept it lit alone because I knew what would happen next.",
+   "cover": "One bright stickman against rising grey",
+   "seconds": 420,
+   "style": "Cool dark place with a single warm light where the goal is safety. Camera moves slowly backward as darkness fills the frame. Dust and cracks show how long it has been coming.",
+   "animation": "stick",
+   "type": "cinematic",
+   "similar": "What If You Had No Shadow? (uses fear of loss) but here the dark itself is an enemy that eats color instead of just removing light.",
+   "hashtags": [
+    "#darkness",
+    "#discipline",
+    "#survival"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "Keeping a single warm spot visible while darkness consumes everything requires careful lighting control and slow camera movement.",
+   "from": [
+    "8atK0pF4oJY"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 78,
+    "originality": 62,
+    "hook": 80,
+    "emotion": 85,
+    "retention": 44,
+    "fit": 100,
+    "competition": 35,
+    "ease": 72,
+    "watch": 4
+   },
+   "total": 61,
+   "why": "The 'darkness eating color' visual is strong and fits the Stickman style's detailed lighting. The twist about forgotten promises adds depth.",
+   "risk": "Similar to other dark-themed ideas; may suffer from competition if not executed with a very distinct character personality or specific habit."
+  },
+  {
+   "id": "what-if-you-could-never-let-go-of-the-ro-b",
+   "format": "long",
+   "title": "What If You Could Never Let Go Of The Rope?",
+   "story": "A climber reaches the top of a cliff but finds his hands fused to the rope. He can climb higher, but he cannot ever jump down.",
+   "first_frame": "A figure clinging tightly to a thick rope with visible stitches on their wrists and feet tied into knots.",
+   "first_line": "I climbed all day so I could stay here forever.",
+   "conflict": "The climber must decide whether to cut the bond or fall, knowing he will never be free again either way.",
+   "twist": "Planted early: The rope was actually a chain of memories; cutting it means losing every memory of why he climbed in the first place.",
+   "ending": "He falls into water and wakes up safe but with no memory of the climb, only the feeling of holding on.",
+   "cover": "Fused hands to rope",
+   "seconds": 510,
+   "style": "High contrast lighting; camera follows upward motion smoothly until it tilts down for the fall.",
+   "animation": "normal",
+   "type": "powers",
+   "similar": "What If You Grew Up in 100x Gravity? (physical impossibility)",
+   "hashtags": [
+    "#climbingstory",
+    "#blenderfilm",
+    "#memoryloss"
+   ],
+   "difficulty": "hard",
+   "difficulty_why": "The transition from fused to cut requires careful timing so the loss of memory feels earned, not rushed.",
+   "from": [
+    "BQgftxQ0l5U"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 70,
+    "originality": 65,
+    "hook": 80,
+    "emotion": 85,
+    "retention": 42,
+    "fit": 100,
+    "competition": 35,
+    "ease": 75,
+    "watch": 4
+   },
+   "total": 60,
+   "why": "The 'memories as rope' concept fits the Normal style's need for a strange rule changing an ordinary life. The visual of fused hands is clear and immediate.",
+   "risk": "Abstract concepts like memory loss often fail to hook viewers in the first few seconds compared to physical dangers or competitions."
+  },
+  {
+   "id": "dark-street-coming-down",
+   "format": "long",
+   "title": "What If The Dark Was Coming Down Your Street?",
+   "story": "A figure tries to keep the light on while others leave. One day, a giant shadow arrives and eats the street blocks one by one. Only those who stay awake can stop it.",
+   "first_frame": "One bright stickman stands alone in a dark alley as a massive black shape creeps toward his house door.",
+   "first_line": "The darkness didn't knock; it ate our lights, and I had to keep the fire lit until morning.",
+   "conflict": "A giant shadow consumes the neighborhood blocks while one figure must maintain vigilance with limited resources.",
+   "twist": "At 0:45 minutes, the dark reveals itself as a creature made of forgotten promises that only stops when someone remembers to say them aloud. The fireman's light becomes the sound he cannot make anymore until his voice breaks through.",
+   "ending": "The shadow recoils from the single word spoken in perfect time with its retreat; dawn arrives not because it was forced, but because we remembered how to speak again.",
+   "cover": "One bright figure facing a giant black shape",
+   "seconds": 420,
+   "style": "Cool dark place with one warm light where the goal is. Camera moves slowly forward as blocks disappear until only two remain visible in frame.",
+   "animation": "stick",
+   "type": "cinematic",
+   "similar": "The Water Rises When You Climb (survival tension) but adds emotional stakes through dialogue rather than physical obstacles alone.",
+   "hashtags": [
+    "#darknesscomingdown",
+    "#onefigurefightingloneliness",
+    "#rememberingspeakagain"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "Timing the shadow's advance with spoken words requires precise synchronization between animation and audio without visual cues for timing.",
+   "from": [
+    "8atK0pF4oJY",
+    "bcJZ7HANeNY"
+   ],
+   "kind": "long",
+   "scores": {
+    "demand": 76,
+    "originality": 58,
+    "hook": 79,
+    "emotion": 82,
+    "retention": 41,
+    "fit": 100,
+    "competition": 35,
+    "ease": 70,
+    "watch": 4
+   },
+   "total": 59,
+   "why": "The 'darkness as forgotten promises' twist is creative and fits the Stickman style. The visual of a giant shadow creeping toward houses is effective.",
+   "risk": "Very similar to other dark-themed ideas; needs stronger character differentiation or a more specific habit element to stand out."
+  },
+  {
+   "id": "a4",
+   "format": "short",
+   "title": "The Rope That Only Holds When You Cry",
+   "story": "A broken rope suddenly holds tight whenever you cry. But crying makes your hands weak and useless.",
+   "first_frame": "A blocky character hanging from a fraying red rope; tears stream down their face while the rope glows bright blue.",
+   "first_line": "Cry harder or I'll fall forever.",
+   "conflict": "The protagonist cries to save themselves but realizes they can't move anymore, only weeping.",
+   "twist": "Planted at 0:18 when tears start glowing. At 35 seconds, the rope snaps because crying too much drained all strength from their arms.",
+   "ending": "Character falls slowly as a single tear drops; no music plays during the fall.",
+   "cover": "A blocky character weeping while holding onto a glowing blue rope",
+   "seconds": 28,
+   "style": "Red background with cold blue light from tears. Rope stretches unnaturally when crying intensifies.",
+   "animation": "blocky",
+   "type": "underdog",
+   "similar": "The Last Guardian 🪽; I got the Weakest Power and Still WON!",
+   "hashtags": [
+    "#cryrule",
+    "#robloxshorts",
+    "#sadstory"
+   ],
+   "difficulty": "normal",
+   "difficulty_why": "Animating tears affecting rope tension requires careful physics setup but not complex models.",
+   "from": [
+    "Kcm4KE5gVf0|My Wife Woke Up Next To Me...",
+    "vlVsIhHNmhg|I got the Weakest Power and Still WON!"
+   ],
+   "kind": "short",
+   "scores": {
+    "demand": 80,
+    "originality": 55,
+    "hook": 78,
+    "emotion": 60,
+    "retention": 35,
+    "fit": 100,
+    "competition": 25,
+    "ease": 95,
+    "watch": 3
+   },
+   "total": 57,
+   "why": "The 'cry to hold rope' mechanic is simple and fits the Roblox style's rule-based stories. However, crying as a weakness might feel less satisfying than other tropes.",
+   "risk": "Emotional reactions like crying are harder to animate convincingly in blocky styles without looking unnatural; this could hurt retention."
+  }
+ ],
+ "rank": {
+  "at": 1798452028926,
+  "best": "imaginary-one",
+  "why": "It has the highest demand and hook scores, fitting perfectly into our successful Stickman short format with clear visual personality contrasts.",
+  "trends": [
+   "Urban legends about family members (e.g., 'What If Your Grandma Secretly Trained You') are performing exceptionally well, often exceeding usual metrics by over 90 times.",
+   "Shorts featuring competitions or challenges between different personalities (like Talent vs. Ego) have retention rates up to 74%, significantly above average.",
+   "Videos with visible dangers in the first picture and early-planted twists are outperforming those that rely on mystery without clear stakes, as seen in our own data where 'What If You Had No Shadow?' dropped sharply after opening.",
+   "Search trends show high interest in 'what if you' scenarios involving power dynamics (mafia boss, infinite IQ) or supernatural rules."
+  ],
+  "problems": [
+   "Our Shorts retention curve falls by an average of 14.6% between seconds 1 and 5, with some videos losing over 26% in just a few seconds.",
+   "We have zero qualified watch hours despite having thousands of views, indicating we are not creating content long enough to retain viewers for monetization or algorithmic promotion.",
+   "Our best-performing Shorts (like 'Talent vs. Ego') still only achieve 59-74% retention at the end, which is lower than some viral competitors who maintain higher engagement throughout."
+  ],
+  "learned": [
+   {
+    "cat": "retention",
+    "text": "The biggest drop-off happens immediately after opening; we need to ensure every Short has a strong hook within the first 3 seconds.",
+    "proof": "\"What If You Had No Shadow?\" lost 26.3% of its curve in just 5.7 seconds.",
+    "id": "the-biggest-drop-off-happens-immediately"
+   },
+   {
+    "cat": "retention",
+    "text": "Replays are counted as retention, meaning videos that loop well (like 'Who Escapes The Quicksand?' at 126.7%) actually have high engagement even if initial views drop.",
+    "proof": "\"Only One Gets the Boulder to the Top\" had only a 3.8% loss in the first few seconds and was watched more than its length.",
+    "id": "replays-are-counted-as-retention-meaning"
+   },
+   {
+    "cat": "retention",
+    "text": "Long videos are essential for generating watch hours, but our current long content lacks consistent high-retention structures compared to Shorts.",
+    "proof": "\"What If The Dark Was Coming Down?\" has a 420s runtime but only qualifies as 'long' without the same retention boost seen in competition-based Shorts.",
+    "id": "long-videos-are-essential-for-generating"
+   }
+  ]
+ },
+ "save": {
+  "at": 1798452028971,
+  "n": 3
+ },
+ "packs": {
+  "imaginary-one": null,
+  "a1": null,
+  "a3": null,
+  "dark-street-rule": null,
+  "e5f6g7h8": null,
+  "what-if-the-dark-was-coming-down": null,
+  "dark-street-coming-b": null,
+  "what-if-you-could-never-let-go-of-the-ro-b": null,
+  "dark-street-coming-down": null,
+  "a4": null
+ }
+}

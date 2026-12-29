@@ -1,0 +1,369 @@
+{
+ "film": "auto12243",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "youtube/soft-wind.mp3",
+   "shot": "open",
+   "at_s": 0.0,
+   "db": -7
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "shot": "open",
+   "at_s": 0.0,
+   "db": -7
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "shot": "open",
+   "at_s": 1.8,
+   "db": -7
+  },
+  {
+   "file": "youtube/soft-wind.mp3",
+   "shot": "open",
+   "at_s": 1.8,
+   "db": -7
+  },
+  {
+   "file": "pixabay/falling-pebbles-rocks-boulders.mp3",
+   "shot": "open",
+   "at_s": 0.03,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "open",
+   "at_s": 0.39,
+   "db": -7
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "open",
+   "at_s": 1.23,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/metal-fall-02.ogg",
+   "shot": "open",
+   "at_s": 1.6,
+   "db": -16
+  },
+  {
+   "file": "kenney/leather-handle.ogg",
+   "shot": "loosen",
+   "at_s": 5.41,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-belt-02.ogg",
+   "shot": "loosen",
+   "at_s": 5.64,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "loosen",
+   "at_s": 5.85,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "drop",
+   "at_s": 6.74,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-metal-medium-002.ogg",
+   "shot": "drop",
+   "at_s": 7.12,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "drop",
+   "at_s": 7.12,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-plate-medium-001.ogg",
+   "shot": "over",
+   "at_s": 8.25,
+   "db": -8
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "over",
+   "at_s": 8.62,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-metal-heavy-002.ogg",
+   "shot": "stop",
+   "at_s": 11.66,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "stop",
+   "at_s": 12.02,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-plate-light-001.ogg",
+   "shot": "stop",
+   "at_s": 12.02,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/door-01.ogg",
+   "shot": "back",
+   "at_s": 12.61,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-metal-light-002.ogg",
+   "shot": "slip",
+   "at_s": 13.51,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "slip",
+   "at_s": 13.44,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/breath.ogg",
+   "shot": "price",
+   "at_s": 14.12,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "shot": "turn",
+   "at_s": 15.38,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/air-02.ogg",
+   "shot": "turn",
+   "at_s": 15.4,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-plate-medium-002.ogg",
+   "shot": "launch",
+   "at_s": 16.14,
+   "db": -9
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "pass",
+   "at_s": 17.39,
+   "db": -9
+  },
+  {
+   "file": "kenney/creak-01.ogg",
+   "shot": "tear",
+   "at_s": 18.76,
+   "db": -5
+  },
+  {
+   "file": "youtube/rock-hits-metal-debris.mp3",
+   "shot": "tear",
+   "at_s": 19.11,
+   "db": -3
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "leap",
+   "at_s": 19.61,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/air-03.ogg",
+   "shot": "leap",
+   "at_s": 19.73,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/metal-fall-02.ogg",
+   "shot": "fall",
+   "at_s": 20.13,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "shot": "fall",
+   "at_s": 20.24,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-003.ogg",
+   "shot": "reach",
+   "at_s": 20.93,
+   "db": -4
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "reach",
+   "at_s": 20.94,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "shot": "catch",
+   "at_s": 21.38,
+   "db": -3
+  },
+  {
+   "file": "kenney/cloth-belt-02.ogg",
+   "shot": "catch",
+   "at_s": 21.38,
+   "db": -6
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "slide",
+   "at_s": 21.76,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-metal-heavy-003.ogg",
+   "shot": "slide",
+   "at_s": 22.11,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "pull",
+   "at_s": 22.88,
+   "db": -9
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "pull",
+   "at_s": 22.95,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "pull",
+   "at_s": 23.25,
+   "db": -10
+  },
+  {
+   "file": "kenney/cloth-belt-02.ogg",
+   "shot": "pull",
+   "at_s": 23.62,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-plate-light-002.ogg",
+   "shot": "pull",
+   "at_s": 23.9,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "up",
+   "at_s": 24.18,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-004.ogg",
+   "shot": "up",
+   "at_s": 24.38,
+   "db": -8
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "both",
+   "at_s": 25.44,
+   "db": -12
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "answer",
+   "at_s": 31.81,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-000.ogg",
+   "shot": "offer",
+   "at_s": 33.75,
+   "db": -6
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "offer",
+   "at_s": 33.77,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "lock",
+   "at_s": 34.92,
+   "db": -13
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "music": {
+  "id": "ec0aed1ade0e",
+  "name": "Death Is No More - Hard Techno - BLESSED MANE, Robbe",
+  "sync": "auto",
+  "from": 0,
+  "to": 154.568,
+  "parts": [
+   {
+    "at": 0.0,
+    "play": 78.029,
+    "db": -5,
+    "lp": 700
+   },
+   {
+    "at": 9.0,
+    "play": 87.029,
+    "on": 1
+   },
+   {
+    "at": 15.0,
+    "play": 93.029,
+    "on": 1,
+    "hush": 0.75
+   },
+   {
+    "at": 30.0,
+    "play": 72.029
+   },
+   {
+    "at": 33.0,
+    "play": 75.029,
+    "db": -5,
+    "lp": 700,
+    "x": 0.9,
+    "on": 1
+   }
+  ],
+  "volume": 100.0,
+  "under_voice_db": 7.7,
+  "action_db": 13.9,
+  "lowered_most_db": 16.4,
+  "offset_ms": 0.0,
+  "loops": true,
+  "note": "under_voice_db: how far the song lies under the voice while somebody speaks. action_db: how much louder it is in between."
+ },
+ "made_from": "fcaa94adc38f",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -2.5,
+ "rms_while_talking_db": {
+  "dialogue": -20.2,
+  "music": -31.0,
+  "ambience": -56.1,
+  "sfx": -44.5
+ },
+ "voice_over_everything_db": 10.6
+}

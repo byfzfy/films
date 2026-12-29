@@ -1,0 +1,12 @@
+{
+ "blender": "studio/blender/strength/film.py",
+ "composition": "Strength-Short",
+ "plate": "life/strength.mp4",
+ "public": [],
+ "audio": "public/audio/strength-mix.wav",
+ "overlay": [
+  "src/films/strength/StrengthShort.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/strength-final"
+}

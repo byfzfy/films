@@ -1,0 +1,40 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "A child and a father under one red umbrella, and the father's arm is washing off into the puddles. Who, where and what is wrong are all in it, as long as both are large and the arm reads as running paint."
+  },
+  "stop": {
+   "ok": true,
+   "say": "Something impossible is already happening to a person; a father smiles while he is disappearing; and two people share one umbrella but only one of them fades, which is a riddle."
+  },
+  "question": {
+   "ok": true,
+   "say": "\"Why does the rain take him and not you, and will he get home?\" opens at about 0:01. The voice answers it only in the last line, at about 0:50 (planned times). The picture at about 0:28 gives a strong hint, so for quick viewers the second half lives on whether he comes back."
+  },
+  "leave": {
+   "ok": true,
+   "say": "Three risks: the fingertip looks away from Dad, the look up at the umbrella gives part of the answer, and after the ride on his back the problem could seem solved.",
+   "lines": ["s3", "s8", "s12"],
+   "done": "s3 is two short sentences and gives the rule that saves him later. s8 says only that the umbrella is barely over him, not why, and in s9 your fading sleeve seems to prove that it really is too small. s12 was added so that he keeps fading after the rain stops hitting him."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Without any one of the lines a rule, a failure or the reason for the next step is missing. The countdown of the houses and the reason why the ride works are left to the picture.",
+   "cut": ["Only the umbrella holds.", "Now there's only one place to hold it.", "Not one drop hits him.", "Three houses. Two. One.", "And then his smile."]
+  },
+  "scene": {
+   "ok": true,
+   "say": "After each scene something is known (dry comes back, outline gone is gone), lost (the car, the awning, his arm, your sleeve, his smile) or nearer (the houses, the door, his hand)."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "The first sentence says the rain is erasing him; the last scene shows him coming back finger by finger and says why it was him and never you. It works through the blowing from s3 and the lean from the first picture, no rescue from outside."
+  },
+  "again": {
+   "ok": true,
+   "say": "The second time you see the umbrella leaning toward you in the very first picture and hear that 'too small for two' is a kind excuse. The last line, about him holding it over you, runs straight into 'The rain is erasing your dad'."
+  }
+ },
+ "uses": ["idea-with-a-payoff", "picture-tells-the-hook", "one-short-clear-hook", "hook-makes-a-promise", "answer-comes-last", "keep-the-promise-in-full", "let-it-go-wrong", "join-with-but"]
+}

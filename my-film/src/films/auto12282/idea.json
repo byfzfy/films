@@ -1,0 +1,92 @@
+{
+ "by": "Local AI",
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "Our own videos and channel, straight from YouTube",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "YouTube's search box and the daily list of Google Trends",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "1009 videos of 24 channels, compared with their usual and YouTube Studio Research",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "date": "",
+   "what": "Not used. Costs 5 of 24 credits, so it waits for your OK.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "saved",
+   "date": "2026-12-24",
+   "what": "Our channel next to similar ones, read in your Chrome or typed in by hand",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "1",
+   "title": "The 10-Grip Wall",
+   "line": "Two figures face a wall with exactly 10 grip points. One climbs, slips at 7. The other marks 8, 9, 10. Then they pull together.",
+   "total": 9,
+   "why": "Strong visual rule (10 grips). Clear, earned turn (mirrored hands/chalk). Matches hook and ending. Fits stickman style perfectly."
+  },
+  {
+   "id": "2",
+   "title": "The Shrinking Gap",
+   "line": "Two figures on opposite sides of a chasm. The gap widens every time they hesitate. One pushes the plank from their side to help the other cross.",
+   "total": 8,
+   "why": "Good 'wait, what?' rule. Clear action. Less emotional depth than the wall."
+  },
+  {
+   "id": "3",
+   "title": "The Heavy Backpack",
+   "line": "Two figures hike up a steep hill. One drops their pack, but the hill gets steeper. The other keeps the pack on, and the first helps pull them up.",
+   "total": 7,
+   "why": "Emotional resonance. Less dynamic action for stick figures."
+  },
+  {
+   "id": "4",
+   "title": "The Falling Sand",
+   "line": "Two figures try to fill a bucket with sand. It overflows. One gives up. The other keeps filling it. The first returns to help hold the bucket.",
+   "total": 6,
+   "why": "Simple action. A bit passive. Harder to keep attention for 20 seconds."
+  },
+  {
+   "id": "5",
+   "title": "The Last Step",
+   "line": "Two figures at a cliff edge. One jumps, misses. The other runs, uses momentum to jump. The first jumps too, holding onto the second.",
+   "total": 7,
+   "why": "Good action. Less emotional depth. Standard trope."
+  }
+ ],
+ "choice": {
+  "id": "1",
+  "title": "The 10-Grip Wall",
+  "line": "Two figures face a wall with exactly 10 grip points. One climbs, slips at 7. The other marks 8, 9, 10. Then they pull together.",
+  "type": "motivation",
+  "first_line": "He climbs. She counts. On the 7th slip, she marks the wall.",
+  "first_frame": "Two stick figures stand before a tall wall with exactly 10 visible grip points. One starts climbing. The other watches, counting.",
+  "trap": "The climber slips at grip 7. The wall seems impossible. The other figure doesn't climb; they press their palms to the wall at 8, 9, 10, leaving fresh chalk marks.",
+  "twist": "The climber dangles. The other figure steps forward and places their hands on the wall, mirroring the grip height. The climber grabs their fingers. They pull together.",
+  "last_line": "She marked the way. He climbed.",
+  "why": "It's a clear, visual story of persistence. The turn is earned through mirrored action. Fits the 20-second, 5-6 scene structure perfectly. Family friendly and emotionally resonant. The '10 grip points' rule makes it measurable and stickman-readable."
+ }
+}

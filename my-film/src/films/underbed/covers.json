@@ -1,0 +1,305 @@
+{
+ "about": "Five cover ideas. python -X utf8 studio/covers/make.py underbed out/underbed-final/covers [id]",
+ "items": [
+  {
+   "id": "1-fork",
+   "idea": "The scream, and the one strange thing",
+   "tall": {
+    "base": "D:/studio/covers/underbed/pictures/scream7.jpg",
+    "crop": [
+     1.06,
+     0,
+     -40
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.9
+     ]
+    ],
+    "text": [
+     [
+      "IT HAS",
+      250,
+      540,
+      1455,
+      -3,
+      "white"
+     ],
+     [
+      "A FORK",
+      310,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/underbed/pictures/scream7.jpg",
+    "crop": [
+     1.0,
+     0,
+     230
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "IT HAS A FORK",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-under",
+   "idea": "Something with too many legs is under the bed",
+   "tall": {
+    "base": "D:/studio/covers/underbed/pictures/glow7.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "WHO'S UNDER",
+      205,
+      540,
+      1560,
+      -3,
+      "white"
+     ],
+     [
+      "MY BED?",
+      270,
+      540,
+      1760,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/underbed/pictures/glow7.jpg",
+    "crop": [
+     1.0,
+     0,
+     520
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "WHO'S UNDER MY BED?",
+      138,
+      640,
+      626,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-looked",
+   "idea": "They look under the bed, and at you",
+   "tall": {
+    "base": "D:/studio/covers/underbed/pictures/heads7.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.7
+     ]
+    ],
+    "text": [
+     [
+      "THEY",
+      290,
+      540,
+      1370,
+      -3,
+      "white"
+     ],
+     [
+      "LOOKED",
+      330,
+      540,
+      1640,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/underbed/pictures/heads7.jpg",
+    "crop": [
+     1.0,
+     0,
+     60
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "THEY LOOKED",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-table",
+   "idea": "A restaurant under the bed",
+   "tall": {
+    "base": "D:/studio/covers/underbed/pictures/table7.jpg",
+    "crop": [
+     1.12,
+     0,
+     -40
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "TABLE",
+      290,
+      540,
+      1440,
+      -3,
+      "white"
+     ],
+     [
+      "FOR TWO?",
+      290,
+      540,
+      1690,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/underbed/pictures/table7.jpg",
+    "crop": [
+     1.0,
+     0,
+     120
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.8
+     ]
+    ],
+    "text": [
+     [
+      "TABLE FOR TWO?",
+      165,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-sleep",
+   "idea": "A tired mother at two in the morning",
+   "tall": {
+    "base": "D:/studio/covers/underbed/pictures/six7.jpg",
+    "crop": [
+     1.0,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.95
+     ]
+    ],
+    "text": [
+     [
+      "GO. TO.",
+      280,
+      540,
+      1480,
+      -3,
+      "white"
+     ],
+     [
+      "SLEEP.",
+      340,
+      540,
+      1720,
+      -3,
+      "yellow"
+     ]
+    ]
+   },
+   "wide": {
+    "base": "D:/studio/covers/underbed/pictures/six7.jpg",
+    "crop": [
+     1.0,
+     0,
+     -170
+    ],
+    "shade": [
+     [
+      "bottom",
+      0.85
+     ]
+    ],
+    "text": [
+     [
+      "GO. TO. SLEEP.",
+      170,
+      640,
+      612,
+      -2,
+      "yellow"
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+Values before the review fixes of 2026-12-26 (to go back):
+CAST R g p P: without skin2; body_ did not exist.
+pick   R: (.56,b3_open,-52,.22),(1.02,b3_offer,-18,.28); fingers only R; fx MIST
+throw  b4_wind0 243, b4_wind 249, b4_fling 222, b4_after 219; shirt b4_grip
+jersey P: b4_after then p_still at .12 (.4); shirt start b4_m(.62,-.24,.08,-45,.55,.60)
+rush   R r_guard, no armk, no fingers for R
+crowd  push((-3.75,-6.0,.95),(.18,.40,1.98),40, by=.06); G b11_up 14, b11_hand .26, b11_tall .92 -28
+tie    push(add(b12_W,(-.12,-.78,.10)), add(b12_W,(-.055,0,0)), 56, by=.10); b12_on0 on1 pull knot tug off
+knock  ball (1.03, BALL0, .399, .05); ballspin (.73,-1.1),(2.13,1.1); b14_wind b14_push b14_after; no jerseys in worn first know knock

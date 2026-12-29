@@ -1,0 +1,502 @@
+[
+ {
+  "id": "n101",
+  "r": "narrator",
+  "e": "urgent",
+  "t": "You look eighty-three. You are twelve.",
+  "gap": 12
+ },
+ {
+  "id": "n102",
+  "r": "narrator",
+  "e": "warm",
+  "t": "And the little girl on that bench is your sister. She has been waiting in the snow for two hours."
+ },
+ {
+  "id": "b103",
+  "r": "maya",
+  "e": "fear",
+  "t": "I'm not allowed to talk to strangers."
+ },
+ {
+  "id": "n104",
+  "r": "narrator",
+  "e": "calm",
+  "t": "She has no idea who you are. And it all started with a sweater.",
+  "gap": 12
+ },
+ {
+  "id": "n105",
+  "r": "narrator",
+  "e": "warm",
+  "t": "Three weeks earlier. Your birthday. Twelve candles, one wish."
+ },
+ {
+  "id": "b106",
+  "r": "you",
+  "e": "happy",
+  "t": "I wish I was older."
+ },
+ {
+  "id": "n107",
+  "r": "narrator",
+  "e": "calm",
+  "t": "You blow them out. Then you open your present."
+ },
+ {
+  "id": "b108",
+  "r": "mom",
+  "e": "happy",
+  "t": "I made it myself! Do you love it?"
+ },
+ {
+  "id": "n109",
+  "r": "narrator",
+  "e": "calm",
+  "t": "It is the ugliest sweater you have ever seen.",
+  "gap": 8
+ },
+ {
+  "id": "b110",
+  "r": "you",
+  "e": "happy",
+  "t": "I love it!",
+  "gap": 10
+ },
+ {
+  "id": "n111",
+  "r": "narrator",
+  "e": "calm",
+  "t": "One candle lights itself. And your sleeves get shorter.",
+  "gap": 16
+ },
+ {
+  "id": "b112",
+  "r": "mom",
+  "e": "warm",
+  "t": "Did you brush your teeth?"
+ },
+ {
+  "id": "b113",
+  "r": "you",
+  "e": "calm",
+  "t": "Yes, I did.",
+  "gap": 8
+ },
+ {
+  "id": "b114",
+  "r": "mom",
+  "e": "warm",
+  "t": "Did you finish your homework?"
+ },
+ {
+  "id": "b115",
+  "r": "you",
+  "e": "happy",
+  "t": "Yep. All of it.",
+  "gap": 10
+ },
+ {
+  "id": "n116",
+  "r": "narrator",
+  "e": "determined",
+  "t": "One lie. One year.",
+  "gap": 12
+ },
+ {
+  "id": "n117",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Scientists once asked students to write down every lie they told. The average was two a day."
+ },
+ {
+  "id": "n118",
+  "r": "narrator",
+  "e": "warm",
+  "t": "You do two before breakfast.",
+  "gap": 8
+ },
+ {
+  "id": "n119",
+  "r": "narrator",
+  "e": "determined",
+  "t": "So now, you do it on purpose."
+ },
+ {
+  "id": "b120",
+  "r": "you",
+  "e": "happy",
+  "t": "My uncle is an astronaut!",
+  "gap": 16
+ },
+ {
+  "id": "b121",
+  "r": "you",
+  "e": "happy",
+  "t": "I invented pizza!",
+  "gap": 10
+ },
+ {
+  "id": "b122",
+  "r": "you",
+  "e": "calm",
+  "t": "I never lie.",
+  "gap": 14
+ },
+ {
+  "id": "n123",
+  "r": "narrator",
+  "e": "determined",
+  "t": "Eighteen. You are six feet tall, and nobody picks you last anymore.",
+  "gap": 22
+ },
+ {
+  "id": "b124",
+  "r": "twin",
+  "e": "happy",
+  "t": "Yo, new guy! You're on my team!",
+  "gap": 6
+ },
+ {
+  "id": "n125",
+  "r": "narrator",
+  "e": "warm",
+  "t": "So you decide to stay eighteen. There is only one problem."
+ },
+ {
+  "id": "n126",
+  "r": "narrator",
+  "e": "calm",
+  "t": "You have to stop lying.",
+  "gap": 16
+ },
+ {
+  "id": "b127",
+  "r": "you",
+  "e": "calm",
+  "t": "I'm fine.",
+  "gap": 3
+ },
+ {
+  "id": "b128",
+  "r": "you",
+  "e": "calm",
+  "t": "I'm on my way.",
+  "gap": 3
+ },
+ {
+  "id": "b129",
+  "r": "you",
+  "e": "calm",
+  "t": "I didn't see your text.",
+  "gap": 4
+ },
+ {
+  "id": "n130",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Nobody tells big lies all day. You tell small ones. And you never even hear them.",
+  "gap": 6
+ },
+ {
+  "id": "n131",
+  "r": "narrator",
+  "e": "determined",
+  "t": "One week later, you are thirty. With a beard.",
+  "gap": 16
+ },
+ {
+  "id": "b132",
+  "r": "mom",
+  "e": "fear",
+  "t": "Who are you?",
+  "gap": 4
+ },
+ {
+  "id": "b133",
+  "r": "scout",
+  "e": "fear",
+  "t": "I'm the plumber.",
+  "gap": 12
+ },
+ {
+  "id": "n134",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Now you need a second lie to hold up the first one. And a third one to hold up the second.",
+  "gap": 8
+ },
+ {
+  "id": "n135",
+  "r": "narrator",
+  "e": "determined",
+  "t": "At thirty-nine, you are older than your mom.",
+  "gap": 8
+ },
+ {
+  "id": "n136",
+  "r": "narrator",
+  "e": "calm",
+  "t": "At forty-five, you have to hold your phone far away to read it.",
+  "gap": 10
+ },
+ {
+  "id": "n137",
+  "r": "narrator",
+  "e": "sad",
+  "t": "At sixty, you stop looking in mirrors. And you stop coming down for dinner.",
+  "gap": 14
+ },
+ {
+  "id": "b138",
+  "r": "maya",
+  "e": "warm",
+  "t": "Will you pick me up after my show? Friday, at five?",
+  "gap": 4
+ },
+ {
+  "id": "b139",
+  "r": "gramps",
+  "e": "warm",
+  "t": "I promise.",
+  "gap": 16
+ },
+ {
+  "id": "n140",
+  "r": "narrator",
+  "e": "warm",
+  "t": "The candle stays dark. Because you mean it.",
+  "gap": 20
+ },
+ {
+  "id": "b141",
+  "r": "maya",
+  "e": "calm",
+  "t": "Why do you sound like grandpa?",
+  "gap": 6
+ },
+ {
+  "id": "b142",
+  "r": "gramps",
+  "e": "calm",
+  "t": "It's just a cold.",
+  "gap": 18
+ },
+ {
+  "id": "n143",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Friday. Four fifty-nine. You look in the mirror. Mia can't see you like this.",
+  "gap": 10
+ },
+ {
+  "id": "n144",
+  "r": "narrator",
+  "e": "sad",
+  "t": "Five oh one. You didn't say a word. But a promise turns into a lie the minute you break it.",
+  "gap": 16
+ },
+ {
+  "id": "n145",
+  "r": "narrator",
+  "e": "calm",
+  "t": "You want to feel better. So you post a photo of a party you never went to.",
+  "gap": 5
+ },
+ {
+  "id": "n146",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Best night ever. Twenty-one people believe it.",
+  "gap": 18
+ },
+ {
+  "id": "n147",
+  "r": "narrator",
+  "e": "fear",
+  "t": "Twenty-one years.",
+  "gap": 64
+ },
+ {
+  "id": "n148",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Then your mom texts you. Thanks for picking up Mia. I'm stuck at work.",
+  "gap": 16
+ },
+ {
+  "id": "n149",
+  "r": "narrator",
+  "e": "urgent",
+  "t": "It's six blocks. Last month, you ran it in four minutes.",
+  "gap": 8
+ },
+ {
+  "id": "n150",
+  "r": "narrator",
+  "e": "sad",
+  "t": "Tonight, it takes you thirty.",
+  "gap": 24
+ },
+ {
+  "id": "b151",
+  "r": "maya",
+  "e": "sad",
+  "t": "My brother is coming. He promised.",
+  "gap": 12
+ },
+ {
+  "id": "n152",
+  "r": "narrator",
+  "e": "calm",
+  "t": "You could lie. Say her mom sent you. It would only cost one more year, and she would take your hand.",
+  "gap": 6
+ },
+ {
+  "id": "n153",
+  "r": "narrator",
+  "e": "calm",
+  "t": "But that is exactly what a stranger would say.",
+  "gap": 16
+ },
+ {
+  "id": "n154",
+  "r": "narrator",
+  "e": "warm",
+  "t": "So you sit down at the far end of the bench. And you tell the truth.",
+  "gap": 14
+ },
+ {
+  "id": "b155",
+  "r": "gramps",
+  "e": "sad",
+  "t": "There was no party. I was hiding.",
+  "gap": 12
+ },
+ {
+  "id": "n156",
+  "r": "narrator",
+  "e": "determined",
+  "t": "Twenty-one people read it.",
+  "gap": 36
+ },
+ {
+  "id": "n157",
+  "r": "narrator",
+  "e": "determined",
+  "t": "Then you call everyone else. Every lie you take back, takes its year with it.",
+  "gap": 6
+ },
+ {
+  "id": "b158",
+  "r": "scout",
+  "e": "warm",
+  "t": "I am not a plumber.",
+  "gap": 10
+ },
+ {
+  "id": "n160",
+  "r": "narrator",
+  "e": "warm",
+  "t": "Your back gets straight. Your beard blows away with the snow.",
+  "gap": 20
+ },
+ {
+  "id": "b159",
+  "r": "you",
+  "e": "warm",
+  "t": "My uncle sells carpets.",
+  "gap": 12
+ },
+ {
+  "id": "b161",
+  "r": "maya",
+  "e": "fear",
+  "t": "That's my brother's sweater.",
+  "gap": 14
+ },
+ {
+  "id": "b162",
+  "r": "you",
+  "e": "sad",
+  "t": "I promised, and I didn't come. I was scared you would see me.",
+  "gap": 16
+ },
+ {
+  "id": "b163",
+  "r": "maya",
+  "e": "warm",
+  "t": "You're late.",
+  "gap": 24
+ },
+ {
+  "id": "n164",
+  "r": "narrator",
+  "e": "warm",
+  "t": "Then she gives you one of her gloves.",
+  "gap": 30
+ },
+ {
+  "id": "n165",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Your mom gets there at eight. You are thirteen. One lie left.",
+  "gap": 6
+ },
+ {
+  "id": "b166",
+  "r": "mom",
+  "e": "happy",
+  "t": "You're wearing my sweater!",
+  "gap": 10
+ },
+ {
+  "id": "b167",
+  "r": "you",
+  "e": "warm",
+  "t": "Mom. I hate this sweater.",
+  "gap": 22
+ },
+ {
+  "id": "n168",
+  "r": "narrator",
+  "e": "calm",
+  "t": "Twelve.",
+  "gap": 22
+ },
+ {
+  "id": "b169",
+  "r": "mom",
+  "e": "happy",
+  "t": "It's awful, isn't it?",
+  "gap": 12
+ },
+ {
+  "id": "b170",
+  "r": "maya",
+  "e": "warm",
+  "t": "Are you okay now?",
+  "gap": 8
+ },
+ {
+  "id": "b171",
+  "r": "you",
+  "e": "warm",
+  "t": "Yeah. I'm okay.",
+  "gap": 18
+ },
+ {
+  "id": "n172",
+  "r": "narrator",
+  "e": "calm",
+  "t": "You wait for the candle.",
+  "gap": 46
+ },
+ {
+  "id": "n173",
+  "r": "narrator",
+  "e": "warm",
+  "t": "It stays dark.",
+  "gap": 84
+ }
+]

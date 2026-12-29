@@ -1,0 +1,10 @@
+{
+ "title": "Driving test",
+ "series": "blocky",
+ "blender": "studio/blender/blockydrive/film.py",
+ "composition": "none",
+ "plate": "life/blockydrive.mp4",
+ "public": [],
+ "overlay": [],
+ "deliver": "out/blockydrive"
+}

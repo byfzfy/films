@@ -1,0 +1,355 @@
+[
+{
+"id": "n001",
+"r": "narrator",
+"e": "urgent",
+"t": "Eighteen tons of school bus. One broken cable. And your hands."
+},
+{
+"id": "n002",
+"r": "narrator",
+"e": "determined",
+"t": "The heaviest deadlift in history is about half a ton. This is thirty-five of those."
+},
+{
+"id": "n003",
+"r": "narrator",
+"e": "warm",
+"t": "You are sixteen. You weigh a hundred and twenty pounds. And the kid behind you is the one who used to lock you in lockers."
+},
+{
+"id": "n004",
+"r": "narrator",
+"e": "calm",
+"t": "Two years earlier, you can't open a jar.",
+"gap": 14
+},
+{
+"id": "b005",
+"r": "gramps",
+"e": "warm",
+"t": "Open this for me, champ."
+},
+{
+"id": "n006",
+"r": "narrator",
+"e": "warm",
+"t": "You are fourteen, and the smallest kid in your grade. You pull until your ears turn red. Nothing."
+},
+{
+"id": "n007",
+"r": "narrator",
+"e": "calm",
+"t": "Your grandpa opens it with two fingers. He is eighty-one."
+},
+{
+"id": "b008",
+"r": "you",
+"e": "fear",
+"t": "How did you do that?"
+},
+{
+"id": "b009",
+"r": "gramps",
+"e": "warm",
+"t": "One percent stronger. Every day. That's all."
+},
+{
+"id": "n010",
+"r": "narrator",
+"e": "calm",
+"t": "One percent sounds like nothing. So he makes you do one push-up. It takes you eleven seconds."
+},
+{
+"id": "b011",
+"r": "you",
+"e": "sad",
+"t": "That's it?"
+},
+{
+"id": "b012",
+"r": "gramps",
+"e": "warm",
+"t": "That's day one. But there's a rule. Miss one day, and you start over."
+},
+{
+"id": "n013",
+"r": "narrator",
+"e": "calm",
+"t": "You don't know it yet, but he means that exactly.",
+"gap": 14
+},
+{
+"id": "n014",
+"r": "narrator",
+"e": "calm",
+"t": "Day ten. You are ten percent stronger. Nobody notices. Not even you."
+},
+{
+"id": "n015",
+"r": "narrator",
+"e": "determined",
+"t": "Brock notices you. Brock is the state wrestling champion, and he has a locker with your name on it."
+},
+{
+"id": "b016",
+"r": "coach",
+"e": "happy",
+"t": "Same time tomorrow, tiny."
+},
+{
+"id": "n017",
+"r": "narrator",
+"e": "sad",
+"t": "Day thirty. You still can't open the jar."
+},
+{
+"id": "n018",
+"r": "narrator",
+"e": "determined",
+"t": "Rain. Fever. Christmas. One push-up more than yesterday, every single night."
+},
+{
+"id": "n019",
+"r": "narrator",
+"e": "determined",
+"t": "Then comes day seventy. Seventy days of one percent, and you are twice as strong."
+},
+{
+"id": "n020",
+"r": "narrator",
+"e": "warm",
+"t": "That's the part nobody tells you. For months it looks like a flat line. Then it doubles. And it never stops doubling."
+},
+{
+"id": "n021",
+"r": "narrator",
+"e": "warm",
+"t": "Day one hundred and forty. Four times stronger. You pick up the jar."
+},
+{
+"id": "b022",
+"r": "gramps",
+"e": "happy",
+"t": "Careful, champ."
+},
+{
+"id": "n023",
+"r": "narrator",
+"e": "warm",
+"t": "Day two hundred. Brock closes the locker on you, right on time. You push it open. The door comes with you."
+},
+{
+"id": "b024",
+"r": "you",
+"e": "calm",
+"t": "I think this is yours."
+},
+{
+"id": "n025",
+"r": "narrator",
+"e": "determined",
+"t": "Day three hundred and sixty-five. Thirty-eight times stronger. Your ball rolls under the car, so you move the car.",
+"gap": 14
+},
+{
+"id": "n026",
+"r": "narrator",
+"e": "sad",
+"t": "But here is the other thing nobody tells you. Strong doesn't switch off."
+},
+{
+"id": "n027",
+"r": "narrator",
+"e": "sad",
+"t": "You crush a door handle. Then a phone. Then the last cup your grandma ever bought."
+},
+{
+"id": "n028",
+"r": "narrator",
+"e": "sad",
+"t": "Your mom opens her arms. You step back."
+},
+{
+"id": "b029",
+"r": "mom",
+"e": "sad",
+"t": "Did I do something wrong?"
+},
+{
+"id": "n030",
+"r": "narrator",
+"e": "sad",
+"t": "She didn't. You just don't trust your arms anymore. So you stop hugging people. All of them."
+},
+{
+"id": "n031",
+"r": "narrator",
+"e": "calm",
+"t": "Day five hundred. One hundred and forty-five times stronger. Your grandpa watches you eat dinner alone."
+},
+{
+"id": "b032",
+"r": "gramps",
+"e": "sad",
+"t": "All that strong, champ. What's it for?"
+},
+{
+"id": "n033",
+"r": "narrator",
+"e": "sad",
+"t": "You don't have an answer.",
+"gap": 16
+},
+{
+"id": "n034",
+"r": "narrator",
+"e": "urgent",
+"t": "Day seven hundred and twenty-nine. The answer is a school bus."
+},
+{
+"id": "n035",
+"r": "narrator",
+"e": "urgent",
+"t": "The bridge cable snaps at eight in the morning. The road tilts. Forty-one kids go over the edge. And you catch the cable."
+},
+{
+"id": "n036",
+"r": "narrator",
+"e": "urgent",
+"t": "The street cracks under your shoes. Your hands burn. You do not let go."
+},
+{
+"id": "n037",
+"r": "narrator",
+"e": "determined",
+"t": "Then somebody grabs the cable behind you. It's Brock."
+},
+{
+"id": "n038",
+"r": "narrator",
+"e": "warm",
+"t": "He can't hold one percent of it. He pulls anyway."
+},
+{
+"id": "b039",
+"r": "coach",
+"e": "urgent",
+"t": "Go! I'm right behind you!"
+},
+{
+"id": "n040",
+"r": "narrator",
+"e": "determined",
+"t": "One step back. Then one more. That's all it ever was."
+},
+{
+"id": "n041",
+"r": "narrator",
+"e": "happy",
+"t": "Forty-one kids climb out. The whole city is screaming your name."
+},
+{
+"id": "n042",
+"r": "narrator",
+"e": "sad",
+"t": "You are looking at your phone. Eleven missed calls. All from the hospital.",
+"gap": 18
+},
+{
+"id": "n043",
+"r": "narrator",
+"e": "sad",
+"t": "He looks so small in that bed."
+},
+{
+"id": "b044",
+"r": "gramps",
+"e": "warm",
+"t": "Heard you caught a bus."
+},
+{
+"id": "n045",
+"r": "narrator",
+"e": "sad",
+"t": "It's eleven forty at night. Day seven hundred and thirty. And you haven't done today's push-ups."
+},
+{
+"id": "b046",
+"r": "gramps",
+"e": "sad",
+"t": "Go on, champ. You'll lose it all."
+},
+{
+"id": "n047",
+"r": "narrator",
+"e": "sad",
+"t": "It would take one minute. But he is holding your hand. And you both know that if you let go, he won't be here when you get back up."
+},
+{
+"id": "n048",
+"r": "narrator",
+"e": "calm",
+"t": "It's eleven fifty-eight.",
+"gap": 12
+},
+{
+"id": "n049",
+"r": "narrator",
+"e": "calm",
+"t": "Now it's eleven fifty-nine.",
+"gap": 16
+},
+{
+"id": "n050",
+"r": "narrator",
+"e": "warm",
+"t": "You stay.",
+"gap": 22
+},
+{
+"id": "n051",
+"r": "narrator",
+"e": "sad",
+"t": "Midnight. And two years of strength leave your arms like water."
+},
+{
+"id": "n052",
+"r": "narrator",
+"e": "warm",
+"t": "So for the first time in a year, you hug somebody as hard as you want."
+},
+{
+"id": "b053",
+"r": "gramps",
+"e": "warm",
+"t": "That's what it's for.",
+"gap": 34
+},
+{
+"id": "n054",
+"r": "narrator",
+"e": "calm",
+"t": "The next morning there is a jar on the kitchen table. You pull until your ears turn red. Nothing."
+},
+{
+"id": "n055",
+"r": "narrator",
+"e": "warm",
+"t": "Your mom puts her hands on top of yours."
+},
+{
+"id": "n056",
+"r": "narrator",
+"e": "warm",
+"t": "Then you get down on the floor. One push-up.",
+"gap": 10
+},
+{
+"id": "n057",
+"r": "narrator",
+"e": "calm",
+"t": "Day one.",
+"gap": 40
+}
+]

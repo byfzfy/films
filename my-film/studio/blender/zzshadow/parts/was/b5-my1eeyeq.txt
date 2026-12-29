@@ -1,0 +1,117 @@
+"""YOU LOST YOUR 100-DAY STREAK. NOW WHAT?   40 scenes on the song. Read src/films/auto12242/PLAN.md first; places, things, effects and extra fields: top of world.py.
+RULES FOR ANIMATORS: times (at), keys, CAST, poses, helpers and the shared cameras (LAMPCAM) stay. Inside a scene everything may become better: acting, camera, effects. Seconds in a scene count from its own start.
+He always runs to the right. Foot landings: run(T, X) puts one landing of a running person exactly on second T at place X, the others follow every half beat."""
+import math
+from cinema import hold, push, pull, travel, track, orbit, crane, rack
+from mathutils import Matrix
+from storykit import PO
+from stick_beats import *
+from stick_beats import _lines
+import stick_acts as A, stick_motion as SMO
+HILLSLOPE = .36
+def HILL(x, y): return HILLSLOPE * x + .03 * math.sin(x * .9) if isinstance(x, (int, float)) else HILLSLOPE * x + .03 * __import__("numpy").sin(x * .9)
+GROUND = {"hill": HILL}
+def up(x, y, z=0.): return (x, y, HILL(x, y) + z)      # a point over the hill road, for cameras and effects
+FINISH = "round"
+CAST = dict(Y=dict(trait="You", name="YOU", col="#ffae1c", face=True), P=dict(trait="You", name="DAY 1", col="#ffe9b8", face=True), S=dict(trait="Shadow", name="DOUBT", col="#2a2148", markc="#1d1733", face=True, size=1.35),
+            F1=dict(trait="Crowd", name="FRIEND", col="#5fb7e0", mark="cap", markc="#22406a", face=True), F2=dict(trait="Crowd", name="FRIEND", col="#e8685a", mark="headband", markc="#fff2d8", face=True), F3=dict(trait="Crowd", name="FRIEND", col="#6ecf86", mark="headphones", markc="#23303c", face=True))
+TR = Matrix.Translation; RZ = lambda a: Matrix.Rotation(a, 4, "Z"); RY = lambda a: Matrix.Rotation(a, 4, "Y")
+GRIP = TR((.03, 0, -.235))                                # shoes hang from the fingers: ("Y", "hangR", GRIP)
+PHONE = TR((0, 0, .10)) @ RZ(-1.05) @ RY(.25)                                     # the phone in both hands, screen to his eyes
+PI = math.pi; B = 60 / 119.8                                        # one beat
+sym, two, P_, Q = A.sym, A.two, A.P, A.Q
+A.LOW.add("sleeping")
+def poses():
+    PO.update(
+        overbin=P_(lean=.10, nod=.34, curl=.5, hands=two((.10, .19, .80), (.55, -.05, 1.12)), feet=A.APART),
+        lowhead=P_(hip=(-.02, 0, .90), lean=.16, curl=1.1, nod=.55, hands=two((.08, .19, .80), (.10, -.21, .80))),
+        tall=P_(lean=-.06, curl=-.6, nod=-.04, hands=two((.02, .23, .81), (.05, -.23, .81)), feet=A.APART),
+        sitphone=Q("sit", lean=.14, curl=.7, nod=.30, hands=sym(.42, .045, .88)),
+        sitreach=Q("sit", lean=.10, tw=-.35, yaw=-.5, hands=two((.28, .14, .68), (.38, -.50, .76))),
+        sitshoes=Q("sit", lean=.62, curl=.6, nod=.20, hands=two((.28, .16, .66), (.52, -.10, .22))),
+        tie=Q("sit", lean=.92, curl=.8, nod=.16, hands=two((.44, .17, .30), (.44, .04, .30))),
+        tietight=Q("sit", lean=.74, curl=.5, nod=.24, hands=two((.40, .30, .50), (.40, -.07, .50))),
+        setlow=P_(hip=(-.16, 0, .64), lean=.98, curl=.2, nod=-.62, hands=two((.46, .18, .10), (-.30, -.26, .74)), feet=two((.24, .10, 0), (-.46, -.10, .02)), toe=(0, .85)),
+        whisper=P_(hip=(-.10, 0, .66), lean=.92, curl=.5, nod=-.20, hands=two((.62, .24, .74), (.30, -.24, .52)), feet=A.STEP),
+        offerpad=P_(lean=.24, curl=.4, nod=.05, hands=two((.06, .22, .82), (.46, -.08, .80)), feet=A.STEP),
+        gamepad=Q("sit", lean=.16, curl=.5, nod=.02, hands=sym(.34, .07, .80)),
+        sleeping=P_(hip=(0, 0, .14), lean=-1.48, curl=.1, yaw=.35, feet=sym(.80, .09, .02), hands=sym(.02, .17, .12), el=[(0, 1, .1)] * 2),
+        stretch=P_(hip=(-.20, 0, .72), lean=.86, curl=.3, nod=.10, hands=sym(.40, .10, .30), feet=two((.46, .10, .0), (-.16, -.11, 0)), toe=(-.35, 0)))
+def run(T, X, y=-1.2, who="Y", gait="sprint", v=None, nm="run", back=1.4, after=3.6):
+    """keys of a person who runs through the picture to the right and lands on X at second T. sprint: a landing every half beat (4.96 m/s). gait="run", v=2.6: the slower running of the first days. Give the scene gait={"Y": gait}"""
+    lo, hi, st = (1.242, 2.05, .216) if gait == "sprint" else (.842, 1.447, .335); L = lo if v is None else min(hi, max(lo, v * st)); v = v or L / (B / 2); D = max(3, math.ceil(v * (back + after) / L)) * L; K = [(-back, nm, 0., y, 0), (-back, nm, D, y, 0, D / v + .32)]
+    a = SMO.Actor(K, lambda t: 1., gait, tempo=1.08); C = [(c[1], c[0][0]) for f in (0, 1) for c in a.contacts(1, f)[1:] if c[1] > -back + .35]; t, x = min(C, key=lambda c: abs(c[0] - T)); return [(-back + T - t - .02, nm, X - x, y, 0), (-back + T - t, nm, X - x + D, y, 0, D / v + .32)]
+def rain(who="Y", n=230, **k): return dict(k="storm", n=n, who=who, **k)
+# the picture of Day 1 that comes back at the end: exactly this camera, twice
+LAMPCAM = ((-2.4, -4.6, .55), (-.37, -.05, 1.20), 28)
+FALL = (-.95, 0, 0)                                     # where he lies on Day 1, and where his past self lies later
+RUG = (0, 0, -55); SHOES = (.72, -.45, 0, -35); NUM = (.30, 1.05, 3.02)  # the opening place: him, his worn shoes, the number
+AT = {k: beat(n) for k, n in dict(open=0, smile=4, zero=6, d1run=8, d1far=12, d20bed=16, d20foot=19, d50offer=21, d50out=24, d80rain=26, d80fog=27, d80wind=28, d80rest=29, d100=30, asleep=35, phone0=38, cold=40, whisper=44, tobin=46, bin=48, piece=50, grip=51, breath=52, laces=54, drop1=56, start=58, drop=60, ground=64, puddle=66, side=67, orbit=68, shoulder=72, climb=76, stride=77, climb2=79, lamp=80, past=82, day1=84, ridge=88, land=94).items()}
+LENGTH = ending(48.0)
+WANT = dict(s1=.05, s2=22.25, s3=42.30, s4=44.72); HEAD = WANT["s1"]; GAP = {}; _e = None
+for _i, _d, _w in _lines(): GAP.update({_i: round(WANT[_i] - _e, 4)} if _e is not None else {}); _e = WANT[_i] + _d
+def sh(at, key, set_, cam, act, **k): return dict(at=at[key] if isinstance(at, dict) else at, key=key, set=set_, cam=cam, act=act, **k)   # at: always the table AT, the beat of the scene stands there
+CAM80 = dict(off=(.7, -3.9, -.10), h=1.30, lens=32, lag=.06, lead=.1); DAY80 = dict(n=80, at=(.15, 1.6, 2.55), size=.55, follow="Y", still=1)   # the three mornings of Day 80 share one framing
+def Y(*k): return dict(Y=list(k))
+KNEEL = (-1, "knees", *RUG); WORN = dict(Y="worn"); NEW = dict(Y="new"); SPR = dict(Y="sprint"); LIT = dict(Y=1.); GO = dict(eyelight=LIT, shine=LIT, wear=WORN, gait=SPR)
+H = lambda key, s: round(s - AT[key], 3)                # a second of the song -> second of the scene
+SHOTS = [
+    # ---------------------------------------------------------------- 1 the loss
+    sh(AT, "open", "room", push((.35, -5.0, 1.15), (0, .3, 1.72), 34, "something golden breaks and we are pulled into it", by=.16), dict(Y=[(-.45, "giveup", *RUG), (.56, "knees", *RUG, .3)], S=[(-1, "stare", -1.02, 1.75, -65)]),
+          count=dict(at=NUM, size=.80, burst=-.07, zero=round(beat(3), 3)), hold={"wpair": [(0, SHOES)]}, hit=[round(beat(1), 3), round(beat(3), 3)], hitk=1., smile=dict(S=0.), fx=[dict(k="dust", t=round(beat(1), 3), at=(0, 0, 0), size=.8), dict(k="motes", n=50), dict(k="sparks", t=round(beat(3), 3), at=(0, .9, 3.0), n=30, size=1.5, col="#ff5a3c")], blur=.5),
+    sh(AT, "smile", "room", push((-.62, -1.9, 1.62), (-.82, 1.6, 2.02), 44, "the thing behind him enjoys it, slowly", by=.18), dict(S=[(-1, "stare", -1.02, 1.75, -78)], Y=[KNEEL]),
+          smile=dict(S=[(0, 0), (.25, 0), (.85, 1)]), count=dict(at=NUM, size=.80, zero=-9, dim=.8), hold={"wpair": [(0, SHOES)]}, eyes=dict(S=[(0, "camera")]), focus="S", fstop=2.0, fx=[dict(k="motes", n=40), dict(k="halo", at=("S", "head"), r=1.3, dz=0, dur=.1, col="#6a35ff", a=.35, t=-1)]),
+    sh(AT, "zero", "room", push((.95, -2.5, .42), (0, .25, 1.30), 28, "from the floor the red zero stands over him like a verdict", by=.12), dict(Y=[(-1, "knees", *RUG), (.35, "headdown", *RUG, .6)], S=[(-1, "stare", -1.02, 1.75, -65)]),
+          smile=dict(S=1.), count=dict(at=NUM, size=.80, zero=-9), hold={"wpair": [(0, (.55, -.75, 0, -35))], "piece": [(0, (-.25, -.3, 1.9)), (.35, (.72, -1.95, .55), .62, .10, .5)]}, fx=[dict(k="motes", n=40)], blur=.5),
+    # ---------------------------------------------------------------- 2 the hundred days
+    sh(AT, "d1run", "hill", track("Y", "we go along with him and feel every step get heavier", off=(1.5, -4.2, .05), h=1.0, lens=33, lead=.2), Y((-.6, "tired", -4.3, 0, 0), (-.5, "tired", *FALL, 1.74), (H("d1run", 5.69) - .48, "trip", *FALL)),
+          gait=dict(Y="run"), wear=NEW, hit=[H("d1run", 5.69)], hitk=.8, day=dict(n=1, at=(-1.7, 1.75, HILL(-1.7, 0) + 2.75), size=.55, t=.0), fx=[dict(k="sweat", who="Y", t=.1, dur=1.4), dict(k="breath", who="Y", t=0, dur=1.6), dict(k="splash", t=H("d1run", 5.69), at=up(-.2, 0), size=.6)]),
+    sh(AT, "d1far", "hill", push(*LAMPCAM, "he is on the ground, and the hill has only begun", to=((-5.4, -9.4, 1.5), (.6, 1.8, 3.4), 24), t=(.20, 1.)), Y((-1.2, "trip", *FALL), (.10, "stir", *FALL)), wear=NEW, fx=[dict(k="breath", who="Y", t=.2, dur=2)]),
+    sh(AT, "d20bed", "room", push((-.75, -2.0, 1.15), (1.45, .95, .72), 34, "the bed is warm, and his hand has to choose", by=.12), Y((-1, "sit", 1.80, .72, 180), (.05, "sitreach", 1.80, .72, 180, .3), (.85, "sitshoes", 1.80, .72, 180, .32)),
+          look="roomrain", cal=19, ring=[(0, .62)], hold={"pair": [(0, (1.26, .84, 0, 200)), (1.18, ("Y", "hangR", GRIP), .12)]}, day=dict(n=20, at=(.35, 2.35, 3.02), size=.55, t=0.)),
+    sh(AT, "d20foot", "road", push((-7.45, -2.75, .26), (-8.15, -1.2, .30), 34, "the shoe from the bedroom lands in the rain", by=.10), Y(*run(.5, -8.1, gait="run", v=3.2)), gait=dict(Y="run"), wear=NEW, hit=[.5], hitk=.5, blur=.6, fx=[rain(n=180), dict(k="splash", t=.5, at=(-8.0, -1.2, 0), size=.85, lean=(.2, -.7))]),
+    sh(AT, "d50offer", "den", push((.05, -3.7, 1.35), (.02, .4, 1.22), 34, "the warm side of the room comes closer, that is the danger", by=.12), dict(Y=[(-1, "stand", .70, -.10, 215), (.85, "nodquiet", .70, -.10, 215)], S=[(-1, "offerpad", -.86, -.05, 0)], F1=[(-1, "gamepad", -.95, 1.72, -90)], F2=[(-1, "gamepad", 0, 1.76, -90)], F3=[(-1, "gamepad", .95, 1.72, -90)]),
+          smile=dict(S=.7), phone=[(0, "call")], eyes=dict(Y=[(0, "F2"), (.4, "S")]), size={"pad": 1.7}, hold={"pad": [(0, ("S", "hangR", TR((.10, -.02, .07)) @ Matrix.Rotation(1.0, 4, "X") @ RZ(PI / 2)))], "pad1": [(0, ("F1", "both"))], "pad2": [(0, ("F2", "both"))], "pad3": [(0, ("F3", "both"))], "sphone": [(0, ("Y", "hangL", RZ(-1.0)))]}, day=dict(n=50, at=(0, 2.35, 3.05), size=.55, t=0.)),
+    sh(AT, "d50out", "den", push((-.25, -2.7, 1.45), (1.30, 1.2, 1.12), 34, "we stay in the warm room and see him choose the cold", by=.10), dict(Y=[(-.4, "stand", .95, .10, 55), (-.3, "stand", 2.18, 2.10, 65, 1.5)], F1=[(-1, "gamepad", -.95, 1.72, -90)], F2=[(-1, "gamepad", 0, 1.76, -90)], F3=[(-1, "gamepad", .95, 1.72, -90)]),
+          hold={"pad": [(0, (.30, .52, .47, 20))], "pad1": [(0, ("F1", "both"))], "pad2": [(0, ("F2", "both"))], "pad3": [(0, ("F3", "both"))], "pair": [(0, ("Y", "hangR", GRIP))]}, eyes=dict(F2=[(0, "Y")])),
+    sh(AT, "d80rain", "road", track("Y", "the same picture on another morning: only the weather changes", **CAM80), Y(*run(.25, -8.2, gait="run", v=4.1)), look="roadrain", gait=dict(Y="run"), wear=WORN, day=DAY80, fx=[rain(n=200), dict(k="splash", t=.25, at=(-8.1, -1.2, 0), size=.6)]),
+    sh(AT, "d80fog", "road", track("Y", "the same picture on another morning: only the weather changes", **CAM80), Y(*run(.25, -4.6, gait="run", v=4.1)), look="roadfog", gait=dict(Y="run"), wear=WORN, day=DAY80, fx=[dict(k="breath", who="Y", t=0)]),
+    sh(AT, "d80wind", "road", track("Y", "the same picture on another morning: only the weather changes", **CAM80), Y(*run(.25, 4.2, gait="run", v=4.1)), look="roadwind", gait=dict(Y="run"), wear=WORN, day=DAY80, fx=[dict(k="leaves", n=46)]),
+    sh(AT, "d80rest", "road", push((1.1, -4.1, .75), (0, -1.2, .82), 40, "he also stops: rest belongs to it", by=.06), Y((-1, "stretch", -.1, -1.1, 0)), look="roadwind", wear=WORN, day=dict(n=80, at=(0, .5, 2.4), size=.55, still=1), fx=[dict(k="leaves", n=26)]),
+    sh(AT, "d100", "summit", crane((.75, -5.4, .75), (0, .2, 1.25), ((-.85, -4.6, 1.95), (0, 1.0, 1.75)), 30, "he stops, and the whole city opens behind him"), Y((-.5, "stand", 0, -3.0, 90), (-.45, "stand", 0, 0, 90, 1.5), (1.15, "breathe", 0, 0, 90, .4)),
+          gait=dict(Y="run"), wear=WORN, shine=dict(Y=[(0, .1), (1.6, .8)]), day=dict(n=[(0, 99), (round(2 * B, 3), 100)], at=(0, 3.2, 3.55), size=.72), fx=[dict(k="breath", who="Y", t=1.2), dict(k="motes", n=60)]),
+    # ---------------------------------------------------------------- 3 the missed morning
+    sh(AT, "asleep", "room", push((.05, -1.0, 1.30), (1.78, 1.45, .66), 28, "the clock shouts and only the light moves", by=.10), Y((-3, "sleeping", 2.28, 1.25, -90)), z=dict(Y=.44), look="roommorn", quilt=1, noblob=1, ring=[(0, 1.52)], patch=[(0, 0), (1.5, 1)], hold={"wpair": [(0, (1.10, .55, 0, 200))]}),
+    sh(AT, "phone0", "room", push((1.46, -.66, 1.32), (1.44, .70, 1.12), 44, "close beside his cheek we read it with him", by=.15), Y((-1, "sitphone", 1.80, .72, 180)), look="roomcold", phone=[(0, "100"), (round(B, 3), "0")], hold={"sphone": [(0, ("Y", "both", PHONE))]}, fstop=2.2, focus=(1.36, .68, 1.06), hit=[round(B, 3)], hitk=.3),
+    sh(AT, "cold", "room", pull((.25, -3.6, 1.15), (0, .3, 1.40), 34, "the colder it gets, the smaller he is", by=.24), dict(Y=[(-1, "knees", *RUG), (.35, "headdown", *RUG, 1.2)], S=[(-1, "stare", -1.02, 1.55, -65)]), look=("roomdark", "roomcold", 0, .8), grey=dict(Y=[(0, 0), (1.2, .55)]),
+          scale=dict(S=[(0, 1), (.50, 1), (.62, 1.09), (1.17, 1.09), (1.29, 1.18), (1.50, 1.18), (1.62, 1.27), (1.82, 1.27), (1.94, 1.36)]), smile=dict(S=1.), count=dict(at=NUM, size=.80, zero=-9, dim=.7), hold={"wpair": [(0, SHOES)]}, hit=[H("cold", t) for t in (20.59, 21.26, 21.59, 21.91)], hitk=.35, fx=[dict(k="motes", n=40, col="#c8d4ff")]),
+    sh(AT, "whisper", "room", push((.35, -2.6, 1.10), (-.12, .1, 1.18), 40, "it comes close to his ear, so do we", by=.15), dict(Y=[(-1, "knees", *RUG)], S=[(-1, "whisper", -1.12, .42, -12)]), look="roomcold", grey=dict(Y=.5), smile=dict(S=.8), eyes=dict(S=[(0, "Y")]), hold={"wpair": [(0, (.58, -.40, 0, -35))]}, focus="Y", fx=[dict(k="motes", n=30, col="#c8d4ff")]),
+    sh(AT, "tobin", "room", push((-.75, -3.6, 1.00), (-.95, .2, .98), 36, "a short way, and we do not help him", by=.05), Y((-.35, "slump", .25, .10, 180), (-.25, "slump", -1.30, .28, 180, 1.2)), look="roomcold", grey=dict(Y=.45), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}),
+    sh(AT, "bin", "room", hold((-1.25, -3.0, 1.02), (-1.52, .28, 1.02), 40, "nothing moves: he has to decide this alone"), Y((-1.0, "slump", -1.30, .28, 180), (-.35, "overbin", -1.30, .28, 180, .8)), look="roomcold", grey=dict(Y=.45), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}, fx=[dict(k="motes", n=26, col="#c8d4ff")]),
+    # ---------------------------------------------------------------- 4 the decision
+    sh(AT, "piece", "room", push((-1.02, -1.30, .62), (-1.05, -.42, .25), 40, "one piece is left, and the hill is in it", by=.12), Y((-1, "overbin", -1.30, .28, 180)), look="roomcold", grey=dict(Y=.45), hold={"wpair": [(0, ("Y", "hangR", GRIP))], "piecelow": [(0, (-1.05, -.45, 0, 8))]}, focus=(-1.05, -.45, .22), fstop=2.2),
+    sh(AT, "grip", "room", push((-1.38, -.92, 1.16), (-1.83, .30, 1.02), 46, "the hand answers before he does", by=.10), Y((-1, "overbin", -1.30, .28, 180)), look=("roomcold", "roomgold", .1, .9), grey=dict(Y=[(.1, .45), (.5, 0)]), shine=dict(Y=[(.1, .1), (.5, .8)]), fingers=dict(Y=("R", [(.05, .30), (.42, 1)])), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}, focus=(-1.83, .30, 1.02), fstop=2.4),
+    sh(AT, "breath", "room", push((-1.62, -2.7, 1.42), (-1.32, .28, 1.52), 46, "slowly to the lowered head, until it comes up", by=.30), Y((-1, "lowhead", -1.30, .28, -105), (.25, "tall", -1.30, .28, -105, .75)), look="roomgold", gold=[(.1, 0), (.9, 1)], eyelight=dict(Y=[(.35, 0), (.95, 1)]), shine=dict(Y=[(.1, 0), (1., .7)]), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}, focus="Y", fx=[dict(k="motes", n=90)]),
+    sh(AT, "laces", "room", rack((1.02, -1.02, .30), (1.24, .62, .56), 28, "first the laces, then who is afraid of them", 1.75, 3.2, .56, .22), dict(Y=[(-1, "tie", 1.80, .72, 180), (.28, "tietight", 1.80, .72, 180, .24)], S=[(-1, "stare", .62, 1.95, -65), (.55, "backoff", .50, 2.12, -65, .3)]),
+          look="roomgold", gold=1., wear=WORN, eyelight=LIT, shine=dict(Y=.6), smile=dict(S=[(0, .8), (.45, .8), (.62, 0)]), fstop=1.8, hit=[round(B, 3)], hitk=.25, fx=[dict(k="lace", who="Y", foot="L", size=1.5,keys=[(.15, 0), (round(B, 3), 1)]), dict(k="motes", n=70)]),
+    sh(AT, "drop1", "road", push((.30, -3.55, .22), (.05, -1.9, .30), 38, "everything becomes as small and quiet as one drop", by=.12), Y((-2, "tall", -.75, -1.1, 0)), wear=WORN, eyelight=LIT, focus=(.05, -2.1, .1), fstop=2.2, fx=[dict(k="bead", at=(.05, -2.1, 0), high=1.1, land=round(B, 3), fall=.5), rain(n=90, slow=[(0, 9, .25)])]),
+    sh(AT, "start", "road", push((2.5, -2.9, .62), (-.55, -1.15, .78), 40, "eye to eye with somebody who has decided", by=.16), dict(Y=[(-1.5, "tall", -.85, -1.2, 0), (-.15, "setlow", -.85, -1.2, 0, .6)], S=[(-1, "scared", -2.35, -.75, 0)]), wear=WORN, eyelight=LIT, shine=dict(Y=[(0, .3), (1, .8)]), eyes=dict(Y=[(0, "camera")]), smile=dict(S=0.), slow=slowinto(AT["start"], bestdrop(), before=.6, k=.35), focus="Y", fx=[rain(n=200, slow=slowinto(AT["start"], bestdrop(), before=.6, k=.35))]),
+    # ---------------------------------------------------------------- 5 the drop and the run
+    sh(AT, "drop", "road", travel([(0, (1.25, -2.45, .24), (.05, -1.2, .42), 24), (.14, (3.3, -2.8, .42), (1.1, -1.2, .75), 24), (1, (13.6, -3.0, .85), (9.9, -1.2, 1.0), 28)], "the blow throws the camera back and he comes after it"), dict(Y=run(.0, .05), S=[(-1, "scared", -2.35, -.75, 0), (.05, "recoil", -2.6, -.75, 0, .2), (.9, "slump", -2.6, -.75, 0, .5)]), smile=dict(S=0.), **GO, hit=[0.0], hitk=1.5, blur=.7,
+          fx=[dict(k="splash", t=0, at=(.1, -1.2, 0), size=1.7, n=80, dur=.9), dict(k="wave", t=0, at=(.1, -1.2, 0), size=2.6, dur=.9), dict(k="wave", t=.12, at=(.1, -1.2, 0), size=1.7, dur=.8), dict(k="lift", t=.05, at=(.1, -1.2, 0), size=1.6, n=70), dict(k="sparks", t=0, at=(.1, -1.2, .05), n=50, size=1.8, col="#ffc23a"), rain(), dict(k="trail", who="Y", t=.1)]),
+    sh(AT, "ground", "road", track("Y", "down at the road every step is an earthquake", off=(1.9, -1.9, -.88), h=1.05, lens=24, lag=.10), Y(*run(0., -9.0)), **GO, blur=.6, fx=[rain(), dict(k="trail", who="Y", t=0), *[dict(k="splash", t=round(B / 2 * i, 3), at=(-9.0 + 1.242 * i, -1.2, 0), size=.65, seed=i) for i in range(4)]]),
+    sh(AT, "puddle", "road", hold((5.05, -2.7, .22), (4.25, -1.25, .30), 34, "the picture of Day 20 again, with another man in the shoes"), Y(*run(0., 4.25)), **GO, slow=[(.08, .42, .35)], hit=[0.0], hitk=.6, blur=.6, fx=[rain(n=160), dict(k="splash", t=0, at=(4.3, -1.25, 0), size=1.15, n=70, lean=(.2, -.7), col="#ffd98a", crown="#ffb63a"), dict(k="ring", t=0, at=(4.3, -1.25, 0), size=1.2, flat=1, dur=.5, col="#ffce62")]),
+    sh(AT, "side", "road", track("Y", "far enough to see how easily he flies", off=(.2, -5.6, -.35), h=1.15, lens=36, lag=.12), Y(*run(0., 6.0)), **GO, fx=[rain(), dict(k="trail", who="Y", t=0)]),
+    sh(AT, "orbit", "road", orbit("Y", "we go around him because nothing can stop him now", -58, 48, r=3.5, h=1.08, z=(-.55, .15), lens=28), Y(*run(0., -11.0)), **GO, slow=[(round(2 * B - .30, 3), round(2 * B, 3), .4)], blur=.4, fx=[rain(slow=[(round(2 * B - .30, 3), round(2 * B, 3), .4)]), dict(k="trail", who="Y", t=0), *[dict(k="splash", t=round(B * i, 3), at=(-11 + 2.484 * i, -1.2, 0), size=.6, seed=i) for i in range(2)]]),
+    sh(AT, "shoulder", "road", track("Y", "over his shoulder the old enemy appears: the hill", off=(-2.7, -.95, .55), h=1.35, lens=30, lead=.9), Y(*run(0., 12.0)), **GO, fx=[rain(n=180), dict(k="trail", who="Y", t=0, a=.35)]),
+    sh(AT, "climb", "hill", track("Y", "the hill that broke him, from below and close", off=(2.2, -2.9, .15), h=1.05, lens=28, lag=.12), Y(*run(0., -17.0, y=0)), **GO, blur=.4, fx=[dict(k="trail", who="Y", t=0), dict(k="breath", who="Y", t=0)]),
+    sh(AT, "stride", "hill", track("Y", "one planted foot on the steep road", off=(.35, -1.75, .05), h=.28, lens=34, lag=.04), Y(*run(round(B, 3), -10.2, y=0)), **GO, blur=.6, hit=[round(B, 3)], hitk=.4, fx=[dict(k="splash", t=round(B, 3), at=up(-10.2, 0), size=.6), dict(k="wave", t=round(B, 3), at=up(-10.2, 0), size=.55, dur=.4, slope=HILLSLOPE)]),
+    sh(AT, "climb2", "hill", track("Y", "from behind we see the lamp come nearer", off=(-3.1, -1.1, .25), h=1.2, lens=30, lead=.7), Y(*run(0., -7.5, y=0)), **GO, fx=[dict(k="trail", who="Y", t=0, a=.4)]),
+    # ---------------------------------------------------------------- 6 what was not lost
+    sh(AT, "lamp", "hill", hold(*LAMPCAM, "exactly the picture of Day 1: we have been here"), dict(P=[(-3, "stir@.01+.2", *FALL)], Y=run(round(2 * B, 3), .25, y=.68)), **{**GO, "wear": dict(Y="worn", P="new")}, ghost=dict(P=[(0, 0), (.4, .62)]), fx=[dict(k="trail", who="Y", t=.4, a=.4)]),
+    sh(AT, "past", "hill", push((2.35, -3.7, 1.25), (-.10, .3, .78), 32, "for one breath both of them are here", by=.10), dict(P=[(-.35, "stir", *FALL)], Y=run(.0, .15, y=.68, nm="run")), **{**GO, "wear": dict(Y="worn", P="new")}, ghost=dict(P=.62), eyes=dict(P=[(.1, "Y")]), slow=[(0, .85, .22)], fx=[dict(k="trail", who="Y", t=0, a=.4), dict(k="motes", n=60)]),
+    sh(AT, "day1", "hill", track("Y", "the number is small again, he is not", off=(1.6, -4.7, -.25), h=1.45, lens=32, lead=.1, lag=.06), Y(*run(0., 3.6, y=.1)), **GO, look=("hilldark", "hillgold", 0, 2.), day=dict(n=1, at=(.1, 1.35, 2.75), size=.80, follow="Y", t=round(B, 3)), fx=[dict(k="trail", who="Y", t=0, a=.4), dict(k="motes", n=50)]),
+    sh(AT, "ridge", "hill", track("Y", "low and in front of him, the light is on his side now", off=(2.6, -3.2, .20), h=1.10, lens=28, lag=.12), Y(*run(H("ridge", 45.74), 20.0, y=0)), **GO, look="hillgold", hit=[H("ridge", 45.74)], hitk=.7, blur=.3, fx=[dict(k="trail", who="Y", t=0), dict(k="wave", t=H("ridge", 45.74), at=up(20.0, 0), size=1.4, dur=.6, slope=HILLSLOPE), dict(k="sparks", t=H("ridge", 45.74), at=up(20.0, 0, .05), n=30, size=1.2), dict(k="motes", n=60)]),
+    sh(AT, "land", "hill", push((26.75, -1.75, HILL(26.75, 0) + .30), (25.5, 0, HILL(25.5, 0) + .42), 28, "the last step comes at us and breaks into the first picture", by=.10), Y(*run(round(B, 3), 25.6, y=0)), **GO, look="hillgold", slow=[(round(B - .26, 3), round(B, 3), .45)], hit=[round(B, 3)], hitk=1.3, blur=.5, fx=[dict(k="goldfly", t=round(B, 3), at=up(25.7, 0, .15), dur=.46, n=130, size=.75), dict(k="wave", t=round(B, 3), at=up(25.6, 0), size=1.5, dur=.6, slope=HILLSLOPE), dict(k="sparks", t=round(B, 3), at=up(25.6, 0, .05), n=40, size=1.3)]),
+]
+HUD = []

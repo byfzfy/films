@@ -1,0 +1,15 @@
+{
+ "title": "Classic body test, wide",
+ "series": "blocky",
+ "blender": "studio/blender/blockyclassicw/film.py",
+ "composition": "Blockyclassic-Wide",
+ "plate": "life/blockyclassicw.mp4",
+ "public": [],
+ "overlay": [
+  "src/films/blockyclassicw/BlockyClassicW.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/blockyclassicw",
+ "audio": "public/audio/blockyclassicw-mix.wav",
+ "wide": true
+}

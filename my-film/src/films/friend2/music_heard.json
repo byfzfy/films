@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "film": "friend2",
+ "heard": false,
+ "at": "2026-12-26T13:33:44.436Z",
+ "of": "friend2-mix.wav",
+ "mix": "362e81ad96f9",
+ "by": "Gemini (free login on this PC)",
+ "tries": 2,
+ "proof": {
+  "kind": "the spoken words",
+  "found": 0,
+  "of": 29,
+  "duration": [
+   29.79,
+   null
+  ]
+ },
+ "answer": "CANNOT_HEAR spawn C:\\Users\\gabri\\AppData\\Local\\agy\\bin\\agy.exe ENOENT",
+ "say": "Nobody has listened to this mix. Gemini could not prove that it hears it, so only the measured numbers count."
+}

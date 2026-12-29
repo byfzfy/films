@@ -1,0 +1,246 @@
+{
+ "film": "auto1228",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "fall",
+   "at_s": 0.0,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "fall",
+   "at_s": 0.05,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-000.ogg",
+   "shot": "fall",
+   "at_s": 0.9,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "fall",
+   "at_s": 0.9,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "fall",
+   "at_s": 1.71,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "climb",
+   "at_s": 3.91,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "climb",
+   "at_s": 4.36,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "climb",
+   "at_s": 4.81,
+   "db": -17
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "slip",
+   "at_s": 5.84,
+   "db": -19
+  },
+  {
+   "file": "rubberduck/rock-break-01.ogg",
+   "shot": "slip",
+   "at_s": 6.26,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-glass-medium-002.ogg",
+   "shot": "slip",
+   "at_s": 6.3,
+   "db": -17
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "slip",
+   "at_s": 6.4,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "slip",
+   "at_s": 7.2,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "slip",
+   "at_s": 7.22,
+   "db": -9
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "slip",
+   "at_s": 7.65,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "slip",
+   "at_s": 7.94,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "slip",
+   "at_s": 8.07,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "look",
+   "at_s": 10.1,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "look",
+   "at_s": 10.62,
+   "db": -17
+  },
+  {
+   "file": "pixabay/reverse-cymbal-riser.mp3",
+   "shot": "look",
+   "at_s": 11.15,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-001.ogg",
+   "shot": "look",
+   "at_s": 11.72,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "steps",
+   "at_s": 13.45,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "steps",
+   "at_s": 13.94,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "steps",
+   "at_s": 14.39,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-snow-003.ogg",
+   "shot": "steps",
+   "at_s": 14.84,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-snow-002.ogg",
+   "shot": "steps",
+   "at_s": 15.29,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-snow-004.ogg",
+   "shot": "steps",
+   "at_s": 16.15,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "top",
+   "at_s": 16.42,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-snow-000.ogg",
+   "shot": "top",
+   "at_s": 18.67,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/impact-glass-light-003.ogg",
+   "shot": "top",
+   "at_s": 18.67,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/step-snow-001.ogg",
+   "shot": "top",
+   "at_s": 19.53,
+   "db": -10
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "music": {
+  "id": "e0b9bc2c8655",
+  "name": "ETERNITY\u0424X+\u042f+7 - SUPER SLOWED - Zurvyy, pvlsxr",
+  "sync": "auto",
+  "from": 0,
+  "to": 118.677,
+  "parts": [
+   {
+    "at": 0.0,
+    "play": 55.824
+   },
+   {
+    "at": 5.4,
+    "play": 61.224,
+    "db": -2,
+    "hp": 190,
+    "on": 1
+   },
+   {
+    "at": 7.2,
+    "play": 84.622,
+    "db": -2,
+    "hp": 190
+   },
+   {
+    "at": 10.799,
+    "play": 88.222,
+    "on": 1
+   },
+   {
+    "at": 14.399,
+    "play": 50.425
+   }
+  ],
+  "volume": 70.0,
+  "under_voice_db": 12.5,
+  "action_db": 13.6,
+  "lowered_most_db": 12.7,
+  "offset_ms": 0.0,
+  "loops": true,
+  "note": "under_voice_db: how far the song lies under the voice while somebody speaks. action_db: how much louder it is in between."
+ },
+ "made_from": "4fd3258b1a15",
+ "loudness_lufs": -14.7,
+ "peak_db": -1.6,
+ "most_limiting_db": -2.8,
+ "rms_while_talking_db": {
+  "dialogue": -15.2,
+  "music": -30.3,
+  "ambience": -48.3,
+  "sfx": -40.5
+ },
+ "voice_over_everything_db": 14.6
+}

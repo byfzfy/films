@@ -1,0 +1,154 @@
+{
+ "by": "Local AI",
+ "prefix": "au",
+ "style": "tells a short, warm, restrained story to one friend, close to the microphone, never like a speech",
+ "seconds": 20.2,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "effort",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "He tried to break the wall.",
+    "The wall stayed still."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "payoff",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "He hit it again.",
+    "Harder.",
+    "He fell."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "Blue pulled back.",
+    "He pointed to the holds."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "dread",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "He climbed instead.",
+    "Up the side."
+   ]
+  },
+  {
+   "id": "s5",
+   "mood": "relief",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "He reached down.",
+    "To you."
+   ]
+  },
+  {
+   "id": "s6",
+   "mood": "relief",
+   "speaker": "Narrator",
+   "act": "narrator",
+   "lines": [
+    "He just reached for your hand."
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "s1",
+   "seconds": 4.4,
+   "picture": "Upright, close: Red's whole body leans forward, arms swinging, as he throws himself at the wall. Blue stands on the other side, shoulders hunched, head down, arms wrapped tight around himself.",
+   "lines": [
+    "s1"
+   ]
+  },
+  {
+   "key": "s2",
+   "seconds": 3.2,
+   "picture": "Red's fist hits the wall. He bounces back, hits the floor. Blue's hand slides down the wall, leaving a faint mark.",
+   "lines": [
+    "s2"
+   ]
+  },
+  {
+   "key": "s3",
+   "seconds": 3.7,
+   "picture": "Red sits on the floor, head down. Blue slowly uncovers his face and points to the holds on the side of the wall.",
+   "lines": [
+    "s3"
+   ]
+  },
+  {
+   "key": "s4",
+   "seconds": 3,
+   "picture": "Red stands. He turns to the side and starts climbing the holds. Blue watches, hands gripping the wall edge.",
+   "lines": [
+    "s4"
+   ]
+  },
+  {
+   "key": "s5",
+   "seconds": 2.7,
+   "picture": "Red stands on the top edge, looking down. He extends one arm straight out toward Blue.",
+   "lines": [
+    "s5"
+   ]
+  },
+  {
+   "key": "s6",
+   "seconds": 3.2,
+   "picture": "Blue's hand closes around Red's. Red pulls Blue up. They stand together.",
+   "lines": [
+    "s6"
+   ]
+  }
+ ],
+ "turn": {
+  "scene": "s4",
+  "planted_in": "s3",
+  "what": "Red stops trying to force the wall and uses the holds instead, choosing connection over force.",
+  "line": "s4"
+ },
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "The wall is too strong for force."
+  },
+  "goal": {
+   "ok": true,
+   "say": "Red wants to get to Blue."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "Red fails and falls."
+  },
+  "grows": {
+   "ok": true,
+   "say": "Force fails, climb works."
+  },
+  "picture": {
+   "ok": true,
+   "say": "The wall, Red, Blue, and the holds are clear."
+  },
+  "ending": {
+   "ok": true,
+   "say": "Red reaches Blue on top."
+  },
+  "cut": {
+   "ok": true,
+   "say": "No filler lines."
+  }
+ }
+}

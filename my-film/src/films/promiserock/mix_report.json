@@ -1,0 +1,228 @@
+{
+ "film": "promiserock",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "fall",
+   "at_s": 0.0,
+   "db": -19
+  },
+  {
+   "file": "kenney-impact/impact-mining-002.ogg",
+   "shot": "fall",
+   "at_s": 0.33,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "fall",
+   "at_s": 0.35,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "all",
+   "at_s": 2.68,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "all",
+   "at_s": 3.1,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "all",
+   "at_s": 3.55,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/impact-mining-003.ogg",
+   "shot": "say",
+   "at_s": 5.7,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-002.ogg",
+   "shot": "say",
+   "at_s": 5.71,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/rock-fall-02.ogg",
+   "shot": "mayor",
+   "at_s": 7.54,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/rock-fall-08.ogg",
+   "shot": "mayor",
+   "at_s": 8.01,
+   "db": -17
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "break",
+   "at_s": 9.84,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/rock-break-02.ogg",
+   "shot": "break",
+   "at_s": 10.07,
+   "db": -10
+  },
+  {
+   "file": "rubberduck/stones-02.ogg",
+   "shot": "break",
+   "at_s": 10.11,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "break",
+   "at_s": 11.08,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/rock-break-03.ogg",
+   "shot": "monday",
+   "at_s": 11.59,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/stones-01.ogg",
+   "shot": "monday",
+   "at_s": 11.89,
+   "db": -18
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "dad",
+   "at_s": 13.47,
+   "db": -19
+  },
+  {
+   "file": "kenney-impact/impact-wood-heavy-001.ogg",
+   "shot": "stuck",
+   "at_s": 17.62,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-wood-heavy-003.ogg",
+   "shot": "stuck",
+   "at_s": 17.99,
+   "db": -12
+  },
+  {
+   "file": "youtube/hand-claps-medium.mp3",
+   "shot": "comes",
+   "at_s": 18.5,
+   "db": -22
+  },
+  {
+   "file": "youtube/running-on-concrete.mp3",
+   "shot": "race",
+   "at_s": 19.77,
+   "db": -15
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "shot": "grandmas",
+   "at_s": 22.14,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-002.ogg",
+   "shot": "grandmas",
+   "at_s": 22.66,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "hammer",
+   "at_s": 27.56,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "hammer",
+   "at_s": 28.3,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "shot": "stops",
+   "at_s": 30.11,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/impact-mining-001.ogg",
+   "shot": "born",
+   "at_s": 31.71,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-003.ogg",
+   "shot": "born",
+   "at_s": 31.73,
+   "db": -8
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "carry",
+   "at_s": 36.28,
+   "db": -20
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "push",
+   "at_s": 37.33,
+   "db": -18
+  },
+  {
+   "file": "youtube/hand-claps-medium.mp3",
+   "shot": "last",
+   "at_s": 38.57,
+   "db": -21
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "help",
+   "at_s": 41.11,
+   "db": -20
+  },
+  {
+   "file": "kenney-impact/impact-mining-004.ogg",
+   "shot": "help",
+   "at_s": 41.37,
+   "db": -8
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "shot": "last",
+   "at_s": 38.5,
+   "db": -17
+  },
+  {
+   "file": "youtube/small-outdoor-gathering.mp3",
+   "shot": "comes",
+   "at_s": 18.47,
+   "db": -19
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "cba6a8aff083",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -0.9,
+ "rms_while_talking_db": {
+  "dialogue": -17.0,
+  "music": -178.1,
+  "ambience": -45.3,
+  "sfx": -40.2
+ },
+ "voice_over_everything_db": 22.0
+}

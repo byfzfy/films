@@ -1,0 +1,132 @@
+{
+ "prefix": "ec",
+ "style": "tells a short, warm, restrained story to one friend, close to the microphone, never like a speech",
+ "seconds": 19.8,
+ "segments": [
+  {
+   "id": "s1",
+   "mood": "deadpan",
+   "speaker": "Narrator",
+   "act": "Dry, from the very first moment, no run-up. A short stop after 'fall'.",
+   "lines": [
+    "Fourth fall.",
+    "Your friend quit after one."
+   ]
+  },
+  {
+   "id": "s2",
+   "mood": "effort",
+   "speaker": "Narrator",
+   "act": "Climbs with him, then 'but the ice wins' falls down, tired.",
+   "lines": [
+    "So you climb higher.",
+    "But the ice wins again."
+   ]
+  },
+  {
+   "id": "s3",
+   "mood": "discovery",
+   "speaker": "Narrator",
+   "act": "Nearly whispered, he sees it while he says it. Nothing after 'behind'.",
+   "lines": [
+    "Then you see what your falls left behind."
+   ]
+  },
+  {
+   "id": "s4",
+   "mood": "payoff",
+   "speaker": "Narrator",
+   "act": "Warm and calm, a real pause between the two sentences, weight on 'climbed'.",
+   "lines": [
+    "He counted your falls.",
+    "You climbed them."
+   ]
+  }
+ ],
+ "voice_note": "One narrator, second person, 31 words in 19.8 s. Nobody else speaks. The friend only laughs with his body.",
+ "voice_times": {
+  "note": "Wanted start of every line in seconds of the film, estimates until the voice is recorded. Set GAP, HEAD and TAIL by hand from them. s3 has to end by 12.4.",
+  "s1": 0.1,
+  "s2": 3.9,
+  "s3": 9.7,
+  "s4": 16.4
+ },
+ "song": {
+  "id": "e0b9bc2c8655",
+  "why": "It has a quiet build-up and then a drop right after near silence, which is exactly the moment when the falls turn out to be steps, and the last two videos with music did not use it."
+ },
+ "turn": {
+  "line": "s3",
+  "word": "behind",
+  "at": 12.6,
+  "note": "s3 ends just before the drop, half a breath of silence, then the drop at 12.60 s answers it with the picture of the staircase. Nobody speaks from 12.6 to 16.4."
+ },
+ "music_plan": [
+  {
+   "from": 0,
+   "to": 3.6,
+   "song": "calm",
+   "story": "Scene 1 FALL. You slide feet first down the ice, the boots break one piece out, you land in the snow in front of the friend on his crate. Counter FALLS 4. The lamp glows above."
+  },
+  {
+   "from": 3.6,
+   "to": 7.2,
+   "song": "build",
+   "story": "Scene 2 CLIMB. You get up, shake off the snow and go up on hands and boots, higher than the last marks. The friend leans back and watches."
+  },
+  {
+   "from": 7.2,
+   "to": 9,
+   "song": "build",
+   "story": "Scene 3 SLIP. Close: the hand is near the lamp, the boot loses its hold and breaks a piece out of the ice. Then you slide, big in the picture, past four pieces that are missing. Counter FALLS 5."
+  },
+  {
+   "from": 9,
+   "to": 12.6,
+   "song": "build",
+   "story": "Scene 4 LOOK. You lie at the bottom, the friend slaps his knee. You lift your head: your hand rests on a clean edge in the ice. The song goes thin, nothing moves but the snow."
+  },
+  {
+   "from": 12.6,
+   "to": 16.2,
+   "song": "drop",
+   "story": "Scene 5 STEPS, THE TURN. On the drop the camera swings to the side and shows the slope from there: five missing pieces, one above the other, a staircase up to the lamp. The counter turns from FALLS 5 to STEPS 5. You put a boot on the first one. It holds. You go up, one step on every beat."
+  },
+  {
+   "from": 16.2,
+   "to": 19.8,
+   "song": "end",
+   "story": "Scene 6 TOP. You stand in the warm light. Far below the friend has got up from his crate. He looks at the steps and puts his boot on the first one. The film ends on that boot, on the ice where it began."
+  }
+ ],
+ "story_check": {
+  "problem": {
+   "ok": true,
+   "say": "You keep sliding down the ice, seen in the first picture."
+  },
+  "goal": {
+   "ok": true,
+   "say": "The warm lamp at the top is in the first picture and in every wide one."
+  },
+  "stakes": {
+   "ok": true,
+   "say": "Your friend has already given up and laughs; one more fall could make you do the same. It is a small, everyday stake, not a danger."
+  },
+  "grows": {
+   "ok": true,
+   "say": "The fifth try goes higher than the fourth and the fall is longer; the pieces in the ice become more."
+  },
+  "picture": {
+   "ok": true,
+   "say": "Without sound: fall, counter, climb, longer fall, staircase, counter changes its word."
+  },
+  "ending": {
+   "ok": true,
+   "say": "The steps come from falls we have seen; a piece breaks out in scene 1 and in scene 3."
+  },
+  "cut": {
+   "ok": true,
+   "say": "31 words. The lines of the friend were removed because his body says them."
+  }
+ }
+}

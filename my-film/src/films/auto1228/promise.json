@@ -1,0 +1,18 @@
+{
+ "sentence": "Your friend counts every time you fall, and misses what the falls are building.",
+ "wants": "curiosity",
+ "question": "What can falling down a hill five times build?",
+ "title": "He Counted Your Falls. He Missed This.",
+ "cover": {
+  "see": "You, blue with the orange scarf, slide feet first down a steep ice slope, ice chips flying, straight at your comfortable yellow friend. A warm lamp far above. The steps are NOT shown.",
+  "words": "FALL #5"
+ },
+ "goal": "Reach the warm lamp at the top of the ice slope.",
+ "grows": "Each try gets one step higher, so the next fall is longer; the friend gets louder and then stops laughing.",
+ "unsure": "The ice is smooth, the friend has already quit, and the highest try ends in the longest fall.",
+ "better": {
+  "film": "everything2",
+  "n": 5,
+  "now": "The big fall is not one wide picture with small people. It has a close picture first: the boot loses its hold and breaks a piece out of the ice. Then we cut to him already sliding, large in the picture."
+ }
+}

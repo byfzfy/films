@@ -1,0 +1,47 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "The impact at grip 7 is clear, the wall, the slip, and the hurt are instantly readable at phone size."
+  },
+  "stop": {
+   "ok": true,
+   "say": "Immediate failure creates tension. We want to see if they recover. How can chalk marks help? Why did they stop at 7?"
+  },
+  "question": {
+   "ok": true,
+   "say": "Will the marks turn into a path? Opens at 0:00, answered at 0:18."
+  },
+  "leave": {
+   "ok": true,
+   "say": "Viewers might drift if the chalk marking drags. Cut the marking to quick, deliberate presses so the tension holds.",
+   "lines": [
+    "s4"
+   ],
+   "done": "Kept s2 to exactly 2.5 seconds with sharp, rhythmic chalk presses synced to the beat."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Every line turns the picture. No explanation of feelings, only the count, the slip, the mark, and the pull.",
+   "cut": []
+  },
+  "scene": {
+   "ok": true,
+   "say": "Each scene changes the stakes: failure, marking, failed reach, mirrored hands, the pull, the new stance."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "The marks made earlier are exactly where the hands grab. The promise of the chalk is paid in full when they rise."
+  },
+  "again": {
+   "ok": true,
+   "say": "The chalk marks on the wall at the end match the marks made earlier, showing the path was real and earned."
+  }
+ },
+ "uses": [
+  "idea-with-a-payoff",
+  "let-it-go-wrong",
+  "join-with-but",
+  "answer-comes-last"
+ ]
+}

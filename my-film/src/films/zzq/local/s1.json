@@ -1,0 +1,311 @@
+{
+ "idea": "s1",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "pushhard",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0.06,
+     "do": "hit",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.25,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0.55,
+     "do": "crouched",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.35,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.02,
+     "do": "pushhard",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.42,
+     "do": "hit",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.3,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.72,
+     "do": "fall",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.3,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 2.02,
+     "do": "lieback",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 2.52,
+     "do": "getupback",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.8,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 3.32,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 3.82,
+     "do": "lookdown",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.3,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 4.12,
+     "do": "think",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 4.87,
+     "do": "calm",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -1.64,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "scared",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 1,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 1.42,
+     "do": "cower",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.3,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 2.12,
+     "do": "calm",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 3.32,
+     "do": "lookdown",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 4.42,
+     "do": "breathe",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall side",
+  "size": "full",
+  "side": 0,
+  "height": 0.4,
+  "end_size": "medium",
+  "end_side": 0,
+  "end_height": 0.4,
+  "lens": 35,
+  "why": "Start full to show complete figures and wall context, pull back slightly on impact to avoid cropping, hold to let the bounce and fall register, end medium on Re",
+  "x": -1.22,
+  "y": 2,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "bag",
+   "size": 0.3,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0.2,
+     "takes": 0.2,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0.2
+    },
+    {
+     "at": 1.02,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0
+    },
+    {
+     "at": 2.52,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "dust",
+   "at": 1.42,
+   "where": "wall side",
+   "lift": 0.1,
+   "who": "B",
+   "colour": "grey",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.1
+  },
+  {
+   "kind": "dust",
+   "at": 2.02,
+   "where": "wall side",
+   "lift": 0.1,
+   "who": "B",
+   "colour": "grey",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.1
+  },
+  {
+   "kind": "sparks",
+   "at": 1.42,
+   "where": "wall side",
+   "lift": 0.2,
+   "who": "R",
+   "colour": "orange",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.2
+  }
+ ],
+ "hits": [
+  0.06,
+  1.42
+ ]
+}

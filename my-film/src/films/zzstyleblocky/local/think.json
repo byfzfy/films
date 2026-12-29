@@ -1,0 +1,88 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "think",
+     "feels": "confused",
+     "where": "in front of the sofa",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.4,
+     "x": 0,
+     "y": 2.1
+    },
+    {
+     "at": 0.2,
+     "do": "shrug",
+     "feels": "worried",
+     "where": "in front of the sofa",
+     "shift": 0,
+     "faces": "right and camera",
+     "takes": 0.4,
+     "x": 0,
+     "y": 2.1
+    },
+    {
+     "at": 0.95,
+     "do": "sit",
+     "feels": "sad",
+     "where": "seat on the sofa, right",
+     "shift": 0,
+     "faces": "camera",
+     "takes": 1.151,
+     "x": 0.715,
+     "y": 2.68,
+     "seat": true,
+     "deg": -90
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "B"
+  ],
+  "where": "middle",
+  "size": "medium",
+  "side": 10,
+  "height": 0.15,
+  "end_size": "medium",
+  "end_side": 10,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": 0,
+  "y": 0,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "ball",
+   "size": 1,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "nobody",
+     "hand": "R",
+     "where": "right",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": 1.3,
+     "y": -0.3,
+     "z": 0.17
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": []
+}

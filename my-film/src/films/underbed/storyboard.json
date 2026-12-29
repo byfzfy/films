@@ -1,0 +1,136 @@
+{
+ "scenes": [
+  {
+   "k": "glow",
+   "line": "t1",
+   "word": "",
+   "picture": "First frame: light and tapping under the bed, Tater stares down at it."
+  },
+  {
+   "k": "wake",
+   "line": "t1",
+   "word": "",
+   "picture": "Tater calls for Mommy."
+  },
+  {
+   "k": "socks",
+   "line": "t1",
+   "word": "something",
+   "picture": "A row of socks hangs under the blanket, with a warm light behind it."
+  },
+  {
+   "k": "ask",
+   "line": "m1",
+   "word": "",
+   "picture": "Mommy turns on the light and asks."
+  },
+  {
+   "k": "old",
+   "line": "t2",
+   "word": "",
+   "picture": "Tater explains why she has to look."
+  },
+  {
+   "k": "beat",
+   "line": "t2",
+   "word": ">",
+   "picture": "Mommy says nothing and looks at us."
+  },
+  {
+   "k": "look",
+   "line": "m2",
+   "word": "",
+   "picture": "Mommy hangs upside down under the bed and sees only socks."
+  },
+  {
+   "k": "night",
+   "line": "m3",
+   "word": "",
+   "picture": "Mommy turns off the light and leaves."
+  },
+  {
+   "k": "fry",
+   "line": "m3",
+   "word": ">",
+   "picture": "Something sizzles behind the socks and a fork flips."
+  },
+  {
+   "k": "fork",
+   "line": "t3",
+   "word": "",
+   "picture": "Tater reports the fork."
+  },
+  {
+   "k": "monsters",
+   "line": "m4",
+   "word": "",
+   "picture": "Mommy stands in the door again, very tired."
+  },
+  {
+   "k": "thisone",
+   "line": "t4",
+   "word": "",
+   "picture": "Tater holds up the fork."
+  },
+  {
+   "k": "bell",
+   "line": "c1",
+   "word": "",
+   "picture": "A little bell rings under the bed. Both freeze."
+  },
+  {
+   "k": "scream",
+   "line": "t5",
+   "word": "",
+   "picture": "Tater screams."
+  },
+  {
+   "k": "names",
+   "line": "m5",
+   "word": "",
+   "picture": "Mommy says his whole name, one eyebrow lower each time."
+  },
+  {
+   "k": "shrink",
+   "line": "m5",
+   "word": "Thistle",
+   "picture": "Tater sinks under his blanket."
+  },
+  {
+   "k": "six",
+   "line": "m5",
+   "word": "I",
+   "picture": "Mommy is only tired now."
+  },
+  {
+   "k": "open",
+   "line": "c2",
+   "word": "",
+   "picture": "The blanket lifts: a tiny restaurant under the bed."
+  },
+  {
+   "k": "table",
+   "line": "c2",
+   "word": "",
+   "picture": "Chef Crumb bows and offers a table."
+  },
+  {
+   "k": "heads",
+   "line": "c2",
+   "word": ">",
+   "picture": "Two heads hang upside down, side by side."
+  },
+  {
+   "k": "pancakes",
+   "line": "t6",
+   "word": "",
+   "picture": "Tater orders pancakes."
+  },
+  {
+   "k": "coffee",
+   "line": "t6",
+   "word": ">",
+   "picture": "Mommy looks at us, gives up and asks for coffee."
+  }
+ ]
+}

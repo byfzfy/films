@@ -1,0 +1,443 @@
+{
+ "prefix": "lie",
+ "lines": [
+  {
+   "id": "n101",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "You look eighty-three. You are twelve."
+  },
+  {
+   "id": "n102",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "And the little girl on that bench is your sister. She has been waiting in the snow for two hours."
+  },
+  {
+   "id": "b103",
+   "role": "maya",
+   "emotion": "fear",
+   "text": "I'm not allowed to talk to strangers."
+  },
+  {
+   "id": "n104",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "She has no idea who you are. And it all started with a sweater."
+  },
+  {
+   "id": "n105",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "Three weeks earlier. Your birthday. Twelve candles, one wish."
+  },
+  {
+   "id": "b106",
+   "role": "you",
+   "emotion": "happy",
+   "text": "I wish I was older."
+  },
+  {
+   "id": "n107",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You blow them out. Then you open your present."
+  },
+  {
+   "id": "b108",
+   "role": "mom",
+   "emotion": "happy",
+   "text": "I made it myself! Do you love it?"
+  },
+  {
+   "id": "n109",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "It is the ugliest sweater you have ever seen."
+  },
+  {
+   "id": "b110",
+   "role": "you",
+   "emotion": "happy",
+   "text": "I love it!"
+  },
+  {
+   "id": "n111",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "One candle lights itself. And your sleeves get shorter."
+  },
+  {
+   "id": "b112",
+   "role": "mom",
+   "emotion": "warm",
+   "text": "Did you brush your teeth?"
+  },
+  {
+   "id": "b113",
+   "role": "you",
+   "emotion": "calm",
+   "text": "Yes, I did."
+  },
+  {
+   "id": "b114",
+   "role": "mom",
+   "emotion": "warm",
+   "text": "Did you finish your homework?"
+  },
+  {
+   "id": "b115",
+   "role": "you",
+   "emotion": "happy",
+   "text": "Yep. All of it."
+  },
+  {
+   "id": "n116",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "One lie. One year."
+  },
+  {
+   "id": "n117",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Scientists once asked students to write down every lie they told. The average was two a day."
+  },
+  {
+   "id": "n118",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "You do two before breakfast."
+  },
+  {
+   "id": "n119",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "So now, you do it on purpose."
+  },
+  {
+   "id": "b120",
+   "role": "you",
+   "emotion": "happy",
+   "text": "My uncle is an astronaut!"
+  },
+  {
+   "id": "b121",
+   "role": "you",
+   "emotion": "happy",
+   "text": "I invented pizza!"
+  },
+  {
+   "id": "b122",
+   "role": "you",
+   "emotion": "calm",
+   "text": "I never lie."
+  },
+  {
+   "id": "n123",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "Eighteen. You are six feet tall, and nobody picks you last anymore."
+  },
+  {
+   "id": "b124",
+   "role": "twin",
+   "emotion": "happy",
+   "text": "Yo, new guy! You're on my team!"
+  },
+  {
+   "id": "n125",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "So you decide to stay eighteen. There is only one problem."
+  },
+  {
+   "id": "n126",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You have to stop lying."
+  },
+  {
+   "id": "b127",
+   "role": "you",
+   "emotion": "calm",
+   "text": "I'm fine."
+  },
+  {
+   "id": "b128",
+   "role": "you",
+   "emotion": "calm",
+   "text": "I'm on my way."
+  },
+  {
+   "id": "b129",
+   "role": "you",
+   "emotion": "calm",
+   "text": "I didn't see your text."
+  },
+  {
+   "id": "n130",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Nobody tells big lies all day. You tell small ones. And you never even hear them."
+  },
+  {
+   "id": "n131",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "One week later, you are thirty. With a beard."
+  },
+  {
+   "id": "b132",
+   "role": "mom",
+   "emotion": "fear",
+   "text": "Who are you?"
+  },
+  {
+   "id": "b133",
+   "role": "scout",
+   "emotion": "fear",
+   "text": "I'm the plumber."
+  },
+  {
+   "id": "n134",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Now you need a second lie to hold up the first one. And a third one to hold up the second."
+  },
+  {
+   "id": "n135",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "At thirty-nine, you are older than your mom."
+  },
+  {
+   "id": "n136",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "At forty-five, you have to hold your phone far away to read it."
+  },
+  {
+   "id": "n137",
+   "role": "narrator",
+   "emotion": "sad",
+   "text": "At sixty, you stop looking in mirrors. And you stop coming down for dinner."
+  },
+  {
+   "id": "b138",
+   "role": "maya",
+   "emotion": "warm",
+   "text": "Will you pick me up after my show? Friday, at five?"
+  },
+  {
+   "id": "b139",
+   "role": "gramps",
+   "emotion": "warm",
+   "text": "I promise."
+  },
+  {
+   "id": "n140",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "The candle stays dark. Because you mean it."
+  },
+  {
+   "id": "b141",
+   "role": "maya",
+   "emotion": "calm",
+   "text": "Why do you sound like grandpa?"
+  },
+  {
+   "id": "b142",
+   "role": "gramps",
+   "emotion": "calm",
+   "text": "It's just a cold."
+  },
+  {
+   "id": "n143",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Friday. Four fifty-nine. You look in the mirror. Mia can't see you like this."
+  },
+  {
+   "id": "n144",
+   "role": "narrator",
+   "emotion": "sad",
+   "text": "Five oh one. You didn't say a word. But a promise turns into a lie the minute you break it."
+  },
+  {
+   "id": "n145",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You want to feel better. So you post a photo of a party you never went to."
+  },
+  {
+   "id": "n146",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Best night ever. Twenty-one people believe it."
+  },
+  {
+   "id": "n147",
+   "role": "narrator",
+   "emotion": "fear",
+   "text": "Twenty-one years."
+  },
+  {
+   "id": "n148",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Then your mom texts you. Thanks for picking up Mia. I'm stuck at work."
+  },
+  {
+   "id": "n149",
+   "role": "narrator",
+   "emotion": "urgent",
+   "text": "It's six blocks. Last month, you ran it in four minutes."
+  },
+  {
+   "id": "n150",
+   "role": "narrator",
+   "emotion": "sad",
+   "text": "Tonight, it takes you thirty."
+  },
+  {
+   "id": "b151",
+   "role": "maya",
+   "emotion": "sad",
+   "text": "My brother is coming. He promised."
+  },
+  {
+   "id": "n152",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You could lie. Say her mom sent you. It would only cost one more year, and she would take your hand."
+  },
+  {
+   "id": "n153",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "But that is exactly what a stranger would say."
+  },
+  {
+   "id": "n154",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "So you sit down at the far end of the bench. And you tell the truth."
+  },
+  {
+   "id": "b155",
+   "role": "gramps",
+   "emotion": "sad",
+   "text": "There was no party. I was hiding."
+  },
+  {
+   "id": "n156",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "Twenty-one people read it."
+  },
+  {
+   "id": "n157",
+   "role": "narrator",
+   "emotion": "determined",
+   "text": "Then you call everyone else. Every lie you take back, takes its year with it."
+  },
+  {
+   "id": "b158",
+   "role": "scout",
+   "emotion": "warm",
+   "text": "I am not a plumber."
+  },
+  {
+   "id": "b159",
+   "role": "you",
+   "emotion": "warm",
+   "text": "My uncle sells carpets."
+  },
+  {
+   "id": "n160",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "Your back gets straight. Your beard blows away with the snow."
+  },
+  {
+   "id": "b161",
+   "role": "maya",
+   "emotion": "fear",
+   "text": "That's my brother's sweater."
+  },
+  {
+   "id": "b162",
+   "role": "you",
+   "emotion": "sad",
+   "text": "I promised, and I didn't come. I was scared you would see me."
+  },
+  {
+   "id": "b163",
+   "role": "maya",
+   "emotion": "warm",
+   "text": "You're late."
+  },
+  {
+   "id": "n164",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "Then she gives you one of her gloves."
+  },
+  {
+   "id": "n165",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Your mom gets there at eight. You are thirteen. One lie left."
+  },
+  {
+   "id": "b166",
+   "role": "mom",
+   "emotion": "happy",
+   "text": "You're wearing my sweater!"
+  },
+  {
+   "id": "b167",
+   "role": "you",
+   "emotion": "warm",
+   "text": "Mom. I hate this sweater."
+  },
+  {
+   "id": "n168",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "Twelve."
+  },
+  {
+   "id": "b169",
+   "role": "mom",
+   "emotion": "happy",
+   "text": "It's awful, isn't it?"
+  },
+  {
+   "id": "b170",
+   "role": "maya",
+   "emotion": "warm",
+   "text": "Are you okay now?"
+  },
+  {
+   "id": "b171",
+   "role": "you",
+   "emotion": "warm",
+   "text": "Yeah. I'm okay."
+  },
+  {
+   "id": "n172",
+   "role": "narrator",
+   "emotion": "calm",
+   "text": "You wait for the candle."
+  },
+  {
+   "id": "n173",
+   "role": "narrator",
+   "emotion": "warm",
+   "text": "It stays dark."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "film": "auto1228",
+ "video": "C:/Users/gabri/studio-cache/auto1228/auto1228-preview.mp4",
+ "made": "2026-12-28 07:39",
+ "note": "Measured from pictures and word times. An estimate, no viewer has seen it.",
+ "length": 19.8,
+ "first_word": 0.1,
+ "opening": 0.031,
+ "usual": 0.0169,
+ "loop": 0.191,
+ "weak": [
+  {
+   "n": 1,
+   "from": 1.6,
+   "to": 3.1,
+   "what": "picture almost stands still",
+   "fix": "add an action, a look or a camera move that means something"
+  },
+  {
+   "n": 2,
+   "from": 6.2,
+   "to": 9.7,
+   "what": "no word for 3.5 s before \"Then\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 3,
+   "from": 11.3,
+   "to": 16.4,
+   "what": "no word for 5.1 s before \"He\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 4,
+   "from": 18.9,
+   "to": 19.7,
+   "what": "picture almost stands still",
+   "fix": "add an action, a look or a camera move that means something"
+  }
+ ]
+}

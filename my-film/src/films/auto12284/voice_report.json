@@ -1,0 +1,37 @@
+{
+ "s1": {
+  "source": [
+   "D:/studio/voice/auto12284/whole/w10_t2.wav"
+  ],
+  "heard": "You throw yourself at the wall to get to him.",
+  "seconds": 1.88
+ },
+ "s2": {
+  "source": [
+   "D:/studio/voice/auto12284/whole/w10_t2.wav"
+  ],
+  "heard": "He's on top, but the wall won't break",
+  "seconds": 2.65
+ },
+ "s3": {
+  "source": [
+   "D:/studio/voice/auto12284/whole/w10_t2.wav"
+  ],
+  "heard": "So you stop.",
+  "seconds": 1.05
+ },
+ "s4": {
+  "source": [
+   "D:/studio/voice/auto12284/whole/w10_t2.wav"
+  ],
+  "heard": "You climb!",
+  "seconds": 0.94
+ },
+ "s5": {
+  "source": [
+   "D:/studio/voice/auto12284/whole/w10_t2.wav"
+  ],
+  "heard": "You climb the wall to hold him",
+  "seconds": 1.57
+ }
+}

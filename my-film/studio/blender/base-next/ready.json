@@ -1,0 +1,8 @@
+{
+ "ok": true,
+ "at": "2026-12-24",
+ "tall": "zzcombonexts: preview with voice, captions and sound (210 pictures), one second at 1080x1920, 60 fps",
+ "wide": "zzcombonextl: preview with voice, captions and sound (210 pictures), one second at 1920x1080, 60 fps",
+ "speed": "calm scene .76 s a picture (base .65 s); a scene with blur= costs four layers on both engines (about 3.9 s)",
+ "note": "Looked at by the main session in stills and strips. Better than base in 12 of 14 points for an independent helper. No whole film at full size yet, nobody listened, no viewer has seen it. To go back: set ok to false; films that began with it keep it."
+}

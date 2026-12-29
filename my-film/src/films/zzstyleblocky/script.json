@@ -1,0 +1,29 @@
+{
+ "title": "Test of the forms",
+ "segments": [
+  {
+   "id": "p1",
+   "who": "Pip",
+   "mood": "happy",
+   "lines": [
+    "Look what I found for you!"
+   ]
+  },
+  {
+   "id": "p2",
+   "role": "narrator",
+   "mood": "calm",
+   "lines": [
+    "He did not know that it would change everything."
+   ]
+  },
+  {
+   "id": "p3",
+   "who": "Bo",
+   "mood": "calm",
+   "lines": [
+    "Wait for me, little one."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "by": "Local AI",
+ "sources": [
+  {
+   "k": "ours",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "Our own videos and channel, straight from YouTube",
+   "urls": []
+  },
+  {
+   "k": "trends",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "YouTube's search box and the daily list of Google Trends",
+   "urls": [
+    "https://trends.google.com/trending?geo=US",
+    "https://www.youtube.com/"
+   ]
+  },
+  {
+   "k": "competitors",
+   "state": "today",
+   "date": "2026-12-28",
+   "what": "1009 videos of 24 channels, compared with their usual and YouTube Studio Research",
+   "urls": []
+  },
+  {
+   "k": "vidiq",
+   "state": "none",
+   "date": "",
+   "what": "Not used. Costs 5 of 24 credits, so it waits for your OK.",
+   "urls": []
+  },
+  {
+   "k": "tubebuddy",
+   "state": "saved",
+   "date": "2026-12-24",
+   "what": "Our channel next to similar ones, read in your Chrome or typed in by hand",
+   "urls": []
+  }
+ ],
+ "candidates": [
+  {
+   "id": "catch_ball_v2",
+   "title": "The Lowering Throw",
+   "line": "One figure throws a ball lower each time. The other stops jumping and learns to wait.",
+   "total": 9,
+   "why": "Best of the batch. Fixes all three faults. Fault 1: Measurable constraint (ball height drops 10cm) visible in 3 seconds. Fault 2: Visible mechanic (stops jumping) explains the win. Fault 3: Pacing is fast, progression is clear, payoff is instant. Stickman movement is dynamic. Family friendly. Fits length."
+  },
+  {
+   "id": "heavy_door_v1",
+   "title": "The Heavy Door",
+   "line": "One figure lifts a heavy door. It drops. It lifts again. The second figure waits on the other side.",
+   "total": 7,
+   "why": "Strong visual of effort. The door dropping is a clear reset. The second figure adds stakes. However, the payoff is less personal than a catch. The twist is weak. Score: Stop 8, Question 7, Change 6, End 7, Draw 8."
+  },
+  {
+   "id": "rope_swing_v1",
+   "title": "The Rope Swing",
+   "line": "One figure swings across a gap. It falls. It gets up and swings again.",
+   "total": 8,
+   "why": "Strong action. Clear stakes. Two figures. Fits length. Stickman movement shines. No banned elements. Score: Stop 8, Question 8, Change 7, End 8, Draw 8."
+  },
+  {
+   "id": "climb_tree_v1",
+   "title": "The Reach",
+   "line": "One figure climbs a tree. It slides down. It climbs again. The other figure waits at a branch.",
+   "total": 7,
+   "why": "Clear action. The slide down is a good reset. The waiting friend adds emotion. However, climbing can look static. The ball catch has more dynamic motion. Score: Stop 7, Question 7, Change 6, End 7, Draw 7."
+  },
+  {
+   "id": "storm_walk_v1",
+   "title": "The Knock",
+   "line": "One figure walks against strong wind. It falls. It gets up. It reaches a door and knocks.",
+   "total": 7,
+   "why": "Atmospheric. The wind is a clear enemy. The door is a clear goal. The second figure opening the door is a warm ending. But the action is slow. Shorts need faster movement. Score: Stop 7, Question 7, Change 5, End 8, Draw 7."
+  }
+ ],
+ "choice": {
+  "id": "catch_ball_v2",
+  "title": "The Lowering Throw",
+  "line": "One figure throws a ball lower each time. The other stops jumping and learns to wait.",
+  "first_line": "The thrower launches the ball high.",
+  "first_frame": "Two stick figures in a wide 3D space. One throws a ball high into the air. The other looks up, ready to jump.",
+  "trap": "The ball falls. The catcher jumps, misses. The thrower throws it lower. The catcher jumps again, misses. The thrower throws it lower still. The catcher jumps, misses again.",
+  "twist": "The catcher stops jumping. It waits for the ball to drop to knee height. It catches it.",
+  "last_line": "The thrower nods. The catcher holds the ball.",
+  "why": "It is the strongest idea. It fixes all three faults. It adds a measurable constraint (ball height drops) visible in 3 seconds. It shows a visible mechanic (stopping the jump) that wins. It has clear progression and instant payoff. It fits the person's request for 'not giving up' with two figures and family friendly tone. It uses stickman movement effectively and avoids all banned themes.",
+  "type": "motivation",
+  "recipe": "custom"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "prefix": "bridge",
+ "roles": { "tal": ["bm_fable", 1.02], "ego": ["bm_lewis", 1.0], "obs": ["am_fenrir", 1.02], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "tal-easy", "role": "tal", "text": "Too easy."},
+  {"id": "obs-run", "role": "obs", "text": "Don't. Stop. Running."},
+  {"id": "tal-gap", "role": "tal", "text": "Uh... where's the rest?"},
+  {"id": "ego-side", "role": "ego", "text": "Wait. Get my good side."},
+  {"id": "ego-hair", "role": "ego", "text": "Not the hair!"},
+  {"id": "obs-never", "role": "obs", "text": "Never stopping!"},
+  {"id": "tal-help", "role": "tal", "text": "A little help?"},
+  {"id": "obs-again", "role": "obs", "text": "Again."}
+ ]
+}

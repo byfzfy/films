@@ -1,0 +1,486 @@
+{
+ "film": "auto12232",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "open",
+   "at_s": 0.28,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "open",
+   "at_s": 0.39,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "open",
+   "at_s": 0.53,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "open",
+   "at_s": 0.77,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "open",
+   "at_s": 1.03,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "open",
+   "at_s": 1.14,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "open",
+   "at_s": 1.28,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "open",
+   "at_s": 1.52,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "open",
+   "at_s": 1.78,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "open",
+   "at_s": 1.9,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "open",
+   "at_s": 2.03,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "dry",
+   "at_s": 2.64,
+   "db": -17
+  },
+  {
+   "file": "kenney/cloth-move-01.ogg",
+   "shot": "dry",
+   "at_s": 2.69,
+   "db": -17
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "dry",
+   "at_s": 3.01,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "dry",
+   "at_s": 3.37,
+   "db": -17
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "dry",
+   "at_s": 3.73,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "finger",
+   "at_s": 8.4,
+   "db": -15
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "blow",
+   "at_s": 10.02,
+   "db": -15
+  },
+  {
+   "file": "youtube/pop.mp3",
+   "shot": "blow",
+   "at_s": 10.67,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "car",
+   "at_s": 14.39,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "home",
+   "at_s": 15.88,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "home",
+   "at_s": 16.04,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "home",
+   "at_s": 16.52,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "home",
+   "at_s": 17.01,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "home",
+   "at_s": 17.5,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "awning",
+   "at_s": 18.13,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "awning",
+   "at_s": 18.23,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "awning",
+   "at_s": 18.33,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "awning",
+   "at_s": 18.54,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "awning",
+   "at_s": 18.74,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "awning",
+   "at_s": 18.92,
+   "db": -17
+  },
+  {
+   "file": "youtube/water-splash-on-cement-series.mp3",
+   "shot": "awningoff",
+   "at_s": 20.55,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "awningoff",
+   "at_s": 21.14,
+   "db": -21
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "awningoff",
+   "at_s": 21.27,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "run",
+   "at_s": 21.81,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "run",
+   "at_s": 21.89,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 22.02,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 22.21,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "run",
+   "at_s": 22.45,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "run",
+   "at_s": 22.53,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "run",
+   "at_s": 22.66,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "run",
+   "at_s": 22.84,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 23.09,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 23.16,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "run",
+   "at_s": 23.3,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "run",
+   "at_s": 23.47,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "run",
+   "at_s": 23.73,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "run",
+   "at_s": 23.79,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 23.94,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "run",
+   "at_s": 24.1,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "quicker",
+   "at_s": 24.67,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "quicker",
+   "at_s": 24.76,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "quicker",
+   "at_s": 24.88,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "quicker",
+   "at_s": 25.08,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "quicker",
+   "at_s": 25.31,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "quicker",
+   "at_s": 25.4,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "quicker",
+   "at_s": 25.52,
+   "db": -23
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "quicker",
+   "at_s": 25.72,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "quicker",
+   "at_s": 25.94,
+   "db": -23
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "barely",
+   "at_s": 28.55,
+   "db": -14
+  },
+  {
+   "file": "pixabay/wave-cape-cloth-in-wind.mp3",
+   "shot": "push",
+   "at_s": 30.85,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "sleeve",
+   "at_s": 33.0,
+   "db": -16
+  },
+  {
+   "file": "pixabay/wave-cape-cloth-in-wind.mp3",
+   "shot": "back",
+   "at_s": 35.0,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "climb",
+   "at_s": 38.85,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-04.ogg",
+   "shot": "climb",
+   "at_s": 39.48,
+   "db": -17
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "holdit",
+   "at_s": 40.57,
+   "db": -16
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "wet",
+   "at_s": 42.14,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "wet",
+   "at_s": 42.5,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "wet",
+   "at_s": 42.86,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "wet",
+   "at_s": 43.22,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-03.ogg",
+   "shot": "wet",
+   "at_s": 43.58,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wet-02.ogg",
+   "shot": "wet",
+   "at_s": 43.94,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wet-01.ogg",
+   "shot": "wet",
+   "at_s": 44.3,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/door-shut-01.ogg",
+   "shot": "heater",
+   "at_s": 44.94,
+   "db": -16
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "heater",
+   "at_s": 46.85,
+   "db": -17
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "heater",
+   "at_s": 48.05,
+   "db": -17
+  },
+  {
+   "file": "youtube/pop.mp3",
+   "shot": "onefinger",
+   "at_s": 51.02,
+   "db": -15
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "over",
+   "at_s": 55.63,
+   "db": -17
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "ab8db6ceef25",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -1.6,
+ "rms_while_talking_db": {
+  "dialogue": -16.6,
+  "music": -178.1,
+  "ambience": -38.4,
+  "sfx": -40.3
+ },
+ "voice_over_everything_db": 19.6
+}

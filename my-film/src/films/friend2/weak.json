@@ -1,0 +1,41 @@
+{
+ "film": "friend2",
+ "video": "C:/Users/gabri/studio-cache/friend2/friend2-preview.mp4",
+ "made": "2026-12-26 07:37",
+ "note": "Measured from pictures and word times. An estimate, no viewer has seen it.",
+ "length": 29.8,
+ "first_word": 0.13,
+ "opening": 0.0128,
+ "usual": 0.0172,
+ "loop": 0.174,
+ "weak": [
+  {
+   "n": 1,
+   "from": 2.8,
+   "to": 4.1,
+   "what": "picture almost stands still",
+   "fix": "add an action, a look or a camera move that means something"
+  },
+  {
+   "n": 2,
+   "from": 3.0,
+   "to": 13.9,
+   "what": "no word for 10.9 s before \"He\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 3,
+   "from": 14.8,
+   "to": 23.0,
+   "what": "no word for 8.2 s before \"He\"",
+   "fix": "fine if the picture or a sound tells the story there, otherwise tighten"
+  },
+  {
+   "n": 4,
+   "from": 27.2,
+   "to": 29.8,
+   "what": "2.6 s after the last word",
+   "fix": "stop when the story stops, unless the picture still tells something"
+  }
+ ]
+}

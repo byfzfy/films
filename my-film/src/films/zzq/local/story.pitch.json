@@ -1,0 +1,149 @@
+{
+ "at": 1798499955360,
+ "sig": "68ee693fa9160dbfe6db77a79484abb14ac0451a70c1b903d12327b9ce9da4a0",
+ "best": {
+  "who": "Red (below), Blue (on top of the wall)",
+  "first_picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+  "beats": [
+   {
+    "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face.",
+    "words": "You try to break the wall to reach him."
+   },
+   {
+    "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+    "words": "He's on top. But the wall won't break."
+   },
+   {
+    "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+    "words": "So you stop."
+   },
+   {
+    "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+    "words": "You climb."
+   },
+   {
+    "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+    "words": "You climb the wall to hold him."
+   }
+  ],
+  "planted": "The wall is the barrier. Blue is on top. Red is below.",
+  "turn": "Red stops trying to break the wall to stop hurting Blue. He climbs instead.",
+  "last_line": "You climb the wall to hold him.",
+  "title": "The Wall That Holds Him",
+  "what_the_judges_found_weak": [
+   "Words are purely descriptive, adding no subtext. Planted element is just a tactical shift, not a true misdirection. Last line is good but doesn't radically recontextualize the start.",
+   "care: 2/3. We immediately understand Red wants to reach Blue (who is terrified on top). The stakes are clear, though the exact context (why Blue is up there, why Red cares) is lightly implied rather than explicit. Accept",
+   "4/5. Within two seconds, Red wants to reach Blue and Blue is terrified. The stakes are clear, but the emotional connection between them is only implied, not deeply established."
+  ]
+ },
+ "why": "most points from 3 judges",
+ "all": [
+  {
+   "d": {
+    "who": "Red (below), Blue (on top of the wall)",
+    "first_picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+    "beats": [
+     {
+      "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face.",
+      "words": "You try to break the wall to reach him."
+     },
+     {
+      "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+      "words": "He's on top. But the wall won't break."
+     },
+     {
+      "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+      "words": "So you stop."
+     },
+     {
+      "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+      "words": "You climb."
+     },
+     {
+      "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+      "words": "You climb the wall to hold him."
+     }
+    ],
+    "planted": "The wall is the barrier. Blue is on top. Red is below.",
+    "turn": "Red stops trying to break the wall to stop hurting Blue. He climbs instead.",
+    "last_line": "You climb the wall to hold him.",
+    "title": "The Wall That Holds Him"
+   },
+   "bad": null
+  },
+  {
+   "d": {
+    "who": "Red, Blue",
+    "first_picture": "Upright close: Red stands before the tall grey wall. Blue stands next to Red, holding up two fingers, looking impatient. Red winds up his arm and throws himself forward.",
+    "beats": [
+     {
+      "picture": "Red hits the wall at waist height. He bounces off and falls. Blue watches, still holding up two fingers.",
+      "words": "He tries to break the wall."
+     },
+     {
+      "picture": "Red hits the wall again, but this time he tucks and rolls along the surface. He slides down slowly. Blue counts on his fingers: one.",
+      "words": "He hits it again. Blue counts one."
+     },
+     {
+      "picture": "Red hits the wall at head height. He spreads his arms and slides down on his back. Blue counts: two.",
+      "words": "He hits it again. Blue counts two."
+     },
+     {
+      "picture": "Red stops hitting. He crouches, grabs a hold near the bottom, and pulls himself up. Blue lowers his hands, surprised.",
+      "words": "Then he stops."
+     },
+     {
+      "picture": "Red climbs the side, hand over hand, reaching the top ledge. Blue stands below, looking up, mouth open.",
+      "words": "He changes how he moves."
+     },
+     {
+      "picture": "Red stands on top of the wall, looking down at Blue. He extends a hand to help Blue up. The wall is no longer a barrier.",
+      "words": "He walks over the top."
+     }
+    ],
+    "planted": "Blue's fingers and the count. The wall as a barrier.",
+    "turn": "Red stops hitting and starts climbing.",
+    "last_line": "He walks over the top.",
+    "title": "The Wall That Bounces Back"
+   },
+   "bad": "needs \"fingers\""
+  },
+  {
+   "d": {
+    "who": "Red and Blue. One tall, unmarked grey wall.",
+    "first_picture": "Upright, close: Red stands before the wall. Blue is right beside him, one hand on the wall, calm. Red winds up his arm and throws himself at the wall. Blue does not move. Red bounces off and hits the floor hard.",
+    "beats": [
+     {
+      "picture": "Red stands up, dusts himself off. He glares at Blue. Blue is still calm, one hand on the wall.",
+      "words": "You think you can stop me."
+     },
+     {
+      "picture": "Red runs and jumps, trying to vault over the wall. Blue stays exactly where he is. Red hits the top edge and falls back to the floor.",
+      "words": "You think I can't get past you."
+     },
+     {
+      "picture": "Red tries to climb the side of the wall, but Blue is still there, unmoving. Red slips and falls again.",
+      "words": "You are the wall."
+     },
+     {
+      "picture": "Red slumps on the floor, defeated. Blue finally moves. He steps back from the wall. Red looks up, confused. Blue points to the wall, then to Red.",
+      "words": "He isn't the wall. He's the guide."
+     },
+     {
+      "picture": "Red stands up. He looks at the wall, then at Blue. He rolls his shoulders, then runs and slides under the top of the wall. He climbs the side, using Blue as a step.",
+      "words": "He shows me how to move."
+     },
+     {
+      "picture": "Red stands on top of the wall, looking down at Blue. Blue is still calm, one hand on the wall. Red reaches a hand down.",
+      "words": "We climb together."
+     }
+    ],
+    "planted": "Blue is the wall",
+    "turn": "Blue is the guide",
+    "last_line": "We climb together.",
+    "title": "The Wall That Bounces Back"
+   },
+   "bad": null
+  }
+ ]
+}

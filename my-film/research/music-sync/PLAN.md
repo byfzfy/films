@@ -1,0 +1,18 @@
+# Plan: song and story, version 2 (2026-12-25)
+
+What exists: one measured song (beats, bars, drops, sections), ONE part chosen by loudness round the biggest drop (app/music.jsx partOf), score.json written by hand by the planning agent, a check that cuts sit on beats. Nobody ever listened.
+Missing: several candidates with reasons, melody and feeling, joins that are proven musical, story moments tied to musical moments, a reviewer that hears.
+
+## Pieces
+1. `studio/tools/music_sections.py <song folder>` (audio venv) -> `sections.json` beside analysis.json. Per BAR: level, bass, brightness, density, melody (clear leading tone and its movement), harmony (chroma), beat clarity. From that: phrases, 8 to 16 candidates (start and end on phrase borders) with SIX separate scores 0..1 (feeling, build-up, drop, melody, rhythm, cinematic) + loudness shown apart and never part of the choice, what each is good for (opening, quiet, build-up, drop, fight, ending), one plain sentence why. Also `join[i][j]`: how natural it sounds when bar j follows bar i (chroma, timbre, level, bass, against the song's own bar changes).
+   Made once per song after analysis; for old songs on first use.
+2. `studio/tools/music_arrange.py <film>`: story moments in film time + sections.json -> three different arrangements (dynamic programming on bars: role of the story per bar against role of the song, cost of every join, the turn exactly on a chosen drop, smooth loop at the end), each with parts, scores, joins and why. Writes `arrange.json`; the planning agent picks one (or writes its own) -> score.json. No agent choice = the best one is taken by the program, so it is automatic.
+3. Moments: `src/films/<film>/moments.json` by the planning agent: [{id, scene, at (s in the scene), kind: turn|reveal|sacrifice|transformation|hit|decision|loss|reunion|calm, who, what, big: 1..3}]. music_check.py tests that each big moment lies on a musical event that fits its kind (drop, strong hit, first beat of a section or phrase, start or end of a silence) AND that something happens in the picture then (cut, hit, end of slow motion, camera).
+4. mix.py song(): per part optional db, lp (muffled), x (crossfade), tail (room rings on). Without these fields: byte for byte the sound of today.
+5. `studio/tools/music_listen.mjs <film> <mix.wav|video>`: hands a WAV to Gemini (free login, credits switched off for the call). Receipt test: length and the spoken words must be right. Then blind control: the same mix with one join spoiled on purpose; only a reviewer who finds the spoiled one is believed about joins. Then the review. Writes `music_heard.json` {heard: true|false, proof, ...}. Not heard = says "only measured".
+6. Website: music.json gets `pick`: "auto" (Claude chooses the best parts of the whole song) or "mine" (from/to by hand, as today). Files without the field = "mine": nothing changes for old films. Create: new songs start on "auto"; "I choose the part" keeps the handles, times, volume and the four modes. Candidates are listed with play buttons. Finished video: where the song was cut and why, and whether somebody listened.
+7. Production: after voice and before plan the arrangement is offered; after mix the listening review; its findings go back once to the sound/plan repair, never endless. Skill stickman-music + words() in song.mjs say how.
+
+## Rules
+Only songs from the library, only stick, never a song nobody chose. Normal and Roblox Style unchanged. Long film `everything` untouched (its two cues are in sound.json). The Short auto12243 (person chose 1:01 to 1:57 by hand): not changed; a test copy shows the difference.
+Built and tested in C:/Users/gabri/studio-cache/musicsync (a small copy of the project), installed at the end with backups.

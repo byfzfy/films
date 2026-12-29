@@ -1,0 +1,96 @@
+{
+ "rounds_asked": 6,
+ "rounds_ok": 6,
+ "rank": {
+  "o-streak.png": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "Wide-n-streak-over.png": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "rounds": [
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "o-streak.png": "100 DAYS 0",
+    "Wide-n-streak-over.png": "0 START OVER?"
+   },
+   "first": "Tighter framing makes faces, red button, and giant zero pop at phone size; balanced 'START OVER?' text instantly hooks curiosity.",
+   "last": "Wider shot shrinks character expressions, leaves empty space over the bed, and crowds '100 DAYS' above the giant zero and desk."
+  },
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "o-streak.png": "100 DAYS 0",
+    "Wide-n-streak-over.png": "0 START OVER?"
+   },
+   "first": "Closer framing makes both faces and emotions pop on a phone, with balanced layout pairing the giant 0 and START OVER?.",
+   "last": "Wider shot shrinks the characters, crowds 100 DAYS and 0 on the left, and leaves the right side dark and empty."
+  },
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "Wide-n-streak-over.png": "0 START OVER?",
+    "o-streak.png": "100 DAYS 0"
+   },
+   "first": "Tighter framing makes faces clearer, and 'START OVER?' fills the empty right side to balance the giant red zero cleanly.",
+   "last": "Wider framing shrinks the characters, crowds '100 DAYS' above the zero on the left, and leaves the right side empty."
+  },
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "Wide-n-streak-over.png": "0 START OVER?",
+    "o-streak.png": "100 DAYS 0"
+   },
+   "first": "Tighter framing makes expressions clearer at phone size, and START OVER? balances the red 0 while filling the empty right space.",
+   "last": "Wider framing shrinks expressions, crowds 100 DAYS over the red 0 on the left, and leaves empty dark space on the right."
+  },
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "Wide-n-streak-over.png": "0 START OVER?",
+    "o-streak.png": "100 DAYS 0"
+   },
+   "first": "Closer crop makes both expressions pop on a phone, balances the red zero with bold 'START OVER?' text, and creates immediate tension.",
+   "last": "Wider crop shrinks the characters, crowds '100 DAYS' and the red zero onto the left, and leaves the right side empty."
+  },
+  {
+   "order": [
+    "Wide-n-streak-over.png",
+    "o-streak.png"
+   ],
+   "text": {
+    "o-streak.png": "100 DAYS 0",
+    "Wide-n-streak-over.png": "0 START OVER?"
+   },
+   "first": "Tighter crop makes expressions and confrontation pop at phone size, and balanced 'START OVER?' plus red '0' creates instant tension.",
+   "last": "Wider shot shrinks the characters, crowds '100 DAYS' above the red '0' on the left, and leaves dead space right."
+  }
+ ]
+}

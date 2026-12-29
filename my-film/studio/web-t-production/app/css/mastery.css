@@ -1,0 +1,8 @@
+/* YouTube Shorts Mastery */
+.ms-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.ms-sum>*{display:grid;grid-template-columns:auto 1fr;gap:2px 9px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text);font:inherit;text-align:left}
+.ms-sum button{cursor:pointer}.ms-sum button[aria-pressed=true]{border-color:var(--accent)}.ms-sum b{font-size:20px}.ms-sum span{grid-column:1/-1;font-size:13px;color:var(--dim)}
+.ms-list,.ms-src,.ms-plain{list-style:none;margin:0;padding:0}.ms-list{display:grid;gap:8px}.ms-list>li{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:2px 14px}
+.ms-one{display:grid;gap:9px;padding:2px 0 14px;line-height:1.55;max-width:78ch}.ms-one p,.ms-plain p{margin:0}.ms-rule{font-size:16px}.ms-tags{display:flex;flex-wrap:wrap;gap:7px}.ms-tags span{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:20px;background:var(--card);font-size:13px}.ms-tags svg{width:15px;height:15px}
+.ms-src li{padding:3px 0}.ms a{color:var(--accent);text-decoration:none}.ms a:hover{text-decoration:underline}.ms a svg{margin-left:5px;vertical-align:-2px}
+.ms-plain{display:grid;gap:14px;line-height:1.5}.ms-plain p{color:var(--dim);max-width:78ch}.ms-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.ms-two h3{font-size:14px;margin:0 0 6px}.ms-two ol{margin:0;padding-left:20px;display:grid;gap:5px;line-height:1.45}
+@media(max-width:860px){.ms-sum{grid-template-columns:1fr 1fr}.ms-two{grid-template-columns:1fr}.ms a{display:inline-block;padding:7px 0}}

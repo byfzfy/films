@@ -1,0 +1,64 @@
+{
+ "scenes": [
+  {
+   "k": "s1",
+   "line": "s1",
+   "word": "You",
+   "picture": "Upright, close: Red throws his shoulder at a tall grey wall with numbered holds. On top, Blue stands with arms out, looking down, terrified.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "Red upright, 2.0m from wall base. Blue balanced on top edge, knees bent, arms spread.",
+   "out": "Red's shoulder contacts wall. Blue flinches, eyes shut. Holds creak slightly. Orange scarf catches warm lamp light. Blue stills. Red's arm drops to side. Eyes locked on hold 1. Blue stops shaking head, watches intently."
+  },
+  {
+   "k": "s2",
+   "line": "s2",
+   "word": "Hes",
+   "picture": "Red hits the wall again. It does not move. He bounces off and falls hard. Blue on top flinches, hands covering his face.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "Red crouched, fist half-up. Blue at edge, shaking head.",
+   "out": "Red's fist hits wall. He bounces back, falling to floor. Blue covers face with hands, shaking head violently."
+  },
+  {
+   "k": "s3",
+   "line": "s3",
+   "word": "So",
+   "picture": "Red scrambles up. His arm winds back for a third smash. Blue slides back, pressing against the top edge, shaking his head.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "Red on floor, getting up.",
+   "out": "Red standing, arm wound back for smash. Blue slides back to edge, pressing against wall, shaking head 'no'."
+  },
+  {
+   "k": "s4",
+   "line": "s4",
+   "word": "You",
+   "picture": "Red stops. His fist is half-raised. He looks at Blue's fear, then down at the numbered holds.",
+   "set": "ownempty",
+   "work": 1,
+   "in": "Red arm wound back. Blue at edge, shaking head.",
+   "out": "Red's arm drops to side. Eyes locked on hold 1. Blue stops shaking head, watches intently."
+  },
+  {
+   "k": "s5",
+   "line": "s5",
+   "word": "You",
+   "picture": "Red grabs hold 1. He pulls up. Blue lowers his hands and watches, eyes wide.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "Red looking at hold 1. Blue watching.",
+   "out": "Red at chest height, one hand on hold 2, other pulling. Blue standing straight, hands down, eyes wide."
+  },
+  {
+   "k": "s6",
+   "line": "",
+   "word": "",
+   "picture": "Red reaches the top. He does not cheer. He reaches down his hand and pulls Blue up beside him.",
+   "set": "ownempty",
+   "work": 1,
+   "in": "Red mid-climb, chest high. Blue watching.",
+   "out": "Both standing side-by-side on top ledge. Red's hand still extended. Blue gripping it."
+  }
+ ]
+}

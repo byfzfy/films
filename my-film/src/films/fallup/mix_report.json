@@ -1,0 +1,545 @@
+{
+ "film": "fallup",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "slips",
+   "at_s": 5.35,
+   "db": -18
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "slips",
+   "at_s": 5.65,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/hit-04.ogg",
+   "shot": "slips",
+   "at_s": 5.65,
+   "db": -20
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "sky",
+   "at_s": 0.27,
+   "db": -19
+  },
+  {
+   "file": "rubberduck/hit-04.ogg",
+   "shot": "sky",
+   "at_s": 0.27,
+   "db": -24
+  },
+  {
+   "file": "rubberduck/paper-01.ogg",
+   "shot": "teeth",
+   "at_s": 9.48,
+   "db": -25
+  },
+  {
+   "file": "rubberduck/paper-02.ogg",
+   "shot": "teeth",
+   "at_s": 9.84,
+   "db": -25
+  },
+  {
+   "file": "rubberduck/paper-03.ogg",
+   "shot": "teeth",
+   "at_s": 10.2,
+   "db": -25
+  },
+  {
+   "file": "rubberduck/paper-04.ogg",
+   "shot": "teeth",
+   "at_s": 10.56,
+   "db": -25
+  },
+  {
+   "file": "youtube/clock-ticking.mp3",
+   "shot": "nine",
+   "at_s": 10.7,
+   "db": -4
+  },
+  {
+   "file": "kenney-impact/impact-bell-heavy-001.ogg",
+   "shot": "nine",
+   "at_s": 11.7,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/impact-bell-heavy-001.ogg",
+   "shot": "ninesixty",
+   "at_s": 148.92,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-000.ogg",
+   "shot": "letgo",
+   "at_s": 13.08,
+   "db": -4
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "ceiling",
+   "at_s": 13.72,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "ceiling",
+   "at_s": 14.09,
+   "db": -4
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-000.ogg",
+   "shot": "ceiling",
+   "at_s": 14.09,
+   "db": -8
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "floor",
+   "at_s": 15.32,
+   "db": -20
+  },
+  {
+   "file": "rubberduck/body-hit-02.ogg",
+   "shot": "floor",
+   "at_s": 15.72,
+   "db": -3
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-000.ogg",
+   "shot": "floor",
+   "at_s": 15.72,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "sister",
+   "at_s": 23.78,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wood-02.ogg",
+   "shot": "sister",
+   "at_s": 24.28,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/footstep-wood-03.ogg",
+   "shot": "sister",
+   "at_s": 24.78,
+   "db": -22
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "two",
+   "at_s": 27.85,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-000.ogg",
+   "shot": "two",
+   "at_s": 27.85,
+   "db": -16
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "outdoors",
+   "at_s": 37.83,
+   "db": -15
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "ft16",
+   "at_s": 40.07,
+   "db": -18
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "ft64",
+   "at_s": 41.92,
+   "db": -18
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "ft400",
+   "at_s": 43.8,
+   "db": -17
+  },
+  {
+   "file": "youtube/sports-car-tunnel-passing.mp3",
+   "shot": "bus",
+   "at_s": 54.67,
+   "db": -19
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "running",
+   "at_s": 56.55,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "running",
+   "at_s": 56.84,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "running",
+   "at_s": 57.13,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "running",
+   "at_s": 57.42,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "running",
+   "at_s": 57.71,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "running",
+   "at_s": 58.0,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "running",
+   "at_s": 58.29,
+   "db": -15
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "frontdoor",
+   "at_s": 58.82,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "frontdoor",
+   "at_s": 59.11,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "frontdoor",
+   "at_s": 59.4,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "frontdoor",
+   "at_s": 59.69,
+   "db": -18
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "frontdoor",
+   "at_s": 59.98,
+   "db": -18
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "outnine",
+   "at_s": 60.9,
+   "db": -14
+  },
+  {
+   "file": "kenney-impact/impact-metal-medium-000.ogg",
+   "shot": "lamp",
+   "at_s": 62.17,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "lamp",
+   "at_s": 62.17,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "shoefall",
+   "at_s": 65.2,
+   "db": 0
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "shoefall",
+   "at_s": 65.36,
+   "db": -8
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "eleven",
+   "at_s": 71.12,
+   "db": -19
+  },
+  {
+   "file": "tinyworlds/step-leaves-01.ogg",
+   "shot": "hedge",
+   "at_s": 72.25,
+   "db": -14
+  },
+  {
+   "file": "tinyworlds/step-leaves-02.ogg",
+   "shot": "hedge",
+   "at_s": 72.3,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "hedge",
+   "at_s": 72.25,
+   "db": -10
+  },
+  {
+   "file": "tinyworlds/step-leaves-02.ogg",
+   "shot": "hedge",
+   "at_s": 73.33,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-000.ogg",
+   "shot": "soup",
+   "at_s": 102.77,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/breaking-01.ogg",
+   "shot": "crack",
+   "at_s": 108.55,
+   "db": -16
+  },
+  {
+   "file": "pixabay/falling-pebbles-rocks-boulders.mp3",
+   "shot": "breaks",
+   "at_s": 110.4,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-001.ogg",
+   "shot": "breaks",
+   "at_s": 110.45,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "shot": "laundry",
+   "at_s": 124.2,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wood-02.ogg",
+   "shot": "laundry",
+   "at_s": 124.65,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/footstep-wood-03.ogg",
+   "shot": "laundry",
+   "at_s": 125.1,
+   "db": -14
+  },
+  {
+   "file": "rubberduck/dishes-02.ogg",
+   "shot": "breakfast",
+   "at_s": 129.23,
+   "db": -18
+  },
+  {
+   "file": "youtube/clock-ticking.mp3",
+   "shot": "almost",
+   "at_s": 146.23,
+   "db": -4
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "knot",
+   "at_s": 147.92,
+   "db": -11
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "halfway",
+   "at_s": 150.22,
+   "db": -5
+  },
+  {
+   "file": "rubberduck/hit-04.ogg",
+   "shot": "halfway",
+   "at_s": 150.22,
+   "db": -10
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "dont",
+   "at_s": 153.92,
+   "db": -18
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "dont",
+   "at_s": 154.2,
+   "db": -17
+  },
+  {
+   "file": "kenney-impact/impact-wood-light-000.ogg",
+   "shot": "thruceil",
+   "at_s": 155.38,
+   "db": -16
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "thruceil",
+   "at_s": 155.03,
+   "db": -18
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "thruroof",
+   "at_s": 156.02,
+   "db": -19
+  },
+  {
+   "file": "kenney/leather-drop.ogg",
+   "shot": "snaps",
+   "at_s": 159.03,
+   "db": -13
+  },
+  {
+   "file": "rubberduck/hit-04.ogg",
+   "shot": "snaps",
+   "at_s": 159.03,
+   "db": -18
+  },
+  {
+   "file": "rubberduck/body-hit-01.ogg",
+   "shot": "snaps",
+   "at_s": 159.03,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/door-01.ogg",
+   "shot": "snaps",
+   "at_s": 159.58,
+   "db": -22
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "slip1",
+   "at_s": 165.63,
+   "db": -8
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "slip2",
+   "at_s": 167.6,
+   "db": -7
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "climb1",
+   "at_s": 170.73,
+   "db": -13
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "climb1",
+   "at_s": 171.63,
+   "db": -15
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "climbroof",
+   "at_s": 174.27,
+   "db": -14
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "climbroom",
+   "at_s": 176.03,
+   "db": -14
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "climbhole",
+   "at_s": 177.83,
+   "db": -15
+  },
+  {
+   "file": "rubberduck/footstep-wood-02.ogg",
+   "shot": "climbhole",
+   "at_s": 177.58,
+   "db": -12
+  },
+  {
+   "file": "rubberduck/door-01.ogg",
+   "shot": "feetpipe",
+   "at_s": 183.6,
+   "db": -20
+  },
+  {
+   "file": "youtube/sheet-woosh-thin.mp3",
+   "shot": "wornout",
+   "at_s": 188.77,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/body-hit-02.ogg",
+   "shot": "land",
+   "at_s": 201.33,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/impact-plank-medium-000.ogg",
+   "shot": "land",
+   "at_s": 201.33,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/body-hit-07.ogg",
+   "shot": "land",
+   "at_s": 201.47,
+   "db": -9
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "frontdoor",
+   "at_s": 58.8,
+   "db": -15
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "climbhole",
+   "at_s": 177.13,
+   "db": -17
+  },
+  {
+   "file": "youtube/short-breath-series.mp3",
+   "shot": "fiftyone",
+   "at_s": 190.6,
+   "db": -17
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -1.7,
+ "rms_while_talking_db": {
+  "dialogue": -16.0,
+  "music": -178.1,
+  "ambience": -48.0,
+  "sfx": -45.3
+ },
+ "voice_over_everything_db": 27.4
+}

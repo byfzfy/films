@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "film": "everything2",
+ "heard": false,
+ "at": "2026-12-27T05:52:58.593Z",
+ "of": "everything2-mix.wav",
+ "mix": "399a52772ab5",
+ "by": "Gemini (free login on this PC)",
+ "tries": 2,
+ "proof": {
+  "kind": "where the songs begin and end, and that there is none elsewhere",
+  "without": [
+   {
+    "at": 83,
+    "ok": true,
+    "said": "NO_MUSIC"
+   },
+   {
+    "at": 191,
+    "ok": true,
+    "said": "NO_MUSIC"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "name": "ETERNITYФX+Я+7 - SUPER SLOWED - Zurvyy, pvlsxr",
+   "from": 286,
+   "to": 316.4,
+   "turn": 292,
+   "heard": false,
+   "answer": {
+    "start": 293,
+    "end": 317,
+    "again": true,
+    "said": "MUSIC; start=15; end=39"
+   },
+   "review": null
+  }
+ ],
+ "say": "Nobody has listened to the songs in this mix. Gemini could not prove that it hears them, so only the measured numbers count."
+}

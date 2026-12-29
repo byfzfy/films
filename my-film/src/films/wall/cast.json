@@ -1,0 +1,112 @@
+{
+ "prefix": "wall",
+ "roles": {
+  "mot": [
+   "am_puck",
+   1.08
+  ],
+  "mad": [
+   "bm_fable",
+   1.12
+  ],
+  "obs": [
+   "am_fenrir",
+   1.02
+  ],
+  "dis": [
+   "am_michael",
+   0.92
+  ],
+  "narrator": [
+   "bm_george",
+   0.95
+  ]
+ },
+ "lines": [
+  {
+   "id": "mad-smash",
+   "role": "mad",
+   "text": "Smash it all!"
+  },
+  {
+   "id": "mot-easy",
+   "role": "mot",
+   "text": "This is easy!"
+  },
+  {
+   "id": "obs-sleep",
+   "role": "obs",
+   "text": "No sleep."
+  },
+  {
+   "id": "dis-onehit",
+   "role": "dis",
+   "text": "One hit at a time."
+  },
+  {
+   "id": "mad-fine",
+   "role": "mad",
+   "text": "No pickaxe? Fine!"
+  },
+  {
+   "id": "obs-wall",
+   "role": "obs",
+   "text": "Nothing else matters."
+  },
+  {
+   "id": "mot-thick",
+   "role": "mot",
+   "text": "It's too thick."
+  },
+  {
+   "id": "mad-laugh",
+   "role": "mad",
+   "text": "Is that all you got?"
+  },
+  {
+   "id": "mot-tomorrow",
+   "role": "mot",
+   "text": "Maybe tomorrow."
+  },
+  {
+   "id": "mad-stars",
+   "role": "mad",
+   "text": "Ooh. Pretty stars."
+  },
+  {
+   "id": "dis-again",
+   "role": "dis",
+   "text": "Again."
+  },
+  {
+   "id": "obs-close",
+   "role": "obs",
+   "text": "So close!"
+  },
+  {
+   "id": "dis-still",
+   "role": "dis",
+   "text": "Still here."
+  },
+  {
+   "id": "obs-no",
+   "role": "obs",
+   "text": "No. Not now."
+  },
+  {
+   "id": "dis-more",
+   "role": "dis",
+   "text": "One more hit."
+  },
+  {
+   "id": "dis-told",
+   "role": "dis",
+   "text": "One hit at a time."
+  },
+  {
+   "id": "nar-which",
+   "role": "narrator",
+   "text": "Which one are you?"
+  }
+ ]
+}

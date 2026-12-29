@@ -1,0 +1,11 @@
+{
+ "title": "Stickman test: running from four sides",
+ "series": "stick",
+ "blender": "studio/blender/zzstickrun/film.py",
+ "composition": "Zzstickrun-Short",
+ "plate": "life/zzstickrun.mp4",
+ "public": [],
+ "overlay": ["src/films/zzstickrun/Overlay.tsx", "src/stick/StickFilm.tsx", "src/studio"],
+ "deliver": "out/zzstickrun",
+ "audio": "public/audio/zzsticktall-mix.wav"
+}

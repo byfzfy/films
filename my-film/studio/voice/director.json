@@ -1,0 +1,256 @@
+{
+ "about": "The channel narrator and the performance table. Original voice designed from a text description with Qwen3-TTS VoiceDesign (Apache 2.0); nobody real is imitated.",
+ "identity": "A young man in his early twenties. Warm, slightly husky mid-range tenor, energetic storyteller, leans in close to the microphone, small natural breaths. Natural American English, native speaker, clear diction, sounds like a real person talking to one friend, not an announcer.",
+ "reference": "D:/studio/voice/ref/brickmind-narrator.wav",
+ "reference_text": "Everyone's shadow can fight. Yours ripped itself off your feet, and ran. That was the night you lost your little sister.",
+ "moods": {
+  "mystery": {
+   "say": "Hushed and intriguing, then a sudden jolt of energy on the word 'ripped'.",
+   "wps": [
+    2.2,
+    3.6
+   ],
+   "cbx": [
+    0.6,
+    0.38,
+    0.78
+   ],
+   "gap": 0.18
+  },
+  "grief": {
+   "say": "Quiet, heavy, close to breaking, slow on the last three words.",
+   "wps": [
+    1.9,
+    3.2
+   ],
+   "cbx": [
+    0.6,
+    0.32,
+    0.76
+   ],
+   "gap": 0.35
+  },
+  "menace": {
+   "say": "Low and tense, danger building, then firm and brave on the second sentence.",
+   "wps": [
+    2.4,
+    3.7
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  },
+  "urgent": {
+   "say": "Fast, tense, breathless, racing against a clock.",
+   "wps": [
+    2.4,
+    4.2
+   ],
+   "cbx": [
+    0.8,
+    0.34,
+    0.8
+   ],
+   "gap": 0.1
+  },
+  "action": {
+   "say": "Shouted fight calls, three separate explosive shouts, very high energy.",
+   "wps": [
+    1.0,
+    3.2
+   ],
+   "cbx": [
+    0.95,
+    0.3,
+    0.82
+   ],
+   "gap": 0.1
+  },
+  "relief": {
+   "say": "A breath of relief, amazed, almost laughing at the end.",
+   "wps": [
+    2.1,
+    3.6
+   ],
+   "cbx": [
+    0.65,
+    0.42,
+    0.78
+   ],
+   "gap": 0.25
+  },
+  "dread": {
+   "say": "The smile drops. Slow, low, cold and frightened, heavy stress on 'enormous'.",
+   "wps": [
+    1.7,
+    3.1
+   ],
+   "cbx": [
+    0.6,
+    0.34,
+    0.76
+   ],
+   "gap": 0.2
+  },
+  "terror": {
+   "say": "Sharp gasp of panic on the first sentence, then a frightened whisper.",
+   "wps": [
+    1.8,
+    3.8
+   ],
+   "cbx": [
+    0.85,
+    0.32,
+    0.8
+   ],
+   "gap": 0.7
+  },
+  "wonder": {
+   "say": "Confused and hushed, then growing amazement, stress on 'small'.",
+   "wps": [
+    2.0,
+    3.5
+   ],
+   "cbx": [
+    0.6,
+    0.4,
+    0.78
+   ],
+   "gap": 0.3
+  },
+  "discovery": {
+   "say": "Stunned near-whisper, a real pause between the two sentences, realising it.",
+   "wps": [
+    1.0,
+    2.8
+   ],
+   "cbx": [
+    0.6,
+    0.36,
+    0.78
+   ],
+   "gap": 0.35
+  },
+  "tender": {
+   "say": "Soft, warm, voice catching with emotion, very gentle on 'She has two'.",
+   "wps": [
+    2.0,
+    3.4
+   ],
+   "cbx": [
+    0.58,
+    0.36,
+    0.76
+   ],
+   "gap": 0.35
+  },
+  "rising": {
+   "say": "Determined, building power with every word, strongest on 'bigger'.",
+   "wps": [
+    2.3,
+    3.7
+   ],
+   "cbx": [
+    0.75,
+    0.38,
+    0.8
+   ],
+   "gap": 0.2
+  },
+  "payoff": {
+   "say": "Warm, proud and moved, close to tears, slow and certain on the last words.",
+   "wps": [
+    1.8,
+    3.1
+   ],
+   "cbx": [
+    0.6,
+    0.36,
+    0.76
+   ],
+   "gap": 0.0
+  },
+  "excited": {
+   "say": "Bursting with excitement, a kid who just got superpowers, stress on 'car'.",
+   "wps": [
+    2.4,
+    4.0
+   ],
+   "cbx": [
+    0.8,
+    0.36,
+    0.8
+   ],
+   "gap": 0.15
+  },
+  "deadpan": {
+   "say": "Dry, deadpan and funny, like delivering bad news with a straight face.",
+   "wps": [
+    2.2,
+    3.8
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  },
+  "worried": {
+   "say": "Sudden soft concern, sweet and a little funny.",
+   "wps": [
+    2.2,
+    3.8
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  },
+  "explain": {
+   "say": "Clear, quick and fascinated, showing a friend how it works, stress on the key body word.",
+   "wps": [
+    2.5,
+    4.2
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  },
+  "effort": {
+   "say": "Confident and pushing hard, as if physically straining.",
+   "wps": [
+    1.8,
+    3.8
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  },
+  "smug": {
+   "say": "Amused, calm, enjoying the irony, very relaxed.",
+   "wps": [
+    2.2,
+    3.8
+   ],
+   "cbx": [
+    0.65,
+    0.38,
+    0.78
+   ],
+   "gap": 0.15
+  }
+ },
+ "pronounce": {}
+}

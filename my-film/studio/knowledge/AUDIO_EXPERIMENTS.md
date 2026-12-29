@@ -1,0 +1,21 @@
+# Sound experiments
+"Listened" = Gemini really received the sound file. Measurements are programs, not listening. The assistant itself cannot hear.
+| Date | Test | Result |
+|---|---|---|
+| 2026-12-22 | Blind test of designed narrators, 3 rounds, Gemini | "vd-a0" won: human 9, expressive 8.7, clear 9.3 of 10 -> our narrator |
+| 2026-12-22 | Same script, line by line: Qwen3-TTS VoiceDesign against Chatterbox, 4 blind rounds, Gemini | Qwen first in 4 of 4 (human 8, expressive 9). Chatterbox human 3.75 (flat), but the steadier voice. Fault of Qwen: voice colour shifts between lines |
+| 2026-12-22 | Fix: whole story in one take (`studio/voice/gen_whole.py`), 4 blind rounds, Gemini | one take won all 4: human 9, expressive 9, clear 9.5, "consistent". The line-by-line version fell to 3.25 beside it ("changes into different people"). Record whole stories in one take |
+| 2026-12-22 | Same narrator, but Gemini asked to be a strict critic instead of comparing | "polished AI/TTS voice", 5 of 10. So the scores depend on the question: compare versions blind, do not trust one absolute score |
+| 2026-12-22 | FAVELA under narration (Shadow v2 mix 1) | Gemini heard singing from 0 to 134 s, no instrumental part, vocals fight the narrator. Track with singing = no good under a story |
+| 2026-12-22 | Lock n' Load under narration (mix 2) | instrumental all the way: 0 to 13 s and 44 to 58 s calm, drops at 14.29, 59.54 and 74 s, 129.94 beats a minute |
+| 2026-12-22 | Whole mixes blind: old v1 against new mix 2 and mix 3, 2 usable rounds, Gemini | new ones human 8, expressive 8; old one 5 and 5.5. Old one cleaner in balance (8 against 7 and 6.5) |
+| 2026-12-22 | Sound effects | director found many effects annoying -> few, soft, licensed recordings only |
+| 2026-12-22 | Mix 2 against mix 3 (music ducks deeper, voice band cut out of the music, room ring after cuts), blind, 2 usable rounds of 5, Gemini | mix 3 won: followable 9, support 8, clean 9 against 7, 7.5, 6.5. Its settings are now the defaults in `mix.py`. Only 2 rounds, so a hint |
+| 2026-12-22 | **Narrator benchmark:** same script, Qwen3-TTS (our own voice), Chatterbox, Kokoro (4 voices), 6 blind rounds, Gemini. Medians or means of human / expressive / clear | **Qwen 8.67 / 9.0 / 9.0, first in 6 of 6.** Chatterbox 7.83 / 7.83 / 9.17. Kokoro michael 5.67 / 4.33 / 8.67, fenrir 5.0 / 3.5 / 8.33, puck 4.67 / 2.83 / 7.83, george 4.33 / 3.67 / 4.17. -> Qwen narrates, Chatterbox is the backup, Kokoro only for quick drafts and small characters |
+| 2026-12-23 | **Acting transfer** (`studio/voice/act_transfer.py`): the strain of a designed take, spoken with the character's own voice. Mara, 2 blind rounds, Gemini | d4b, i3b, i4a, j1b reached 9 / 9 / 8.5 to 9 where the plain clone had 4 to 6.5. First choice for shouting, straining and crying lines |
+| 2026-12-23 | Same line, take with matching pitch (206 Hz) against the strained take (242 Hz), heard right after the line before it, 3 blind rounds, Gemini | the strained one won 9 / 9 / 8.7 against 3.7 / 2.7 / 9.3. A higher pitch is part of the strain, so do not choose takes by pitch |
+| 2026-12-23 | Long video, loud effects (mix 5) against calm effects (mix 7 and 8), blind, 2 to 3 rounds per excerpt, Gemini | opening 8.7 / 7.7 / 8 against 6 / 5 / 4, ending 8.5 / 8 / 8 against 7 / 6.5 / 5.5, middle a tie. Effects 9 dB down while somebody speaks (`sfx_duck: 9`), no rope groans, no gasp after a fall |
+| 2026-12-23 | Asking "name the 6 most disturbing sounds" | always gives six, even a splash that had already been deleted. Use it once to find faults, then only blind comparisons of two mixes |
+| 2026-12-23 | Extra pauses inside a recorded line (`"beats"` in script.json, `studio/voice/polish.py`) | the cut must sit in the quiet place after the word. Print the cut and look at the level: twice it landed before or inside the word "three" |
+| 2026-12-23 | **How exact is the blind test?** The same clip twice under two names, 3 rounds, Gemini | the copies differ by 0.3 to 0.7 points. Differences below 1 point mean nothing. `listen.mjs` now plays every second round in the other order, so use an even number of rounds |
+| 2026-12-23 | Background recordings | `soft-wind.mp3` is almost silent for its first 10 s and `ambient-hum-pitched.mp3` fades out at 46 s. Look at the level of a recording before looping it, or a hole appears |

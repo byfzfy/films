@@ -1,0 +1,30 @@
+{
+ "s1": {
+  "source": [
+   "D:/studio/voice/auto1228/whole/w10_t2.wav"
+  ],
+  "heard": "Fourth Fall, your friend quit after one",
+  "seconds": 3.02
+ },
+ "s2": {
+  "source": [
+   "D:/studio/voice/auto1228/whole/w10_t2.wav"
+  ],
+  "heard": "So you climb higher, but the ice wins again",
+  "seconds": 3.09
+ },
+ "s3": {
+  "source": [
+   "D:/studio/voice/auto1228/whole/w10_t2.wav"
+  ],
+  "heard": "Then you see what your falls left behind.",
+  "seconds": 2.5
+ },
+ "s4": {
+  "source": [
+   "D:/studio/voice/auto1228/whole/w10_t2.wav"
+  ],
+  "heard": "He counted your falls. You climbed them!",
+  "seconds": 2.97
+ }
+}

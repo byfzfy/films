@@ -1,0 +1,476 @@
+{
+  "lines": 36,
+  "pass": 30,
+  "results": [
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-sad_t0.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.76,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-sad_t1.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.93,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-sad_t2.wav",
+      "expected": "Everyone left. Why are you still here?",
+      "heard": "Everyone left. Why are you still here?",
+      "wer": 0.0,
+      "duration_s": 2.69,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-relief_t0.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggshin. I mean it.",
+      "wer": 0.2,
+      "duration_s": 2.09,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "eggchan",
+              "heard": "eggshin"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Eggshin."
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-relief_t1.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggshin. I mean it.",
+      "wer": 0.2,
+      "duration_s": 2.17,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "eggchan",
+              "heard": "eggshin"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Eggshin."
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-relief_t2.wav",
+      "expected": "Thanks, Eggchan. I mean it.",
+      "heard": "Thanks, Eggshin, I mean it.",
+      "wer": 0.2,
+      "duration_s": 1.73,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "eggchan",
+              "heard": "eggshin"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "Eggshin,"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-determined_t0.wav",
+      "expected": "Then I'll protect what's left. Every last block.",
+      "heard": "Then I'll protect what's left, every last block.",
+      "wer": 0.0,
+      "duration_s": 3.21,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-determined_t1.wav",
+      "expected": "Then I'll protect what's left. Every last block.",
+      "heard": "Then I'll protect what's left, every last block.",
+      "wer": 0.0,
+      "duration_s": 3.33,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-determined_t2.wav",
+      "expected": "Then I'll protect what's left. Every last block.",
+      "heard": "Then I'll protect what's left, every last block.",
+      "wer": 0.0,
+      "duration_s": 3.12,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-fear_t0.wav",
+      "expected": "No. No, no, not him. Get down!",
+      "heard": "No, no, no, not him. Get down.",
+      "wer": 0.0,
+      "duration_s": 2.24,
+      "issues": [
+        {
+          "type": "repeated_words",
+          "words": [
+            "no",
+            "no"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-fear_t1.wav",
+      "expected": "No. No, no, not him. Get down!",
+      "heard": "No, no, no, not him. Get down.",
+      "wer": 0.0,
+      "duration_s": 2.34,
+      "issues": [
+        {
+          "type": "repeated_words",
+          "words": [
+            "no",
+            "no"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-wemmbu-fear_t2.wav",
+      "expected": "No. No, no, not him. Get down!",
+      "heard": "No, no, no, not him. Get down.",
+      "wer": 0.0,
+      "duration_s": 2.12,
+      "issues": [
+        {
+          "type": "repeated_words",
+          "words": [
+            "no",
+            "no"
+          ]
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-calm_t0.wav",
+      "expected": "Because you'd stay for me. That's how this works.",
+      "heard": "Because you'd stay for me, that's how this works.",
+      "wer": 0.0,
+      "duration_s": 2.7,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-calm_t1.wav",
+      "expected": "Because you'd stay for me. That's how this works.",
+      "heard": "Because you'd stay for me, that's how this works.",
+      "wer": 0.0,
+      "duration_s": 2.79,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-calm_t2.wav",
+      "expected": "Because you'd stay for me. That's how this works.",
+      "heard": "Because you'd stay for me, that's how this works.",
+      "wer": 0.0,
+      "duration_s": 2.67,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-happy_t0.wav",
+      "expected": "Bread! I found bread! Okay, half for you.",
+      "heard": "Bread I found bread, okay half for you.",
+      "wer": 0.0,
+      "duration_s": 2.65,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-happy_t1.wav",
+      "expected": "Bread! I found bread! Okay, half for you.",
+      "heard": "Bread, I found bread, okay, half for you.",
+      "wer": 0.0,
+      "duration_s": 2.7,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-happy_t2.wav",
+      "expected": "Bread! I found bread! Okay, half for you.",
+      "heard": "Bread I found bread, okay half for you.",
+      "wer": 0.0,
+      "duration_s": 2.63,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-urgent_t0.wav",
+      "expected": "Wemmbu, run! The wall won't hold!",
+      "heard": "When booze run, the wall won't hold.",
+      "wer": 0.333,
+      "duration_s": 1.94,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "wemmbu",
+              "heard": "when booze"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "When",
+            "booze"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-urgent_t1.wav",
+      "expected": "Wemmbu, run! The wall won't hold!",
+      "heard": "When booze run, the wall won't hold.",
+      "wer": 0.333,
+      "duration_s": 2.01,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "wemmbu",
+              "heard": "when booze"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "When"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-eggchan-urgent_t2.wav",
+      "expected": "Wemmbu, run! The wall won't hold!",
+      "heard": "When booze run, the wall won't hold.",
+      "wer": 0.333,
+      "duration_s": 1.9,
+      "issues": [
+        {
+          "type": "wrong_words",
+          "pairs": [
+            {
+              "expected": "wemmbu",
+              "heard": "when booze"
+            }
+          ]
+        },
+        {
+          "type": "unclear_words_preliminary",
+          "words": [
+            "When"
+          ]
+        }
+      ],
+      "verdict": "CHECK"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-halastair-calm_t0.wav",
+      "expected": "Power is shaped by purpose. Never forget yours.",
+      "heard": "Power is shaped by purpose. Never forget yours.",
+      "wer": 0.0,
+      "duration_s": 4.11,
+      "issues": [
+        {
+          "type": "trailing_silence",
+          "seconds": 0.95
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-halastair-calm_t1.wav",
+      "expected": "Power is shaped by purpose. Never forget yours.",
+      "heard": "Power is shaped by purpose. Never forget yours.",
+      "wer": 0.0,
+      "duration_s": 4.25,
+      "issues": [
+        {
+          "type": "trailing_silence",
+          "seconds": 1.07
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-halastair-calm_t2.wav",
+      "expected": "Power is shaped by purpose. Never forget yours.",
+      "heard": "Power is shaped by purpose. Never forget yours.",
+      "wer": 0.0,
+      "duration_s": 3.97,
+      "issues": [
+        {
+          "type": "trailing_silence",
+          "seconds": 0.87
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-spoke-threat_t0.wav",
+      "expected": "You built your home on borrowed time.",
+      "heard": "You built your home on borrowed time.",
+      "wer": 0.0,
+      "duration_s": 2.63,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-spoke-threat_t1.wav",
+      "expected": "You built your home on borrowed time.",
+      "heard": "You built your home on borrowed time.",
+      "wer": 0.0,
+      "duration_s": 2.71,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-spoke-threat_t2.wav",
+      "expected": "You built your home on borrowed time.",
+      "heard": "You built your home on borrowed time.",
+      "wer": 0.0,
+      "duration_s": 2.56,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-null-whisper_t0.wav",
+      "expected": "I have waited longer than your world has existed.",
+      "heard": "I have waited longer than your world has existed.",
+      "wer": 0.0,
+      "duration_s": 4.8,
+      "issues": [
+        {
+          "type": "trailing_silence",
+          "seconds": 0.9
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-null-whisper_t1.wav",
+      "expected": "I have waited longer than your world has existed.",
+      "heard": "I have waited longer than your world has existed.",
+      "wer": 0.0,
+      "duration_s": 5.01,
+      "issues": [
+        {
+          "type": "trailing_silence",
+          "seconds": 0.97
+        }
+      ],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-null-whisper_t2.wav",
+      "expected": "I have waited longer than your world has existed.",
+      "heard": "I have waited longer than your world has existed.",
+      "wer": 0.0,
+      "duration_s": 4.52,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-clown-mocking_t0.wav",
+      "expected": "Ladies and gentlemen, the hero has arrived! Ha!",
+      "heard": "Ladies and gentlemen, the hero has arrived. Ha.",
+      "wer": 0.0,
+      "duration_s": 2.88,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-clown-mocking_t1.wav",
+      "expected": "Ladies and gentlemen, the hero has arrived! Ha!",
+      "heard": "Ladies and gentlemen, the hero has arrived. Ha!",
+      "wer": 0.0,
+      "duration_s": 2.87,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-clown-mocking_t2.wav",
+      "expected": "Ladies and gentlemen, the hero has arrived! Ha!",
+      "heard": "Ladies and gentlemen, the hero has arrived, ha!",
+      "wer": 0.0,
+      "duration_s": 2.73,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-narrator-calm_t0.wav",
+      "expected": "When the world turned against him, one friend stayed.",
+      "heard": "When the world turned against him, one friend stayed.",
+      "wer": 0.0,
+      "duration_s": 3.4,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-narrator-calm_t1.wav",
+      "expected": "When the world turned against him, one friend stayed.",
+      "heard": "When the world turned against him, one friend stayed.",
+      "wer": 0.0,
+      "duration_s": 3.51,
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "file": "D:/studio/voice/kokoro\\aud-narrator-calm_t2.wav",
+      "expected": "When the world turned against him, one friend stayed.",
+      "heard": "When the world turned against him, one friend stayed.",
+      "wer": 0.0,
+      "duration_s": 3.33,
+      "issues": [],
+      "verdict": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "prefix": "boulder",
+ "roles": { "mot": ["am_puck", 1.08], "mad": ["bm_fable", 1.12], "obs": ["am_fenrir", 1.02], "dis": ["am_michael", 0.92], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "mad-way", "role": "mad", "text": "Outta my way!"},
+  {"id": "mot-go", "role": "mot", "text": "Let's go!"},
+  {"id": "obs-stop", "role": "obs", "text": "Don't stop."},
+  {"id": "dis-small", "role": "dis", "text": "Small steps."},
+  {"id": "mad-watch", "role": "mad", "text": "Too slow! Watch this!"},
+  {"id": "mot-heavy", "role": "mot", "text": "Too heavy..."},
+  {"id": "mot-nope", "role": "mot", "text": "Nope, nope, nope!"},
+  {"id": "mad-fly", "role": "mad", "text": "I'm flying!"},
+  {"id": "dis-lock", "role": "dis", "text": "Lock it in."},
+  {"id": "obs-keep", "role": "obs", "text": "Keep pushing!"},
+  {"id": "obs-almost", "role": "obs", "text": "Almost there!"},
+  {"id": "dis-every", "role": "dis", "text": "Small steps. Every day."}
+ ]
+}

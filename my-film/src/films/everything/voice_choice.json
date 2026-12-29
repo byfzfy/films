@@ -1,0 +1,191 @@
+{
+ "parts": {
+  "0": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w60_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.41,
+     "loud": 6.28,
+     "pace": 183,
+     "like": 0.991
+    },
+    {
+     "file": "w60_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.84,
+     "loud": 6.02,
+     "pace": 187,
+     "like": 0.991
+    },
+    {
+     "file": "w60_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.94,
+     "loud": 6.32,
+     "pace": 172,
+     "like": 0.992
+    }
+   ],
+   "chosen": "w60_t1"
+  },
+  "1": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w61_t0-tight.wav",
+     "wrong": 0.018,
+     "melody": 3.54,
+     "loud": 6.43,
+     "pace": 155,
+     "like": 0.989
+    },
+    {
+     "file": "w61_t1-tight.wav",
+     "wrong": 0.018,
+     "melody": 3.94,
+     "loud": 6.26,
+     "pace": 180,
+     "like": 0.991
+    },
+    {
+     "file": "w61_t2-tight.wav",
+     "wrong": 0.018,
+     "melody": 3.79,
+     "loud": 6.3,
+     "pace": 174,
+     "like": 0.988
+    }
+   ],
+   "chosen": "w61_t2"
+  },
+  "2": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w62_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.39,
+     "loud": 6.96,
+     "pace": 167,
+     "like": 0.994
+    },
+    {
+     "file": "w62_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.05,
+     "loud": 6.95,
+     "pace": 143,
+     "like": 0.992
+    },
+    {
+     "file": "w62_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.29,
+     "loud": 6.77,
+     "pace": 163,
+     "like": 0.993
+    }
+   ],
+   "chosen": "w62_t2"
+  },
+  "3": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w63_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.02,
+     "loud": 6.55,
+     "pace": 175,
+     "like": 0.99
+    },
+    {
+     "file": "w63_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.34,
+     "loud": 6.54,
+     "pace": 181,
+     "like": 0.991
+    },
+    {
+     "file": "w63_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.22,
+     "loud": 6.42,
+     "pace": 186,
+     "like": 0.99
+    }
+   ],
+   "chosen": "w63_t0"
+  },
+  "4": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w64_t0-tight.wav",
+     "wrong": 0.021,
+     "melody": 4.08,
+     "loud": 6.39,
+     "pace": 170,
+     "like": 0.992
+    },
+    {
+     "file": "w64_t1-tight.wav",
+     "wrong": 0.021,
+     "melody": 4.15,
+     "loud": 6.41,
+     "pace": 173,
+     "like": 0.994
+    },
+    {
+     "file": "w64_t2-tight.wav",
+     "wrong": 0.021,
+     "melody": 4.59,
+     "loud": 6.75,
+     "pace": 158,
+     "like": 0.994
+    }
+   ],
+   "chosen": "w64_t2"
+  },
+  "5": {
+   "heard": false,
+   "by": "measured by a program, nobody listened",
+   "takes": [
+    {
+     "file": "w65_t0-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.55,
+     "loud": 6.36,
+     "pace": 179,
+     "like": 0.994
+    },
+    {
+     "file": "w65_t1-tight.wav",
+     "wrong": 0.0,
+     "melody": 3.84,
+     "loud": 6.42,
+     "pace": 179,
+     "like": 0.99
+    },
+    {
+     "file": "w65_t2-tight.wav",
+     "wrong": 0.0,
+     "melody": 4.64,
+     "loud": 6.69,
+     "pace": 176,
+     "like": 0.994
+    }
+   ],
+   "chosen": "w65_t0"
+  }
+ },
+ "heard": false
+}

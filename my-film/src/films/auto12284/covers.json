@@ -1,0 +1,157 @@
+{
+ "by": "Local AI on this PC",
+ "best": "3-one-more-try",
+ "why": "Highest mark of three looks at phone size with changing order (1-break-through 5.7, 2-still-falling 6.0, 3-one-more-try 6.0, 4-hold-back 4.3, 5-no-words-s3 3.3). No viewer numbers. A red stick figure is crouched against a wall, looking up. The text \"ONE MORE TRY?\" is overlaid on the image",
+ "items": [
+  {
+   "id": "1-break-through",
+   "idea": "Close-up, low angle. Red (crimson 3D stick figure, round limbs, black ink outline) is mid-impact, shoulder driving into the tall matte-grey wall. Blue (steel blue, same style) stands large on the wall top, arms out, looking down in terror. High-contrast rim lighting separates both figures from the wall. Contact shadows anchor Red’s shoulder to the surface. The numbered holds are visible near Red’s grip but not the focus. Critical details kept 15% from all edges and clear of the bottom-right badge.",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12284/covers-base/1-s1.jpg",
+    "crop": [
+     1,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "BREAK",
+      310,
+      540,
+      1187,
+      -3,
+      "white"
+     ],
+     [
+      "THROUGH?",
+      219,
+      540,
+      1472,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2-still-falling",
+   "idea": "Tight frame on the fall. Red is bouncing off the wall, body twisted mid-air, limbs flailing from the impact. Blue is large in the upper frame, hands covering face, flinching. Motion blur on Red’s trailing limb. Cinematic depth of field blurs the background haze slightly. Silhouettes are clean and separated by value. No details near edges or badge.",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12284/covers-base/2-s1.jpg",
+    "crop": [
+     1,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "STILL",
+      310,
+      540,
+      1003,
+      -3,
+      "white"
+     ],
+     [
+      "FALLING",
+      250,
+      540,
+      1288,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3-one-more-try",
+   "idea": "Extreme close-up on Red’s coiled arm and tense torso, fist pulled back. Blue slides to the top edge, shaking head, face visible in the upper right. Strong diagonal tension. Rim lighting separates figures from the wall. The wall’s texture is visible but not distracting. Clean silhouettes. Badge-safe zone maintained.",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12284/covers-base/3-s2.jpg",
+    "crop": [
+     1,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "ONE MORE",
+      219,
+      540,
+      1145,
+      -3,
+      "white"
+     ],
+     [
+      "TRY?",
+      310,
+      540,
+      1347,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4-hold-back",
+   "idea": "Wordless. Red is pressed flat against the wall, sliding down slightly. Blue looms above, hands still near face. The numbered holds are visible near Red’s grip but not the focus. High contrast, clean silhouettes, cinematic haze in background. Vertical composition optimized for 90x160 clarity. No text, no badge interference.",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12284/covers-base/4-s2.jpg",
+    "crop": [
+     1,
+     0,
+     0
+    ],
+    "shade": [
+     [
+      "top",
+      0.5
+     ]
+    ],
+    "text": [
+     [
+      "HOLD BACK",
+      194,
+      540,
+      222,
+      -3,
+      "yellow"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "5-no-words-s3",
+   "idea": "Vertical composition. Red’s upper body and wound-back fist dominate the lower left. Blue’s terrified profile and shaking head occupy the upper right. The grey wall forms a stark negative space between them. Clear separation, contrasting values. Cinematic lighting highlights the tension. All key elements stay clear of edges and badge.",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/auto12284/covers-base/5-s3.jpg",
+    "crop": [
+     1,
+     0,
+     0
+    ],
+    "shade": [],
+    "text": []
+   }
+  }
+ ]
+}

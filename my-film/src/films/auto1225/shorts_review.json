@@ -1,0 +1,76 @@
+{
+ "before": {
+  "frame": {
+   "ok": true,
+   "say": "Yes, if both faces are readable: a big figure on stone steps, a child behind bars in the water below, foam jumping up. That the step caused the splash is only certain when it moves, so foot and foam must meet on the same picture."
+  },
+  "stop": {
+   "ok": true,
+   "say": "Three reasons: a child is trapped in rising water, the water does something water never does, and the one who wants to help is the one who makes it worse."
+  },
+  "question": {
+   "ok": true,
+   "say": "How do you get him out when every step lifts the water? It opens at about 0:02 and is answered when the gate swings open at about 0:43 (times are estimates until the voice is recorded)."
+  },
+  "leave": {
+   "ok": true,
+   "say": "At s3, because the bell has to be explained. At s4, because sharp viewers see the solution when the water drops. At s7 and s8, because two counting steps in a row can feel the same.",
+   "lines": ["s3", "s4", "s7", "s8"],
+   "done": "s3 is one short sentence and you already climb the next step while it is spoken. In s4 the voice says nothing about the water, so whoever notices it knows more than you and wants to shout. s7 and s8 have only two short sentences each, a different camera and a different height on his body, and s8 is shorter than s7."
+  },
+  "needed": {
+   "ok": true,
+   "say": "Yes. Without s2 nobody knows who he is or why he stays there, without s6 nobody understands why you do not listen, and without s10 a viewer on a small phone could miss the wet line.",
+   "cut": [
+    "His waist. His knees. His feet.",
+    "There is a wet line on the wall.",
+    "And the gate swings open by itself.",
+    "You already tried to pull him out."
+   ]
+  },
+  "scene": {
+   "ok": true,
+   "say": "Yes: s1 the rule, s2 he cannot get out, s3 a goal, s4 one step lost and the hidden clue, s5 he wants something, s6 you misread him, s7 and s8 the price climbs, s9 the misreading breaks, s10 the rule is understood, s11 the bell is given up, s12 the test, s13 he is free."
+  },
+  "payoff": {
+   "ok": true,
+   "say": "Yes. First line: you climb and the water climbs. Last scene: you walk down and the water goes down until the gate opens, seen in full and without a cut away. Nobody else rescues him and the bell never rings."
+  },
+  "again": {
+   "ok": true,
+   "say": "The second time 'Come down!' and his waving arm mean the opposite, and the water dropping behind your back is there to be found. The last line, 'He was telling you how', runs into 'You climbed one step'. The loop is our own rule and untested."
+  }
+ },
+ "after": {
+  "frame": {"ok": true, "say": "0.0 s: both brothers in one picture, the big one on the stairs, the little one behind bars, the foam already in the air. I looked at pictures only and did not hear the sound."},
+  "second": {"ok": true, "say": "1.6 s: cut to the brother and the water rises on him. One step and its price are seen inside the first two seconds."},
+  "pauses": {"ok": true, "say": "33.1-35.1 s and 36.7-40.3 s have no words, but the picture always moves: the shoe feels for the edge and goes down, then the water drains and the gate swings open. Whether the quiet feels right I cannot say, I did not hear it."},
+  "confusing": {"ok": true, "say": "The step down and the falling water are now one picture at 28.5-29.3 s. 'One step left' at 21.8 s and 'two steps away' at 30.6 s is right, because he has gone down one in between."},
+  "middle": {"ok": true, "say": "17.4-24.5 s: the foot lands on 'faster' at 18.3 s, then the water stands at his chest, then at his shoulders. Each time another camera and more water."},
+  "captions": {"ok": true, "say": "Read on the newest preview, two pictures a second. They jump to the top at about 11 s and 30.6 s, so that they do not cover the feet and the water. 'Your' comes 0.4 s before the voice at 2.9 s."},
+  "payoff": {"ok": true, "say": "36-40 s: he walks down, the water goes, the gate opens, all without a word. At about 42 s their hands meet. It is a touch of hands, not a hug."},
+  "loop": {"ok": true, "say": "It ends at 44.6 s on both brothers beside the dry stairs, and the first picture shows the same stairs with the water. The jump back is clear, but the picture does not run on without a seam."}
+ },
+ "weak": [
+  {"n": 1, "state": "left", "why": "31.1-31.9 s: the program still measures it as almost still, also after the slow push, the turn of his head and the waving brother from round 1. It is the calmest picture of the film on purpose, he is making up his mind, and it lasts under a second. The reviewer accepted it, so round 2 did not touch it."},
+  {"n": 2, "state": "left", "why": "33.1-35.1 s: the quiet is there on purpose, before the first step down that he takes knowingly. The shoe feels for the edge, shies back and goes down."},
+  {"n": 3, "state": "left", "why": "36.7-40.3 s: the picture tells the solution alone, the water drains and the gate opens. A sentence there would only explain it."}
+ ],
+ "found": [
+  {"at": 17.95, "what": "The standing shoe rose off its step while the other one was in the air, he stood on nothing for a moment.", "state": "fixed", "why": "The shoe keeps its place in all poses of the climb. New pictures at 17.87 to 18.13 s show it flat on the stone. The preview video still shows the old version."},
+  {"at": 25.6, "what": "He stepped down here while the water stayed, and the real step came again three seconds later.", "state": "fixed", "why": "He now only looks back and bends towards his brother. The step happens once, at 28.5 s."},
+  {"at": 29.8, "what": "His face looked smug at the moment he understands.", "state": "fixed", "why": "He is worried first and then shocked."},
+  {"at": 6.8, "what": "The shocked face looked like laughing for a moment, because of a flat mouth and a blink.", "state": "fixed", "why": "A round open mouth, and frightened faces do not blink in this film."},
+  {"at": 28.5, "what": "The measuring tool still reports that a leg changes its length on steps down, here and at 36 and 37.5 s.", "state": "left", "why": "I looked at the legs in twelve pictures of each scene: the thigh shortens a little when the knee comes up, no foot comes off and no leg looks torn."},
+  {"at": 40.6, "what": "The brother's feet slide a tiny bit while he walks out.", "state": "left", "why": "Measured 0.03 with a limit of 0.022. I could not see it in the pictures."}
+ ],
+ "uses": [
+  "idea-with-a-payoff",
+  "picture-tells-the-hook",
+  "one-short-clear-hook",
+  "answer-comes-last",
+  "keep-the-promise-in-full",
+  "let-it-go-wrong",
+  "join-with-but"
+ ]
+}

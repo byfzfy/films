@@ -1,0 +1,266 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "hold",
+    0
+   ],
+   "to": [
+    "lab",
+    0
+   ],
+   "db": -10,
+   "skip": 4
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "elbowlook",
+    0
+   ],
+   "to": 999,
+   "db": -10,
+   "skip": 40
+  },
+  {
+   "file": "youtube/ambient-hum-pitched.mp3",
+   "from": [
+    "lab",
+    0
+   ],
+   "to": [
+    "elbowlook",
+    0
+   ],
+   "db": -15,
+   "skip": 5
+  },
+  {
+   "file": "youtube/afternoon-crickets-long.mp3",
+   "from": [
+    "lab",
+    0
+   ],
+   "to": [
+    "elbowlook",
+    0
+   ],
+   "db": -19,
+   "skip": 20
+  }
+ ],
+ "sfx": [
+  {
+   "s": "drop",
+   "t": 0.633,
+   "file": "kenney-impact/impact-metal-heavy-002.ogg",
+   "db": -3,
+   "len": 0.4,
+   "rev": 0.25
+  },
+  {
+   "s": "drop",
+   "t": 0.633,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -5,
+   "len": 0.4
+  },
+  {
+   "s": "push",
+   "t": 0.367,
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "db": -9,
+   "len": 0.4
+  },
+  {
+   "s": "slip",
+   "t": 0.45,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -15,
+   "len": 0.5
+  },
+  {
+   "s": "slip",
+   "t": 0.667,
+   "file": "rubberduck/body-hit-07.ogg",
+   "db": -5,
+   "len": 0.45
+  },
+  {
+   "s": "under",
+   "t": 1.033,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -17,
+   "len": 0.25
+  },
+  {
+   "s": "under",
+   "t": 1.3,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -18,
+   "len": 0.25
+  },
+  {
+   "s": "spine",
+   "t": 0.45,
+   "file": "kenney/creak-02.ogg",
+   "db": -16,
+   "len": 0.8,
+   "out": 0.3
+  },
+  {
+   "s": "spine",
+   "t": 1.25,
+   "file": "kenney/creak-02.ogg",
+   "db": -18,
+   "len": 0.8,
+   "rate": 0.9,
+   "out": 0.3
+  },
+  {
+   "s": "feet",
+   "t": 1.08,
+   "file": "kenney/creak-02.ogg",
+   "db": -20,
+   "len": 0.7,
+   "rate": 0.8,
+   "out": 0.35
+  },
+  {
+   "s": "girl",
+   "t": 0.367,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -20,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.3
+  },
+  {
+   "s": "girl",
+   "t": 0.667,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -21,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.25
+  },
+  {
+   "s": "girl",
+   "t": 1.0,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -20,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.2
+  },
+  {
+   "s": "girl",
+   "t": 1.333,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -21,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.15
+  },
+  {
+   "s": "girl",
+   "t": 1.6,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -20,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.1
+  },
+  {
+   "s": "jack",
+   "t": 0.233,
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "db": -21,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": 0.05
+  },
+  {
+   "s": "jack",
+   "t": 0.467,
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "db": -21,
+   "len": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "jack",
+   "t": 0.633,
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "db": -21,
+   "len": 0.25,
+   "rate": 1.15
+  },
+  {
+   "s": "jack",
+   "t": 0.6,
+   "file": "kenney/metal-click.ogg",
+   "db": -13,
+   "len": 0.3
+  },
+  {
+   "s": "pump",
+   "t": 0.32,
+   "file": "kenney/metal-click.ogg",
+   "db": -12,
+   "len": 0.3
+  },
+  {
+   "s": "pump",
+   "t": 0.78,
+   "file": "kenney/metal-click.ogg",
+   "db": -12,
+   "len": 0.3
+  },
+  {
+   "s": "loop",
+   "t": 0.7,
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "db": -22,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": -0.3
+  },
+  {
+   "s": "loop",
+   "t": 1.5,
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "db": -24,
+   "len": 0.25,
+   "rate": 1.15,
+   "pan": -0.45
+  },
+  {
+   "s": "loop",
+   "t": 2.0,
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "db": -16,
+   "len": 0.5
+  },
+  {
+   "s": "loop",
+   "t": 1.2,
+   "file": "kenney/creak-02.ogg",
+   "db": -14,
+   "len": 0.8,
+   "rate": 0.9,
+   "out": 0.3
+  },
+  {
+   "s": "loop",
+   "t": 2.6,
+   "file": "kenney/creak-02.ogg",
+   "db": -18,
+   "len": 0.7,
+   "rate": 1.1,
+   "out": 0.3
+  }
+ ]
+}

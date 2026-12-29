@@ -1,0 +1,3 @@
+# usage: bash studio/editor/covers.sh <film> <Prefix> <outdir>    renders every cover idea of src/films/<film>/thumbs.json, tall and wide (one bundle, fast)
+mkdir -p "$3"; B=D:/studio/$1/bundle; rm -rf /d/studio/$1/bundle; npx remotion bundle src/index.ts --out-dir=$B > /d/studio/$1-bundle.log 2>&1 || tail -5 /d/studio/$1-bundle.log
+for id in $(python -X utf8 -c "import json;print(*[q['id'] for q in json.load(open('src/films/$1/thumbs.json',encoding='utf8'))['items']])"); do for k in Cover Wide; do npx remotion still $B $2-$k-$id "$3/$k-$id.png" > /d/studio/$1-cover.log 2>&1 || tail -3 /d/studio/$1-cover.log; done; done; ls "$3"

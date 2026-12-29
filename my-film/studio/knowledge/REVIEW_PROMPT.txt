@@ -1,0 +1,7 @@
+Watch this whole vertical video with sound as a strict animation director who reviews animated YouTube Shorts for a living. Judge only what you really see and hear. Use this scale: 5 = typical small-channel YouTube animation, 8 = professional TV or top-channel quality, 10 = best you have seen.
+Answer in exactly this form, nothing else:
+SCORES (each 1 to 10, one short reason with a timestamp as evidence): character design; character consistency; animation movement; facial acting; body language; camera; lighting; effects; story clarity; emotional impact; editing and pace; captions; voice; music and sound; OVERALL.
+WORST PROBLEMS: up to 8 lines, "[mm:ss] what is wrong -> concrete fix", most damaging first.
+BEST MOMENTS: up to 3 lines, "[mm:ss] what works and why".
+SWIPE RISK: the second where a viewer is most likely to leave and why.
+If you cannot watch the video, say CANNOT_WATCH.

@@ -1,0 +1,28 @@
+{
+ "rounds_ok": 2,
+ "rounds_asked": 5,
+ "results": [
+  {
+   "file": "mix3.wav",
+   "human": 9,
+   "expressive": 8,
+   "clear": 9,
+   "rank": 1,
+   "notes": [
+    "Clean ducking keeps narrator clear; smooth transitions and punchy story SFX.",
+    "Clear narration, smooth transitions, and balanced music support every beat."
+   ]
+  },
+  {
+   "file": "mix2.wav",
+   "human": 7,
+   "expressive": 7.5,
+   "clear": 6.5,
+   "rank": 2,
+   "notes": [
+    "Louder music crowds narrator in climaxes; slightly harsh highs, abrupt drops.",
+    "Strong energy, but louder drums and guitars slightly crowd narration."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "idea": "I will map the spoken words to the exact second where the physical action peaks, ensuring the stick figures' movements match the prompt's start/end coordinates and the brickmind movement list. I will structure the output as a professional shot breakdown followed by the exact sh() code block, adhering strictly to camera rules, pacing, and coordinate continuity.",
+ "people": [
+  {
+   "who": "B",
+   "pace": "run",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "slipping",
+     "x": 0,
+     "y": 2.1,
+     "faces": "away",
+     "takes": 0.16
+    },
+    {
+     "at": -0.34,
+     "do": "pushhard",
+     "x": 0,
+     "y": 2.35,
+     "faces": "away",
+     "takes": 0.44
+    },
+    {
+     "at": 0.1,
+     "do": "slump",
+     "x": 0,
+     "y": 1.7,
+     "faces": "away",
+     "takes": 0.44
+    },
+    {
+     "at": 0.54,
+     "do": "lookdown",
+     "x": 0,
+     "y": 1.7,
+     "faces": "away",
+     "takes": 0.22
+    },
+    {
+     "at": 0.76,
+     "do": "lookup",
+     "x": 0,
+     "y": 1.7,
+     "faces": "away",
+     "takes": 0.74
+    },
+    {
+     "at": 1.5,
+     "do": "push",
+     "x": 0,
+     "y": 1.85,
+     "faces": "away",
+     "takes": 0.34
+    },
+    {
+     "at": 1.84,
+     "do": "tiredstand",
+     "x": 0,
+     "y": 1.7,
+     "faces": "away",
+     "takes": 0.44
+    },
+    {
+     "at": 2.28,
+     "do": "pull",
+     "x": 0,
+     "y": 1.7,
+     "faces": "away",
+     "takes": 1.132
+    }
+   ],
+   "looks_at": [
+    {
+     "at": -0.5,
+     "what": "wall"
+    },
+    {
+     "at": 0.54,
+     "what": "wall"
+    },
+    {
+     "at": 0.76,
+     "what": "wall"
+    },
+    {
+     "at": 1.5,
+     "what": "wall"
+    }
+   ]
+  },
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "pace",
+     "x": 0.5,
+     "y": 3.2,
+     "faces": "away",
+     "takes": 0.5
+    },
+    {
+     "at": 0,
+     "do": "stand",
+     "x": 0.2,
+     "y": 3.2,
+     "faces": "away",
+     "takes": 0.54
+    },
+    {
+     "at": 0.54,
+     "do": "pushhard",
+     "x": 0.1,
+     "y": 3.3,
+     "faces": "away",
+     "takes": 0.22
+    },
+    {
+     "at": 0.76,
+     "do": "lean",
+     "x": 0.05,
+     "y": 3.4,
+     "faces": "away",
+     "takes": 0.74
+    },
+    {
+     "at": 1.5,
+     "do": "leanwall",
+     "x": 0,
+     "y": 3.5,
+     "faces": "away",
+     "takes": 0.34
+    },
+    {
+     "at": 1.84,
+     "do": "leanwall",
+     "x": 0,
+     "y": 3.5,
+     "faces": "away",
+     "takes": 1.572
+    }
+   ],
+   "looks_at": [
+    {
+     "at": -0.5,
+     "what": "wall"
+    },
+    {
+     "at": 0.54,
+     "what": "wall"
+    },
+    {
+     "at": 0.76,
+     "what": "wall"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "B",
+   "R"
+  ],
+  "x": 0,
+  "y": 0,
+  "z": 0,
+  "size": "full",
+  "side": 0,
+  "height": 0,
+  "end_size": "full",
+  "end_side": 0,
+  "end_height": 0,
+  "lens": 32,
+  "why": "static frame isolates the struggle, then pulls back as the shared solution locks in."
+ },
+ "things": [
+  {
+   "thing": "wall",
+   "size": 1,
+   "keys": [
+    {
+     "at": -0.5,
+     "held_by": "B",
+     "hand": "L",
+     "x": 0,
+     "y": 2.35,
+     "z": 2,
+     "takes": 0.16,
+     "arc": 0
+    },
+    {
+     "at": -0.34,
+     "held_by": "B",
+     "hand": "L",
+     "x": 0,
+     "y": 2.1,
+     "z": 2,
+     "takes": 0.44,
+     "arc": 0
+    },
+    {
+     "at": 0.54,
+     "held_by": "R",
+     "hand": "L",
+     "x": 0.1,
+     "y": 3.3,
+     "z": 2,
+     "takes": 0.22,
+     "arc": 0
+    },
+    {
+     "at": 0.76,
+     "held_by": "R",
+     "hand": "R",
+     "x": 0.05,
+     "y": 3.4,
+     "z": 2,
+     "takes": 0.74,
+     "arc": 0
+    },
+    {
+     "at": 2.28,
+     "held_by": "B",
+     "hand": "L",
+     "x": 0,
+     "y": 1.7,
+     "z": 1.85,
+     "takes": 1.132,
+     "arc": 0
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": [
+  -0.34,
+  0.1
+ ]
+}

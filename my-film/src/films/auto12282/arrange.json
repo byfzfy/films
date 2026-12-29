@@ -1,0 +1,209 @@
+{
+ "v": 1,
+ "song": "bd442162e394",
+ "bar": 2.863,
+ "range": [
+  0.0,
+  169.14
+ ],
+ "asked": {
+  "roles": [
+   "calm",
+   "calm",
+   "build",
+   "build",
+   "drop",
+   "high",
+   "end"
+  ],
+  "turn": 11.452,
+  "source": "usual shape, because the story has no plan for the music"
+ },
+ "options": [
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 29.489,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 5.726,
+     "play": 35.216,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 11.452,
+     "play": 40.943,
+     "on": 1,
+     "hush": 1.431
+    },
+    {
+     "at": 17.178,
+     "play": 46.67,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 20.041,
+     "job": "drop"
+    }
+   ],
+   "seconds": 20.041,
+   "turn": 11.452,
+   "drop": 40.94,
+   "scores": {
+    "story": 0.63,
+    "turn": 0.61,
+    "joins": 1.0,
+    "loop": 0.46,
+    "fresh": 1.0
+   },
+   "total": 0.675,
+   "joins": [],
+   "wrap": 1.08,
+   "why": "The turn at 11.5 s falls on the drop at 0:40.9 of the song, after a breath of half a bar. One piece of the song, nothing is cut. Muffled where the story is quiet and the song is not: 0.0 to 5.7 s, 17.2 to 20.0 s. The bass is held back before the turn: 5.7 to 11.5 s. The end leads back into the beginning.",
+   "id": "a"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 29.489,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 5.726,
+     "play": 35.216,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 11.452,
+     "play": 144.028,
+     "hush": 1.431
+    },
+    {
+     "at": 17.178,
+     "play": 149.755,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 11.452,
+     "job": "calm"
+    },
+    {
+     "at": 11.452,
+     "to": 20.041,
+     "job": "drop"
+    }
+   ],
+   "seconds": 20.041,
+   "turn": 11.452,
+   "drop": 144.03,
+   "scores": {
+    "story": 0.58,
+    "turn": 0.38,
+    "joins": 0.83,
+    "loop": 0.58,
+    "fresh": 1.0
+   },
+   "total": 0.585,
+   "joins": [
+    {
+     "at": 11.452,
+     "out": 40.94,
+     "into": 144.03,
+     "strange": 0.66
+    }
+   ],
+   "wrap": 0.84,
+   "why": "The turn at 11.5 s falls on the drop at 2:24.0 of the song, after a breath of half a bar. 2 passages: 0:29.5 for 11 s (calm), 2:24.0 for 9 s (drop). Muffled where the story is quiet and the song is not: 0.0 to 5.7 s, 17.2 to 20.0 s. The bass is held back before the turn: 5.7 to 11.5 s. The end leads back into the beginning.",
+   "id": "b"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 23.763,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 5.726,
+     "play": 29.489,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 11.452,
+     "play": 118.257,
+     "hush": 1.431
+    },
+    {
+     "at": 17.178,
+     "play": 123.984,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 11.452,
+     "job": "calm"
+    },
+    {
+     "at": 11.452,
+     "to": 20.041,
+     "job": "drop"
+    }
+   ],
+   "seconds": 20.041,
+   "turn": 11.452,
+   "drop": 118.26,
+   "scores": {
+    "story": 0.63,
+    "turn": 0.32,
+    "joins": 0.59,
+    "loop": 0.63,
+    "fresh": 1.0
+   },
+   "total": 0.558,
+   "joins": [
+    {
+     "at": 11.452,
+     "out": 35.22,
+     "into": 118.26,
+     "strange": 1.63
+    }
+   ],
+   "wrap": 0.74,
+   "why": "The turn at 11.5 s falls on the drop at 1:58.3 of the song, after a breath of half a bar. 2 passages: 0:23.8 for 11 s (calm), 1:58.3 for 9 s (drop). Muffled where the story is quiet and the song is not: 0.0 to 5.7 s, 17.2 to 20.0 s. The bass is held back before the turn: 5.7 to 11.5 s. The end leads back into the beginning.",
+   "id": "c"
+  }
+ ],
+ "best": "a",
+ "note": [],
+ "measured": "Chosen by a program from measurements. Nobody listened.",
+ "used": "a"
+}

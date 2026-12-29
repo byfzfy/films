@@ -1,0 +1,132 @@
+{
+ "idea": "1",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "pull",
+     "x": 0,
+     "y": 1.7,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 0,
+     "do": "tiredstand",
+     "x": 0,
+     "y": 1.7,
+     "faces": "right",
+     "takes": 1
+    },
+    {
+     "at": 1,
+     "do": "stand",
+     "x": 0,
+     "y": 1.7,
+     "faces": "right",
+     "takes": 0.5
+    }
+   ],
+   "looks_at": [
+    {
+     "at": -0.5,
+     "what": "R"
+    },
+    {
+     "at": 0,
+     "what": "R"
+    }
+   ]
+  },
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "stand",
+     "x": 0,
+     "y": 3.5,
+     "faces": "left",
+     "takes": 0.2
+    },
+    {
+     "at": -0.3,
+     "do": "leanwall",
+     "x": 0,
+     "y": 2,
+     "faces": "left",
+     "takes": 0.3
+    },
+    {
+     "at": 0,
+     "do": "fidget",
+     "x": 0,
+     "y": 2,
+     "faces": "left",
+     "takes": 1
+    },
+    {
+     "at": 1,
+     "do": "leanwall",
+     "x": 0,
+     "y": 2,
+     "faces": "left",
+     "takes": 0.5
+    }
+   ],
+   "looks_at": [
+    {
+     "at": -0.5,
+     "what": "B"
+    },
+    {
+     "at": 0,
+     "what": "wall"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "hold",
+  "on": [
+   "point"
+  ],
+  "x": 0,
+  "y": 2,
+  "z": 1,
+  "size": "full",
+  "side": -25,
+  "height": 0.3,
+  "end_size": "full",
+  "end_side": -25,
+  "end_height": 0.3,
+  "lens": 28,
+  "why": "No repeat of previous pull. Hold holds still for the turn."
+ },
+ "things": [
+  {
+   "thing": "wall",
+   "size": 1.6,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "R",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 2.4,
+     "takes": 0.42,
+     "arc": 0.3
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": [
+  0.42
+ ]
+}

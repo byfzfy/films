@@ -1,0 +1,23 @@
+{
+ "engine": "code:desktop",
+ "idea": "Two figures face a wall with exactly 10 grip points. One climbs, slips at 7. The other marks 8, 9, 10. Then they pull together.\nFirst line: He climbs. She counts. On the 7th slip, she marks the wall.\nFirst picture: Two stick figures stand before a tall wall with exactly 10 visible grip points. One starts climbing. The other watches, counting.\nTrap: The climber slips at grip 7. The wall seems impossible. The other figure doesn't climb; they press their palms to the wall at 8, 9, 10, leaving fresh chalk marks.\nTwist: The climber dangles. The other figure steps forward and places their hands on the wall, mirroring the grip height. The climber grabs their fingers. They pull together.\nLast line: She marked the way. He climbed.",
+ "animation": "stick",
+ "kind": "short",
+ "seconds": 20,
+ "song": "auto",
+ "refs": [],
+ "rules": 6,
+ "auto": true,
+ "wish": "Keep it small and clear: about 20 seconds, 5 to 6 scenes, two stick figures, one simple idea about not giving up. Family friendly.",
+ "recipe": "custom",
+ "type": "motivation",
+ "track": {
+  "id": "bd442162e394",
+  "name": "MONTAGEM POLYCHROME - Super Slowed - NTLXSQ_, _VLNS_, RONVXER, TRXSHBXY",
+  "from": 0,
+  "to": 169.144,
+  "volume": 70,
+  "sync": "auto",
+  "pick": "auto"
+ }
+}

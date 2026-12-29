@@ -1,0 +1,173 @@
+{
+ "prefix": "pal",
+ "lines": [
+  {
+   "id": "a401",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "happy",
+   "text": "Ha! Nice one!"
+  },
+  {
+   "id": "a432",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "warm",
+   "text": "Here, take half."
+  },
+  {
+   "id": "a403",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "calm",
+   "text": "Sorry, seat's taken."
+  },
+  {
+   "id": "a404",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "happy",
+   "text": "Sit down. There's always room."
+  },
+  {
+   "id": "a405",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "fear",
+   "text": "My lunch!"
+  },
+  {
+   "id": "a436",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "warm",
+   "text": "Here, take half."
+  },
+  {
+   "id": "a411",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "happy",
+   "text": "Nice shirt today!"
+  },
+  {
+   "id": "a412",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "warm",
+   "text": "Oh, thanks!"
+  },
+  {
+   "id": "a413",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "warm",
+   "text": "Hey, wait up!"
+  },
+  {
+   "id": "a414",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "calm",
+   "text": "What was that?"
+  },
+  {
+   "id": "a415",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "calm",
+   "text": "Nothing."
+  },
+  {
+   "id": "a416",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "happy",
+   "text": "Everybody, look at this!"
+  },
+  {
+   "id": "a417",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "happy",
+   "text": "Now we match."
+  },
+  {
+   "id": "a421",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "sad",
+   "text": "Maybe they're just late."
+  },
+  {
+   "id": "a422",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "sad",
+   "text": "Sorry, man. I'm really sick."
+  },
+  {
+   "id": "a423",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "happy",
+   "text": "Best party ever!"
+  },
+  {
+   "id": "a424",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "urgent",
+   "text": "The bus broke down, so I ran!"
+  },
+  {
+   "id": "a425",
+   "role": "maya",
+   "who": "R",
+   "target": 245,
+   "emotion": "sad",
+   "text": "I think I sat on the cake."
+  },
+  {
+   "id": "a426",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "happy",
+   "text": "It tastes better flat."
+  },
+  {
+   "id": "a427",
+   "role": "scout",
+   "who": "F",
+   "target": 165,
+   "emotion": "calm",
+   "text": "So, did I miss anything?"
+  },
+  {
+   "id": "a428",
+   "role": "kid",
+   "who": "Y",
+   "target": 205,
+   "emotion": "calm",
+   "text": "Not really."
+  }
+ ]
+}

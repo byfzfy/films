@@ -1,0 +1,84 @@
+{
+ "film": "blockyclassic",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "walk",
+   "at_s": 0.37,
+   "db": -14
+  },
+  {
+   "file": "kenney/footstep-01.ogg",
+   "shot": "walk",
+   "at_s": 0.73,
+   "db": -14
+  },
+  {
+   "file": "kenney/footstep-02.ogg",
+   "shot": "walk",
+   "at_s": 1.07,
+   "db": -14
+  },
+  {
+   "file": "kenney/footstep-03.ogg",
+   "shot": "walk",
+   "at_s": 1.4,
+   "db": -14
+  },
+  {
+   "file": "kenney/footstep-00.ogg",
+   "shot": "walk",
+   "at_s": 1.7,
+   "db": -14
+  },
+  {
+   "file": "kenney/cloth-move-02.ogg",
+   "shot": "lift",
+   "at_s": 2.23,
+   "db": -17
+  },
+  {
+   "file": "kenney/book-place-02.ogg",
+   "shot": "lift",
+   "at_s": 2.65,
+   "db": -13
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "lift",
+   "at_s": 3.03,
+   "db": -19
+  },
+  {
+   "file": "youtube/rake-swing-whoosh-close.mp3",
+   "shot": "joy",
+   "at_s": 9.07,
+   "db": -17
+  },
+  {
+   "file": "kenney/cloth-belt.ogg",
+   "shot": "joy",
+   "at_s": 9.25,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "joy",
+   "at_s": 9.75,
+   "db": -11
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "23510ced47c2",
+ "loudness_lufs": -14.6,
+ "peak_db": -3.45,
+ "most_limiting_db": -0.0,
+ "rms_while_talking_db": {
+  "dialogue": -14.5,
+  "music": -176.4,
+  "ambience": -52.5,
+  "sfx": -176.4
+ },
+ "voice_over_everything_db": 38.0
+}

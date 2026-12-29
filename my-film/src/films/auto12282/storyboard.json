@@ -1,0 +1,64 @@
+{
+ "scenes": [
+  {
+   "k": "s1",
+   "line": "s1",
+   "word": "He",
+   "picture": "Close shot of a blue stick figure slipping at grip 7 on a tall wall. Their hand slams against the rough surface, fingers skidding. They dangle, body twisted in pain.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "blue at z=2.1",
+   "out": "blue hangs at z=2.1, red at x=1.1, y=3.3, z=1.0, still. WALL full frame. LAMP at top right. CHALK hidden. SCARF blue only. blue moves: slips, dangles. red moves: steps. camera: pull. lens: 35. effect: none. code: sh(1, "
+  },
+  {
+   "k": "s2",
+   "line": "s2",
+   "word": "On",
+   "picture": "A red stick figure steps up. Presses palms firmly against the wall at grips 8, 9, and 10. Fresh white chalk marks appear under each hand.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "red at x=1.1, y=3.3, z=1.0. WALL full. LAMP top right. CHALK hidden. SCARF blue only. blue moves: dangles. red moves: presses. camera: static. lens: 40. effect: none. code: sh(2, ",
+   "out": "red at x=0.5, y=3.2, z=1.0. marks visible. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: reaches. red moves: still. camera: tilt_down. lens: 35. effect: none. code: sh(3, "
+  },
+  {
+   "k": "s3",
+   "line": "s3",
+   "word": "Fingers",
+   "picture": "The blue figure looks up, tries to reach for the new marks, but their fingers slip again. They hit the wall harder, sliding down slightly.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "blue at z=2.1. red at x=0.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: slides. red moves: steps. camera: static. lens: 32. effect: none. code: sh(4, ",
+   "out": "red at x=0.0, y=3.5, z=1.0. hands at z=1.8. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: grabs. red moves: leans. camera: pull. lens: 30. effect: none. code: sh(5, "
+  },
+  {
+   "k": "s4",
+   "line": "s4",
+   "word": "She",
+   "picture": "The red figure steps forward, places their hands on the chalk marks, mirroring the blue figure's dangling height.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "red at x=0.0, y=3.5, z=1.0. blue at z=1.8. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: rises. red moves: pulls. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "out": "blue at z=1.5. red at grip 10. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  },
+  {
+   "k": "s5",
+   "line": "s5",
+   "word": "You",
+   "picture": "The blue figure grabs the red figure's fingers. The red figure leans back, pulling. They rise together, hand over hand.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "blue at z=1.8. red at x=0.0. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: rises. red moves: pulls. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "out": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  },
+  {
+   "k": "s6",
+   "line": "",
+   "word": "",
+   "picture": "The red figure stands tall at the 10th grip, looking down at the blue figure who is now safe. The chalk marks glow faintly under their hands.",
+   "set": "ownempty",
+   "work": 2,
+   "in": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "out": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  }
+ ]
+}

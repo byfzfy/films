@@ -1,0 +1,67 @@
+{
+ "note": "Claude's own judgement, not a measurement. Form chosen: one situation with four people and one action, a hand that lets go and a hand that holds. Two other forms were tried and left: lanes for four rivals (the pictures get too small for a grip) and one hero alone (then nobody can betray him). The opening words are the person's own; the other four are real alternatives to compare it with.",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "Your best friend has to choose. You… or first place.",
+   "frame": "Upright extreme close-up. Gold's frightened face fills the middle of the picture, eyes wide, looking up. Just above it Blue's hand holds his wrist and the fingers are already slipping. Pieces of metal fall past his face into the hazy canyon. Small behind them glows the golden finish line, and the dark violet figure of Purple is already close to it. Sunset, no title.",
+   "camera": "Pulls back and tips down a little, only until the drop below him and the golden line on the right are both visible. It shows the two things Blue has to choose between.",
+   "sound": "Metal cracks and a glove-like slip of skin on skin, wind underneath, the voice begins at once.",
+   "problem": "He hangs over an abyss and the only hand that holds him is slipping.",
+   "question": "Will his best friend hold on, and if not, who comes?",
+   "stay": "The choice is named, both sides of it are in the picture, and it has to be made within seconds.",
+   "weakness": "The face is small and simple, with two eyes and two brows and no mouth, so fear must also come from the head, the arm and the fingers. If the grip is not drawn well, the whole opening fails.",
+   "scores": { "firstframe": 9, "conflict": 10, "curiosity": 9, "emotion": 9, "movement": 8, "mute": 9, "reason": 9, "payoff": 9 }
+  },
+  {
+   "id": "h2",
+   "line": "One more step, and you finally win.",
+   "frame": "Purple's foot hangs in the air a hand's width before a glowing golden line. Behind his leg, far back and out of focus, somebody hangs from a broken platform by one arm.",
+   "camera": "Pushes past the foot towards the hanging figure, because he is what the foot has to answer.",
+   "sound": "One heavy step, then metal cracking far away.",
+   "problem": "Winning means leaving somebody to fall.",
+   "question": "Will he put the foot down?",
+   "stay": "A single step decides everything.",
+   "weakness": "A close foot could be anything in the first half second. It also gives away the decision of the middle, and nobody has been betrayed yet.",
+   "scores": { "firstframe": 6, "conflict": 8, "curiosity": 9, "emotion": 6, "movement": 6, "mute": 6, "reason": 8, "payoff": 8 }
+  },
+  {
+   "id": "h3",
+   "line": "He just let go of you.",
+   "frame": "Gold falls backwards away from us, one arm stretched up, his fingers a hand's width from Blue's open hand. Below him cliffs and fog.",
+   "camera": "Falls with him for half a second, then stops hard when he catches the lower strut.",
+   "sound": "The grip tears open, air rushes past.",
+   "problem": "He is already falling.",
+   "question": "Who let go, and why?",
+   "stay": "The most violent movement of the film stands in picture 0.",
+   "weakness": "The betrayal happens before we know that Blue is a friend, so it does not hurt. The slow loosening of the fingers, the strongest part of the text, would be lost.",
+   "scores": { "firstframe": 9, "conflict": 10, "curiosity": 8, "emotion": 6, "movement": 10, "mute": 9, "reason": 7, "payoff": 7 }
+  },
+  {
+   "id": "h4",
+   "line": "Three people can save you. One of them hates you.",
+   "frame": "From below: Gold hangs in the middle, above him at the broken edge three figures against the orange sky, blue, red and violet, all running to the right.",
+   "camera": "Rises along Gold's arm to the three, because each of them is a possible hand.",
+   "sound": "Three different rhythms of steps on metal.",
+   "problem": "All three run past him.",
+   "question": "Which of the three turns round?",
+   "stay": "The viewer picks one and wants to be right.",
+   "weakness": "It sounds like a quiz and nearly tells the ending: the one who hates you is the answer everybody guesses. Four people at once are also small on a phone.",
+   "scores": { "firstframe": 7, "conflict": 8, "curiosity": 8, "emotion": 6, "movement": 8, "mute": 7, "reason": 8, "payoff": 6 }
+  },
+  {
+   "id": "h5",
+   "line": "You have one hand left.",
+   "frame": "Close from the side: four golden fingers on a bent metal strut, one of them already off. Between them, tiny and far away, Blue runs towards a golden light.",
+   "camera": "Focus moves from the fingers to the runner far behind, so that the reason he hangs there becomes clear.",
+   "sound": "Metal bends, breath, distant steps getting quieter.",
+   "problem": "The last hold is giving way and the helper runs in the wrong direction.",
+   "question": "How long can he hold, and is Blue going to turn round?",
+   "stay": "Fingers are a clock everybody can read.",
+   "weakness": "It starts after the betrayal, so the choice has to be told afterwards. Fingers without a face carry less feeling, and the text asks for the face.",
+   "scores": { "firstframe": 8, "conflict": 9, "curiosity": 8, "emotion": 7, "movement": 6, "mute": 8, "reason": 8, "payoff": 7 }
+  }
+ ],
+ "chosen": "h1",
+ "why": "It is the only one of the five in which the friend, the danger and the prize stand in the first picture together, so the betrayal can hurt a few seconds later. It is also what the person's text asks for, word for word, and the last picture of the film, two locked hands, can become this first one. h3 moves more but betrays somebody we do not know yet. h2 and h4 give away the decision, and h5 starts too late."
+}

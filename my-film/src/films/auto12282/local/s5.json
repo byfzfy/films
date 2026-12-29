@@ -1,0 +1,264 @@
+{
+ "idea": "sh(4.295, \"s5\", \"ownempty\", pull((0, 2, 1.0), (0, 2, 1.5), 28, \"the grip becomes the anchor, then the frame widens to show the lift\", by=.15), dict(B=[(-0.5, \"pulling\", WALL, .2), (0.16, \"regrab\", WALL, .3), (0.36, \"pulling\", WALL, .4), (0.54, \"pullup\", WALL, .6), (0.74, \"headdown\", WALL, .3), (0.9, \"pulling\", WALL, .5), (1.12, \"land\", WALL, .5), (1.96, \"lookdown\", WALL, .4), (2.18, \"pulluptired\", WALL, .3), (2.48, \"tiredstand\", WALL, 1.0)], R=[(-0.5, \"leanwall\", WALL, .2), (0.16, \"pulling\", WALL, .4), (0.36, \"headdown\", WALL, .3), (0.54, \"pulling\", WALL, .5), (0.74, \"chestout\", WALL, .4), (0.9, \"tired\", WALL, .5), (1.12, \"stand\", WALL, .5), (1.96, \"lookdown\", WALL, .4), (2.18, \"pulluptired\", WALL, .3), (2.48, \"tiredstand\", WALL, 1.0)]), spoken=\"You thought the marks were chalk. They were a bridge.\", t=(0.16, 3.01), wall=FULL, lamp=TOP_RIGHT, chalk=VISIBLE, scarf=BLUE_ONLY)",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "pulling",
+     "x": 0.2,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.2
+    },
+    {
+     "at": 0.16,
+     "do": "regrab",
+     "x": 0.2,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.3
+    },
+    {
+     "at": 0.36,
+     "do": "pulling",
+     "x": 0.2,
+     "y": 2.1,
+     "faces": "right",
+     "takes": 0.4
+    },
+    {
+     "at": 0.54,
+     "do": "pullup",
+     "x": 0.2,
+     "y": 2.2,
+     "faces": "right",
+     "takes": 0.6
+    },
+    {
+     "at": 0.74,
+     "do": "headdown",
+     "x": 0.2,
+     "y": 2.3,
+     "faces": "right",
+     "takes": 0.3
+    },
+    {
+     "at": 0.9,
+     "do": "pulling",
+     "x": 0.2,
+     "y": 2.4,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 1.12,
+     "do": "land",
+     "x": 0.2,
+     "y": 2.5,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 1.96,
+     "do": "lookdown",
+     "x": 0.2,
+     "y": 2.6,
+     "faces": "right",
+     "takes": 0.4
+    },
+    {
+     "at": 2.18,
+     "do": "pulluptired",
+     "x": 0.2,
+     "y": 2.7,
+     "faces": "right",
+     "takes": 0.3
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "leanwall",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.2
+    },
+    {
+     "at": 0.16,
+     "do": "pulling",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.4
+    },
+    {
+     "at": 0.36,
+     "do": "headdown",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.3
+    },
+    {
+     "at": 0.54,
+     "do": "pulling",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 0.74,
+     "do": "chestout",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.4
+    },
+    {
+     "at": 0.9,
+     "do": "tired",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 1.12,
+     "do": "stand",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.5
+    },
+    {
+     "at": 1.96,
+     "do": "lookdown",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.4
+    },
+    {
+     "at": 2.18,
+     "do": "pulluptired",
+     "x": -0.3,
+     "y": 2,
+     "faces": "right",
+     "takes": 0.3
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "pull back",
+  "on": [
+   "B",
+   "R"
+  ],
+  "x": 0,
+  "y": 2,
+  "z": 1,
+  "size": "full",
+  "side": 0,
+  "height": 0,
+  "end_size": "wide",
+  "end_side": 0,
+  "end_height": 0,
+  "lens": 28,
+  "why": "the grip becomes the anchor, then the frame widens to show the lift"
+ },
+ "things": [
+  {
+   "thing": "wall",
+   "size": 0.28,
+   "keys": [
+    {
+     "at": -0.5,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.2,
+     "arc": 0
+    },
+    {
+     "at": 0.16,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.3,
+     "arc": 0
+    },
+    {
+     "at": 0.36,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.4,
+     "arc": 0
+    },
+    {
+     "at": 0.54,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.6,
+     "arc": 0
+    },
+    {
+     "at": 0.74,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.3,
+     "arc": 0
+    },
+    {
+     "at": 0.9,
+     "held_by": "B",
+     "hand": "both",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "takes": 0.5,
+     "arc": 0
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "dust",
+   "at": 0,
+   "x": 0,
+   "y": 2,
+   "z": 0,
+   "who": "B",
+   "colour": "white"
+  }
+ ],
+ "hits": [
+  0.16,
+  0.36
+ ]
+}

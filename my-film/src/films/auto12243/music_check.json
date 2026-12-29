@@ -1,0 +1,174 @@
+{
+ "ok": true,
+ "sync": "auto",
+ "song": "ec0aed1ade0e",
+ "beat": true,
+ "cuts": {
+  "n": 30,
+  "on": 30,
+  "share": 1.0,
+  "bars": 0.53,
+  "chance": 0.29,
+  "as_good_by_luck": 0.0,
+  "dice": 7.4e-17,
+  "need": 0.4
+ },
+ "drop": {
+  "want": 15.0,
+  "got": 15.0,
+  "by": "cut",
+  "off_ms": 0
+ },
+ "slow": [
+  [
+   14.18,
+   14.99
+  ],
+  [
+   15.23,
+   15.37
+  ]
+ ],
+ "hits": {
+  "n": 15,
+  "on": 15,
+  "chance": 0.29
+ },
+ "end": {
+  "on_bar": true,
+  "loops": true,
+  "off_ms": 0,
+  "want": 36.0
+ },
+ "chance": 0.29,
+ "moments": {
+  "n": 7,
+  "on": 7,
+  "chance": 0.09,
+  "list": [
+   {
+    "t": 7.5,
+    "scene": "over",
+    "kind": "loss",
+    "who": "Gold",
+    "what": "Gold hangs alone on the bent pipe, seen from below, while Blue runs away above him",
+    "big": 2,
+    "on": "a bar",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.1
+   },
+   {
+    "t": 10.5,
+    "scene": "mem2",
+    "kind": "reveal",
+    "who": "Purple",
+    "what": "the memory: Gold lies on the track with his hand up and Purple runs past it",
+    "big": 2,
+    "on": "the song turns quiet",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.1
+   },
+   {
+    "t": 12.008,
+    "scene": "stop",
+    "kind": "decision",
+    "who": "Purple",
+    "what": "Purple's foot stops a few centimetres before the finish line",
+    "big": 2,
+    "on": "a new phrase",
+    "off_ms": 8,
+    "ok": true,
+    "chance": 0.1
+   },
+   {
+    "t": 15.0,
+    "scene": "turn",
+    "kind": "turn",
+    "who": "Purple",
+    "what": "Purple swings round, away from the finish and back to Gold",
+    "big": 3,
+    "on": "the drop",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.06
+   },
+   {
+    "t": 19.108,
+    "scene": "tear",
+    "kind": "hit",
+    "who": "Gold",
+    "what": "the pipe tears out of the metal",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 21.0,
+    "scene": "catch",
+    "kind": "sacrifice",
+    "who": "Purple",
+    "what": "Purple's hand is closed round Gold's wrist, he has him; the weight follows 0.375 s later",
+    "big": 2,
+    "on": "a bar",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.1
+   },
+   {
+    "t": 24.375,
+    "scene": "up",
+    "kind": "calm",
+    "who": "Gold and Purple",
+    "what": "Purple falls back on the plate, Gold is up",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 33.0,
+    "scene": "offer",
+    "kind": "calm",
+    "who": "Purple",
+    "what": "the song turns quiet and Purple stands before Gold to hold out his hand",
+    "big": 2,
+    "on": "the song opens",
+    "off_ms": 0,
+    "ok": true,
+    "chance": 0.1
+   },
+   {
+    "t": 33.75,
+    "scene": "offer",
+    "kind": "reunion",
+    "who": "Gold",
+    "what": "Gold lays his hand into Purple's open hand",
+    "big": 1,
+    "on": null,
+    "off_ms": null,
+    "ok": true,
+    "chance": null
+   },
+   {
+    "t": 34.5,
+    "scene": "lock",
+    "kind": "reunion",
+    "who": "Gold and Purple",
+    "what": "the two hands hold each other, close up: the first picture again, but this grip stays closed",
+    "big": 2,
+    "on": "a bar",
+    "off_ms": -1,
+    "ok": true,
+    "chance": 0.1
+   }
+  ]
+ },
+ "faults": [],
+ "made_from": "8ecefa96f722",
+ "note": "Measured on the plan, before drawing. music_verify.py measures the finished video."
+}

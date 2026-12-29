@@ -1,0 +1,11 @@
+{
+ "title": "Mommy, There's Something Under My Bed!",
+ "series": "mommy",
+ "blender": "studio/blender/underbed/film.py",
+ "composition": "Underbed-Short",
+ "plate": "life/underbed.mp4",
+ "public": [],
+ "audio": "public/audio/underbed-mix.wav",
+ "overlay": ["src/films/underbed/UnderbedShort.tsx", "src/films/mommy/CastFilm.tsx", "src/studio"],
+ "deliver": "out/underbed-final"
+}

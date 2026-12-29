@@ -1,0 +1,167 @@
+{
+ "seen": {
+  "pictures": "strip auto1228 1 (one sheet, one picture a second, whole film); 17 moment sheets that cover 0.0 to 19.8 s without a gap (0-1.2, 1.2-2.5, 2.5-3.8, 3.8-5, 5-6.2, 6.2-7.2, 7.2-8.2, 8.2-9.2, 9.2-10.6, 10.6-12, 12-13.2, 13.2-14.4, 14.4-15.6, 15.6-16.8, 16.8-18, 18-19, 18.8-19.8); limbs sheet 1 of 1; enlarged pictures cut out of the preview for 0-1.2, 7.9-8.9, 9-10, 12.4-13.1, 14.7-15.7 (15.0-15.5 picture by picture), 16-16.5 and 18-19.8 s",
+  "from": 0,
+  "to": 19.8,
+  "heard": false
+ },
+ "score": 6,
+ "story": "A blue figure keeps sliding down an icy slope while a yellow friend who gave up sits on a crate and makes fun of it. After the fifth fall the blue figure sees that every fall broke a step out of the ice, walks up these steps to the lamp, and the friend starts to follow.",
+ "strong": [
+  "0.0 to 1.0 s: the film starts in the middle of the slide, a block breaks out and the counter says FALLS 4, so the problem is clear at once",
+  "6.3 to 7.2 s: the fifth slide goes past all the holes and ends in the snow, one readable movement with the camera following",
+  "13.6 to 16.1 s: the walk up the holes, one foot in each, with the warm lamp coming closer; this is understood without sound"
+ ],
+ "weak": [
+  {
+   "n": 1,
+   "from": 18.5,
+   "to": 19.3,
+   "what": "The friend puts the first boot on the step, seen from behind. The near arm hangs straight down in front of the lifted leg, so hand, knee and boot become one lump under the hips, and this pose is held for about half a second. The captions YOU CLIMBED and THEM lie on the back, the arm and the edge of the step.",
+   "why": "This is the last action of the story, and on a phone it is not readable as a step. The hanging hand below the round hips can even look rude, and a viewer would laugh at the wrong thing. The words cover the place where one should look.",
+   "fix": "Lift the near arm forward and bent, away from the body (the pose at 19.7 s already reads well), or turn the friend more to the side so that the lifted knee stands free. Put the captions of this scene lower, on the empty ice under the feet, or higher in the sky.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The friend's near arm now goes forward and bent, the camera stands more beside him, and the lifted knee is free. The words of this scene stand in the sky above."
+   }
+  },
+  {
+   "n": 2,
+   "from": 0,
+   "to": 0.7,
+   "what": "The very first picture already shows the row of clean square holes with bright treads, going up the slope like a finished staircase. The same row is open to see again from 6.5 to 7.0 s and from 11.6 to 12.6 s, before the turn.",
+   "why": "The surprise of the film is that the falls became steps, but a viewer can see stairs from the first second. Then the turn tells nothing new, and one asks why the blue figure crawls beside the stairs from 3.6 to 6.2 s and does not use them.",
+   "fix": "Keep the start closer on the body and the one block that breaks out, so that at most one or two holes are in the picture, or stand lower and flatter to the slope so that the holes are only dark scars. Show the whole row for the first time at 12.6 s.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The opening camera now goes beside the ice, so the holes are only dark scars. The same on the way down in the fifth fall and in the calm scene, where only one edge is seen. The whole row is seen for the first time at 12.6 s."
+   }
+  },
+  {
+   "n": 3,
+   "from": 7.2,
+   "to": 9.6,
+   "what": "After the fifth fall the picture is nearly the same as from 1.0 to 3.4 s: same camera, same crate, the blue figure flat in the same pose, a large empty field of snow below. The friend lifts and lowers a hand twice. In the closer picture from 9.2 to 9.5 s the forearm goes across the friend's blank face.",
+   "why": "More than two seconds without a caption and without a new fact, just before the turn: here I would leave. The gesture is not clear either; it can be a laugh, a wave or wiping the brow, and the hand stops in the air and touches nothing.",
+   "fix": "Cut about one second out of the lying, or give the second fall its own closer camera from the first moment. Let the friend do one clear thing: bend over, hit the knee so that the hand touches it, and point.",
+   "size": "big",
+   "done": {
+    "state": "fixed",
+    "say": "The fifth fall has its own nearer and lower camera from the landing on. The friend does one thing: the hand lands on his own knee, then he points down at you and holds it. The length stays, because the cuts sit on the song."
+   }
+  },
+  {
+   "n": 4,
+   "from": 12.6,
+   "to": 13.5,
+   "what": "On the turn the counter changes from FALLS 5 to STEPS 5 in the same white and nearly the same size, small in the upper left corner. At the same time the blue figure only gets up from the crouch and stands with hanging arms, with the head bent, at the side of the lowest holes.",
+   "why": "The new word is the idea of the whole film, but the eye is on the figure and the staircase and can miss it; the 5 at 7.2 s got yellow colour, this one did not. The body shows no discovery, it looks tired.",
+   "fix": "Make STEPS yellow and clearly larger for about half a second when it changes, and let the figure lift the head up along the holes to the lamp before the first step.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "On the drop at 12.6 s the figure springs up straight, leans back and both arms fall open towards the holes for half a second, before the first step. The 5 behind STEPS lands large and yellow. The word itself stays white, the shared counter has no colour for it."
+   }
+  },
+  {
+   "n": 5,
+   "from": 17.6,
+   "to": 19.8,
+   "what": "The blue figure stands small at the upper edge in a half step with one bent knee and running arms. From about 18.3 s to the end it practically stands still. The joints are visible there: a pale cap on the hip, lines across the ankles, a forearm that looks laid on top. The arrival itself was on screen only for about a third of a second before the cut at 16.2 s.",
+   "why": "The hero has reached the goal, but there is no moment of arriving, and at the end it looks like a doll that was put down. The end belongs to the friend alone and the win feels less earned.",
+   "fix": "Give it a finished standing pose with straight legs, turned down to the friend, with one small movement such as a wave or a hand reaching down during the last second, and close the open joints at hip and ankles.",
+   "size": "small",
+   "done": {
+    "state": "fixed",
+    "say": "The hero stands upright with straight legs and waves the friend up until the end. The thin lines at the joints belong to the figure of the shared style engine and were not changed."
+   }
+  }
+ ],
+ "movement": [
+  {
+   "scene": "fall",
+   "who": "Y",
+   "at": 0.2,
+   "code": "DMJ",
+   "elbows": "The near elbow stays below the hand and bends to the same side while sliding, opens to a nearly straight arm when the hand drags on the ice, and bends again under the chest on landing. No flip to the wrong side.",
+   "hands": "The near hand goes up, then drags behind on the slope, then lies in front of the head. The loose ice block passes in front of the forearm in pictures 3 and 4, but the hand keeps its shape. The far hand is mostly hidden behind the head.",
+   "legs": "Both knees bend like real knees with the feet first, then the legs trail out flat behind the body on the snow. The body keeps moving until it lies.",
+   "verdict": "right"
+  },
+  {
+   "scene": "fall",
+   "who": "M",
+   "at": 2.2,
+   "code": "KCT",
+   "elbows": "The near arm points nearly straight, bends with the elbow down, then the elbow goes back behind the body to lean on the crate. A real elbow can do this; the change is quick, about three tenths of a second.",
+   "hands": "The pointing hand comes back past the chest and ends on the edge of the crate. It does not go through the body in these pictures. The far hand goes behind the body as well.",
+   "legs": "Sits on the crate with the knees bent forward over the edge; the thighs stay in place while the upper body leans back. The feet are outside the row.",
+   "verdict": "right"
+  },
+  {
+   "scene": "slip",
+   "who": "Y",
+   "at": 6.5,
+   "code": "BPH",
+   "elbows": "The near elbow is bent with the hand up beside the head, stays bent to the same side during the slide, opens when the hand drags on the ice and bends again under the body on landing.",
+   "hands": "The near hand leaves the ice, stays in front of the shoulder, drags once behind and lands in front of the head. No jump through the body. The far hand is partly hidden behind the head.",
+   "legs": "Knees bend forward, feet go first, the near leg folds under the body just before the landing and then lies stretched out. The knees never bend the wrong way.",
+   "verdict": "right"
+  },
+  {
+   "scene": "slip",
+   "who": "M",
+   "at": 7.9,
+   "code": "JWU",
+   "elbows": "The near elbow stays in front of the body and bends upwards, the forearm goes up to face height and comes down the same way. The bend stays on one side.",
+   "hands": "The near hand rises and sinks smoothly but stops in the air above the lap, it touches nothing. The far fist stays above the thigh, its upper arm is hidden behind the body.",
+   "legs": "Sits still with bent knees on the crate, only the upper body rocks a little. The feet are outside the row.",
+   "verdict": "right"
+  },
+  {
+   "scene": "look",
+   "who": "M",
+   "at": 9,
+   "code": "HUW",
+   "elbows": "The near elbow goes up behind the shoulder line to the height of the chin while the forearm stays nearly level. In pictures 3 to 7 hardly any upper arm is seen, so the forearm looks like a bar stuck to the neck and the head. In the last two pictures the arm is suddenly long again and points.",
+   "hands": "The near hand and forearm slide up across the blank face, cover it in pictures 4 to 6, and slide down again without touching anything. The far hand stays quietly above the lap.",
+   "legs": "Sits with both knees bent forward over the crate, the thighs do not move. The feet are hidden behind the blue figure.",
+   "verdict": "wrong",
+   "fix": "Lift the arm in front of the chest as in the scene before (elbow in front of the body, forearm up beside the head and not across the face), keep the upper arm visible, and bring the hand down until it touches the thigh. Then point.",
+   "done": {
+    "state": "fixed",
+    "say": "New movement: the hand stays beside the body, points down at you with a visible upper arm and then rests. Nothing goes across the head any more."
+   }
+  },
+  {
+   "scene": "steps",
+   "who": "Y",
+   "at": 13.3,
+   "code": "VDG",
+   "elbows": "In the first five pictures the near arm hangs almost straight beside the body. From the sixth to the ninth it is bent with the hand raised in front, and the elbow points down and back as it should. In the tenth the bent arm lies across the hip and melts together with the lifted leg. The elbow itself does not bend to the wrong side.",
+   "hands": "The near hand hangs down while the near leg is lifted and is up in front while the far leg lifts, so arms and legs go against each other correctly. In the tenth picture the hand can no longer be told apart from the knee and the foot at the hip. The far hand is mostly hidden behind the chest.",
+   "legs": "The far foot stays on the ground while it carries the body. But in the first three pictures the lifted near leg is not readable: it is hidden behind the hanging arm, only a small piece with loose black lines sticks out to the right of the forearm, and the figure looks as if it had one leg. In the fourth and fifth picture the leg comes out again and stands in the hole. In the tenth picture, about 14.2 s, the near leg is folded into a lump at hip height with a loose dark loop of outline beside it.",
+   "verdict": "wrong",
+   "fix": "Mainly at 13.3 to 13.6 s, and for the short moment at about 14.2 s, keep the lifted near leg apart from the near arm: swing the near arm further back behind the hip or turn the camera more to the side, so that thigh, knee and boot are seen beside the body, and remove the loose black lines at the knee. The later step from about 15.2 to 15.4 s, which was repaired and where thigh, knee and boot are now visible, can be the model.",
+   "earlier": [
+    {
+     "round": 1,
+     "verdict": "wrong",
+     "at": 14.7,
+     "fix": "Lift the near knee forward and a little outwards without the lower leg swinging from left to right, so that thigh, knee and foot stay visible beside the body from picture to picture, and remove the torn outline. Check 15.0 to 15.4 s picture by picture, and the other steps with the near leg too.",
+     "done": {
+      "state": "fixed",
+      "say": "The boot is lifted lower and a little outwards and the hip stands higher, so the leg no longer folds under the hip. Six pictures from 14.9 to 15.4 s were looked at: thigh, knee and foot stay visible."
+     }
+    }
+   ],
+   "done": {
+    "state": "fixed",
+    "say": "The near hand now goes forward to the ice while the near leg lifts, at 13.3 s and again at 14.2 s, so thigh, knee and boot stand free beside the body. Ten close pictures from 13.1 to 14.4 s and the moving limbs from 14.1 to 15 s were looked at."
+   }
+  }
+ ],
+ "round": 2
+}

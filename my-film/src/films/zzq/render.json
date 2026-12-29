@@ -1,0 +1,13 @@
+{
+ "blender": "studio/blender/zzq/film.py",
+ "composition": "Zzq-Short",
+ "plate": "life/zzq.mp4",
+ "public": [],
+ "audio": "public/audio/zzq-mix.wav",
+ "overlay": [
+  "src/films/zzq/ZzqShort.tsx",
+  "src/stick/StickFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/zzq-final"
+}

@@ -1,0 +1,272 @@
+{
+"prefix": "blk",
+"lines": [
+{
+"id": "n01",
+"role": "narrator",
+"emotion": "urgent",
+"text": "A shadow has you by the throat."
+},
+{
+"id": "n02",
+"role": "narrator",
+"emotion": "calm",
+"text": "The man it belongs to isn't even looking. He's eating an apple."
+},
+{
+"id": "n03",
+"role": "narrator",
+"emotion": "calm",
+"text": "In this city, shadows do the fighting. The bigger your shadow, the higher you live."
+},
+{
+"id": "n04",
+"role": "narrator",
+"emotion": "sad",
+"text": "You don't have one."
+},
+{
+"id": "n05",
+"role": "narrator",
+"emotion": "calm",
+"text": "So they call you Blank."
+},
+{
+"id": "b06",
+"role": "coach",
+"emotion": "calm",
+"text": "Drop it. It's empty."
+},
+{
+"id": "n07",
+"role": "narrator",
+"emotion": "calm",
+"text": "Blanks carry the lamps. Because without light, nobody here has a shadow at all."
+},
+{
+"id": "n08",
+"role": "narrator",
+"emotion": "sad",
+"text": "You had one once. You lost it on the same night you lost your little sister."
+},
+{
+"id": "n09",
+"role": "narrator",
+"emotion": "calm",
+"text": "Then a girl bumps into Magnus. And his apple hits the ground."
+},
+{
+"id": "b10",
+"role": "coach",
+"emotion": "anger",
+"text": "Pick it up."
+},
+{
+"id": "b11",
+"role": "maya",
+"emotion": "calm",
+"text": "Say please.",
+"target": 245
+},
+{
+"id": "n12",
+"role": "narrator",
+"emotion": "urgent",
+"text": "His shadow stands up. Three floors tall."
+},
+{
+"id": "n13",
+"role": "narrator",
+"emotion": "calm",
+"text": "And you do something stupid."
+},
+{
+"id": "b14",
+"role": "you",
+"emotion": "determined",
+"text": "Hey! Fight me instead."
+},
+{
+"id": "b15",
+"role": "coach",
+"emotion": "warm",
+"text": "With what?"
+},
+{
+"id": "n16",
+"role": "narrator",
+"emotion": "calm",
+"text": "You look at the clock. One minute to noon."
+},
+{
+"id": "n17",
+"role": "narrator",
+"emotion": "calm",
+"text": "In Hawaii, twice a year, the sun stands exactly overhead, and a flagpole has no shadow at all."
+},
+{
+"id": "n18",
+"role": "narrator",
+"emotion": "determined",
+"text": "This city gets one noon like that. It's today."
+},
+{
+"id": "n19",
+"role": "narrator",
+"emotion": "urgent",
+"text": "You only have to live for sixty seconds."
+},
+{
+"id": "n20",
+"role": "narrator",
+"emotion": "determined",
+"text": "A shadow always falls away from the light. You've carried lamps for ten years. You know where it will hit before it does."
+},
+{
+"id": "n21",
+"role": "narrator",
+"emotion": "urgent",
+"text": "Left. Right. Down."
+},
+{
+"id": "n22",
+"role": "narrator",
+"emotion": "calm",
+"text": "Then the bell rings."
+},
+{
+"id": "n23",
+"role": "narrator",
+"emotion": "calm",
+"text": "And the biggest shadow in the city shrinks to nothing."
+},
+{
+"id": "n24",
+"role": "narrator",
+"emotion": "calm",
+"text": "Magnus swings. He has never thrown a punch in his life. You've been taking them for ten years."
+},
+{
+"id": "b25",
+"role": "you",
+"emotion": "calm",
+"text": "Pick it up."
+},
+{
+"id": "n26",
+"role": "narrator",
+"emotion": "calm",
+"text": "But noon ends. And night comes."
+},
+{
+"id": "n27",
+"role": "narrator",
+"emotion": "urgent",
+"text": "He finds you both in the dark. And at night, shadows are enormous."
+},
+{
+"id": "n28",
+"role": "narrator",
+"emotion": "fear",
+"text": "It swings. You close your eyes."
+},
+{
+"id": "n29",
+"role": "narrator",
+"emotion": "calm",
+"text": "Nothing lands."
+},
+{
+"id": "n30",
+"role": "narrator",
+"emotion": "warm",
+"text": "Something small is standing in front of you. A shadow. Eight years old. With your hair."
+},
+{
+"id": "n31",
+"role": "narrator",
+"emotion": "calm",
+"text": "You follow it across the stones, back to her feet. She has two."
+},
+{
+"id": "b32",
+"role": "you",
+"emotion": "fear",
+"text": "Where did you get that?"
+},
+{
+"id": "b33",
+"role": "maya",
+"emotion": "warm",
+"text": "He's always been there. Since the fire.",
+"target": 245
+},
+{
+"id": "n34",
+"role": "narrator",
+"emotion": "sad",
+"text": "The fire. The gate came down between you and your sister. You couldn't get through. Your shadow could."
+},
+{
+"id": "b35",
+"role": "kid",
+"emotion": "sad",
+"text": "Stay with her.",
+"target": 212
+},
+{
+"id": "n36",
+"role": "narrator",
+"emotion": "warm",
+"text": "You never lost it. You sent it."
+},
+{
+"id": "n37",
+"role": "narrator",
+"emotion": "warm",
+"text": "And it stayed. For ten years."
+},
+{
+"id": "b38",
+"role": "you",
+"emotion": "sad",
+"text": "Ivy? It's you."
+},
+{
+"id": "n39",
+"role": "narrator",
+"emotion": "urgent",
+"text": "Magnus raises that giant fist again."
+},
+{
+"id": "n40",
+"role": "narrator",
+"emotion": "determined",
+"text": "So you do what a Blank does. You set down the lamp, right behind the little one."
+},
+{
+"id": "n41",
+"role": "narrator",
+"emotion": "determined",
+"text": "The closer the light, the bigger the shadow."
+},
+{
+"id": "b42",
+"role": "coach",
+"emotion": "fear",
+"text": "What are you?"
+},
+{
+"id": "n43",
+"role": "narrator",
+"emotion": "warm",
+"text": "Then the little shadow lets go of her hand, and takes yours."
+},
+{
+"id": "n44",
+"role": "narrator",
+"emotion": "warm",
+"text": "It never grew up. It was busy."
+}
+]
+}

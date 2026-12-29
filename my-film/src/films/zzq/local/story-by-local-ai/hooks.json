@@ -1,0 +1,112 @@
+{
+ "note": "Judgement of the local AI on this PC, not a measurement",
+ "hooks": [
+  {
+   "id": "h1",
+   "line": "He tries to break the wall.",
+   "frame": "Upright, close: Red stands before a tall, unmarked grey wall. He winds up his arm and throws himself forward. The wall does not move. He bounces off and hits the floor hard.",
+   "camera": "Close up, hard shake on impact.",
+   "sound": "Heavy thud, echo.",
+   "problem": "The wall is immovable; Red is hurt.",
+   "question": "How can he possibly get over it?",
+   "stay": "Immediate physical failure creates curiosity about the solution.",
+   "weakness": "Might feel repetitive if he tries the same thing again.",
+   "scores": {
+    "firstframe": 9,
+    "conflict": 8,
+    "curiosity": 8,
+    "emotion": 7,
+    "movement": 9,
+    "mute": 8,
+    "reason": 7,
+    "payoff": 8
+   }
+  },
+  {
+   "id": "h2",
+   "line": "He keeps hitting the same wall.",
+   "frame": "Medium shot: Red bounces off the wall for the third time, sliding down slowly. Blue watches from below, arms crossed.",
+   "camera": "Static medium shot.",
+   "sound": "Rhythmic thuds, slowing down.",
+   "problem": "Repetition and stubbornness.",
+   "question": "Will he ever change his approach?",
+   "stay": "Relatable frustration builds tension.",
+   "weakness": "Lacks immediate action; starts mid-failure.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 6,
+    "curiosity": 7,
+    "emotion": 8,
+    "movement": 6,
+    "mute": 7,
+    "reason": 6,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h3",
+   "line": "He thinks strength is the answer.",
+   "frame": "Low angle: Red winds up a massive punch against the wall. The impact vibrates his whole body. Blue steps back.",
+   "camera": "Low angle, slow motion on wind-up.",
+   "sound": "Wind-up hum, sharp crack on impact.",
+   "problem": "Wrong mindset for the obstacle.",
+   "question": "What happens when force fails?",
+   "stay": "Anticipation of a big moment.",
+   "weakness": "Slower start; relies on the payoff.",
+   "scores": {
+    "firstframe": 6,
+    "conflict": 7,
+    "curiosity": 6,
+    "emotion": 6,
+    "movement": 7,
+    "mute": 7,
+    "reason": 6,
+    "payoff": 7
+   }
+  },
+  {
+   "id": "h4",
+   "line": "Nothing moves it.",
+   "frame": "Tilt up: The camera pans from Red's bruised hands to the top of the wall, which is out of reach. Blue shakes his head.",
+   "camera": "Tilt up, slow pan.",
+   "sound": "Echo, soft sigh.",
+   "problem": "Invincible object.",
+   "question": "How do you beat something that doesn't break?",
+   "stay": "Mystery of the wall's nature.",
+   "weakness": "No character action in the frame yet.",
+   "scores": {
+    "firstframe": 5,
+    "conflict": 5,
+    "curiosity": 8,
+    "emotion": 5,
+    "movement": 4,
+    "mute": 6,
+    "reason": 5,
+    "payoff": 6
+   }
+  },
+  {
+   "id": "h5",
+   "line": "Every attempt fails.",
+   "frame": "High angle: Red slips on the wall's surface, falling backwards. Blue catches his arm but can't pull him up.",
+   "camera": "High angle, static.",
+   "sound": "Scrape, thud, strained breath.",
+   "problem": "Frustration and physical limit.",
+   "question": "Will he quit or find another way?",
+   "stay": "Relatable struggle.",
+   "weakness": "Negative tone; might lose viewers early.",
+   "scores": {
+    "firstframe": 7,
+    "conflict": 7,
+    "curiosity": 6,
+    "emotion": 7,
+    "movement": 6,
+    "mute": 7,
+    "reason": 6,
+    "payoff": 7
+   }
+  }
+ ],
+ "chosen": "h1",
+ "why": "Starts with immediate action and failure, hooking the viewer with a clear physical problem and a visible consequence."
+}

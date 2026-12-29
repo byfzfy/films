@@ -1,0 +1,323 @@
+{
+ "cast": [
+  {
+   "id": "B",
+   "trait": "Persistence",
+   "name": "Climber",
+   "colour": "#8fdcff",
+   "moves": "slips, dangles, reaches, slides, grabs, rises"
+  },
+  {
+   "id": "R",
+   "trait": "Discipline",
+   "name": "Counter",
+   "colour": "#ffcf2e",
+   "moves": "steps, presses, mirrors, leans, pulls, stands"
+  }
+ ],
+ "places": [
+  {
+   "key": "ownempty",
+   "base": "empty",
+   "what": "dark wet floor, zero distractions. wall stands alone.",
+   "light": "cold",
+   "blocks": [
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "wide": 1.6,
+     "deep": 5,
+     "high": 0.15,
+     "turn": 0,
+     "colour": "#3a3f47",
+     "stuff": "rock",
+     "stand": true
+    },
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 3.5,
+     "z": 0,
+     "wide": 0.25,
+     "deep": 0.25,
+     "high": 0.25,
+     "turn": 0,
+     "colour": "#ffcf2e",
+     "stuff": "lava",
+     "stand": true
+    },
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 2.4,
+     "z": 0,
+     "wide": 0.04,
+     "deep": 0.28,
+     "high": 0.04,
+     "turn": 0,
+     "colour": "#ffffff",
+     "stuff": "rock",
+     "stand": false
+    },
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 0.15,
+     "z": 0,
+     "wide": 0.35,
+     "deep": 0.08,
+     "high": 0.08,
+     "turn": 0,
+     "colour": "#ff6b8a",
+     "stuff": "rock",
+     "stand": false
+    }
+   ],
+   "lamp": {
+    "x": 0,
+    "y": 3.5,
+    "z": 0,
+    "colour": "#ffcf2e",
+    "strength": 0.8
+   }
+  }
+ ],
+ "own_things": [
+  {
+   "name": "wall",
+   "blocks": [
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 2,
+     "z": 0,
+     "wide": 1.6,
+     "deep": 5,
+     "high": 0.15,
+     "turn": 0,
+     "colour": "#3a3f47",
+     "stuff": "rock",
+     "stand": true
+    }
+   ]
+  },
+  {
+   "name": "lamp",
+   "blocks": [
+    {
+     "shape": "box",
+     "x": 0,
+     "y": 3.5,
+     "z": 0,
+     "wide": 0.25,
+     "deep": 0.25,
+     "high": 0.25,
+     "turn": 0,
+     "colour": "#ffcf2e",
+     "stuff": "lava",
+     "stand": true
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "key": "s1",
+   "picture": "blue slips grip 7. dangles. scarf drags.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "blue at z=2.1",
+   "ends": "blue hangs at z=2.1, red at x=1.1, y=3.3, z=1.0, still. WALL full frame. LAMP at top right. CHALK hidden. SCARF blue only. blue moves: slips, dangles. red moves: steps. camera: pull. lens: 35. effect: none. code: sh(1, "
+  },
+  {
+   "key": "s2",
+   "picture": "red presses 8, 9, 10. white marks appear.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "red at x=1.1, y=3.3, z=1.0. WALL full. LAMP top right. CHALK hidden. SCARF blue only. blue moves: dangles. red moves: presses. camera: static. lens: 40. effect: none. code: sh(2, ",
+   "ends": "red at x=0.5, y=3.2, z=1.0. marks visible. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: reaches. red moves: still. camera: tilt_down. lens: 35. effect: none. code: sh(3, "
+  },
+  {
+   "key": "s3",
+   "picture": "blue reaches. skids. slides to z=1.8.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "blue at z=2.1. red at x=0.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: slides. red moves: steps. camera: static. lens: 32. effect: none. code: sh(4, ",
+   "ends": "red at x=0.0, y=3.5, z=1.0. hands at z=1.8. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: grabs. red moves: leans. camera: pull. lens: 30. effect: none. code: sh(5, "
+  },
+  {
+   "key": "s4",
+   "picture": "red mirrors height. hands at z=1.8.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "red at x=0.0, y=3.5, z=1.0. blue at z=1.8. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: rises. red moves: pulls. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "ends": "blue at z=1.5. red at grip 10. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  },
+  {
+   "key": "s5",
+   "picture": "blue grabs red fingers. red leans. rise together to z=3.0.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "blue at z=1.8. red at x=0.0. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: rises. red moves: pulls. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "ends": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  },
+  {
+   "key": "s6",
+   "picture": "red stands at 10. blue safe below. chalk glows warm.",
+   "place": "ownempty",
+   "light": "cold",
+   "hard": 2,
+   "begins": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, ",
+   "ends": "red at grip 10. blue at z=1.5. WALL full. LAMP top right. CHALK visible. SCARF blue only. blue moves: stands. red moves: looks. camera: pull. lens: 28. effect: none. code: sh(6, "
+  }
+ ],
+ "turn_scene": "s4",
+ "moments": [
+  {
+   "scene": "s1",
+   "at": 0,
+   "kind": "sacrifice",
+   "who": "B",
+   "what": "slips at 7",
+   "big": 1
+  },
+  {
+   "scene": "s2",
+   "at": 2.5,
+   "kind": "turn",
+   "who": "R",
+   "what": "marks 8, 9, 10",
+   "big": 2
+  },
+  {
+   "scene": "s3",
+   "at": 5,
+   "kind": "turn",
+   "who": "B",
+   "what": "skids down",
+   "big": 1
+  },
+  {
+   "scene": "s4",
+   "at": 8,
+   "kind": "turn",
+   "who": "R",
+   "what": "mirrors height",
+   "big": 3
+  },
+  {
+   "scene": "s5",
+   "at": 11,
+   "kind": "turn",
+   "who": "B",
+   "what": "grabs fingers",
+   "big": 2
+  },
+  {
+   "scene": "s6",
+   "at": 15,
+   "kind": "turn",
+   "who": "R",
+   "what": "pulls to top",
+   "big": 2
+  }
+ ],
+ "counter": {
+  "label": "scene",
+  "first": 1,
+  "changes": [
+   {
+    "scene": "s1",
+    "at": 0,
+    "to": 1
+   },
+   {
+    "scene": "s2",
+    "at": 2.5,
+    "to": 2
+   },
+   {
+    "scene": "s3",
+    "at": 5,
+    "to": 3
+   },
+   {
+    "scene": "s4",
+    "at": 8,
+    "to": 4
+   },
+   {
+    "scene": "s5",
+    "at": 11,
+    "to": 5
+   },
+   {
+    "scene": "s6",
+    "at": 15,
+    "to": 6
+   }
+  ]
+ },
+ "always": "WALL at y=2. LAMP at z=3.5. CHALK at z=2.4. SCARF on blue. phone: blue vs red. wall dominates. turn earned. pacing exact. ready.",
+ "best": [
+  "s1",
+  "s2",
+  "s4"
+ ],
+ "given": [
+  {
+   "key": "s1",
+   "seconds": 2.5,
+   "lines": [
+    "s1"
+   ],
+   "picture": "Close shot of a blue stick figure slipping at grip 7 on a tall wall. Their hand slams against the rough surface, fingers skidding. They dangle, body twisted in pain."
+  },
+  {
+   "key": "s2",
+   "seconds": 2.5,
+   "lines": [
+    "s2"
+   ],
+   "picture": "A red stick figure steps up. Presses palms firmly against the wall at grips 8, 9, and 10. Fresh white chalk marks appear under each hand."
+  },
+  {
+   "key": "s3",
+   "seconds": 3,
+   "lines": [
+    "s3"
+   ],
+   "picture": "The blue figure looks up, tries to reach for the new marks, but their fingers slip again. They hit the wall harder, sliding down slightly."
+  },
+  {
+   "key": "s4",
+   "seconds": 3,
+   "lines": [
+    "s4"
+   ],
+   "picture": "The red figure steps forward, places their hands on the chalk marks, mirroring the blue figure's dangling height."
+  },
+  {
+   "key": "s5",
+   "seconds": 4,
+   "lines": [
+    "s5"
+   ],
+   "picture": "The blue figure grabs the red figure's fingers. The red figure leans back, pulling. They rise together, hand over hand."
+  },
+  {
+   "key": "s6",
+   "seconds": 5,
+   "lines": [],
+   "picture": "The red figure stands tall at the 10th grip, looking down at the blue figure who is now safe. The chalk marks glow faintly under their hands."
+  }
+ ],
+ "by": "Local AI"
+}

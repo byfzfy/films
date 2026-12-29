@@ -1,0 +1,264 @@
+{
+ "film": "auto1225",
+ "voices": [],
+ "sfx": [
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "start",
+   "at_s": 0.07,
+   "db": -5
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "start",
+   "at_s": 0.1,
+   "db": -5
+  },
+  {
+   "file": "rubberduck/splash-01.ogg",
+   "shot": "start",
+   "at_s": 0.1,
+   "db": -10
+  },
+  {
+   "file": "kenney-impact/impact-metal-light-001.ogg",
+   "shot": "trap",
+   "at_s": 3.43,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/impact-metal-medium-001.ogg",
+   "shot": "trap",
+   "at_s": 4.27,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-metal-heavy-002.ogg",
+   "shot": "shut",
+   "at_s": 6.4,
+   "db": -5
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "shut",
+   "at_s": 6.43,
+   "db": -11
+  },
+  {
+   "file": "rubberduck/door-01.ogg",
+   "shot": "bell",
+   "at_s": 8.85,
+   "db": -16
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "two",
+   "at_s": 9.7,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "two",
+   "at_s": 9.74,
+   "db": -8
+  },
+  {
+   "file": "youtube/rock-scraping-on-boulder.mp3",
+   "shot": "slip",
+   "at_s": 10.97,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/impact-soft-heavy-001.ogg",
+   "shot": "slip",
+   "at_s": 11.37,
+   "db": -6
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "slip",
+   "at_s": 11.37,
+   "db": -9
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "drop",
+   "at_s": 11.93,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "climb",
+   "at_s": 18.27,
+   "db": -5
+  },
+  {
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "shot": "climb",
+   "at_s": 18.27,
+   "db": -9
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "climb",
+   "at_s": 18.31,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "steptwo",
+   "at_s": 19.43,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "chest",
+   "at_s": 20.41,
+   "db": -7
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "last",
+   "at_s": 22.07,
+   "db": -7
+  },
+  {
+   "file": "rubberduck/splash-02.ogg",
+   "shot": "last",
+   "at_s": 22.13,
+   "db": -10
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "notreach",
+   "at_s": 25.7,
+   "db": -13
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "line",
+   "at_s": 28.79,
+   "db": -6
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "line",
+   "at_s": 28.81,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "turnaway",
+   "at_s": 33.09,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "down",
+   "at_s": 35.28,
+   "db": -4
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "down",
+   "at_s": 35.28,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "down",
+   "at_s": 35.63,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "water",
+   "at_s": 36.71,
+   "db": -6
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "water",
+   "at_s": 36.71,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "water",
+   "at_s": 37.15,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "drain",
+   "at_s": 37.48,
+   "db": -7
+  },
+  {
+   "file": "youtube/light-rain.mp3",
+   "shot": "drain",
+   "at_s": 37.48,
+   "db": -8
+  },
+  {
+   "file": "kenney-impact/step-concrete-003.ogg",
+   "shot": "drain",
+   "at_s": 38.02,
+   "db": -8
+  },
+  {
+   "file": "pixabay/gate-heavy-open-close.mp3",
+   "shot": "open",
+   "at_s": 38.9,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/step-concrete-004.ogg",
+   "shot": "open",
+   "at_s": 39.65,
+   "db": -9
+  },
+  {
+   "file": "kenney-impact/impact-metal-medium-002.ogg",
+   "shot": "open",
+   "at_s": 39.72,
+   "db": -10
+  },
+  {
+   "file": "kenney-impact/step-concrete-000.ogg",
+   "shot": "out",
+   "at_s": 40.57,
+   "db": -11
+  },
+  {
+   "file": "kenney-impact/step-concrete-002.ogg",
+   "shot": "out",
+   "at_s": 40.9,
+   "db": -12
+  },
+  {
+   "file": "kenney-impact/step-concrete-001.ogg",
+   "shot": "out",
+   "at_s": 41.17,
+   "db": -11
+  },
+  {
+   "file": "kenney/cloth-move-03.ogg",
+   "shot": "out",
+   "at_s": 41.64,
+   "db": -11
+  }
+ ],
+ "note": "Levels and timings are measured by this script. It does not listen.",
+ "made_from": "41be75f542bc",
+ "loudness_lufs": -14.6,
+ "peak_db": -1.6,
+ "most_limiting_db": -1.3,
+ "rms_while_talking_db": {
+  "dialogue": -16.3,
+  "music": -177.9,
+  "ambience": -38.3,
+  "sfx": -37.8
+ },
+ "voice_over_everything_db": 18.7
+}

@@ -1,0 +1,14 @@
+"""Part r1d: the scenes tobin, breath, laces, ground. Everything in ../shots.py can be used here as it is. New names begin with r1d_ . See studio/tools/parts.py."""
+from storykit import P, PO, sym
+from cinema import *
+SHOTS = [
+    sh(AT, "tobin", "room", push((-2.75, -1.90, .56), (-1.22, .28, .98), 28, "the bin waits in front, and he comes to it by himself", by=.04),
+       Y((-.40, "b4_slump", .15, .14, 180), (-.30, "b4_slump", -1.30, .28, 180, 1.20)), gait=dict(Y="heavy"), later="he has picked up the shoes and got to his feet",
+       look="roomcold", grey=dict(Y=.5), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}, focus="Y", fstop=4., fx=[dict(k="motes", n=26, col="#c8d4ff")]),
+    sh(AT, "breath", "room", crane((-1.70, -2.58, .98), (-1.34, .28, 1.16), ((-1.50, -1.34, 1.54), (-1.32, .28, 1.56)), 46, "the camera rises together with his head: he gets up again inside"), Y((-1, "b5_low", -1.30, .28, -105), (0, "b5_sink", -1.30, .28, -105, .24), (.22, "b5_fill", -1.30, .28, -105, .52), (.72, "b5_calm", -1.30, .28, -105, .3)), wind=(.3, 1.7),
+       look=("roomcold", "roomgold", -.4, .4), grey=dict(Y=0.), gold=[(.1, 0), (.8, 1)], eyelight=dict(Y=[(.40, 0), (.62, 1)]), shine=dict(Y=[(0, .5), (.7, .65)]), hold={"wpair": [(0, ("Y", "hangR", GRIP))]}, focus="Y", fx=[dict(k="halo", t=.36, at=("Y", "head"), dz=0, r=1.25, dur=.62, col="#ffb52a", a=.36), dict(k="embers", n=60, col="#ffc84a"), dict(k="motes", n=90)]),
+    sh(AT, "laces", "room", crane((.98, -1.20, .66), (1.14, .62, .66), ((.98, -1.06, .28), (1.12, .62, .62)), 27, "down to the laces first, then we see who is afraid of them", t=(0., .8)), dict(Y=[(-1, "b5_tie", 1.80, .72, 180), (.06, "b5_dip", 1.80, .72, 180, .2), (.27, "b5_pull", 1.80, .72, 180, .24), (.60, "b5_up", 1.80, .72, 180, .3)], S=[(-1, "stare", .80, 1.98, -61), (.58, "b5_uneasy", .64, 2.24, -61, .32)]),
+       look="roomgold", gold=1., wear=WORN, eyelight=LIT, shine=dict(Y=.6), smile=dict(S=[(0, .8), (.46, .8), (.62, 0)]), eyes=dict(S=[(0, "Y")]), focus=[(0, 1.75), (.54, 1.75), (.76, 3.2)], fstop=1.8, hit=[round(B, 3)], hitk=.60, later="he has gone from the bin to the bed and put the shoes on", fx=[dict(k="lace", who="Y", foot="L", size=1.5, keys=[(.18, 0), (round(B, 3), 1)]), dict(k="halo", t=-1, at=(2.20, 2.15, 1.40), dz=0, r=1.30, dur=.1, col="#ffb52a", a=.62), dict(k="motes", n=70)]),
+    sh(AT, "ground", "road", track("Y", "down at the road every step is an earthquake", off=(.95, -1.20, -.82), h=1.02, lens=22, lag=.08), Y(*run(0., -9.0)), **b6_HOT, blur=.6, hit=[0., round(B, 3)], hitk=.45, later="the same run, another stretch of the street",
+       fx=[rain(), dict(k="trail", who="Y", t=0), *[dict(k="splash", t=round(B / 2 * i, 3), at=(-9.0 + 1.242 * i, -1.2, 0), size=.8, dur=.5, n=90, seed=i, lean=(.30, -.35), col="#ffe6b0", crown="#a8743a") for i in range(4)], *[dict(k="ring", t=round(B / 2 * i, 3), at=(-9.0 + 1.242 * i, -1.2, 0), size=.8, flat=1, dur=.4, col="#ffce62") for i in range(4)]]),
+]

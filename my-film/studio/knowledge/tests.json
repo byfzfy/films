@@ -1,0 +1,64 @@
+{
+ "about": "Hook tests, one change at a time. state: next, open, done. Readings come from SHORTS_ANALYTICS.json; nothing here is a prediction.",
+ "tests": [
+  {
+   "id": "shadow-opening",
+   "title": "An opening without title text",
+   "film": "shadow2",
+   "change": "it opens on something impossible, with no title on the picture",
+   "because": "No Shadow opened under a title and had 36.6%",
+   "measure": "Stayed to watch %",
+   "against": "Mb_gRJ099nQ",
+   "fails_if": "stayed to watch is not above the 36.6% of No Shadow",
+   "state": "next",
+   "video": null,
+   "clean": false,
+   "also": "the length, the voice and the look changed too",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "loop-ending",
+   "title": "The last line runs into the first",
+   "film": null,
+   "change": "the last line leads straight back into the first one",
+   "because": "a video that loops can be watched twice without a tap",
+   "measure": "Average % viewed",
+   "against": "FnuO5snD5hM",
+   "fails_if": "the average % viewed after 7 days is not above that of Your Twin Got ALL the Talent",
+   "state": "next",
+   "video": null,
+   "clean": true,
+   "also": "",
+   "created": "2026-12-22"
+  },
+  {
+   "id": "quiet-music-narrator",
+   "title": "Quiet music and one or two comments in the third person",
+   "film": null,
+   "change": "one calm song lies very quietly under the story, and once or twice the narrator comments in the third person",
+   "because": "a reviewer of the channel missed quiet background music and a narrator who comments now and then (passed on by the director, 2026-12-28)",
+   "measure": "Average % viewed",
+   "against": null,
+   "fails_if": "the average % viewed after 7 days is not above that of our last story video of the same length",
+   "state": "next",
+   "video": null,
+   "clean": false,
+   "also": "two changes at once, so the number cannot say which of them worked",
+   "created": "2026-12-28",
+   "trial": {
+    "styles": [
+     "normal",
+     "blocky"
+    ],
+    "music": {
+     "file": "D:/studio/own-music/calm-dreamy.flac",
+     "name": "Calm dreamy (our own song)",
+     "licence": "our own: written by studio/tools/calm_song.py, seed 7",
+     "seconds": 98.66,
+     "db": -16
+    },
+    "narrator": "third"
+   }
+  }
+ ]
+}

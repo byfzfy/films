@@ -1,0 +1,377 @@
+{
+ "about": "Only numbers that were really read. null = not read, never guess. Add checkpoints at 24 h, 48 h, 7 d and 30 d after an upload. Read only in Studio.",
+ "goals": {
+  "stayed_to_watch_pct": "70 to 80 or more (aspiration)",
+  "avg_viewed_pct": "85 to 100 (aspiration)"
+ },
+ "videos": [
+  {
+   "title": "10 Shots",
+   "format": "trait battle, live score",
+   "length_s": 20,
+   "upload_date": "2026-12-17",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 74.6,
+     "views": null,
+     "avg_viewed_pct": null
+    },
+    {
+     "when": "snapshot",
+     "read": "skill viral-story-formula, public count + Studio, 2026-12-22",
+     "stayed_to_watch_pct": 74.6,
+     "views": 1600,
+     "avg_viewed_pct": 112
+    }
+   ],
+   "youtube_id": "JAx53-o-A1I",
+   "uploaded_at": "2026-12-17T07:08",
+   "opening": {
+    "type": "rivals",
+    "seen": "Three named players already shooting, a live score, and the question \"10 shots, who wins?\"",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Obsession",
+   "format": "trait battle",
+   "length_s": 61,
+   "upload_date": "2026-12-14",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 63.4,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "8759AtUh1XY",
+   "uploaded_at": "2026-12-14T13:36",
+   "opening": {
+    "type": "action",
+    "seen": "One angry red figure laying bricks under \"Day 1\", with a number over his head. No question yet.",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Sudden Death",
+   "format": "trait battle, live score",
+   "length_s": 21,
+   "upload_date": "2026-12-18",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 59.6,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "dNUwG77XKjY",
+   "uploaded_at": "2026-12-18T15:20",
+   "opening": {
+    "type": "rivals",
+    "seen": "Three named players running at the ball, a live score, and the question \"5 penalties, who wins?\"",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Boulder",
+   "format": "trait battle",
+   "length_s": 51,
+   "upload_date": "2026-12-21",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 59.1,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "4vX38-ovjP4",
+   "uploaded_at": "2026-12-21T01:26",
+   "opening": {
+    "type": "rivals",
+    "seen": "\"Who gets it to the top?\" over four named lanes that are already pushing.",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Cliff",
+   "format": "trait battle",
+   "length_s": 27,
+   "upload_date": "2026-12-21",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 58.7,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "2iQ83AzxVgk",
+   "uploaded_at": "2026-12-21T19:05",
+   "opening": {
+    "type": "rewind",
+    "seen": "A washed-out grey picture with \"Only 1 jumps\", then black with \"1 minute earlier\".",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Last One Standing",
+   "format": "trait battle",
+   "length_s": 26,
+   "upload_date": "2026-12-18",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 58.4,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "UpWtWw-n7BM",
+   "uploaded_at": "2026-12-18T16:10",
+   "opening": {
+    "type": "rivals",
+    "seen": "Five small named figures on wobbling boards, a clock, and \"Last one standing wins\".",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Wall",
+   "format": "trait battle",
+   "length_s": 51,
+   "upload_date": "2026-12-19",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 50.1,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "NCFsfx2yOoQ",
+   "uploaded_at": "2026-12-19T22:42",
+   "opening": {
+    "type": "rivals",
+    "seen": "A cover-like picture, \"Who breaks through?\", then four named lanes swinging picks.",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Lava",
+   "format": "trait battle",
+   "length_s": 39,
+   "upload_date": "2026-12-19",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 49.4,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "qO1EKDFuhI8",
+   "uploaded_at": "2026-12-19T16:19",
+   "opening": {
+    "type": "lineup",
+    "seen": "A row of small figures behind a start line, then a countdown from 3.",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Ice",
+   "format": "trait battle",
+   "length_s": 39,
+   "upload_date": "2026-12-20",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 48.0,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "iTE5foY2hE0",
+   "uploaded_at": "2026-12-20T21:09",
+   "opening": {
+    "type": "lineup",
+    "seen": "A row of small figures behind a start line, then a countdown from 3.",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Ego race",
+   "format": "trait battle",
+   "length_s": 61,
+   "upload_date": "2026-12-19",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 47.1,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "9Eceaz0FsY4",
+   "uploaded_at": "2026-12-19T00:00",
+   "opening": {
+    "type": "action",
+    "seen": "One racer in the air above a gap, with \"Can last place win?\"",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Flood",
+   "format": "trait battle",
+   "length_s": 30,
+   "upload_date": "2026-12-21",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 43.0,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "gJ8-C1FRtag",
+   "uploaded_at": "2026-12-21T06:25",
+   "opening": {
+    "type": "rewind",
+    "seen": "A washed-out grey picture with \"Only 1 gets out\", then black with \"20 seconds earlier\".",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Bridge",
+   "format": "trait battle",
+   "length_s": 32,
+   "upload_date": "2026-12-21",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-21",
+     "stayed_to_watch_pct": 34.2,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "RzPW_QRvCe0",
+   "uploaded_at": "2026-12-21T16:04",
+   "opening": {
+    "type": "rewind",
+    "seen": "A washed-out grey picture with \"Only 1 crosses\", then black with \"30 seconds earlier\".",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Trap",
+   "format": "battle",
+   "length_s": 27,
+   "upload_date": "2026-12-22",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-22 14:47",
+     "stayed_to_watch_pct": 44.5,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "CzisgK9BzPI",
+   "uploaded_at": "2026-12-22T12:00",
+   "opening": {
+    "type": "rivals",
+    "seen": "Two small thin figures falling toward a trapdoor, with \"Instinct vs overthinking, who gets out?\"",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "Twin",
+   "format": "story",
+   "length_s": 44,
+   "upload_date": "2026-12-21",
+   "checkpoints": [
+    {
+     "when": "snapshot",
+     "read": "YouTube Studio, read only, 2026-12-22 14:47",
+     "stayed_to_watch_pct": 45.4,
+     "views": null,
+     "avg_viewed_pct": null
+    }
+   ],
+   "youtube_id": "FnuO5snD5hM",
+   "uploaded_at": "2026-12-21T23:16",
+   "opening": {
+    "type": "action",
+    "seen": "Two runners side by side at full speed. No words in the first moment.",
+    "looked": "2026-12-23",
+    "source": "our video on YouTube, at 0.0 s and 1.5 s"
+   }
+  },
+  {
+   "title": "What If You Had No Shadow?",
+   "youtube_id": "Mb_gRJ099nQ",
+   "format": "long story",
+   "length_s": 141,
+   "upload_date": "2026-12-22",
+   "checkpoints": [
+    {
+     "when": "about 1 hour",
+     "read": "public Shorts page, 2026-12-22, noted in COMPETITOR_RESEARCH.md",
+     "views": 808,
+     "note": "different counter from Studio; the two were not read at the same moment"
+    },
+    {
+     "when": "first hours",
+     "read": "YouTube Studio, read only, 2026-12-22 14:47",
+     "views": 405,
+     "stayed_to_watch_pct": 36.6,
+     "avg_view_duration_s": 37,
+     "avg_viewed_pct": 26
+    }
+   ],
+   "uploaded_at": "2026-12-22T14:09",
+   "opening": {
+    "type": "impossible",
+    "seen": "A giant purple shadow holds a boy in the air, with the title across the picture.",
+    "looked": "2026-12-23",
+    "source": "the delivered file, at 0.0 s and 1.5 s"
+   }
+  }
+ ],
+ "openings": {
+  "rivals": "Question or stakes with named rivals",
+  "action": "One character or race, already moving",
+  "rewind": "Grey picture, then a rewind",
+  "lineup": "Line-up, then a countdown",
+  "impossible": "Something impossible happening to you",
+  "danger": "Danger already happening to you",
+  "other": "Something else"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "real": true,
+ "claims": [
+  {
+   "line": "s1",
+   "claim": "You can lift a car: this is the made-up rule of the story, not a fact.",
+   "verdict": "supported",
+   "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+   "find": "the input force is much greater than the output force",
+   "note": "Fiction. The source only shows the real part of it: the muscle has to pull far harder than the hand."
+  },
+  {
+   "line": "s5",
+   "claim": "The tendon is attached close to the joint, so the forces at the elbow are much larger than the force at the hand.",
+   "verdict": "supported",
+   "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+   "find": "most muscles are attached to bones via tendons close to joints",
+   "note": "OpenStax College Physics 2e, 9.6"
+  },
+  {
+   "line": "s8",
+   "claim": "When you push a car, it pushes back exactly as hard.",
+   "verdict": "supported",
+   "url": "https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces",
+   "find": "equal in magnitude and opposite in direction to the force that it exerts",
+   "note": "Newton's third law, OpenStax 4.4"
+  },
+  {
+   "line": "s9",
+   "claim": "How well your shoes grip depends on the surfaces and on the force pressing you to the ground.",
+   "verdict": "careful",
+   "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+   "find": "friction is always proportional to the normal force",
+   "note": "On flat ground, pushing straight ahead, that force is your weight. Pushing upward or downward changes it. The simple textbook model."
+  },
+  {
+   "line": "s11",
+   "claim": "Lifting one end of a car leaves roughly half of its weight on you.",
+   "verdict": "careful",
+   "url": "https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium",
+   "find": "torque equal in magnitude",
+   "note": "Rough: it depends on where the weight of the car sits and where you hold it. The film gives no number and names no body part that would fail first."
+  },
+  {
+   "line": "s13",
+   "claim": "Leverage can multiply a force: it works against the arm and for a car jack.",
+   "verdict": "supported",
+   "url": "https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines",
+   "find": "Simple machines are devices that can be used to multiply or augment a force",
+   "note": "The arm part is in 9.6 (mechanical advantages much less than one). A scissor jack uses a screw as well as levers, so leverage is the short word for it."
+  }
+ ]
+}

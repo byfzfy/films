@@ -1,0 +1,143 @@
+{
+ "idea": "test",
+ "people": [
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "sit",
+     "feels": "bored",
+     "where": "seat on the sofa, left",
+     "shift": 0,
+     "faces": "camera",
+     "takes": 0.4,
+     "x": -0.715,
+     "y": 2.68,
+     "seat": true,
+     "deg": -90
+    },
+    {
+     "at": 1.9,
+     "do": "sit",
+     "feels": "shocked",
+     "where": "seat on the sofa, left",
+     "shift": 0,
+     "faces": "camera",
+     "takes": 0.3,
+     "x": -0.715,
+     "y": 2.68,
+     "seat": true,
+     "deg": -90
+    },
+    {
+     "at": 2.3,
+     "do": "openarms",
+     "feels": "happy",
+     "where": "in front of the sofa",
+     "shift": -0.5,
+     "faces": "right and camera",
+     "takes": 0.6,
+     "x": -0.5,
+     "y": 2.1
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0.4,
+     "what": "P"
+    }
+   ]
+  },
+  {
+   "who": "P",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "carry",
+     "feels": "happy",
+     "where": "middle right",
+     "shift": 0,
+     "faces": "left",
+     "takes": 0.4,
+     "x": 0.65,
+     "y": 0
+    },
+    {
+     "at": 0.3,
+     "do": "give",
+     "feels": "grin",
+     "where": "in front of the sofa",
+     "shift": 0.5,
+     "faces": "camera",
+     "takes": 1.4,
+     "x": 0.5,
+     "y": 2.1
+    }
+   ],
+   "looks_at": [
+    {
+     "at": 0,
+     "what": "B"
+    }
+   ]
+  }
+ ],
+ "camera": {
+  "move": "push in",
+  "on": [
+   "P",
+   "B"
+  ],
+  "where": "middle",
+  "size": "full",
+  "side": 12,
+  "height": 0.15,
+  "end_size": "medium",
+  "end_side": 12,
+  "end_height": 0.15,
+  "lens": 42,
+  "why": "a test of this camera move",
+  "x": 0,
+  "y": 0,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "gift",
+   "size": 1,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "P",
+     "hand": "both",
+     "where": "middle",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": 0,
+     "y": 0,
+     "z": 0.16
+    },
+    {
+     "at": 2.6,
+     "held_by": "B",
+     "hand": "both",
+     "where": "middle",
+     "shift": 0,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": 0,
+     "y": 0,
+     "z": 0.16
+    }
+   ]
+  }
+ ],
+ "effects": [],
+ "hits": []
+}

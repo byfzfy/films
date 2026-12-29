@@ -1,0 +1,21 @@
+{
+ "idea": "You hang on a rope over a white drop in a snowstorm. Three friends hold the other end. Red screams \"Hold on!\" and pulls. Purple pulls. Your best friend Blue looks past you, down into the fog, takes a knife and cuts the rope. You fall, sure that he just ended it. Half a second later you land on your feet: a ledge was right below you, hidden in the fog, and Blue's own lamp is standing on it. Then the huge rock the rope was tied to breaks off and crashes through the exact place where you were hanging. Blue had climbed down alone, without a word, and put his lamp where you would land.\nFirst line: Your best friend just cut your rope.\nFirst picture: Blade already halfway through the rope, close and big, Blue's calm face behind it. Far below him Gold hangs with a wide open mouth and one arm reaching up. Below Gold, small and warm in the fog, a light is glowing. Nobody mentions it.\nTrap: The two loud friends pull Gold up towards the rock that is breaking. Cracks run through it a little further in every picture. They look at Gold, Blue looks at the rock.\nTwist: Cutting the rope saved him. Everything is planted from the first picture: the light in the fog, the empty hook on Blue's belt where his lamp should be, the crack in the rock, snow on Blue's knees and hands from climbing.\nTurn: The rope snaps on the drop of the music. Silence while Gold falls. He lands, sees the lamp, looks up, and only then the rock comes past him.\nLast line: He never said a word. He just put his light where I would land.\nLast picture: Blue lets himself down to Gold, hangs the lamp back on his belt hook and holds out his hand with the knife turned away. It should lead straight back into the first picture.\nLength about 30 seconds. Gold is the hero, Blue his quiet best friend, Red the loud one, Purple the strong one. Few words, no narrator who explains the twist: the pictures must show it. Nobody is hurt, no blood.",
+ "animation": "stick",
+ "type": "cinematic",
+ "kind": "short",
+ "seconds": 30,
+ "song": "auto",
+ "refs": [],
+ "rules": 6,
+ "recipe": "custom",
+ "wish": "Made after our two best Shorts: The Quiet Friend Left Without A Word (16,054 views, 29 s, watched 143% on average) and When your rival is the only one who cares (8,711 views, 37 s). What they share: you are in danger in the first picture, somebody seems to betray you, and exactly he saves you. Learn from that, but tell this new story with new places and new pictures. Before the video is finished, look hard at hands, arms and legs in every movement: hands must grip the rope and the ledge, feet must stand, no arm may bend forwards and backwards in one run.",
+ "track": {
+  "id": "fcb507fd6971",
+  "name": "BLUFF - Slowed - DJ Javi26, SASORIIXPP",
+  "from": 0,
+  "to": 119.198,
+  "volume": 70,
+  "sync": "auto",
+  "pick": "auto"
+ }
+}

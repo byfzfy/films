@@ -1,0 +1,226 @@
+{
+ "v": 1,
+ "song": "fcb507fd6971",
+ "bar": 2.291,
+ "range": [
+  0.0,
+  119.2
+ ],
+ "asked": {
+  "roles": [
+   "calm",
+   "calm",
+   "build",
+   "build",
+   "build",
+   "build",
+   "build",
+   "drop",
+   "high",
+   "calm",
+   "calm",
+   "calm",
+   "end"
+  ],
+  "turn": 16.037,
+  "source": "plan of the story"
+ },
+ "options": [
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 57.33
+    },
+    {
+     "at": 4.582,
+     "play": 61.912,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 16.037,
+     "play": 73.366,
+     "on": 1,
+     "hush": 1.145
+    },
+    {
+     "at": 18.328,
+     "play": 103.145
+    },
+    {
+     "at": 20.619,
+     "play": 105.436,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 18.328,
+     "job": "drop"
+    },
+    {
+     "at": 18.328,
+     "to": 29.783,
+     "job": "calm"
+    }
+   ],
+   "seconds": 29.783,
+   "turn": 16.037,
+   "drop": 73.37,
+   "scores": {
+    "story": 0.79,
+    "turn": 0.72,
+    "joins": 0.98,
+    "loop": 0.0,
+    "fresh": 1.0
+   },
+   "total": 0.725,
+   "joins": [
+    {
+     "at": 18.328,
+     "out": 75.66,
+     "into": 103.14,
+     "strange": 0.04
+    }
+   ],
+   "wrap": 5.28,
+   "why": "The turn at 16.0 s falls on the drop at 1:13.4 of the song, after a breath of half a bar. 2 passages: 0:57.3 for 18 s (drop), 1:43.1 for 11 s (calm). Muffled where the story is quiet and the song is not: 20.6 to 29.8 s. The bass is held back before the turn: 4.6 to 16.0 s. The end does not lead back smoothly into the beginning.",
+   "id": "a"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 57.33
+    },
+    {
+     "at": 4.582,
+     "play": 61.912,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 16.037,
+     "play": 73.366,
+     "on": 1,
+     "hush": 1.145
+    },
+    {
+     "at": 20.619,
+     "play": 48.167,
+     "db": -5,
+     "lp": 700
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 20.619,
+     "job": "drop"
+    },
+    {
+     "at": 20.619,
+     "to": 29.783,
+     "job": "calm"
+    }
+   ],
+   "seconds": 29.783,
+   "turn": 16.037,
+   "drop": 73.37,
+   "scores": {
+    "story": 0.75,
+    "turn": 0.72,
+    "joins": 0.42,
+    "loop": 1.0,
+    "fresh": 1.0
+   },
+   "total": 0.725,
+   "joins": [
+    {
+     "at": 20.619,
+     "out": 77.95,
+     "into": 48.17,
+     "strange": 1.16
+    }
+   ],
+   "wrap": 0.0,
+   "why": "The turn at 16.0 s falls on the drop at 1:13.4 of the song, after a breath of half a bar. 2 passages: 0:57.3 for 21 s (drop), 0:48.2 for 9 s (calm). The join at 20.6 s is the weakest: the music changes more there than it usually does. Muffled where the story is quiet and the song is not: 20.6 to 29.8 s. The bass is held back before the turn: 4.6 to 16.0 s. The end leads back into the beginning.",
+   "id": "b"
+  },
+  {
+   "parts": [
+    {
+     "at": 0.0,
+     "play": 50.458,
+     "db": -5,
+     "lp": 700
+    },
+    {
+     "at": 4.582,
+     "play": 55.039,
+     "db": -2,
+     "hp": 190,
+     "on": 1
+    },
+    {
+     "at": 16.037,
+     "play": 18.387,
+     "hush": 1.145
+    },
+    {
+     "at": 20.619,
+     "play": 22.969,
+     "db": -5,
+     "lp": 700,
+     "on": 1,
+     "x": 0.9
+    }
+   ],
+   "jobs": [
+    {
+     "at": 0.0,
+     "to": 16.037,
+     "job": "build"
+    },
+    {
+     "at": 16.037,
+     "to": 29.783,
+     "job": "drop"
+    }
+   ],
+   "seconds": 29.783,
+   "turn": 16.037,
+   "drop": 18.39,
+   "scores": {
+    "story": 0.74,
+    "turn": 0.67,
+    "joins": 0.42,
+    "loop": 0.99,
+    "fresh": 1.0
+   },
+   "total": 0.697,
+   "joins": [
+    {
+     "at": 16.037,
+     "out": 66.49,
+     "into": 18.39,
+     "strange": 2.34
+    }
+   ],
+   "wrap": 0.02,
+   "why": "The turn at 16.0 s falls on the drop at 0:18.4 of the song, after a breath of half a bar. 2 passages: 0:50.5 for 16 s (build), 0:18.4 for 14 s (drop). Muffled where the story is quiet and the song is not: 0.0 to 4.6 s, 20.6 to 29.8 s. The bass is held back before the turn: 4.6 to 16.0 s. The end leads back into the beginning.",
+   "id": "c"
+  }
+ ],
+ "best": "a",
+ "note": [],
+ "measured": "Chosen by a program from measurements. Nobody listened.",
+ "used": "a"
+}

@@ -1,0 +1,85 @@
+{
+ "music": null,
+ "amb": [
+  {
+   "file": "youtube/outside-night.mp3",
+   "from": 0,
+   "to": 999,
+   "db": -27,
+   "skip": 2.1
+  }
+ ],
+ "sfx": [
+  {
+   "s": "sofa",
+   "t": 0.267,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "sofa",
+   "t": 0.533,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "sofa",
+   "t": 0.767,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "sofa",
+   "t": 1.033,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "sofa",
+   "t": 1.233,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -16,
+   "len": 0.3,
+   "on": 1
+  },
+  {
+   "s": "sofa",
+   "t": 2.1,
+   "file": "kenney/cloth-move-03.ogg",
+   "db": -17,
+   "len": 0.5
+  },
+  {
+   "s": "sofa",
+   "t": 2.42,
+   "file": "kenney-impact/impact-soft-medium-001.ogg",
+   "db": -17,
+   "len": 0.4,
+   "on": 1
+  },
+  {
+   "s": "up",
+   "t": 0.36,
+   "file": "kenney/cloth-move-02.ogg",
+   "db": -15,
+   "len": 0.5
+  },
+  {
+   "s": "up",
+   "t": 0.66,
+   "file": "rubberduck/footstep-wood-01.ogg",
+   "db": -14,
+   "len": 0.3,
+   "on": 1
+  }
+ ],
+ "behind": {}
+}

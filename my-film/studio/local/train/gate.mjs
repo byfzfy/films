@@ -1,0 +1,15 @@
+// May the training use the graphics card now? Only files are read: the model server is never asked, nothing is started, nothing is stopped. A video always goes first.
+// null = free. Otherwise { why }. What cannot be read counts as busy.
+import fs from "node:fs"; import { DatabaseSync } from "node:sqlite";
+const json = (p) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return null; } }, alive = (pid) => { if (!pid) return false; try { process.kill(pid, 0); return true; } catch (e) { return e.code === "EPERM"; } };
+/** own = number of the model server this training started itself */
+export function busy({ own = 0 } = {}) {
+  const M = process.env.STUDIO_MODELS || "C:/Users/gabri/studio-models", C = process.env.STUDIO_CACHE || "C:/Users/gabri/studio-cache", b = json(`${M}/brain.json`), l = json(process.env.STUDIO_GPU_LOCK || "D:/studio/gpu.lock");
+  if (b?.pid !== own && alive(b?.pid)) return { why: "The local model is loaded for a video" }; if (l && l.pid !== own && l.pid !== process.pid && alive(l.pid)) return { why: `The graphics card is used by ${l.model || "another program"}` };
+  try { for (const f of fs.readdirSync(C)) for (const n of ["render.lock", "draft-render.lock", "early-render.lock"]) { let t; try { t = fs.readFileSync(`${C}/${f}/${n}`, "utf8"); } catch { continue; } if (alive(+(t.trim().startsWith("{") ? JSON.parse(t).pid : t))) return { why: `The video ${f} is being drawn` }; } } catch { /* no cache folder: nothing is drawn */ }
+  const D = `${process.env.STUDIO_WEB_DATA || "D:/studio/web-data"}/studio.db`; if (!fs.existsSync(D)) return process.env.STUDIO_WEB_DATA ? null : { why: "The list of running videos could not be read" };
+  let d; try { d = new DatabaseSync(D, { readOnly: true }); d.exec("PRAGMA busy_timeout=3000"); const has = (t) => d.prepare("select 1 from sqlite_master where type='table' and name=?").get(t); /* a paused video does not count: it may stay paused for weeks */
+    const m = has("makes") && d.prepare("select film from makes where state in ('running','waiting','pausing','stopping') limit 1").get(); if (m) return { why: `The video ${m.film} is being made` }; const j = has("jobs") && d.prepare("select title,kind,args from jobs where state='running' and kind<>'training' limit 1").get(); if (j) return { why: `Another job is running: ${String(j.title).slice(0, 80)}` }; return null; } catch (e) { return { why: `The list of running videos could not be read (${e.message.slice(0, 80)})` }; } finally { try { d?.close(); } catch { /* was never open */ } }
+}
+/** does a video use the local model at this moment? Then a server it shares with us is left to it */
+export function sharing() { try { const d = new DatabaseSync(`${process.env.STUDIO_WEB_DATA || "D:/studio/web-data"}/studio.db`, { readOnly: true }); try { return d.prepare("select args from jobs where state='running' and kind='claude'").all().some((j) => /code:local|Local AI/.test(j.args || "")); } finally { d.close(); } } catch { return false; } }

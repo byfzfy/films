@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "film": "auto12252",
+ "heard": false,
+ "at": "2026-12-26T13:29:02.499Z",
+ "of": "auto12252-mix.wav",
+ "mix": "3169a4a28eee",
+ "by": "Gemini (free login on this PC)",
+ "tries": 3,
+ "proof": {
+  "kind": "the spoken words",
+  "found": 0,
+  "of": 30,
+  "duration": [
+   59.79,
+   null
+  ]
+ },
+ "answer": "CANNOT_HEAR spawn C:\\Users\\gabri\\AppData\\Local\\agy\\bin\\agy.exe ENOENT",
+ "say": "Nobody has listened to this mix. Gemini could not prove that it hears it, so only the measured numbers count."
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "text": "But",
+  "from": 0,
+  "to": 3,
+  "key": false
+ },
+ {
+  "text": "someone",
+  "from": 3,
+  "to": 16,
+  "key": false
+ },
+ {
+  "text": "was",
+  "from": 16,
+  "to": 31,
+  "key": false
+ },
+ {
+  "text": "still",
+  "from": 31,
+  "to": 41,
+  "key": false
+ },
+ {
+  "text": "watching.",
+  "from": 41,
+  "to": 55,
+  "key": true
+ }
+]

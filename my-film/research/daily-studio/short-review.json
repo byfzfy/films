@@ -1,0 +1,62 @@
+{
+  "seen": {
+    "pictures": "Whole film as strips at two pictures a second, then 19 larger sheets of 12 pictures covering 0 to 9.5 s and 10 to 48 s, then 18 short pieces (0.4 to 1.8 s) for movement and cuts, and one single frame at 40.85 s. Still pictures only, the video was not watched running.",
+    "from": 0,
+    "to": 48,
+    "heard": false
+  },
+  "score": 7,
+  "story": "A yellow runner builds a 100 day running streak, oversleeps once, falls back to 0 while a grinning shadow mocks him, and nearly throws his worn shoes in the bin. He runs again and easily passes the lamp where he collapsed on his very first day: the streak started over, but he did not.",
+  "strong": [
+    "0.0 to 2.0 s: the big gold 100 breaks over his head, a red 0 slams in and the shadow stands behind him. The loss is readable in one picture without sound.",
+    "40.2 to 42.5 s: he runs past his own pale, collapsed first-day self under the same lamp as at 5 to 8 s. This is the idea of the film in one image, and it earns the line 'You didn't'.",
+    "29.5 to 30.5 s: the start out of the crouch with the gold burst, the shadow left standing and shrinking behind him."
+  ],
+  "weak": [
+    {
+      "n": 1,
+      "from": 32,
+      "to": 38,
+      "what": "After the shadow has shrunk away, six seconds of the same man with the same run cycle in the same dark rainy street, from five camera angles. No obstacle, no rival, no number, no words, and his face hardly changes.",
+      "why": "The question 'will he give up?' is already answered at 30 s and no new one is asked until the pale figure at 40 s. Only the camera changes, not the situation. This is where I would leave. Judged without sound: the music may carry part of it.",
+      "fix": "Keep the song, the cuts and the run. Let the shadow stand at the roadside in the 34.0 to 36.0 s shot, no longer grinning, while he runs past it without looking. That gives the stretch one event and finishes the shadow. More than that (it reaches for him and breaks apart) is optional.",
+      "size": "big"
+    },
+    {
+      "n": 2,
+      "from": 4,
+      "to": 8,
+      "what": "The film jumps back 100 days, but the only signs are a small spinning shard with a lamp on it and the label DAY 1. The caption 'YOU LOST IT' is still standing over the runner for almost the first half second of the new scene. From about 6 to 8 s the camera then backs away from him: he is tiny, dark, hardly moves, and there is no label at all.",
+      "why": "Straight after '0 day streak' and 'you lost it', DAY 1 reads as 'he starts again now'. A stranger only finds out that it was the past when the same 0 comes back at 20 s. The new white shoes are the one real clue and too small on a phone. The two quiet seconds after it give an unsure viewer an early moment to leave.",
+      "fix": "End the caption on the cut, show '100 DAYS AGO' over the climb (4.0 to 5.2 s) and put DAY 1 over the empty wide shot (6 to 8 s), so that it is remembered when DAY 1 comes back at 43 s.",
+      "size": "big"
+    },
+    {
+      "n": 3,
+      "from": 25,
+      "to": 25.5,
+      "what": "The reason he does not throw the shoes away is a shard on the floor with a black street lamp on it, on screen for about half a second. The picture has no person in it, and he is cut off at the chest, so his look at it is not seen.",
+      "why": "This is the turning point. A viewer who does not remember the lamp from 5 s sees a strange sign, then a man whose eyes glow for no reason. The change of mind looks unearned.",
+      "fix": "Put the small collapsed yellow figure under the lamp in the shard picture, and hold the shard about half a second longer, taken from the still pose over the bin just before (24.3 to 25.0 s).",
+      "size": "big"
+    },
+    {
+      "n": 4,
+      "from": 36,
+      "to": 38,
+      "what": "Low camera close behind him: his modelled, brightly lit bare bottom sits in the front of the picture for two seconds, while the hill he is heading for stays dark behind it.",
+      "why": "The brightest thing in the shot is the wrong one. Viewers will notice it and joke about it in the moment that should show how far he still has to go.",
+      "fix": "Raise the camera or move it closer so that the lower edge cuts him at the waist: head, scarf and shoulders in front, the hill with its lamps above. No new animation needed.",
+      "size": "big"
+    },
+    {
+      "n": 5,
+      "from": 13,
+      "to": 14.6,
+      "what": "Rain, fog and autumn leaves follow each other in the same street from the same camera, but the label says DAY 80 in all three.",
+      "why": "The pictures say 'many days in every weather', the label says 'one day'. The feeling of a growing streak is lost, although the idea is good. Most viewers will feel it as a small confusion rather than swipe.",
+      "fix": "Let the label count with the weather: DAY 60, DAY 70, DAY 80.",
+      "size": "small"
+    }
+  ]
+}

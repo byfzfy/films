@@ -1,0 +1,287 @@
+{
+ "idea": "s1",
+ "people": [
+  {
+   "who": "R",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "pushhard",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0,
+     "do": "hit",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.25,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 0.55,
+     "do": "crouched",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.35,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.02,
+     "do": "pushhard",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.4,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.5,
+     "do": "hit",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.3,
+     "x": -1.22,
+     "y": 2
+    },
+    {
+     "at": 1.72,
+     "do": "fall",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.3,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 2.02,
+     "do": "knees",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -1.64,
+     "y": 2
+    },
+    {
+     "at": 2.52,
+     "do": "crouched",
+     "feels": "tired",
+     "where": "wall side",
+     "shift": 1,
+     "faces": "right",
+     "takes": 0.5,
+     "x": -1.64,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  },
+  {
+   "who": "B",
+   "pace": "walk",
+   "moves": [
+    {
+     "at": -0.5,
+     "do": "scared",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 1,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 1.5,
+     "do": "cower",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.3,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 2.12,
+     "do": "calm",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 3.32,
+     "do": "lookdown",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    },
+    {
+     "at": 4.42,
+     "do": "breathe",
+     "feels": "tired",
+     "where": "wall corner",
+     "shift": 1,
+     "faces": "left",
+     "takes": 0.5,
+     "x": 1.05,
+     "y": 2
+    }
+   ],
+   "looks_at": []
+  }
+ ],
+ "camera": {
+  "move": "push in",
+  "on": [
+   "R",
+   "B"
+  ],
+  "where": "wall side",
+  "size": "medium",
+  "side": 0,
+  "height": 0.35,
+  "end_size": "close",
+  "end_side": 0,
+  "end_height": 0.35,
+  "lens": 35,
+  "why": "Start medium to center both figures clearly, push in on impact to fill the frame and prevent edge cropping, hold to let the bounce register, end close on Red's",
+  "x": -1.22,
+  "y": 2,
+  "z": 1
+ },
+ "things": [
+  {
+   "thing": "bag",
+   "size": 0.3,
+   "keys": [
+    {
+     "at": 0,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0.2,
+     "takes": 0.2,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0.2
+    },
+    {
+     "at": 1.02,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0
+    },
+    {
+     "at": 2.52,
+     "held_by": "R",
+     "hand": "back",
+     "where": "wall side",
+     "shift": 1,
+     "lift": 0,
+     "takes": 0,
+     "arc": 0,
+     "x": -0.22,
+     "y": 2,
+     "z": 0
+    }
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "kind": "dust",
+   "at": 1.5,
+   "where": "wall side",
+   "lift": 0.1,
+   "who": "B",
+   "colour": "grey",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.1
+  },
+  {
+   "kind": "dust",
+   "at": 2.02,
+   "where": "wall side",
+   "lift": 0.1,
+   "who": "B",
+   "colour": "grey",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.1
+  },
+  {
+   "kind": "sparks",
+   "at": 1.5,
+   "where": "wall side",
+   "lift": 0.2,
+   "who": "R",
+   "colour": "orange",
+   "x": -1.22,
+   "y": 2,
+   "z": 0.2
+  }
+ ],
+ "hits": [
+  0,
+  1.5
+ ],
+ "views": [
+  {
+   "at": 0,
+   "who": "R",
+   "size": "medium",
+   "shows": "Red's shoulder driving into the wall, showing strain and impact; Blue is visible at the top left corner, flinching at th"
+  },
+  {
+   "at": 1.72,
+   "who": "B",
+   "size": "medium",
+   "shows": "Blue cowering at the corner, watching Red fall and hit the ground; Red is visible below in the frame"
+  },
+  {
+   "at": 4.22,
+   "who": "R",
+   "size": "close",
+   "shows": "Red on his knees, head down then lifting to think, breath steadying; Blue is visible at the top left, watching intently"
+  }
+ ]
+}

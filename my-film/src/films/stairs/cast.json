@@ -1,0 +1,13 @@
+{
+ "prefix": "stairs",
+ "roles": { "tal": ["bm_fable", 1.02], "dis": ["am_michael", 0.92], "narrator": ["bm_george", 0.95] },
+ "lines": [
+  {"id": "tal-born", "role": "tal", "text": "Stairs? I was born for this."},
+  {"id": "dis-day", "role": "dis", "text": "One step a day."},
+  {"id": "tal-nap", "role": "tal", "text": "Too easy. Time for a nap."},
+  {"id": "dis-again", "role": "dis", "text": "Same time tomorrow."},
+  {"id": "tal-where", "role": "tal", "text": "Wait... where did he go?"},
+  {"id": "tal-skip", "role": "tal", "text": "I'll just skip ten steps!"},
+  {"id": "dis-top", "role": "dis", "text": "Day one hundred. Made it."}
+ ]
+}

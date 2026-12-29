@@ -1,0 +1,57 @@
+{
+ "about": "Five cover ideas, tall only (this is a Short). python -X utf8 studio/covers/make.py auto1225 out/auto1225-covers [id]. The bases are full 1080x1920 pictures from studio/blender/zzcover1225 (same two brothers, same tower and same light as the film, own camera). If a base is gone (pictures in look/ are kept 14 days): node studio/web/cli.mjs look zzcover1225 step 15 | down 15 | bell 15 | wrong 15 | gate 15",
+ "best": "1-one-more-step",
+ "why": "Claude's judgement on the finished base pictures and the planned lettering, before the covers were drawn: no blind ranking and no viewer numbers. It is the promise of the story in one picture: you stand large on the steps and look back in shock, and below you your little brother is behind the gate with the water at his shoulders and one arm out. Both faces can be seen, warm stone stands against blue water, and the words say what the next step would cost. The ending is not shown.",
+ "items": [
+  {
+   "id": "1-one-more-step",
+   "idea": "The promise: you stand large on the steps and look back in shock, below you your little brother is behind the gate with the water at his shoulders and one arm out",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-step-15-my3nhgon.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.7]],
+    "text": [["ONE MORE", 235, 540, 1505, -3, "white"], ["STEP", 330, 540, 1735, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "2-come-down",
+   "idea": "Only him: his face between the bars, the water at his shoulders, and what he shouts",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-down-45-my3ngnu5.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.75]],
+    "text": [["COME", 290, 540, 1450, -3, "white"], ["DOWN!", 320, 540, 1705, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "3-dont-ring",
+   "idea": "Your hand is at the rope of the bell, your eyes are on your brother in the water",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-bell-75-my3ngi86.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.8]],
+    "text": [["DON'T", 260, 540, 1525, -3, "white"], ["RING IT!", 270, 540, 1745, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "4-wrong-way",
+   "idea": "The bell is right behind you and your foot goes down towards the water",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-wrong-105-my3ndyvp.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.7]],
+    "text": [["WRONG WAY?", 205, 540, 1765, -3, "yellow"]]
+   }
+  },
+  {
+   "id": "5-climbs-with-you",
+   "idea": "The rule seen from the water: he is in it up to his shoulders, you stand on the dry steps under the bell",
+   "tall": {
+    "base": "C:/Users/gabri/studio-cache/zzcover1225/look/now-gate-135-my3nhm94.jpg",
+    "crop": [1.0, 0, 0],
+    "shade": [["bottom", 0.7]],
+    "text": [["IT CLIMBS", 235, 540, 1500, -3, "white"], ["WITH YOU", 250, 540, 1715, -3, "yellow"]]
+   }
+  }
+ ]
+}

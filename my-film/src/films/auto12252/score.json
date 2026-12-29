@@ -1,0 +1,50 @@
+{
+ "parts": [
+  {
+   "at": 0.0,
+   "play": 6.582,
+   "db": -5,
+   "lp": 700
+  },
+  {
+   "at": 17.178,
+   "play": 23.763,
+   "db": -2,
+   "hp": 190,
+   "on": 1
+  },
+  {
+   "at": 22.904,
+   "play": 29.489,
+   "db": -5,
+   "lp": 700,
+   "on": 1,
+   "x": 0.9
+  },
+  {
+   "at": 25.767,
+   "play": 32.353,
+   "db": -2,
+   "hp": 190,
+   "on": 1
+  },
+  {
+   "at": 34.356,
+   "play": 40.943,
+   "on": 1,
+   "hush": 1.431
+  },
+  {
+   "at": 45.808,
+   "play": 52.397,
+   "db": -5,
+   "lp": 700,
+   "on": 1,
+   "x": 0.9
+  }
+ ],
+ "turn": 34.356,
+ "why": "The turn at 34.4 s falls on the drop at 0:40.9 of the song, after a breath of half a bar. One piece of the song, nothing is cut. Muffled where the story is quiet and the song is not: 0.0 to 17.2 s, 22.9 to 25.8 s, 45.8 to 60.1 s. The bass is held back before the turn: 17.2 to 22.9 s, 25.8 to 34.4 s. The end does not lead back smoothly into the beginning.",
+ "by": "program",
+ "option": "a"
+}

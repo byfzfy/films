@@ -1,0 +1,17 @@
+[
+ {"id":"fdd-n-00","who":"narrator","text":"Thirty days. One hundred tasks. Who wins?","emotion":"urgent"},
+ {"id":"fdd-n-01","who":"narrator","text":"Focus went all in on day one.","emotion":"determined"},
+ {"id":"fdd-n-02","who":"narrator","text":"Distraction? One buzz. That's all it took.","emotion":"calm"},
+ {"id":"fdd-n-03","who":"narrator","text":"Discipline started slow. On purpose.","emotion":"urgent"},
+ {"id":"fdd-n-04","who":"narrator","text":"By day five, Focus was flying.","emotion":"happy"},
+ {"id":"fdd-n-05","who":"narrator","text":"Distraction was playing. Not working.","emotion":"calm"},
+ {"id":"fdd-n-06","who":"narrator","text":"Day ten. The sprint started to hurt.","emotion":"determined"},
+ {"id":"fdd-n-07","who":"narrator","text":"Discipline took breaks. Short ones.","emotion":"calm"},
+ {"id":"fdd-n-08","who":"narrator","text":"Distraction tried everything. Except finishing.","emotion":"happy"},
+ {"id":"fdd-n-09","who":"narrator","text":"Day twenty. Discipline caught up.","emotion":"determined"},
+ {"id":"fdd-n-10","who":"narrator","text":"Distraction finally put the phone away.","emotion":"calm"},
+ {"id":"fdd-n-11","who":"narrator","text":"Day thirty.","emotion":"determined"},
+ {"id":"fdd-n-12","who":"narrator","text":"Focus burned out at ninety four.","emotion":"calm"},
+ {"id":"fdd-n-13","who":"narrator","text":"Discipline never missed a day.","emotion":"determined"},
+ {"id":"fdd-n-14","who":"narrator","text":"Consistency beats distraction.","emotion":"determined"}
+]

@@ -1,0 +1,111 @@
+{
+ "video": "C:/Users/gabri/studio-cache/everything/everything-production.mp4",
+ "checks": [
+  {
+   "check": "format",
+   "ok": true,
+   "value": "1920x1080 60/1 h264 yuv420p bt709 / aac 48000",
+   "at": null
+  },
+  {
+   "check": "length",
+   "ok": true,
+   "value": "549.70 s",
+   "at": null
+  },
+  {
+   "check": "size",
+   "ok": true,
+   "value": "1451.2 MB",
+   "at": null
+  },
+  {
+   "check": "all frames there",
+   "ok": true,
+   "value": "32982 of 32982",
+   "at": null
+  },
+  {
+   "check": "true 60 fps, no doubled pictures",
+   "ok": true,
+   "value": "1 doubled of 13347 moving pairs; smaller step is 97% of the bigger one in the middle (doubled frames would give about 0%)",
+   "at": [
+    "361.77 s"
+   ]
+  },
+  {
+   "check": "no frozen picture",
+   "ok": true,
+   "value": "0 places",
+   "at": []
+  },
+  {
+   "check": "no black frames",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no flashes",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "no jumps outside cuts",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": "-14.7 LUFS",
+   "at": null
+  },
+  {
+   "check": "true peak",
+   "ok": true,
+   "value": "-2.5 dBTP",
+   "at": null
+  },
+  {
+   "check": "no dead holes in the sound",
+   "ok": true,
+   "value": 0,
+   "at": []
+  },
+  {
+   "check": "every word heard through the music",
+   "ok": true,
+   "value": "655 of 659 words",
+   "at": [
+    "'streetlamp' heard as 'street lamp'",
+    "'o'clock' heard as 'o 'clock'"
+   ]
+  },
+  {
+   "check": "captions on the words",
+   "ok": true,
+   "value": "middle difference +0 ms, 99% within 0.2 s",
+   "at": [
+    "235.1 s 'and' +0.40",
+    "277.2 s 'the' -1.42",
+    "417.2 s 'was' -0.30"
+   ]
+  },
+  {
+   "check": "captions inside the picture",
+   "ok": true,
+   "value": "0 of 160 looks cut off by the edge; text from 36 to 64% of the width and 6 to 93% of the height",
+   "at": []
+  },
+  {
+   "check": "opening check",
+   "ok": true,
+   "value": "PASS C:/Users/gabri/studio-cache/everything/everything-production.mp4  motion 0.0073",
+   "at": null
+  }
+ ],
+ "note": "Measured by programs on the delivered file. No listening or watching is claimed here."
+}

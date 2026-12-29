@@ -1,0 +1,15 @@
+{
+ "title": "Engine test",
+ "series": "blocky",
+ "blender": "studio/blender/blockytest/film.py",
+ "composition": "Blockytest-Short",
+ "plate": "life/blockytest.mp4",
+ "public": [],
+ "overlay": [
+  "src/films/blockytest/BlockyTest.tsx",
+  "src/films/mommy/CastFilm.tsx",
+  "src/studio"
+ ],
+ "deliver": "out/blockytest",
+ "audio": "public/audio/blockytest-mix.wav"
+}

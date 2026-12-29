@@ -1,0 +1,484 @@
+{
+ "n900": {
+  "dur": 2.34,
+  "text": "The man beating you is your twin brother.",
+  "words": [
+   [
+    "The",
+    0
+   ],
+   [
+    "man",
+    0.17
+   ],
+   [
+    "beating",
+    0.45
+   ],
+   [
+    "you",
+    0.77
+   ],
+   [
+    "is",
+    1.09
+   ],
+   [
+    "your",
+    1.31
+   ],
+   [
+    "twin",
+    1.47
+   ],
+   [
+    "brother.",
+    1.75
+   ]
+  ]
+ },
+ "n901": {
+  "dur": 2.49,
+  "text": "He was born with all the talent in the world.",
+  "words": [
+   [
+    "He",
+    0
+   ],
+   [
+    "was",
+    0.17
+   ],
+   [
+    "born",
+    0.31
+   ],
+   [
+    "with",
+    0.63
+   ],
+   [
+    "all",
+    0.85
+   ],
+   [
+    "the",
+    1.07
+   ],
+   [
+    "talent",
+    1.23
+   ],
+   [
+    "in",
+    1.51
+   ],
+   [
+    "the",
+    1.81
+   ],
+   [
+    "world.",
+    1.93
+   ]
+  ]
+ },
+ "n902": {
+  "dur": 1.97,
+  "text": "You were born with none.",
+  "words": [
+   [
+    "You",
+    0
+   ],
+   [
+    "were",
+    0.22
+   ],
+   [
+    "born",
+    0.32
+   ],
+   [
+    "with",
+    0.72
+   ],
+   [
+    "none",
+    1.24
+   ]
+  ]
+ },
+ "n903": {
+  "dur": 4.32,
+  "text": "He walked on his first try. You fell four hundred and twelve times.",
+  "words": [
+   [
+    "He",
+    0
+   ],
+   [
+    "walked",
+    0.2
+   ],
+   [
+    "on",
+    0.46
+   ],
+   [
+    "his",
+    0.68
+   ],
+   [
+    "first",
+    0.84
+   ],
+   [
+    "try,",
+    1.1
+   ],
+   [
+    "you",
+    1.88
+   ],
+   [
+    "fell",
+    2.04
+   ],
+   [
+    "four",
+    2.34
+   ],
+   [
+    "hundred",
+    2.72
+   ],
+   [
+    "and",
+    3.0
+   ],
+   [
+    "twelve",
+    3.16
+   ],
+   [
+    "times",
+    3.44
+   ]
+  ]
+ },
+ "n904": {
+  "dur": 2.55,
+  "text": "But something inside you never turns off.",
+  "words": [
+   [
+    "But",
+    0
+   ],
+   [
+    "something",
+    0.15
+   ],
+   [
+    "inside",
+    0.57
+   ],
+   [
+    "you",
+    1.01
+   ],
+   [
+    "never",
+    1.27
+   ],
+   [
+    "turns",
+    1.53
+   ],
+   [
+    "off.",
+    1.95
+   ]
+  ]
+ },
+ "n905": {
+  "dur": 2.06,
+  "text": "So while he sleeps, you run.",
+  "words": [
+   [
+    "So",
+    0
+   ],
+   [
+    "while",
+    0.22
+   ],
+   [
+    "he",
+    0.44
+   ],
+   [
+    "sleeps,",
+    0.62
+   ],
+   [
+    "you",
+    1.4
+   ],
+   [
+    "run.",
+    1.48
+   ]
+  ]
+ },
+ "n907": {
+  "dur": 3.52,
+  "text": "Nine thousand mornings. In the dark. Alone.",
+  "words": [
+   [
+    "9",
+    0
+   ],
+   [
+    ",000",
+    0.37
+   ],
+   [
+    "mornings,",
+    0.85
+   ],
+   [
+    "in",
+    1.51
+   ],
+   [
+    "the",
+    1.85
+   ],
+   [
+    "dark,",
+    2.01
+   ],
+   [
+    "alone",
+    2.79
+   ]
+  ]
+ },
+ "n908": {
+  "dur": 4.5,
+  "text": "Now it's the Olympic final. You're in lane four. He's in lane five.",
+  "words": [
+   [
+    "Now",
+    0
+   ],
+   [
+    "it's",
+    0.34
+   ],
+   [
+    "the",
+    0.7
+   ],
+   [
+    "Olympic",
+    0.8
+   ],
+   [
+    "final,",
+    1.12
+   ],
+   [
+    "you're",
+    2.16
+   ],
+   [
+    "in",
+    2.32
+   ],
+   [
+    "lane",
+    2.42
+   ],
+   [
+    "4,",
+    2.6
+   ],
+   [
+    "he's",
+    3.32
+   ],
+   [
+    "in",
+    3.46
+   ],
+   [
+    "lane",
+    3.58
+   ],
+   [
+    "5",
+    3.76
+   ]
+  ]
+ },
+ "n909": {
+  "dur": 2.71,
+  "text": "At fifty meters, he's ahead.",
+  "words": [
+   [
+    "At",
+    0
+   ],
+   [
+    "50",
+    0.25
+   ],
+   [
+    "meters,",
+    0.91
+   ],
+   [
+    "he's",
+    1.87
+   ],
+   [
+    "ahead",
+    2.05
+   ]
+  ]
+ },
+ "n910": {
+  "dur": 1.92,
+  "text": "At ninety, you're level.",
+  "words": [
+   [
+    "at",
+    0
+   ],
+   [
+    "90,",
+    0.18
+   ],
+   [
+    "your",
+    1.06
+   ],
+   [
+    "level.",
+    1.26
+   ]
+  ]
+ },
+ "n911": {
+  "dur": 2.68,
+  "text": "And the screen says, photo finish.",
+  "words": [
+   [
+    "and",
+    0
+   ],
+   [
+    "the",
+    0.16
+   ],
+   [
+    "screen",
+    0.3
+   ],
+   [
+    "says",
+    0.68
+   ],
+   [
+    "Photo",
+    1.1
+   ],
+   [
+    "Finish.",
+    1.72
+   ]
+  ]
+ },
+ "n912": {
+  "dur": 3.01,
+  "text": "So who wins? Talent, or discipline?",
+  "words": [
+   [
+    "So",
+    0
+   ],
+   [
+    "who",
+    0.24
+   ],
+   [
+    "wins?",
+    0.42
+   ],
+   [
+    "Talent",
+    1.54
+   ],
+   [
+    "or",
+    1.62
+   ],
+   [
+    "Discipline?",
+    2.22
+   ]
+  ]
+ },
+ "n913": {
+  "dur": 2.99,
+  "text": "Pick a side. Then watch the full story on the channel.",
+  "words": [
+   [
+    "Pick",
+    0
+   ],
+   [
+    "a",
+    0.21
+   ],
+   [
+    "side,",
+    0.39
+   ],
+   [
+    "then",
+    1.09
+   ],
+   [
+    "watch",
+    1.21
+   ],
+   [
+    "the",
+    1.41
+   ],
+   [
+    "full",
+    1.61
+   ],
+   [
+    "story",
+    1.81
+   ],
+   [
+    "on",
+    2.13
+   ],
+   [
+    "the",
+    2.33
+   ],
+   [
+    "channel",
+    2.45
+   ]
+  ]
+ }
+}
